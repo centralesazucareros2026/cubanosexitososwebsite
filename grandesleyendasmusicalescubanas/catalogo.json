@@ -2,76 +2,106 @@
   {
     "nombre": "Adolfo Guzmán",
     "archivo": "fichas/adolfo-guzman.md",
-    "id": "adolfo-guzman"
+    "id": "adolfo-guzman",
+    "apellido": "Guzmán",
+    "indice": "Guzmán, Adolfo"
   },
   {
     "nombre": "Barbarito Díez",
     "archivo": "fichas/barbarito-diez.md",
-    "id": "barbarito-diez"
+    "id": "barbarito-diez",
+    "apellido": "Díez",
+    "indice": "Díez, Barbarito"
   },
   {
     "nombre": "Edesio Alejandro",
     "archivo": "fichas/edesio-alejandro.md",
-    "id": "edesio-alejandro"
+    "id": "edesio-alejandro",
+    "apellido": "Alejandro",
+    "indice": "Alejandro, Edesio"
   },
   {
     "nombre": "Ernesto Lecuona",
     "archivo": "fichas/ernesto-lecuona.md",
-    "id": "ernesto-lecuona"
+    "id": "ernesto-lecuona",
+    "apellido": "Lecuona",
+    "indice": "Lecuona, Ernesto"
   },
   {
     "nombre": "Ibrahim Ferrer",
     "archivo": "fichas/ibrahim-ferrer.md",
-    "id": "ibrahim-ferrer"
+    "id": "ibrahim-ferrer",
+    "apellido": "Ferrer",
+    "indice": "Ferrer, Ibrahim"
   },
   {
     "nombre": "José Antonio Méndez",
     "archivo": "fichas/jose-antonio-mendez.md",
-    "id": "jose-antonio-mendez"
+    "id": "jose-antonio-mendez",
+    "apellido": "Méndez",
+    "indice": "Méndez, José Antonio"
   },
   {
     "nombre": "Lino Borges",
     "archivo": "fichas/lino-borges.md",
-    "id": "lino-borges"
+    "id": "lino-borges",
+    "apellido": "Borges",
+    "indice": "Borges, Lino"
   },
   {
     "nombre": "Miguelito Cuní",
     "archivo": "fichas/miguelito-cuni.md",
-    "id": "miguelito-cuni"
+    "id": "miguelito-cuni",
+    "apellido": "Cuní",
+    "indice": "Cuní, Miguelito"
   },
   {
     "nombre": "Nelson Pinedo",
     "archivo": "fichas/nelson-pinedo.md",
-    "id": "nelson-pinedo"
+    "id": "nelson-pinedo",
+    "apellido": "Pinedo",
+    "indice": "Pinedo, Nelson"
   },
   {
     "nombre": "Ñico Membiela",
     "archivo": "fichas/nico-membiela.md",
-    "id": "nico-membiela"
+    "id": "nico-membiela",
+    "apellido": "Membiela",
+    "indice": "Membiela, Ñico"
   },
   {
     "nombre": "Ñico Saquito",
     "archivo": "fichas/nico-saquito.md",
-    "id": "nico-saquito"
+    "id": "nico-saquito",
+    "apellido": "Saquito",
+    "indice": "Saquito, Ñico"
   },
   {
     "nombre": "Osvaldo Farrés",
     "archivo": "fichas/osvaldo-farres.md",
-    "id": "osvaldo-farres"
+    "id": "osvaldo-farres",
+    "apellido": "Farrés",
+    "indice": "Farrés, Osvaldo"
   },
   {
     "nombre": "Roberto Ledesma",
     "archivo": "fichas/roberto-ledesma.md",
-    "id": "roberto-ledesma"
+    "id": "roberto-ledesma",
+    "apellido": "Ledesma",
+    "indice": "Ledesma, Roberto"
   },
   {
     "nombre": "Roberto Torres",
     "archivo": "fichas/roberto-torres.md",
-    "id": "roberto-torres"
+    "id": "roberto-torres",
+    "apellido": "Torres",
+    "indice": "Torres, Roberto"
   },
   {
     "nombre": "Sindo Garay",
     "archivo": "fichas/sindo-garay.md",
-    "id": "sindo-garay"
+    "id": "sindo-garay",
+    "apellido": "Garay",
+    "indice": "Garay, Sindo"
   }
 ]
