@@ -10,9 +10,34 @@
     "id": "edesio-alejandro"
   },
   {
+    "nombre": "Ibrahim Ferrer",
+    "archivo": "fichas/ibrahim-ferrer.md",
+    "id": "ibrahim-ferrer"
+  },
+  {
+    "nombre": "José Antonio Méndez",
+    "archivo": "fichas/jose-antonio-mendez.md",
+    "id": "jose-antonio-mendez"
+  },
+  {
+    "nombre": "Lino Borges",
+    "archivo": "fichas/lino-borges.md",
+    "id": "lino-borges"
+  },
+  {
+    "nombre": "Miguelito Cuní",
+    "archivo": "fichas/miguelito-cuni.md",
+    "id": "miguelito-cuni"
+  },
+  {
     "nombre": "Ñico Membiela",
     "archivo": "fichas/nico-membiela.md",
     "id": "nico-membiela"
+  },
+  {
+    "nombre": "Ñico Saquito",
+    "archivo": "fichas/nico-saquito.md",
+    "id": "nico-saquito"
   },
   {
     "nombre": "Roberto Ledesma",
@@ -23,5 +48,10 @@
     "nombre": "Roberto Torres",
     "archivo": "fichas/roberto-torres.md",
     "id": "roberto-torres"
+  },
+  {
+    "nombre": "Sindo Garay",
+    "archivo": "fichas/sindo-garay.md",
+    "id": "sindo-garay"
   }
 ]
