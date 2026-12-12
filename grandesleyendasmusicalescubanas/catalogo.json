@@ -1,0 +1,27 @@
+[
+  {
+    "nombre": "Barbarito Díez",
+    "archivo": "fichas/barbarito-diez.md",
+    "id": "barbarito-diez"
+  },
+  {
+    "nombre": "Edesio Alejandro",
+    "archivo": "fichas/edesio-alejandro.md",
+    "id": "edesio-alejandro"
+  },
+  {
+    "nombre": "Ñico Membiela",
+    "archivo": "fichas/nico-membiela.md",
+    "id": "nico-membiela"
+  },
+  {
+    "nombre": "Roberto Ledesma",
+    "archivo": "fichas/roberto-ledesma.md",
+    "id": "roberto-ledesma"
+  },
+  {
+    "nombre": "Roberto Torres",
+    "archivo": "fichas/roberto-torres.md",
+    "id": "roberto-torres"
+  }
+]
