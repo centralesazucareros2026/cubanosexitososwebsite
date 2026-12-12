@@ -1,5 +1,10 @@
 [
   {
+    "nombre": "Adolfo Guzmán",
+    "archivo": "fichas/adolfo-guzman.md",
+    "id": "adolfo-guzman"
+  },
+  {
     "nombre": "Barbarito Díez",
     "archivo": "fichas/barbarito-diez.md",
     "id": "barbarito-diez"
@@ -8,6 +13,11 @@
     "nombre": "Edesio Alejandro",
     "archivo": "fichas/edesio-alejandro.md",
     "id": "edesio-alejandro"
+  },
+  {
+    "nombre": "Ernesto Lecuona",
+    "archivo": "fichas/ernesto-lecuona.md",
+    "id": "ernesto-lecuona"
   },
   {
     "nombre": "Ibrahim Ferrer",
@@ -30,6 +40,11 @@
     "id": "miguelito-cuni"
   },
   {
+    "nombre": "Nelson Pinedo",
+    "archivo": "fichas/nelson-pinedo.md",
+    "id": "nelson-pinedo"
+  },
+  {
     "nombre": "Ñico Membiela",
     "archivo": "fichas/nico-membiela.md",
     "id": "nico-membiela"
@@ -38,6 +53,11 @@
     "nombre": "Ñico Saquito",
     "archivo": "fichas/nico-saquito.md",
     "id": "nico-saquito"
+  },
+  {
+    "nombre": "Osvaldo Farrés",
+    "archivo": "fichas/osvaldo-farres.md",
+    "id": "osvaldo-farres"
   },
   {
     "nombre": "Roberto Ledesma",
