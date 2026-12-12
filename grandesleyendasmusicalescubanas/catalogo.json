@@ -1,19 +1,5 @@
 [
   {
-    "nombre": "Adolfo Guzmán",
-    "archivo": "fichas/adolfo-guzman.md",
-    "id": "adolfo-guzman",
-    "apellido": "Guzmán",
-    "indice": "Guzmán, Adolfo"
-  },
-  {
-    "nombre": "Barbarito Díez",
-    "archivo": "fichas/barbarito-diez.md",
-    "id": "barbarito-diez",
-    "apellido": "Díez",
-    "indice": "Díez, Barbarito"
-  },
-  {
     "nombre": "Edesio Alejandro",
     "archivo": "fichas/edesio-alejandro.md",
     "id": "edesio-alejandro",
@@ -21,25 +7,74 @@
     "indice": "Alejandro, Edesio"
   },
   {
-    "nombre": "Ernesto Lecuona",
-    "archivo": "fichas/ernesto-lecuona.md",
-    "id": "ernesto-lecuona",
-    "apellido": "Lecuona",
-    "indice": "Lecuona, Ernesto"
+    "nombre": "Grupo Alma",
+    "archivo": "fichas/grupo-alma.md",
+    "id": "grupo-alma",
+    "apellido": "Alma",
+    "indice": "Grupo Alma"
   },
   {
-    "nombre": "Ibrahim Ferrer",
-    "archivo": "fichas/ibrahim-ferrer.md",
-    "id": "ibrahim-ferrer",
-    "apellido": "Ferrer",
-    "indice": "Ferrer, Ibrahim"
+    "nombre": "Pacho Alonso",
+    "archivo": "fichas/pacho-alonso.md",
+    "id": "pacho-alonso",
+    "apellido": "Alonso",
+    "indice": "Alonso, Pacho"
   },
   {
-    "nombre": "José Antonio Méndez",
-    "archivo": "fichas/jose-antonio-mendez.md",
-    "id": "jose-antonio-mendez",
-    "apellido": "Méndez",
-    "indice": "Méndez, José Antonio"
+    "nombre": "Virginia Alonso",
+    "archivo": "fichas/virginia-alonso.md",
+    "id": "virginia-alonso",
+    "apellido": "Alonso",
+    "indice": "Alonso, Virginia"
+  },
+  {
+    "nombre": "Adalberto Álvarez",
+    "archivo": "fichas/adalberto-alvarez.md",
+    "id": "adalberto-alvarez",
+    "apellido": "Álvarez",
+    "indice": "Álvarez, Adalberto"
+  },
+  {
+    "nombre": "Orquesta América",
+    "archivo": "fichas/orquesta-america.md",
+    "id": "orquesta-america",
+    "apellido": "América",
+    "indice": "Orquesta América"
+  },
+  {
+    "nombre": "Orquesta Anacaona",
+    "archivo": "fichas/orquesta-anacaona.md",
+    "id": "orquesta-anacaona",
+    "apellido": "Anacaona",
+    "indice": "Orquesta Anacaona"
+  },
+  {
+    "nombre": "Orquesta Aragón",
+    "archivo": "fichas/orquesta-aragon.md",
+    "id": "orquesta-aragon",
+    "apellido": "Aragón",
+    "indice": "Orquesta Aragón"
+  },
+  {
+    "nombre": "Arcaño y sus Maravillas",
+    "archivo": "fichas/arcano-y-sus-maravillas.md",
+    "id": "arcano-y-sus-maravillas",
+    "apellido": "Arcaño",
+    "indice": "Arcaño y sus Maravillas"
+  },
+  {
+    "nombre": "Mario Bauzá",
+    "archivo": "fichas/mario-bauza.md",
+    "id": "mario-bauza",
+    "apellido": "Bauzá",
+    "indice": "Bauzá, Mario"
+  },
+  {
+    "nombre": "Justo Betancourt",
+    "archivo": "fichas/justo-betancourt.md",
+    "id": "justo-betancourt",
+    "apellido": "Betancourt",
+    "indice": "Betancourt, Justo"
   },
   {
     "nombre": "Lino Borges",
@@ -49,6 +84,83 @@
     "indice": "Borges, Lino"
   },
   {
+    "nombre": "Orquesta Broadway",
+    "archivo": "fichas/orquesta-broadway.md",
+    "id": "orquesta-broadway",
+    "apellido": "Broadway",
+    "indice": "Orquesta Broadway"
+  },
+  {
+    "nombre": "Elena Burke",
+    "archivo": "fichas/elena-burke.md",
+    "id": "elena-burke",
+    "apellido": "Burke",
+    "indice": "Burke, Elena"
+  },
+  {
+    "nombre": "Malena Burke",
+    "archivo": "fichas/malena-burke.md",
+    "id": "malena-burke",
+    "apellido": "Burke",
+    "indice": "Burke, Malena"
+  },
+  {
+    "nombre": "Orquesta Hermanos Castro",
+    "archivo": "fichas/orquesta-hermanos-castro.md",
+    "id": "orquesta-hermanos-castro",
+    "apellido": "Castro",
+    "indice": "Orquesta Hermanos Castro"
+  },
+  {
+    "nombre": "Charanga Masters",
+    "archivo": "fichas/charanga-masters.md",
+    "id": "charanga-masters",
+    "apellido": "Charanga",
+    "indice": "Charanga Masters"
+  },
+  {
+    "nombre": "Charanga Típica Tropical",
+    "archivo": "fichas/charanga-tipica-tropical.md",
+    "id": "charanga-tipica-tropical",
+    "apellido": "Charanga",
+    "indice": "Charanga Típica Tropical"
+  },
+  {
+    "nombre": "Willy Chirino",
+    "archivo": "fichas/willy-chirino.md",
+    "id": "willy-chirino",
+    "apellido": "Chirino",
+    "indice": "Chirino, Willy"
+  },
+  {
+    "nombre": "Olga Chorens",
+    "archivo": "fichas/olga-chorens.md",
+    "id": "olga-chorens",
+    "apellido": "Chorens",
+    "indice": "Chorens, Olga"
+  },
+  {
+    "nombre": "Clouds",
+    "archivo": "fichas/clouds.md",
+    "id": "clouds",
+    "apellido": "Clouds",
+    "indice": "Clouds"
+  },
+  {
+    "nombre": "Conjunto Cristal",
+    "archivo": "fichas/conjunto-cristal.md",
+    "id": "conjunto-cristal",
+    "apellido": "Cristal",
+    "indice": "Conjunto Cristal"
+  },
+  {
+    "nombre": "Celia Cruz",
+    "archivo": "fichas/celia-cruz.md",
+    "id": "celia-cruz",
+    "apellido": "Cruz",
+    "indice": "Cruz, Celia"
+  },
+  {
     "nombre": "Miguelito Cuní",
     "archivo": "fichas/miguelito-cuni.md",
     "id": "miguelito-cuni",
@@ -56,25 +168,32 @@
     "indice": "Cuní, Miguelito"
   },
   {
-    "nombre": "Nelson Pinedo",
-    "archivo": "fichas/nelson-pinedo.md",
-    "id": "nelson-pinedo",
-    "apellido": "Pinedo",
-    "indice": "Pinedo, Nelson"
+    "nombre": "Emelita Dago",
+    "archivo": "fichas/emelita-dago.md",
+    "id": "emelita-dago",
+    "apellido": "Dago",
+    "indice": "Dago, Emelita"
   },
   {
-    "nombre": "Ñico Membiela",
-    "archivo": "fichas/nico-membiela.md",
-    "id": "nico-membiela",
-    "apellido": "Membiela",
-    "indice": "Membiela, Ñico"
+    "nombre": "Barbarito Díez",
+    "archivo": "fichas/barbarito-diez.md",
+    "id": "barbarito-diez",
+    "apellido": "Díez",
+    "indice": "Díez, Barbarito"
   },
   {
-    "nombre": "Ñico Saquito",
-    "archivo": "fichas/nico-saquito.md",
-    "id": "nico-saquito",
-    "apellido": "Saquito",
-    "indice": "Saquito, Ñico"
+    "nombre": "Frank Domínguez",
+    "archivo": "fichas/frank-dominguez.md",
+    "id": "frank-dominguez",
+    "apellido": "Domínguez",
+    "indice": "Domínguez, Frank"
+  },
+  {
+    "nombre": "José Antonio Fajardo",
+    "archivo": "fichas/jose-antonio-fajardo.md",
+    "id": "jose-antonio-fajardo",
+    "apellido": "Fajardo",
+    "indice": "Fajardo, José Antonio"
   },
   {
     "nombre": "Osvaldo Farrés",
@@ -84,11 +203,291 @@
     "indice": "Farrés, Osvaldo"
   },
   {
+    "nombre": "Roberto Faz",
+    "archivo": "fichas/roberto-faz.md",
+    "id": "roberto-faz",
+    "apellido": "Faz",
+    "indice": "Faz, Roberto"
+  },
+  {
+    "nombre": "Ibrahim Ferrer",
+    "archivo": "fichas/ibrahim-ferrer.md",
+    "id": "ibrahim-ferrer",
+    "apellido": "Ferrer",
+    "indice": "Ferrer, Ibrahim"
+  },
+  {
+    "nombre": "Manuel Galbán",
+    "archivo": "fichas/manuel-galban.md",
+    "id": "manuel-galban",
+    "apellido": "Galbán",
+    "indice": "Galbán, Manuel"
+  },
+  {
+    "nombre": "Sindo Garay",
+    "archivo": "fichas/sindo-garay.md",
+    "id": "sindo-garay",
+    "apellido": "Garay",
+    "indice": "Garay, Sindo"
+  },
+  {
+    "nombre": "Blanca Rosa Gil",
+    "archivo": "fichas/blanca-rosa-gil.md",
+    "id": "blanca-rosa-gil",
+    "apellido": "Gil",
+    "indice": "Gil, Blanca Rosa"
+  },
+  {
+    "nombre": "Bienvenido Granda",
+    "archivo": "fichas/bienvenido-granda.md",
+    "id": "bienvenido-granda",
+    "apellido": "Granda",
+    "indice": "Granda, Bienvenido"
+  },
+  {
+    "nombre": "Machito",
+    "archivo": "fichas/machito.md",
+    "id": "machito",
+    "apellido": "Grillo",
+    "indice": "Grillo, Francisco (Machito)"
+  },
+  {
+    "nombre": "Los Guaracheros de Oriente",
+    "archivo": "fichas/los-guaracheros-de-oriente.md",
+    "id": "los-guaracheros-de-oriente",
+    "apellido": "Guaracheros de Oriente",
+    "indice": "Los Guaracheros de Oriente"
+  },
+  {
+    "nombre": "Luisa María Güell",
+    "archivo": "fichas/luisa-maria-guell.md",
+    "id": "luisa-maria-guell",
+    "apellido": "Güell",
+    "indice": "Güell, Luisa María"
+  },
+  {
+    "nombre": "Olga Guillot",
+    "archivo": "fichas/olga-guillot.md",
+    "id": "olga-guillot",
+    "apellido": "Guillot",
+    "indice": "Guillot, Olga"
+  },
+  {
+    "nombre": "Amaury Gutiérrez",
+    "archivo": "fichas/amaury-gutierrez.md",
+    "id": "amaury-gutierrez",
+    "apellido": "Gutiérrez",
+    "indice": "Gutiérrez, Amaury"
+  },
+  {
+    "nombre": "Adolfo Guzmán",
+    "archivo": "fichas/adolfo-guzman.md",
+    "id": "adolfo-guzman",
+    "apellido": "Guzmán",
+    "indice": "Guzmán, Adolfo"
+  },
+  {
+    "nombre": "Conjunto Impacto",
+    "archivo": "fichas/conjunto-impacto.md",
+    "id": "conjunto-impacto",
+    "apellido": "Impacto",
+    "indice": "Conjunto Impacto"
+  },
+  {
+    "nombre": "Rolando Laserie",
+    "archivo": "fichas/rolando-laserie.md",
+    "id": "rolando-laserie",
+    "apellido": "Laserie",
+    "indice": "Laserie, Rolando"
+  },
+  {
+    "nombre": "Ernesto Lecuona",
+    "archivo": "fichas/ernesto-lecuona.md",
+    "id": "ernesto-lecuona",
+    "apellido": "Lecuona",
+    "indice": "Lecuona, Ernesto"
+  },
+  {
     "nombre": "Roberto Ledesma",
     "archivo": "fichas/roberto-ledesma.md",
     "id": "roberto-ledesma",
     "apellido": "Ledesma",
     "indice": "Ledesma, Roberto"
+  },
+  {
+    "nombre": "Susy Lemán",
+    "archivo": "fichas/susy-leman.md",
+    "id": "susy-leman",
+    "apellido": "Lemán",
+    "indice": "Lemán, Susy"
+  },
+  {
+    "nombre": "Annia Linares",
+    "archivo": "fichas/annia-linares.md",
+    "id": "annia-linares",
+    "apellido": "Linares",
+    "indice": "Linares, Annia"
+  },
+  {
+    "nombre": "Israel López (Cachao)",
+    "archivo": "fichas/israel-lopez-cachao.md",
+    "id": "israel-lopez-cachao",
+    "apellido": "López",
+    "indice": "López, Israel (Cachao)"
+  },
+  {
+    "nombre": "Juanito Márquez",
+    "archivo": "fichas/juanito-marquez.md",
+    "id": "juanito-marquez",
+    "apellido": "Márquez",
+    "indice": "Márquez, Juanito"
+  },
+  {
+    "nombre": "Tania Martí",
+    "archivo": "fichas/tania-marti.md",
+    "id": "tania-marti",
+    "apellido": "Martí",
+    "indice": "Martí, Tania"
+  },
+  {
+    "nombre": "Mirtha Medina",
+    "archivo": "fichas/mirtha-medina.md",
+    "id": "mirtha-medina",
+    "apellido": "Medina",
+    "indice": "Medina, Mirtha"
+  },
+  {
+    "nombre": "Ñico Membiela",
+    "archivo": "fichas/nico-membiela.md",
+    "id": "nico-membiela",
+    "apellido": "Membiela",
+    "indice": "Membiela, Ñico"
+  },
+  {
+    "nombre": "José Antonio Méndez",
+    "archivo": "fichas/jose-antonio-mendez.md",
+    "id": "jose-antonio-mendez",
+    "apellido": "Méndez",
+    "indice": "Méndez, José Antonio"
+  },
+  {
+    "nombre": "Miami Sound Machine",
+    "archivo": "fichas/miami-sound-machine.md",
+    "id": "miami-sound-machine",
+    "apellido": "Miami Sound Machine",
+    "indice": "Miami Sound Machine"
+  },
+  {
+    "nombre": "Rita Montaner",
+    "archivo": "fichas/rita-montaner.md",
+    "id": "rita-montaner",
+    "apellido": "Montaner",
+    "indice": "Montaner, Rita"
+  },
+  {
+    "nombre": "Benny Moré",
+    "archivo": "fichas/benny-more.md",
+    "id": "benny-more",
+    "apellido": "Moré",
+    "indice": "Moré, Benny"
+  },
+  {
+    "nombre": "Carlos Oliva",
+    "archivo": "fichas/carlos-oliva.md",
+    "id": "carlos-oliva",
+    "apellido": "Oliva",
+    "indice": "Oliva, Carlos"
+  },
+  {
+    "nombre": "Marta Pérez",
+    "archivo": "fichas/marta-perez.md",
+    "id": "marta-perez",
+    "apellido": "Pérez",
+    "indice": "Pérez, Marta"
+  },
+  {
+    "nombre": "Dámaso Pérez Prado",
+    "archivo": "fichas/damaso-perez-prado.md",
+    "id": "damaso-perez-prado",
+    "apellido": "Pérez Prado",
+    "indice": "Pérez Prado, Dámaso"
+  },
+  {
+    "nombre": "Nelson Pinedo",
+    "archivo": "fichas/nelson-pinedo.md",
+    "id": "nelson-pinedo",
+    "apellido": "Pinedo",
+    "indice": "Pinedo, Nelson"
+  },
+  {
+    "nombre": "Chano Pozo",
+    "archivo": "fichas/chano-pozo.md",
+    "id": "chano-pozo",
+    "apellido": "Pozo",
+    "indice": "Pozo, Chano"
+  },
+  {
+    "nombre": "Albita Rodríguez",
+    "archivo": "fichas/albita-rodriguez.md",
+    "id": "albita-rodriguez",
+    "apellido": "Rodríguez",
+    "indice": "Rodríguez, Albita"
+  },
+  {
+    "nombre": "Arsenio Rodríguez",
+    "archivo": "fichas/arsenio-rodriguez.md",
+    "id": "arsenio-rodriguez",
+    "apellido": "Rodríguez",
+    "indice": "Rodríguez, Arsenio"
+  },
+  {
+    "nombre": "Gonzalo Roig",
+    "archivo": "fichas/gonzalo-roig.md",
+    "id": "gonzalo-roig",
+    "apellido": "Roig",
+    "indice": "Roig, Gonzalo"
+  },
+  {
+    "nombre": "Armando Romeu",
+    "archivo": "fichas/armando-romeu.md",
+    "id": "armando-romeu",
+    "apellido": "Romeu",
+    "indice": "Romeu, Armando"
+  },
+  {
+    "nombre": "Arturo Sandoval",
+    "archivo": "fichas/arturo-sandoval.md",
+    "id": "arturo-sandoval",
+    "apellido": "Sandoval",
+    "indice": "Sandoval, Arturo"
+  },
+  {
+    "nombre": "Ñico Saquito",
+    "archivo": "fichas/nico-saquito.md",
+    "id": "nico-saquito",
+    "apellido": "Saquito",
+    "indice": "Saquito, Ñico"
+  },
+  {
+    "nombre": "Septeto Nacional",
+    "archivo": "fichas/septeto-nacional.md",
+    "id": "septeto-nacional",
+    "apellido": "Septeto",
+    "indice": "Septeto Nacional"
+  },
+  {
+    "nombre": "Sonora Matancera",
+    "archivo": "fichas/sonora-matancera.md",
+    "id": "sonora-matancera",
+    "apellido": "Sonora",
+    "indice": "Sonora Matancera"
+  },
+  {
+    "nombre": "Laíto Sureda",
+    "archivo": "fichas/laito-sureda.md",
+    "id": "laito-sureda",
+    "apellido": "Sureda",
+    "indice": "Sureda, Laíto"
   },
   {
     "nombre": "Roberto Torres",
@@ -98,10 +497,59 @@
     "indice": "Torres, Roberto"
   },
   {
-    "nombre": "Sindo Garay",
-    "archivo": "fichas/sindo-garay.md",
-    "id": "sindo-garay",
-    "apellido": "Garay",
-    "indice": "Garay, Sindo"
+    "nombre": "René Touzet",
+    "archivo": "fichas/rene-touzet.md",
+    "id": "rene-touzet",
+    "apellido": "Touzet",
+    "indice": "Touzet, René"
+  },
+  {
+    "nombre": "Conjunto Universal",
+    "archivo": "fichas/conjunto-universal.md",
+    "id": "conjunto-universal",
+    "apellido": "Universal",
+    "indice": "Conjunto Universal"
+  },
+  {
+    "nombre": "Chucho Valdés",
+    "archivo": "fichas/chucho-valdes.md",
+    "id": "chucho-valdes",
+    "apellido": "Valdés",
+    "indice": "Valdés, Chucho"
+  },
+  {
+    "nombre": "Miguelito Valdés",
+    "archivo": "fichas/miguelito-valdes.md",
+    "id": "miguelito-valdes",
+    "apellido": "Valdés",
+    "indice": "Valdés, Miguelito"
+  },
+  {
+    "nombre": "Orlando Vallejo",
+    "archivo": "fichas/orlando-vallejo.md",
+    "id": "orlando-vallejo",
+    "apellido": "Vallejo",
+    "indice": "Vallejo, Orlando"
+  },
+  {
+    "nombre": "Bola de Nieve",
+    "archivo": "fichas/bola-de-nieve.md",
+    "id": "bola-de-nieve",
+    "apellido": "Villa",
+    "indice": "Villa, Ignacio (Bola de Nieve)"
+  },
+  {
+    "nombre": "La Lupe",
+    "archivo": "fichas/la-lupe.md",
+    "id": "la-lupe",
+    "apellido": "Yolí",
+    "indice": "Yolí, Lupe Victoria (La Lupe)"
+  },
+  {
+    "nombre": "Los Zafiros",
+    "archivo": "fichas/los-zafiros.md",
+    "id": "los-zafiros",
+    "apellido": "Zafiros",
+    "indice": "Los Zafiros"
   }
 ]
