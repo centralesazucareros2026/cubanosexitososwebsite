@@ -1,0 +1,10 @@
+---
+id: opereta
+materia: Opereta
+articulos_ids:
+- ti-19121207-014
+---
+
+# Opereta
+
+- [Por los teatros: Gran Teatro Español](../articulos/ti-19121207-014-por-los-teatros-gran-teatro-espanol.md) — 1912-12-07, PDF 11, 12 (crónica)

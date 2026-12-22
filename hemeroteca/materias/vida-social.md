@@ -1,0 +1,68 @@
+---
+id: vida-social
+materia: Vida social
+articulos_ids:
+- ti-19121207-010
+- ti-19121207-011
+- ti-19121207-017
+- ti-19121207-018
+- ti-19130407-002
+- ti-19130407-009
+- ti-19130407-010
+- ti-19130407-011
+- ti-19130407-012
+- ti-19130407-013
+- ti-19130407-014
+- ti-19130407-015
+- ti-19130407-018
+- ti-19130407-019
+- ti-19130407-021
+- ti-19130417-004
+- ti-19130417-007
+- ti-19130417-009
+- ti-19130417-010
+- ti-19130417-011
+- ti-19130417-012
+- ti-19130426-007
+- ti-19130426-009
+- ti-19130426-010
+- ti-19130426-011
+- ti-19130430-008
+- ti-19130430-009
+- ti-19130430-010
+- ti-19130430-012
+- ti-19130430-019
+---
+
+# Vida social
+
+- [María Contrera.](../articulos/ti-19121207-010-maria-contrera.md) — 1912-12-07, PDF 8, 11 (perfil)
+- [Srta. María Contreras](../articulos/ti-19121207-011-srta-maria-contreras.md) — 1912-12-07, PDF 9 (retrato)
+- [Margot Casanueva](../articulos/ti-19121207-017-margot-casanueva.md) — 1912-12-07, PDF 12 (retrato)
+- [Virgilio Medina Casanueva](../articulos/ti-19121207-018-virgilio-medina-casanueva.md) — 1912-12-07, PDF 12 (retrato)
+- [Retoques.](../articulos/ti-19130407-002-retoques.md) — 1913-04-07, PDF 5 (editorial)
+- [A la Excma. Sra. Alicia de Riaño](../articulos/ti-19130407-009-a-la-excma-sra-alicia-de-riano.md) — 1913-04-07, PDF 8 (poesía)
+- [Srta. Consuelo Blanco](../articulos/ti-19130407-010-srta-consuelo-blanco.md) — 1913-04-07, PDF 9 (retrato)
+- [Fiesta en preparación.](../articulos/ti-19130407-011-fiesta-en-preparacion.md) — 1913-04-07, PDF 10 (noticia)
+- [Baile de las Flores.](../articulos/ti-19130407-012-baile-de-las-flores.md) — 1913-04-07, PDF 10 (noticia)
+- [Picnic del 13.](../articulos/ti-19130407-013-picnic-del-13.md) — 1913-04-07, PDF 10 (noticia)
+- [Centro Asturiano.](../articulos/ti-19130407-014-centro-asturiano.md) — 1913-04-07, PDF 10 (noticia)
+- [Consuelo Blanco.](../articulos/ti-19130407-015-consuelo-blanco.md) — 1913-04-07, PDF 10 (perfil)
+- [Niña Edelvina Mesa](../articulos/ti-19130407-018-nina-edelvina-mesa.md) — 1913-04-07, PDF 11 (retrato)
+- [Niño Calixto Pérez](../articulos/ti-19130407-019-nino-calixto-perez.md) — 1913-04-07, PDF 11 (retrato)
+- [Certamen de Simpatía. Los Regalos](../articulos/ti-19130407-021-certamen-de-simpatia-los-regalos.md) — 1913-04-07, PDF 13 (noticia)
+- [Hortensia Rodríguez.](../articulos/ti-19130417-004-hortensia-rodriguez.md) — 1913-04-17, PDF 8 (perfil)
+- [Srta. Hortensia Rodríguez](../articulos/ti-19130417-007-srta-hortensia-rodriguez.md) — 1913-04-17, PDF 9 (retrato)
+- [Fiesta simpática.](../articulos/ti-19130417-009-fiesta-simpatica.md) — 1913-04-17, PDF 10, 11 (crónica)
+- [Círculo Cubano. Baile de las Flores.](../articulos/ti-19130417-010-circulo-cubano-baile-de-las-flores.md) — 1913-04-17, PDF 11 (noticia)
+- [Pic Nic. Centro Español.](../articulos/ti-19130417-011-pic-nic-centro-espanol.md) — 1913-04-17, PDF 11 (crónica)
+- [La simpática niña Esperanza Calderón](../articulos/ti-19130417-012-la-simpatica-nina-esperanza-calderon.md) — 1913-04-17, PDF 11 (retrato)
+- [Belica Méndez.](../articulos/ti-19130426-007-belica-mendez.md) — 1913-04-26, PDF 8 (perfil)
+- [Srta. Isabel Méndez](../articulos/ti-19130426-009-srta-isabel-mendez.md) — 1913-04-26, PDF 9 (retrato)
+- [Luis Enrique, Alberto y Eloy Genaro Merino y Brito](../articulos/ti-19130426-010-luis-enrique-alberto-y-eloy-genaro-merino-y-brito.md) — 1913-04-26, PDF 10 (retrato)
+- [El picnic.](../articulos/ti-19130426-011-el-picnic.md) — 1913-04-26, PDF 10 (crónica)
+- [María Julia Ybor.](../articulos/ti-19130430-008-maria-julia-ybor.md) — 1913-04-30, PDF 8 (noticia)
+- [Lolita Fuente.](../articulos/ti-19130430-009-lolita-fuente.md) — 1913-04-30, PDF 8 (perfil)
+- [Srta. Lolita Fuente](../articulos/ti-19130430-010-srta-lolita-fuente.md) — 1913-04-30, PDF 9 (retrato)
+- [¡Arriba, Italia!](../articulos/ti-19130430-012-arriba-italia.md) — 1913-04-30, PDF 11 (crónica)
+- [En West Tampa. Simpática boda.](../articulos/ti-19130430-019-en-west-tampa-simpatica-boda.md) — 1913-04-30, PDF 13 (crónica)
