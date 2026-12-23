@@ -1,0 +1,2633 @@
+{
+  "proyecto": "Who's Who in the Cuban Exile",
+  "version_esquema": "1.0",
+  "fecha_revision": "2026-12-22",
+  "personas": [
+    {
+      "id": "WW-0005",
+      "nombre": "Uva de Aragón",
+      "entrada": "Aragón, Uva de",
+      "resumen": "Escritora, periodista y académica que ha alternado la investigación cultural con la narrativa, poesía, memorias y columnas periodísticas. Su repertorio de semblanzas Morir de exilio constituye una importante fuente para identificar figuras cubanas documentadas por otros autores.",
+      "profesiones": [
+        "Escritora",
+        "Periodista",
+        "Profesora",
+        "Ensayista"
+      ],
+      "materias": [
+        "Literatura cubana",
+        "Memoria del exilio",
+        "Biografía",
+        "Memorias",
+        "Poesía",
+        "Periodismo cultural"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "instituciones": [
+        "University of Miami (UM)",
+        "Florida International University (FIU)",
+        "Academia Norteamericana de la Lengua Española (ANLE)",
+        "Diario Las Américas",
+        "El Nuevo Herald"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Uva de Aragón",
+          "entidad": "Academia Norteamericana de la Lengua Española (ANLE)",
+          "url": "https://www.anle.us/nuestra-academia/miembros/academicos-correspondientes/uva-de-aragon/",
+          "tipo": "Perfil académico",
+          "resumen": "Ofrece formación, carrera, publicaciones y reconocimientos; identifica sus recopilaciones periodísticas y pertenencia a ANLE.",
+          "id": "F01"
+        },
+        {
+          "titulo": "VMI welcomes guest lecturer",
+          "entidad": "Virginia Military Institute",
+          "url": "https://www.vmi.edu/vmi-welcomes-guest-lecturer/",
+          "tipo": "Biografía / charla",
+          "resumen": "Perfil de su trabajo literario y académico, emigración en 1959 y varios títulos recientes.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Uva de Aragón: artículos",
+          "entidad": "El Camagüey",
+          "url": "https://www.elcamaguey.org/autores/uva",
+          "tipo": "Artículos",
+          "resumen": "Selección de textos de la autora con información bibliográfica adicional.",
+          "id": "F03"
+        },
+        {
+          "id": "F04",
+          "titulo": "Morir de exilio: Lejos de Cuba",
+          "entidad": "Baquiana",
+          "url": "https://baquiana.com/xxvii-137-138-enero-junio-2026-noticia-2/",
+          "tipo": "Reseña bibliográfica",
+          "resumen": "Explica el proyecto de semblanzas biográficas y fotografías de cubanos fallecidos en el exilio; distingue la edición original de 2006."
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1944",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "emigracion": "1959, Estados Unidos",
+      "formacion": [
+        "Doctorado en lenguas modernas, University of Miami"
+      ],
+      "trayectoria": [
+        "Profesora y subdirectora del Instituto de Investigaciones Cubanas de FIU hasta 2011.",
+        "Columnista de Diario Las Américas y El Nuevo Herald; académica correspondiente de ANLE desde 2021."
+      ],
+      "reconocimientos": [
+        "Beca Cintas (1980)",
+        "Premio Simón Bolívar (1983)",
+        "Premio Sergio Carbó (1984)",
+        "International Latino Book Award",
+        "Florida Book Award"
+      ],
+      "obras": [
+        {
+          "titulo": "Morir de exilio. Lejos de Cuba",
+          "fuente": "F04",
+          "responsabilidad": "Autor",
+          "anio": "2006; ampliada en 2026",
+          "resumen": "Recopilación ampliada de semblanzas y textos periodísticos sobre cubanos fallecidos fuera de la isla."
+        },
+        {
+          "titulo": "Mi Cuba y el mundo en el Diario",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 2016,
+          "resumen": "Selección de piezas periodísticas de la autora."
+        },
+        {
+          "titulo": "Memoria del silencio / The Memory of Silence",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "resumen": "Novela histórica disponible en ediciones en español e inglés."
+        },
+        {
+          "titulo": "El caimán ante el espejo",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 1993
+        },
+        {
+          "titulo": "Alfonso Hernández-Catá",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 1996
+        },
+        {
+          "titulo": "El reino de la infancia: memorias de mi vida en Cuba",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "anio": 2021,
+          "resumen": "Memorias de infancia en Cuba."
+        },
+        {
+          "titulo": "De amores y guerras. Cuba y España",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 2024
+        },
+        {
+          "titulo": "El milagro de San Lázaro / The Miracle of Saint Lazarus",
+          "fuente": "F02",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Entresemáforos. Poemas escritos en ruta",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 1980
+        },
+        {
+          "titulo": "Los nombres del amor",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 1996
+        }
+      ]
+    },
+    {
+      "id": "WW-0002",
+      "nombre": "Eloy G. Cepero",
+      "entrada": "Cepero, Eloy G.",
+      "resumen": "Banquero y promotor cultural nacido en Bahía Honda, establecido en Miami tras la Operación Pedro Pan. Su trabajo como entrevistador de músicos y coleccionista de postales y grabaciones documenta la cultura cubana en el exterior y, especialmente, el desarrollo del Sonido de Miami. Su sitio oficial reúne biografía, currículum y acceso a sus publicaciones.",
+      "profesiones": [
+        "Banquero",
+        "Escritor",
+        "Entrevistador",
+        "Investigador",
+        "Coleccionista",
+        "Promotor cultural"
+      ],
+      "materias": [
+        "Música cubana",
+        "Sonido de Miami",
+        "Historia oral",
+        "Operación Pedro Pan",
+        "Postales",
+        "Banca",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "Bahía Honda, Cuba",
+        "Miami, Estados Unidos",
+        "Hialeah, Estados Unidos"
+      ],
+      "instituciones": [
+        "University of Miami (UM)",
+        "Florida International University (FIU)",
+        "ICCAS",
+        "Cuban Studies Institute",
+        "Herencia Cultural Cubana",
+        "Latin Builders Association",
+        "South Florida Hispanic Chamber of Commerce",
+        "Cuban American National Foundation",
+        "Alfalit International",
+        "Peninsula Mortgage Bankers Corporation",
+        "Metropolitan Federal Savings and Loan Association"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Biografía oficial",
+          "entidad": "Eloy G. Cepero",
+          "url": "https://www.eloycepero.com/Biography",
+          "tipo": "Sitio oficial",
+          "resumen": "Presenta la emigración, formación, carrera bancaria, coleccionismo, publicaciones y actividades comunitarias. Incluye enlaces del propio autor a librerías y bibliotecas.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Resume",
+          "entidad": "Eloy G. Cepero",
+          "url": "https://www.eloycepero.com/Resume",
+          "tipo": "Currículum",
+          "resumen": "Detalla puestos profesionales, servicio naval, asociaciones y proyectos musicales; la historia profesional se puede consultar íntegramente en su web.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Grandes Leyendas Musicales Cubanas Interviews Collection (CHC5286)",
+          "entidad": "University of Miami (UM) – Cuban Heritage Collection",
+          "url": "https://atom.library.miami.edu/index.php/chc5286",
+          "tipo": "Inventario archivístico",
+          "resumen": "Entrevistas realizadas por Cepero a músicos cubanos en el marco de ICCAS. La descripción original permite consultar fechas, expedientes y condiciones de uso; no se reproduce la nómina.",
+          "signatura": "CHC5286",
+          "ubicacion": "Cuban Heritage Collection, Coral Gables",
+          "acceso": "Inventario digital; materiales según condiciones del archivo.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Inventario CHC5286 (PDF)",
+          "entidad": "University of Miami (UM) – Cuban Heritage Collection",
+          "url": "https://atom.library.miami.edu/downloads/chc5286.pdf",
+          "tipo": "Inventario archivístico",
+          "resumen": "Guía institucional de 2018. Describe un conjunto de entrevistas de 2008–2014 y señala que se siguen incorporando materiales. No equivale necesariamente al total de entrevistas del canal.",
+          "acceso": "PDF del inventario",
+          "id": "F04"
+        },
+        {
+          "titulo": "Grandes Leyendas Musicales",
+          "entidad": "Grandes Leyendas Musicales",
+          "url": "https://www.youtube.com/c/GrandesLeyendasMusicales",
+          "tipo": "Canal audiovisual",
+          "resumen": "Archivo audiovisual de entrevistas a intérpretes, compositores y otras figuras musicales. El sitio de Cepero enlaza a este canal.",
+          "acceso": "Enlace publicado por el autor; apertura directa no comprobada en esta consulta.",
+          "id": "F05"
+        },
+        {
+          "titulo": "Bibliografía de Eloy Cepero",
+          "entidad": "Goodreads",
+          "url": "https://www.goodreads.com/author/list/16197654.Eloy_Cepero",
+          "tipo": "Bibliografía comercial",
+          "resumen": "Lista de obras asociadas al autor, incluyendo trabajos con Daniel Motola-Pedroso. Para responsabilidades intelectuales y ediciones concretas conviene confrontar portadas y créditos.",
+          "id": "F06"
+        },
+        {
+          "titulo": "Operation Pedro Pan: Books & E-Books",
+          "entidad": "FIU Libraries",
+          "url": "https://library.fiu.edu/PedroPan/books",
+          "tipo": "Guía bibliográfica",
+          "resumen": "Registra el libro de postales de 2002 con una signatura física precisa.",
+          "signatura": "F1765.3.C46 2002",
+          "ubicacion": "Green Library General Collection, FIU",
+          "acceso": "Consulta en biblioteca; disponibilidad en tiempo real no verificada.",
+          "id": "F07"
+        },
+        {
+          "titulo": "Cuba 1902-1962: un viaje a través de postales",
+          "entidad": "AbeBooks",
+          "url": "https://www.abebooks.co.uk/9780941010559/Cuba-1902-1962-Viaje-Traves-Postales-0941010554/plp",
+          "tipo": "Compra",
+          "resumen": "Registro comercial de la edición de 2002, ISBN 9780941010559. Permite localizar ejemplares usados, sujetos a disponibilidad.",
+          "id": "F08"
+        },
+        {
+          "titulo": "Bibliografía comercial del autor en Amazon",
+          "entidad": "Amazon",
+          "url": "https://www.amazon.com/s?i=stripbooks&rh=p_27%3AEloy+Cepero&s=relevancerank&text=Eloy+Cepero",
+          "tipo": "Compra / búsqueda",
+          "resumen": "Enlace a la búsqueda de libros publicado en la página oficial de Cepero; la plataforma no permitió corroborar sus resultados en esta consulta.",
+          "acceso": "Búsqueda publicada por el autor; catálogo no comprobado.",
+          "id": "F09"
+        },
+        {
+          "titulo": "Catálogo de Miami-Dade Public Library System",
+          "entidad": "Miami-Dade Public Library System",
+          "url": "https://catalog.mdpls.org/search/searchresults.aspx?by=KW&ctx=1.1033.0.0.9&limit=TOM%3D%2A&page=0&query=&searchid=2&sort=RELEVANCE&term=eloy+cepero&type=Keyword",
+          "tipo": "Búsqueda bibliotecaria",
+          "resumen": "Enlace a búsqueda por nombre publicado por el autor. No se confirma ningún ejemplar concreto sin consultar el resultado.",
+          "acceso": "Búsqueda, no confirmación de existencias.",
+          "id": "F10"
+        },
+        {
+          "titulo": "Registros de publicaciones",
+          "entidad": "Bowker Bookwire",
+          "url": "https://bookwire.bowker.com/books/all/cepero?pn=1&ps=20",
+          "tipo": "Catálogo comercial",
+          "resumen": "Permite identificar títulos y ediciones por ISBN; la búsqueda incluye también otras personas con el apellido Cepero.",
+          "id": "F11"
+        },
+        {
+          "id": "F12",
+          "titulo": "Que yo soy de La Habana",
+          "entidad": "Espacio Laical",
+          "url": "https://espaciolaical.net/que-yo-soy-de-la-habana/",
+          "tipo": "Referencia bibliográfica",
+          "resumen": "Cita Cuba 1898–1915: un viaje a través de postales, publicado en Miami en 2002."
+        },
+        {
+          "id": "F13",
+          "titulo": "Cuba 1898–1915",
+          "entidad": "eBay",
+          "url": "https://www.ebay.com/itm/336948366416",
+          "tipo": "Compra de segunda mano",
+          "resumen": "Oferta indexada de ejemplar usado; su disponibilidad y precio pueden cambiar."
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1945",
+      "lugar_nacimiento": "Bahía Honda, Cuba",
+      "emigracion": "1962-06-11, Operación Pedro Pan",
+      "formacion": [
+        "University of Miami: estudios de finanzas e historia",
+        "Florida International University: estudios de posgrado en finanzas (1976)"
+      ],
+      "trayectoria": [
+        "Servicio en la Marina de Estados Unidos (1969–1971).",
+        "Cofundador de Peninsula Mortgage Bankers Corporation; primer presidente de Metropolitan Federal Savings and Loan Association.",
+        "Presidente de Latin Builders Association (1996–1997).",
+        "Dirigió Grandes Leyendas Musicales en ICCAS (2008–2017) y continuó la investigación en Cuban Studies Institute."
+      ],
+      "reconocimientos": [
+        "Premio Leslie Pantin",
+        "Coral Gables High School y Cuban Sports Hall of Fame (2004)"
+      ],
+      "sitio_web": "https://www.eloycepero.com/",
+      "nota": "Su biografía oficial indica tres libros propios; los catálogos comerciales incluyen colaboraciones. El equipo editorial sitúa el conjunto de entrevistas en alrededor de 283, cifra no corroborada en el inventario institucional y que no debe atribuirse al fondo CHC5286. Consultar el índice original de la universidad y el canal audiovisual.",
+      "relacionados": [
+        "WW-0003",
+        "WW-0016",
+        "WW-0017",
+        "WW-0008",
+        "WW-0009"
+      ],
+      "obras": [
+        {
+          "titulo": "Cuba 1902–1962: un viaje a través de postales: memorias de un Pedro Pan",
+          "fuente": "F07",
+          "responsabilidad": "Autor",
+          "anio": 2002,
+          "isbn": "9780941010559",
+          "resumen": "Testimonio histórico y visual mediante postales; permite estudiar lugares y memoria de la República y el exilio."
+        },
+        {
+          "titulo": "Cuba 1898–1915: un viaje a través de postales",
+          "fuente": "F12",
+          "responsabilidad": "Autor",
+          "anio": 2002,
+          "editorial": "Downtown Book Center Inc. & AC Graphic",
+          "resumen": "Edición citada en Espacio Laical; no confundir automáticamente con el libro Cuba 1902–1962."
+        },
+        {
+          "titulo": "Relato de una familia cubana desde Bahia Honda hasta Islandia (1881 al Presente): Memorias de un Pedro Pan",
+          "fuente": "F06",
+          "responsabilidad": "Autor",
+          "resumen": "Memoria y genealogía familiar asociadas a la experiencia de emigración."
+        },
+        {
+          "titulo": "Añorada Cuba",
+          "fuente": "F11",
+          "responsabilidad": "Autor",
+          "isbn": "9798399366609"
+        },
+        {
+          "titulo": "Las Poesías de mi familia y amigos",
+          "fuente": "F06",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Celia Cruz: 100 años inolvidables",
+          "fuente": "F11",
+          "responsabilidad": "Autor",
+          "anio": 2026,
+          "isbn": "9798248424979"
+        },
+        {
+          "titulo": "100 años inolvidables de la Sonora Matancera: Homenaje",
+          "fuente": "F06",
+          "responsabilidad": "Coautor",
+          "otros_responsables": [
+            "Daniel Motola-Pedroso"
+          ]
+        },
+        {
+          "titulo": "Cubans: An Epic Journey",
+          "fuente": "F02",
+          "responsabilidad": "Colaborador",
+          "resumen": "Capítulo sobre la música cubana en Estados Unidos."
+        }
+      ]
+    },
+    {
+      "id": "WW-0003",
+      "nombre": "Enrique Chía",
+      "entrada": "Chía, Enrique",
+      "resumen": "Pianista e ingeniero metalúrgico cubano. Desarrolló una carrera científica e industrial en Georgia, y más tarde una extensa producción discográfica dedicada, entre otros géneros, a la música cubana. Su testimonio permite estudiar trayectorias profesionales del exilio que combinan ciencia, industria y preservación artística.",
+      "profesiones": [
+        "Pianista",
+        "Ingeniero metalúrgico",
+        "Intérprete"
+      ],
+      "materias": [
+        "Música cubana",
+        "Piano",
+        "Metalurgia",
+        "Patentes",
+        "Industria",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "Cienfuegos, Cuba",
+        "Carrollton, Estados Unidos",
+        "Atlanta, Estados Unidos"
+      ],
+      "instituciones": [
+        "West Georgia College",
+        "Georgia Institute of Technology",
+        "Southwire Company",
+        "Georgia Tech Research Institute",
+        "American Fine Wire Company",
+        "Begui Records"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Biography",
+          "entidad": "Begui Records",
+          "url": "https://enriquechia.com/pages/biography",
+          "tipo": "Biografía oficial",
+          "resumen": "Recorre la formación musical en Cienfuegos, la emigración, la formación científica y la carrera pianística.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Begui Records: catálogo oficial",
+          "entidad": "Enrique Chía",
+          "url": "https://enriquechia.com/",
+          "tipo": "Discografía / compra",
+          "resumen": "Contiene catálogo de grabaciones, fotografías y documentación de la trayectoria del pianista; remite a los álbumes sin copiarlos.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Enrique Henry Chia (1940–2026)",
+          "entidad": "Dignity Memorial",
+          "url": "https://www.dignitymemorial.com/obituaries/atlanta-ga/enrique-chia-13180173",
+          "tipo": "Obituario familiar",
+          "resumen": "Confirma fechas vitales, títulos universitarios, 46 patentes estadounidenses, reconocimientos y producción de unos 50 álbumes.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Entrevista a Enrique Chia por Eloy Cepero",
+          "entidad": "Grandes Leyendas Musicales",
+          "url": "https://www.youtube.com/watch?v=75D7ovRIc-E",
+          "tipo": "Entrevista audiovisual",
+          "resumen": "Testimonio sobre su vida y carrera musical; forma parte del proyecto histórico de Cepero.",
+          "acceso": "Video",
+          "id": "F04"
+        },
+        {
+          "titulo": "Inventario CHC5286, p. 5",
+          "entidad": "University of Miami (UM)",
+          "url": "https://atom.library.miami.edu/downloads/chc5286.pdf#page=5",
+          "tipo": "Inventario archivístico",
+          "resumen": "Sitúa la entrevista de Chía del 29 de agosto de 2011 en el expediente id370125.",
+          "signatura": "CHC5286, id370125, caja 1, carpeta 19",
+          "id": "F05"
+        },
+        {
+          "id": "F06",
+          "titulo": "Fallece el destacado pianista cubano Enrique Chía",
+          "entidad": "Diario Las Américas",
+          "url": "https://www.diariolasamericas.com/cultura/fallece-el-destacado-pianista-cubano-enrique-chia-n5406983",
+          "tipo": "Noticia",
+          "resumen": "Noticia del fallecimiento y reseña de la trayectoria musical; difiere en un día de la fecha indicada por la familia."
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nombre_alternativo": [
+        "Enrique Henry Chia"
+      ],
+      "nacimiento": "1940-10-14",
+      "lugar_nacimiento": "Cienfuegos, Cuba",
+      "fallecimiento": "2026-12-16",
+      "lugar_fallecimiento": "Atlanta, Estados Unidos",
+      "emigracion": "1961, Estados Unidos",
+      "formacion": [
+        "Piano con José Manuel Vázquez",
+        "West Georgia College: química",
+        "Georgia Tech: maestría y doctorado en metalurgia"
+      ],
+      "trayectoria": [
+        "Metalurgista jefe de Southwire; investigador en Georgia Tech Research Institute; ejecutivo de American Fine Wire.",
+        "46 patentes en Estados Unidos; alrededor de 50 álbumes editados por Begui Records."
+      ],
+      "reconocimientos": [
+        "Georgia Tech Engineering Hall of Fame (2008)",
+        "Suncoast Emmy por Eternal Cuba (2008)",
+        "Nominación al Grammy (2001)"
+      ],
+      "sitio_web": "https://enriquechia.com/",
+      "relacionados": [
+        "WW-0002"
+      ],
+      "obras": [
+        {
+          "titulo": "La música de Ernesto Lecuona",
+          "fuente": "F03",
+          "responsabilidad": "Intérprete",
+          "tipo": "Álbum",
+          "resumen": "Interpretaciones pianísticas del compositor cubano; recibió nominación al Grammy en 2001."
+        },
+        {
+          "titulo": "Eternal Cuba",
+          "fuente": "F03",
+          "responsabilidad": "Intérprete",
+          "tipo": "Especial televisivo",
+          "resumen": "Programa musical de PBS reconocido con un Suncoast Emmy en 2008."
+        }
+      ],
+      "nota": "El obituario familiar indica fallecimiento el 16 de diciembre de 2026. Una noticia periodística lo sitúa en la noche del día 15; se adopta la fecha de la familia."
+    },
+    {
+      "id": "WW-0010",
+      "nombre": "Olga Connor",
+      "entrada": "Connor, Olga",
+      "resumen": "Periodista cultural, ensayista, narradora y docente universitaria cubanoamericana. Su archivo de entrevistas y columnas permite estudiar la circulación de escritores, artistas e ideas en el Miami hispano, junto con la literatura del exilio.",
+      "profesiones": [
+        "Periodista",
+        "Escritora",
+        "Profesora",
+        "Entrevistadora"
+      ],
+      "materias": [
+        "Periodismo cultural",
+        "Literatura cubana",
+        "Entrevistas",
+        "Lengua española",
+        "Literatura hispanoamericana"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Filadelfia, Estados Unidos",
+        "Miami, Estados Unidos"
+      ],
+      "instituciones": [
+        "University of Pennsylvania",
+        "Swarthmore College",
+        "Dickinson College",
+        "University of Miami (UM)",
+        "Florida International University (FIU)",
+        "El Nuevo Herald"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Olga Connor",
+          "entidad": "Miami Book Fair",
+          "url": "https://miamibookfair.com/es/mbf-author/olga-connor/",
+          "tipo": "Perfil de autora",
+          "resumen": "Recoge sus estudios, docencia, dirección de secciones culturales y obras. Describe un libro que recopila entrevistas con escritores y figuras públicas.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Entrevista con la periodista cubanoamericana Olga Connor",
+          "entidad": "Baquiana",
+          "url": "https://baquiana.com/xix-107-108-julio-diciembre-2018-entrevista/",
+          "tipo": "Entrevista",
+          "resumen": "Conversación de 2018 que proporciona un testimonio profesional de su trabajo y su formación.",
+          "id": "F02"
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "formacion": [
+        "Doctorado en lenguas romances, University of Pennsylvania (1980); tesis sobre Octavio Paz."
+      ],
+      "trayectoria": [
+        "Docencia universitaria durante más de dos décadas.",
+        "Columnista cultural de El Nuevo Herald desde 1987; dirigió Galería y Viernes; trabajó en Buena Vida y Aboard Magazine."
+      ],
+      "obras": [
+        {
+          "titulo": "Palabras de mujer / Parables of Women",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 2006,
+          "resumen": "Colección de cuentos de la autora."
+        },
+        {
+          "titulo": "El arte de la entrevista",
+          "fuente": "F01",
+          "responsabilidad": "Autora y entrevistadora",
+          "resumen": "Recopila conversaciones con escritores y figuras públicas, entre ellas Octavio Paz y Almudena Grandes."
+        },
+        {
+          "titulo": "Enciclopedia del español en Estados Unidos",
+          "fuente": "F01",
+          "responsabilidad": "Colaboradora",
+          "anio": 2008,
+          "resumen": "Obra colectiva de referencia sobre el español en Estados Unidos."
+        }
+      ]
+    },
+    {
+      "id": "WW-0011",
+      "nombre": "Emilio Cueto",
+      "entrada": "Cueto, Emilio",
+      "resumen": "Abogado jubilado, investigador y coleccionista cubanoamericano. Su trabajo permite rastrear las huellas de Cuba fuera de sus fronteras a través de imágenes, sellos, cerámica, etiquetas de tabaco y otros objetos. Las publicaciones vinculadas a University of Florida son especialmente útiles porque documentan los materiales visuales y ofrecen vías de consulta.",
+      "profesiones": [
+        "Abogado",
+        "Investigador",
+        "Coleccionista",
+        "Autor",
+        "Musicógrafo"
+      ],
+      "materias": [
+        "Historia de Cuba",
+        "Coleccionismo",
+        "Filatelia",
+        "Tabaco",
+        "Iconografía",
+        "José Martí",
+        "Patrimonio cultural"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Nueva York, Estados Unidos",
+        "Washington D. C., Estados Unidos"
+      ],
+      "instituciones": [
+        "Fordham University",
+        "Banco Interamericano de Desarrollo",
+        "University of Florida (UF)",
+        "Cuban Theater Digital Archive (UM)",
+        "LibraryPress@UF"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Cueto and Celebrating Cuba!",
+          "entidad": "University of Florida (UF) Libraries",
+          "url": "https://communications.uflib.ufl.edu/library-events/cueto-and-celebrating-cuba/",
+          "tipo": "Perfil / bibliografía",
+          "resumen": "Presenta su formación jurídica, su coleccionismo y libros dedicados a la presencia de Cuba en objetos creados fuera de la isla.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Emilio Cueto",
+          "entidad": "University of Miami (UM) – Cuban Theater Digital Archive",
+          "url": "https://ctda.library.miami.edu/creator/1603",
+          "tipo": "Perfil / catálogo",
+          "resumen": "Documenta su trabajo como curador, escritor y director teatral; incluye referencias de investigación gráfica del siglo XIX.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Cuba on the Labels: A Selection of Cuba-Themed Cigar Labels Printed Outside of Cuba",
+          "entidad": "LibraryPress@UF",
+          "url": "https://communications.uflib.ufl.edu/2025/01/06/cuba-on-the-labels-a-selection-of-cuba-themed-cigar-labels-printed-outside-of-cuba/",
+          "tipo": "Publicación institucional",
+          "resumen": "Presenta una obra sobre las representaciones de Cuba en etiquetas de cigarros elaboradas fuera del país, con vías de acceso editorial.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Emilio Cueto and Cuban Collections",
+          "entidad": "University of Florida (UF) Libraries",
+          "url": "https://lacc.uflib.ufl.edu/2025/01/28/emilio-cueto-and-cuban-collections/",
+          "tipo": "Evento / referencias",
+          "resumen": "Describe sus investigaciones sobre José Martí en unas 340 ciudades fuera de Cuba y publicaciones del autor.",
+          "id": "F04"
+        },
+        {
+          "id": "F05",
+          "titulo": "Books – Cuban Genealogy Club of Miami",
+          "entidad": "Cuban Genealogy Club of Miami",
+          "url": "https://www.cubangenclub.org/books-home/books/",
+          "tipo": "Catálogo de asociación",
+          "resumen": "Relación de libros que incluye Cuba in Old Maps de Emilio Cueto y otras publicaciones de consulta."
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1944-02-05",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "emigracion": "1961, Estados Unidos",
+      "formacion": [
+        "Colegio de Belén, La Habana",
+        "Juris Doctor, Fordham University"
+      ],
+      "trayectoria": [
+        "Abogado del Banco Interamericano de Desarrollo; curador invitado de exposiciones; autor de más de diez libros sobre Cuba."
+      ],
+      "obras": [
+        {
+          "titulo": "Mialhe’s Colonial Cuba",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "anio": 1994,
+          "resumen": "Estudio de la obra visual de Frédéric Mialhe sobre Cuba colonial."
+        },
+        {
+          "titulo": "Inspired by Cuba: A Survey of Cuba-themed Ceramics",
+          "fuente": "F01",
+          "responsabilidad": "Coautor",
+          "otros_responsables": [
+            "Julio Larramendi"
+          ],
+          "resumen": "Estudio de piezas cerámicas relacionadas con la presencia cultural de Cuba."
+        },
+        {
+          "titulo": "Delivering Cuba Through the Mail: Cuba’s Presence in Non-Cuban Postage Stamps and Envelopes",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "resumen": "Repertorio de referencias a Cuba en materiales postales emitidos fuera del país."
+        },
+        {
+          "titulo": "Cuba on the Labels: A Selection of Cuba-Themed Cigar Labels Printed Outside of Cuba",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "anio": 2025,
+          "resumen": "Documenta vínculos visuales y comerciales con Cuba a través de etiquetas de cigarros."
+        },
+        {
+          "titulo": "Cuba in Old Maps",
+          "fuente": "F05",
+          "responsabilidad": "Autor",
+          "anio": 1999,
+          "resumen": "Referencia cartográfica registrada en el repertorio bibliográfico de la asociación."
+        }
+      ]
+    },
+    {
+      "id": "WW-0019",
+      "nombre": "Paquito D’Rivera",
+      "entrada": "D’Rivera, Paquito",
+      "resumen": "Saxofonista, clarinetista, compositor y escritor cubano que desarrolló una carrera internacional en jazz latino y música de concierto. Sus memorias y entrevistas documentan tanto la música en Cuba como proyectos posteriores en Estados Unidos. Sus recursos oficiales facilitan consultar su producción, sin duplicar la discografía existente.",
+      "profesiones": [
+        "Saxofonista",
+        "Clarinetista",
+        "Compositor",
+        "Escritor"
+      ],
+      "materias": [
+        "Jazz latino",
+        "Música cubana",
+        "Música clásica",
+        "Composición",
+        "Memorias",
+        "Irakere"
+      ],
+      "lugares": [
+        "Marianao, Cuba",
+        "La Habana, Cuba",
+        "Estados Unidos",
+        "Nueva Jersey, Estados Unidos"
+      ],
+      "instituciones": [
+        "Conservatorio de La Habana",
+        "Orquesta Cubana de Música Moderna",
+        "Irakere",
+        "Dizzy Gillespie’s United Nations Orchestra",
+        "National Endowment for the Arts (NEA)"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Biography",
+          "entidad": "Paquito D’Rivera",
+          "url": "https://paquitodrivera.com/bio/",
+          "tipo": "Sitio oficial",
+          "resumen": "Biografía, trayectoria jazzística y clásica, reconocimientos, obras musicales y literarias.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Paquito D’Rivera: National Medal of Arts",
+          "entidad": "National Endowment for the Arts (NEA)",
+          "url": "https://www.arts.gov/honors/medals/paquito-drivera",
+          "tipo": "Perfil institucional",
+          "resumen": "Describe su aprendizaje en Cuba, participación en Irakere, conjuntos internacionales y reconocimiento nacional en 2005.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Paquito D’Rivera Oral History Transcript",
+          "entidad": "Smithsonian Institution",
+          "url": "https://www.si.edu/media/NMAH/NMAH-AC0808_D_Rivera_Paquito_Transcript.pdf",
+          "tipo": "Historia oral / texto",
+          "resumen": "Transcripción de entrevista del programa Smithsonian Jazz Oral History; acceso a un testimonio extenso sobre formación y carrera.",
+          "acceso": "PDF",
+          "id": "F03"
+        },
+        {
+          "titulo": "NEA Jazz Masters: Chucho Valdés",
+          "entidad": "National Endowment for the Arts (NEA)",
+          "url": "https://www.arts.gov/honors/jazz/chucho-valdes",
+          "tipo": "Perfil institucional relacionado",
+          "resumen": "Documenta el contexto de Irakere y la relación profesional de Valdés con D’Rivera y Arturo Sandoval.",
+          "id": "F04"
+        },
+        {
+          "id": "F05",
+          "titulo": "My Sax Life: A Memoir",
+          "entidad": "Northwestern University Press",
+          "url": "https://nupress.northwestern.edu/9780810125247/my-sax-life/",
+          "tipo": "Ficha editorial / compra",
+          "resumen": "Edición inglesa de las memorias, con información editorial, descripción y vías de adquisición."
+        },
+        {
+          "id": "F06",
+          "titulo": "Paquito D’Rivera: NEA Jazz Masters",
+          "entidad": "National Endowment for the Arts (NEA)",
+          "url": "https://www.arts.gov/honors/jazz/paquito-drivera",
+          "tipo": "Perfil / entrevista",
+          "resumen": "Reconocimiento de jazz y conversación sobre sus memorias y novela ambientada en La Habana."
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1948-06-04",
+      "lugar_nacimiento": "Marianao, La Habana, Cuba",
+      "formacion": [
+        "Conservatorio de La Habana"
+      ],
+      "trayectoria": [
+        "Tocó con la Orquesta Sinfónica Nacional de Cuba; cofundó la Orquesta Cubana de Música Moderna y codirigió Irakere.",
+        "Dirigió conjuntos propios y colaboró con Dizzy Gillespie."
+      ],
+      "reconocimientos": [
+        "National Medal of Arts (2005)",
+        "Premios Grammy y Latin Grammy",
+        "Carnegie Hall Lifetime Achievement Award (1991)",
+        "NEA Jazz Master (2005)"
+      ],
+      "sitio_web": "https://paquitodrivera.com/bio/",
+      "relacionados": [
+        "WW-0020"
+      ],
+      "obras": [
+        {
+          "titulo": "My Sax Life",
+          "fuente": "F05",
+          "responsabilidad": "Autor",
+          "resumen": "Memorias que permiten seguir la trayectoria personal y musical del artista.",
+          "isbn": "9780810125247",
+          "editorial": "Northwestern University Press"
+        },
+        {
+          "titulo": "Oh, Havana!",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "resumen": "Obra narrativa de evocación de La Habana."
+        }
+      ],
+      "emigracion": "1981; posteriormente Estados Unidos"
+    },
+    {
+      "id": "WW-0001",
+      "nombre": "Cristóbal Díaz-Ayala",
+      "entrada": "Díaz-Ayala, Cristóbal",
+      "resumen": "Abogado y discógrafo cubano cuya labor de coleccionismo en Puerto Rico permitió conservar grabaciones, documentación y testimonios de la música popular. En 2001 donó el núcleo de su colección a FIU, donde hoy sirve de base a un repertorio discográfico consultable en línea. Sus publicaciones permiten investigar intérpretes, compositores, sellos y grabaciones históricas sin necesidad de recorrer archivos dispersos.",
+      "profesiones": [
+        "Discógrafo",
+        "Abogado",
+        "Investigador",
+        "Coleccionista",
+        "Locutor"
+      ],
+      "materias": [
+        "Música cubana",
+        "Discografía",
+        "Grabaciones sonoras",
+        "Patrimonio musical",
+        "Coleccionismo"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Miami, Estados Unidos",
+        "San Juan, Puerto Rico"
+      ],
+      "instituciones": [
+        "Universidad de La Habana",
+        "Florida International University (FIU)",
+        "Fundación Musicalia"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Donors: Cristóbal Díaz-Ayala",
+          "entidad": "FIU",
+          "url": "https://diazayalacollection.fiu.edu/node/12062.html",
+          "tipo": "Biografía institucional",
+          "resumen": "Describe su formación en periodismo, ciencias sociales y derecho, su actividad radiofónica y sus publicaciones.",
+          "id": "F01"
+        },
+        {
+          "titulo": "The Díaz-Ayala Cuban and Latin American Popular Music Collection",
+          "entidad": "FIU",
+          "url": "https://latinpop.fiu.edu/",
+          "tipo": "Colección digital",
+          "resumen": "Localiza grabaciones de Cuba y América Latina, partituras, casetes, libros y otros materiales; proporciona acceso a la búsqueda de la colección.",
+          "acceso": "Catálogo y descripción; acceso sujeto al material.",
+          "ubicacion": "Green Library, FIU, Miami",
+          "id": "F02"
+        },
+        {
+          "titulo": "Cuba canta y baila: Discografía de la música cubana",
+          "entidad": "FIU",
+          "url": "https://latinpop.fiu.edu/inicio.html",
+          "tipo": "Texto completo / índice",
+          "resumen": "Discografía organizada en dos períodos, 1898–1925 y 1925–1960. Incluye cronología y entradas que permiten localizar intérpretes y grabaciones.",
+          "acceso": "Consulta digital",
+          "id": "F03"
+        },
+        {
+          "titulo": "Un viejo amor: Enciclopedia Discográfica USA-Cuba",
+          "entidad": "FIU",
+          "url": "https://latinpop.fiu.edu/entries_s.html",
+          "tipo": "Texto completo / índice",
+          "resumen": "Enlaces al repertorio alfabético que registra intercambios musicales entre Cuba y Estados Unidos.",
+          "acceso": "PDF por secciones",
+          "id": "F04"
+        },
+        {
+          "titulo": "The revered keeper of Cuban musical culture has died",
+          "entidad": "FIU News",
+          "url": "https://news.fiu.edu/2026/the-revered-keeper-of-cuban-musical-culture-has-died",
+          "tipo": "Noticia institucional",
+          "resumen": "Obituario de mayo de 2026 que explica la donación de 2001 y la ampliación posterior de los fondos.",
+          "id": "F05"
+        },
+        {
+          "titulo": "Buscador de la colección Díaz-Ayala",
+          "entidad": "FIU",
+          "url": "https://latinpop.fiu.edu/search.cfm",
+          "tipo": "Catálogo",
+          "resumen": "Consulta por nombres y otras claves documentales; no reproducimos su repertorio.",
+          "id": "F06"
+        },
+        {
+          "id": "F07",
+          "titulo": "Dedicatoria de la discografía",
+          "entidad": "FIU",
+          "url": "https://latinpop.fiu.edu/dedicatoria.html",
+          "tipo": "Texto completo",
+          "resumen": "El autor identifica su primer libro Música cubana: del Areito a la Nueva Trova y explica la continuidad de su investigación discográfica."
+        },
+        {
+          "id": "F08",
+          "titulo": "Música cubana del areyto a la nueva trova",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_274104",
+          "tipo": "Catálogo bibliotecario",
+          "resumen": "Registro de la obra de 1981, 383 páginas, con ilustraciones e índice.",
+          "identificador": "siris_sil_274104"
+        },
+        {
+          "id": "F09",
+          "titulo": "Música cubana del areyto a la nueva trova",
+          "entidad": "Free Library of Philadelphia",
+          "url": "https://catalog.freelibrary.org/Record/697418",
+          "tipo": "Catálogo bibliotecario",
+          "resumen": "Registro de la edición de San Juan de 1981 y vía de solicitud en la biblioteca pública de Filadelfia.",
+          "acceso": "Ejemplares sujetos a consulta de disponibilidad."
+        },
+        {
+          "id": "F10",
+          "titulo": "Música cubana del areyto a la nueva trova",
+          "entidad": "Biblioteca Nacional Pedro Henríquez Ureña",
+          "url": "https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-detail.pl?biblionumber=866",
+          "tipo": "Catálogo bibliotecario",
+          "resumen": "Registro de ejemplar con consulta en sala en República Dominicana.",
+          "signatura": "780.97291 D542m, 1981",
+          "acceso": "Préstamo interno"
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1930-06-20",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "fallecimiento": "2026-05-04",
+      "formacion": [
+        "Universidad de La Habana: periodismo, ciencias sociales y derecho"
+      ],
+      "emigracion": "1960; posteriormente se estableció en Puerto Rico.",
+      "trayectoria": [
+        "Admitido al ejercicio de la abogacía en Puerto Rico en 1966.",
+        "Productor y presentador del programa radial Cubanacán (1979–1992)."
+      ],
+      "nota": "La cifra de 150.000 piezas figura en la descripción histórica de FIU; el obituario de 2026 distingue unas 100.000 del núcleo original y nuevas donaciones. Consultar el catálogo a fecha de uso.",
+      "obras": [
+        {
+          "titulo": "Música cubana del areyto a la nueva trova",
+          "fuente": "F08",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": 1981,
+          "editorial": "Editorial Cubanacán",
+          "resumen": "Historia de la música cubana; la primera edición incluye índice, ilustraciones y retratos."
+        },
+        {
+          "titulo": "Cuba canta y baila: Discografía de la música cubana, vol. I, 1898–1925",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "anio": 1994
+        },
+        {
+          "titulo": "Enciclopedia discográfica de la música cubana, vol. II, 1925–1960",
+          "fuente": "F03",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Un viejo amor: Enciclopedia discográfica USA-Cuba: intercambios musicales",
+          "fuente": "F04",
+          "responsabilidad": "Autor"
+        }
+      ]
+    },
+    {
+      "id": "WW-0004",
+      "nombre": "Teresa Fernández Soneira",
+      "entrada": "Fernández Soneira, Teresa",
+      "resumen": "Historiadora que investiga el papel de las mujeres cubanas, la educación católica y las instituciones culturales y religiosas. Sus libros recuperan documentación sobre la independencia y las redes de participación femenina; sus charlas y artículos permiten ampliar la consulta sin reproducir investigaciones ajenas.",
+      "profesiones": [
+        "Historiadora",
+        "Investigadora",
+        "Escritora"
+      ],
+      "materias": [
+        "Historia de Cuba",
+        "Mujeres cubanas",
+        "Independencia de Cuba",
+        "Educación católica",
+        "Fotografía histórica",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Madrid, España",
+        "Miami, Estados Unidos"
+      ],
+      "instituciones": [
+        "Barry University",
+        "Herencia Cultural Cubana",
+        "Fundación Padre Félix Varela",
+        "Cuban Heritage Collection",
+        "Centro Cultural Cubano de Nueva York",
+        "La Voz Católica"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Teresa Fernández Soneira",
+          "entidad": "Miami Book Fair Online",
+          "url": "https://www.miamibookfaironline.com/organizer/teresa-fernandez-soneira/",
+          "tipo": "Perfil institucional",
+          "resumen": "Recoge su trayectoria historiográfica, formación, publicaciones periódicas y participación en eventos culturales.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Una conversación con Teresa Fernández Soneira",
+          "entidad": "Centro Cultural Español de Miami",
+          "url": "https://ccemiami.org/evento/una-conversacion-con-teresa-fernandez-soneira/",
+          "tipo": "Presentación / bibliografía",
+          "resumen": "Describe sus obras sobre mujeres de la independencia y fotografía histórica de Cuba.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Perfil y artículos de Teresa Fernández Soneira",
+          "entidad": "El Camagüey",
+          "url": "https://www.elcamaguey.org/autores/teresa-e-fernandez-soneira",
+          "tipo": "Bibliografía / artículos",
+          "resumen": "Ofrece datos de asociación cultural, obras y artículos de investigación.",
+          "id": "F03"
+        },
+        {
+          "titulo": "La bella cubana en la fotografía y la literatura del siglo XIX",
+          "entidad": "University of Miami (UM)",
+          "url": "https://events.miami.edu/event/la_bella_cubana_en_la_fotografia_y_la_literatura_del_siglo_xix",
+          "tipo": "Presentación institucional",
+          "resumen": "Describe el corpus de 162 imágenes históricas acompañado de textos literarios sobre la representación social de mujeres cubanas.",
+          "id": "F04"
+        },
+        {
+          "titulo": "Mujeres de la patria",
+          "entidad": "Bookshop.org",
+          "url": "https://bookshop.org/p/books/mujeres-de-la-patria-teresa-fernandez-soneira/bfa65be7bf08529b",
+          "tipo": "Compra",
+          "resumen": "Ficha de la obra dedicada a la participación femenina en las luchas independentistas; disponibilidad variable.",
+          "id": "F05"
+        },
+        {
+          "titulo": "Mambises en Jamaica. Entre la guerra y el exilio",
+          "entidad": "Centro de Estudios Convivencia",
+          "url": "https://centroconvivencia.org/mambises-en-jamaica-entre-la-guerra-y-el-exilio-teresa-fernandez-soneira/",
+          "tipo": "Artículo",
+          "resumen": "Investigación acerca del exilio independentista en Jamaica; contiene referencias bibliográficas.",
+          "id": "F06"
+        },
+        {
+          "titulo": "Como el ave fénix II",
+          "entidad": "Miami Book Fair",
+          "url": "https://miamibookfair.com/es/event/william-navarrete-presenta-como-el-ave-fenix-ii-50-historias-de-cuba-en-exilio/",
+          "tipo": "Entrevistas / referencia",
+          "resumen": "Identifica el segundo volumen del repertorio de Navarrete, que incluye su testimonio.",
+          "id": "F07"
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1947",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "emigracion": "1961, Estados Unidos",
+      "formacion": [
+        "Colegios del Apostolado, La Habana y Madrid",
+        "Barry University: licenciatura en humanidades"
+      ],
+      "trayectoria": [
+        "Columnista de La Voz Católica, editora de Maris Stella y colaboradora de publicaciones sobre Cuba."
+      ],
+      "relacionados": [
+        "WW-0006"
+      ],
+      "obras": [
+        {
+          "titulo": "Apuntes desde el destierro",
+          "fuente": "F03",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Cuba: Historia de la educación católica 1582–1961",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "anio": 1997,
+          "resumen": "Historia de la enseñanza católica en Cuba hasta 1961."
+        },
+        {
+          "titulo": "Con la Estrella y la Cruz",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "resumen": "Historia de la Acción Católica cubana."
+        },
+        {
+          "titulo": "Mujeres de la patria: contribución de la mujer a la independencia de Cuba",
+          "fuente": "F05",
+          "responsabilidad": "Autor",
+          "anio": "2014; 2018",
+          "resumen": "Dos volúmenes que documentan la contribución femenina a los procesos independentistas."
+        },
+        {
+          "titulo": "La bella cubana: rostros de mujeres en la Cuba del siglo XIX",
+          "fuente": "F04",
+          "responsabilidad": "Autor",
+          "resumen": "Fotografía de época y literatura para recuperar la historia social de las mujeres cubanas."
+        }
+      ]
+    },
+    {
+      "id": "WW-0013",
+      "nombre": "Orlando González Esteva",
+      "entrada": "González Esteva, Orlando",
+      "resumen": "Poeta y ensayista cubano residente en Estados Unidos desde 1965. Cultiva formas poéticas vinculadas al lenguaje popular, la memoria de Cuba y la tradición literaria hispánica. Sus grabaciones de lectura poética y publicaciones ofrecen vías complementarias a los textos impresos.",
+      "profesiones": [
+        "Poeta",
+        "Ensayista",
+        "Escritor"
+      ],
+      "materias": [
+        "Poesía cubana",
+        "Literatura cubana",
+        "Tradición oral",
+        "Cultura cubana",
+        "José Martí"
+      ],
+      "lugares": [
+        "Cuba",
+        "Miami, Estados Unidos",
+        "México"
+      ],
+      "instituciones": [
+        "Miami Book Fair",
+        "Fundación Cuatrogatos",
+        "Universidad Nacional Autónoma de México (UNAM)",
+        "Fondo de Cultura Económica"
+      ],
+      "fuentes": [
+        {
+          "titulo": "La juventud del azar",
+          "entidad": "Miami Book Fair",
+          "url": "https://miamibookfair.com/es/event/homenaje-a-jose-marti-con-la-presentacion-de-la-juventud-del-azar-de-orlando-gonzalez-esteva/",
+          "tipo": "Presentación / perfil",
+          "resumen": "Recoge fecha de establecimiento en Estados Unidos, obras poéticas y presentación de su libro en homenaje a José Martí.",
+          "id": "F01"
+        },
+        {
+          "titulo": "En voz de Orlando González Esteva",
+          "entidad": "Universidad Nacional Autónoma de México (UNAM)",
+          "url": "https://repositorio.unam.mx/contenidos/ficha/en-voz-de-orlando-gonzalez-esteva-5059397?as=0&c=nrrWqbD&d=false&i=1&q=%2A%3A%2A&t=search_0&v=1",
+          "tipo": "Repositorio audiovisual",
+          "resumen": "Registro de selección de poemas leídos por el escritor, con referencias a su producción poética y ensayística.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Autor: Orlando González Esteva",
+          "entidad": "Fondo de Cultura Económica",
+          "url": "https://www.fcede.es/site/es/fceespa/autoresdetalle.aspx?idAutor=2376",
+          "tipo": "Catálogo editorial",
+          "resumen": "Entrada de autor que facilita identificar sus obras publicadas por el sello.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Como el ave fénix II",
+          "entidad": "14ymedio",
+          "url": "https://www.14ymedio.com/cartelera/william-navarrete-ave-fenix-ii-miami_1_1134723.html",
+          "tipo": "Referencia de entrevista",
+          "resumen": "Registra su inclusión entre los entrevistados del segundo tomo de Navarrete.",
+          "id": "F04"
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1952",
+      "lugar_nacimiento": "Cuba",
+      "emigracion": "1965, Estados Unidos",
+      "trayectoria": [
+        "Lecturas y talleres de poesía en países de América, Europa y Asia."
+      ],
+      "relacionados": [
+        "WW-0006"
+      ],
+      "obras": [
+        {
+          "titulo": "Mañas de la poesía",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 1981
+        },
+        {
+          "titulo": "Escrito para borrar",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 1996
+        },
+        {
+          "titulo": "Casa de todos",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 2005
+        },
+        {
+          "titulo": "La noche y los suyos",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 2005
+        },
+        {
+          "titulo": "Las voces de los muertos",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 2016
+        },
+        {
+          "titulo": "Elogio del garabato",
+          "fuente": "F02",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Cuerpos en bandeja / Frutas y erotismo en Cuba",
+          "fuente": "F02",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "¿Qué edad cumple la luz esta mañana?",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "resumen": "Selección de poemas con versión sonora en el repositorio de UNAM."
+        },
+        {
+          "titulo": "La juventud del azar",
+          "fuente": "F01",
+          "responsabilidad": "Autor"
+        }
+      ]
+    },
+    {
+      "id": "WW-0016",
+      "nombre": "Luisa María Güell",
+      "entrada": "Güell, Luisa María",
+      "resumen": "Cantante, actriz y compositora cubana con trayectoria en España y el continente americano. Su historia artística antes y después de 1968 se encuentra documentada mediante entrevistas, prensa musical de época y registros de premios. Es un caso especialmente útil para combinar historia oral, música y fuentes hemerográficas.",
+      "profesiones": [
+        "Cantante",
+        "Actriz",
+        "Compositora"
+      ],
+      "materias": [
+        "Canción romántica",
+        "Tango",
+        "Música cubana",
+        "Festivales musicales",
+        "Exilio cubano",
+        "Historia oral"
+      ],
+      "lugares": [
+        "Cuba",
+        "España",
+        "Miami, Estados Unidos",
+        "Francia",
+        "Puerto Rico"
+      ],
+      "instituciones": [
+        "ICCAS",
+        "Grandes Leyendas Musicales",
+        "Latin Recording Academy"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Entrevista a Luisa María Guell por Eloy Cepero",
+          "entidad": "Grandes Leyendas Musicales",
+          "url": "https://www.youtube.com/watch?v=5MT970pMjrY",
+          "tipo": "Entrevista audiovisual",
+          "resumen": "Grabación de la conversación del 25 de junio de 2009 en ICCAS; describe su formación, trayectoria y festivales internacionales.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Luisa María Güell: Soy una mujer que canta, ¡y ya!",
+          "entidad": "CubaNet",
+          "url": "https://www.cubanet.org/luisa-maria-guell-soy-una-mujer-que-canta-y-ya/",
+          "tipo": "Entrevista",
+          "resumen": "William Navarrete conversa con la cantante sobre familia, carrera, arte y vida en el exilio. La apertura directa estuvo protegida; disponible en resultados indexados.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Luisa María Güell: premios y nominaciones",
+          "entidad": "Latin Recording Academy",
+          "url": "https://www.latingrammy.com/es/artists/luisa-maria-guell-20647/",
+          "tipo": "Registro de premios",
+          "resumen": "Confirma la nominación en 2007 de Una, categoría de mejor álbum de tango.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Luisa María Güell, Record World Latin American",
+          "entidad": "World Radio History",
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/Record-World/70s/73/RW-1973-01-03.pdf#page=50",
+          "tipo": "Hemeroteca digital",
+          "resumen": "Prensa musical de época sobre su carrera, discos y actuación en el Festival de Málaga.",
+          "acceso": "PDF, página del visor 50",
+          "id": "F04"
+        },
+        {
+          "titulo": "Luisa María Güell: prohibida en Cuba y exitosa en el exterior",
+          "entidad": "CubaNet",
+          "url": "https://www.cubanet.org/luisa-maria-guell-prohibida-en-cuba-y-exitosa-en-el-exterior/",
+          "tipo": "Artículo biográfico",
+          "resumen": "Describe el comienzo de su vida artística en Cuba, su popularidad juvenil y partida al exilio el 20 de octubre de 1968.",
+          "id": "F05"
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "lugar_nacimiento": "Cuba",
+      "emigracion": "1968-10-20",
+      "formacion": [
+        "Piano, ballet, danza española y arte dramático"
+      ],
+      "trayectoria": [
+        "Estrella juvenil en Cuba en 1964; carrera internacional posterior al exilio.",
+        "Actuó en cine y teatro y se presentó en festivales de música."
+      ],
+      "reconocimientos": [
+        "Primer premio del Festival Internacional de la Canción de Málaga (1969)",
+        "Nominación Latin Grammy (2007)"
+      ],
+      "relacionados": [
+        "WW-0002",
+        "WW-0006"
+      ],
+      "obras": [
+        {
+          "titulo": "Una",
+          "fuente": "F03",
+          "responsabilidad": "Intérprete",
+          "tipo": "Álbum",
+          "resumen": "Álbum nominado al Latin Grammy en la categoría tango (2007)."
+        },
+        {
+          "titulo": "No tengo edad para amarte",
+          "fuente": "F01",
+          "responsabilidad": "Intérprete",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "Yo me enamoro de ti",
+          "fuente": "F01",
+          "responsabilidad": "Intérprete",
+          "tipo": "Canción"
+        }
+      ]
+    },
+    {
+      "id": "WW-0015",
+      "nombre": "Aida Levitan",
+      "entrada": "Levitan, Aida",
+      "resumen": "Empresaria de publicidad y relaciones públicas, promotora de las artes y dirigente comunitaria. Su trayectoria une el emprendimiento hispano, la banca, el coleccionismo artístico y el apoyo sostenido a instituciones culturales de Miami. Su caso permite recuperar información tanto por nombre como por las organizaciones con las que ha estado vinculada.",
+      "profesiones": [
+        "Empresaria",
+        "Publicista",
+        "Promotora cultural",
+        "Mecenas"
+      ],
+      "materias": [
+        "Publicidad hispana",
+        "Arte latinoamericano",
+        "Banca",
+        "Promoción cultural",
+        "Operación Pedro Pan",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Miami, Estados Unidos",
+        "Atlanta, Estados Unidos"
+      ],
+      "instituciones": [
+        "U.S. Century Bank",
+        "ArtesMiami",
+        "The Levitan Group",
+        "Sánchez & Levitan",
+        "FACE",
+        "Pérez Art Museum Miami",
+        "Cuban Heritage Collection",
+        "Emory University",
+        "University of Miami (UM)",
+        "Council on Foreign Relations"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Dr. Aida Levitan",
+          "entidad": "Miami-Dade County Department of Cultural Affairs",
+          "url": "https://www.miamidadearts.org/dr-aida-levitan",
+          "tipo": "Perfil institucional",
+          "resumen": "Resume emigración por Pedro Pan, formación universitaria, empresas, fundación de ArtesMiami y liderazgo cultural.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Aida Levitan, Ph.D., APR",
+          "entidad": "U.S. Century Bank",
+          "url": "https://investors.uscenturybank.com/board-member/aida-levitan-phd-apr",
+          "tipo": "Perfil corporativo",
+          "resumen": "Documenta sus responsabilidades bancarias, fundaciones, juntas y experiencia profesional.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Levitan, Aida T.",
+          "entidad": "University of Miami (UM) – Archival Collections",
+          "url": "https://atom.library.miami.edu/aida-t-levitan",
+          "tipo": "Registro de autoridad archivístico",
+          "resumen": "Describe su trayectoria y enlaza a la colección archivística correspondiente; consultar su inventario original.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Conversando con Aida Levitan",
+          "entidad": "Baquiana",
+          "url": "https://baquiana.com/xxiv-125-126-enero-junio-2023-entrevista-i/",
+          "tipo": "Entrevista",
+          "resumen": "Conversación sobre promoción artística, vida profesional y participación comunitaria.",
+          "id": "F04"
+        },
+        {
+          "titulo": "Una conversación con Aida Levitan",
+          "entidad": "Centro Cultural Español de Miami",
+          "url": "https://ccemiami.org/evento/una-conversacion-con-aida-levitan/",
+          "tipo": "Perfil / conversatorio",
+          "resumen": "Describe proyectos culturales en Miami, iniciativas de difusión y reconocimientos.",
+          "id": "F05"
+        },
+        {
+          "id": "F06",
+          "titulo": "Como el ave fénix II, 50 historias de Cuba en exilio",
+          "entidad": "Miami Book Fair",
+          "url": "https://miamibookfair.com/es/event/william-navarrete-presenta-como-el-ave-fenix-ii-50-historias-de-cuba-en-exilio/",
+          "tipo": "Referencia de entrevista",
+          "resumen": "Identifica a Aida Levitán entre los entrevistados de Florida incluidos en el segundo volumen del proyecto de William Navarrete."
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nombre_alternativo": [
+        "Aida T. Levitan",
+        "Aida Levitán"
+      ],
+      "lugar_nacimiento": "La Habana, Cuba",
+      "emigracion": "1961, Operación Pedro Pan",
+      "formacion": [
+        "Licenciatura, University of Miami",
+        "Maestría y doctorado en literatura española, Emory University"
+      ],
+      "trayectoria": [
+        "Cofundó Sánchez & Levitan en 1986; fundó ArtesMiami en 1995 y The Levitan Group en 2006.",
+        "Integrante de la junta de U.S. Century Bank desde 2013; expresidenta de la junta y de FACE.",
+        "Participó en la comisión nacional del Museo del Latino Estadounidense."
+      ],
+      "reconocimientos": [
+        "Forbes 50 Over 50 (2022)"
+      ],
+      "relacionados": [
+        "WW-0006"
+      ]
+    },
+    {
+      "id": "WW-0009",
+      "nombre": "Guillermo Martínez",
+      "entrada": "Martínez, Guillermo",
+      "resumen": "Periodista cubanoamericano que trabajó en prensa, radio y televisión. Participó en la dirección de noticias de Univisión y en la junta editorial del Miami Herald; fue editor junto a Sam Verdeja de un amplio repertorio de ensayos sobre el exilio cubano.",
+      "profesiones": [
+        "Periodista",
+        "Editor",
+        "Comentarista",
+        "Ejecutivo de noticias"
+      ],
+      "materias": [
+        "Periodismo cubanoamericano",
+        "Medios hispanos",
+        "Exilio cubano",
+        "Historia comunitaria"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "instituciones": [
+        "University of Florida (UF)",
+        "The Miami Herald",
+        "Univisión",
+        "South Florida Sun-Sentinel",
+        "FACE"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Cubans: An Epic Journey: Genesis of a Book",
+          "entidad": "Association for the Study of the Cuban Economy",
+          "url": "https://ascecubadatabase.org/asce_proceedings/cubans-an-epic-journey-genesis-of-a-book/",
+          "tipo": "Perfil / ponencia",
+          "resumen": "Información indexada sobre estudios de periodismo, responsabilidades en prensa y televisión y edición de la obra. Apertura directa protegida.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Fallece en Miami periodista cubanoamericano Guillermo Martínez",
+          "entidad": "CiberCuba",
+          "url": "https://www.cibercuba.com/noticias/2022-02-15-u1-e208227-s27061-fallece-miami-periodista-cubanoamericano-guillermo-martinez",
+          "tipo": "Obituario",
+          "resumen": "Identifica fecha de nacimiento, fallecimiento en Miami y trayectoria como periodista y directivo.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Cubans: An Epic Journey",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro bibliográfico de la recopilación coeditada con Verdeja; ofrece localización en bibliotecas.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Cubans: An Epic Journey (segunda edición)",
+          "entidad": "University of Miami (UM)",
+          "url": "https://events.miami.edu/event/Cubans_An_Epic_Journey",
+          "tipo": "Presentación bibliográfica",
+          "resumen": "Informa sobre la edición ampliada y la participación de especialistas en múltiples ámbitos.",
+          "id": "F04"
+        },
+        {
+          "titulo": "Fallece Guillermo Martínez",
+          "entidad": "Martí Noticias",
+          "url": "https://www.youtube.com/watch?v=ysxKKavlPTY",
+          "tipo": "Noticia audiovisual",
+          "resumen": "Obituario televisivo que recuerda su trabajo en medios del sur de Florida.",
+          "id": "F05"
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1941-07-11",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "fallecimiento": "2022-02-13",
+      "lugar_fallecimiento": "Miami, Estados Unidos",
+      "formacion": [
+        "University of Florida: periodismo"
+      ],
+      "trayectoria": [
+        "Periodista y miembro del consejo editorial de The Miami Herald; ejecutivo de noticias de Univisión y columnista."
+      ],
+      "nota": "No confundir con Guillermo Martínez Márquez (periodista de otra generación).",
+      "relacionados": [
+        "WW-0008"
+      ],
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "fuente": "F03",
+          "responsabilidad": "Editor",
+          "otros_responsables": [
+            "Sam Verdeja"
+          ],
+          "resumen": "Colección de estudios históricos y sectoriales sobre los cubanos exiliados."
+        },
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom (2.ª edición)",
+          "fuente": "F04",
+          "responsabilidad": "Editor",
+          "anio": 2022,
+          "otros_responsables": [
+            "Sam Verdeja"
+          ],
+          "editorial": "FACE"
+        }
+      ]
+    },
+    {
+      "id": "WW-0012",
+      "nombre": "Carlos Alberto Montaner",
+      "entrada": "Montaner, Carlos Alberto",
+      "resumen": "Escritor, periodista y ensayista nacido en La Habana y radicado durante décadas en España. Su obra de análisis político, historia contemporánea y ficción, así como sus columnas internacionales, permite estudiar las ideas y el debate político del exilio. Se ofrece un enlace a sus fuentes periodísticas y registros bibliográficos sin reproducirlos.",
+      "profesiones": [
+        "Escritor",
+        "Periodista",
+        "Ensayista",
+        "Editor",
+        "Comentarista"
+      ],
+      "materias": [
+        "Historia de Cuba",
+        "Exilio cubano",
+        "Pensamiento político",
+        "Periodismo",
+        "Literatura cubana"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Madrid, España",
+        "Miami, Estados Unidos"
+      ],
+      "instituciones": [
+        "Firmas Press",
+        "Editorial Playor",
+        "El Nuevo Herald",
+        "Independent Institute",
+        "Liberal International"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Carlos Alberto Montaner",
+          "entidad": "Independent Institute",
+          "url": "https://www.independent.org/person/carlos-alberto-montaner/",
+          "tipo": "Perfil institucional",
+          "resumen": "Recoge su carrera periodística, funciones y reconocimientos.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Carlos Alberto Montaner: Economic Ties",
+          "entidad": "George W. Bush Presidential Center",
+          "url": "https://www.bushcenter.org/freedom-collection/carlos-alberto-montaner-economic-ties",
+          "tipo": "Testimonio / perfil",
+          "resumen": "Incluye biografía, trayectoria en el exterior y algunas obras de ensayo.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Carlos Alberto Montaner: archivo de autor",
+          "entidad": "CubaNet",
+          "url": "https://www.cubanet.org/author/carlos-alberto-montaner/",
+          "tipo": "Hemeroteca digital",
+          "resumen": "Artículos de opinión y datos bibliográficos de sus ensayos y novelas.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Documentos con el autor Montaner, Carlos Alberto",
+          "entidad": "Bibliotecas de la Ciudad de Buenos Aires",
+          "url": "https://catalogobibliotecas.buenosaires.gob.ar/pergamo/opac.php?a=bsqAutor&n=Montaner%2C+Carlos+Alberto",
+          "tipo": "Catálogo bibliotecario",
+          "resumen": "Localización de ediciones físicas registradas, incluyendo novelas y ensayos, con ISBN; préstamo sujeto a la biblioteca.",
+          "id": "F04"
+        },
+        {
+          "titulo": "Falleció el reconocido escritor cubano Carlos Alberto Montaner",
+          "entidad": "Federación de Periodistas del Perú",
+          "url": "https://fpp.org.pe/fallecio-el-reconocido-escritor-cubano-carlos-alberto-montaner/",
+          "tipo": "Obituario",
+          "resumen": "Informa datos de nacimiento y fallecimiento, según comunicado familiar.",
+          "id": "F05"
+        },
+        {
+          "titulo": "Carlos Alberto Montaner",
+          "entidad": "Journal of Democracy",
+          "url": "https://www.journalofdemocracy.org/authors/carlos-alberto-montaner/",
+          "tipo": "Perfil / artículos",
+          "resumen": "Información del autor y sus trabajos publicados en la revista académica.",
+          "id": "F06"
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1943-04-03",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "fallecimiento": "2023-06-29",
+      "lugar_fallecimiento": "Madrid, España",
+      "trayectoria": [
+        "Columnista de alcance internacional; fundó Editorial Playor en Madrid en 1972.",
+        "Formó parte del consejo editorial de The Miami Herald; colaboró en prensa, radio y televisión."
+      ],
+      "reconocimientos": [
+        "Premio ABC de periodismo (1980)",
+        "Premio de Periodismo de la Fundación Independiente (1999)",
+        "Medalla de la Cultura de Puerto Rico"
+      ],
+      "obras": [
+        {
+          "titulo": "Informe secreto sobre la revolución cubana",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "anio": 1975
+        },
+        {
+          "titulo": "200 años de gringos",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "anio": 1976
+        },
+        {
+          "titulo": "Fidel Castro y la Revolución Cubana",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "anio": 1984
+        },
+        {
+          "titulo": "Viaje al corazón de Cuba",
+          "fuente": "F03",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Cómo y por qué desapareció el comunismo",
+          "fuente": "F03",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Perromundo",
+          "fuente": "F03",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "1898: La trama",
+          "fuente": "F03",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Tiempo de canallas: El amor y la muerte en medio de la Guerra Fría",
+          "fuente": "F04",
+          "responsabilidad": "Autor",
+          "anio": 2015,
+          "isbn": "9789876283694",
+          "editorial": "Edhasa"
+        }
+      ]
+    },
+    {
+      "id": "WW-0006",
+      "nombre": "William Navarrete",
+      "entrada": "Navarrete, William",
+      "resumen": "Escritor, traductor y periodista cubano-francés, radicado en París desde 1991. Su serie de entrevistas a cubanos de la diáspora iniciada en CubaNet en 2021 ha producido dos libros con cincuenta testimonios cada uno, recurso de referencia para conocer vidas anteriores y posteriores a 1959. Su obra también comprende genealogía, música, historia de arte, narrativa y poesía.",
+      "profesiones": [
+        "Escritor",
+        "Periodista",
+        "Traductor",
+        "Crítico de arte",
+        "Entrevistador"
+      ],
+      "materias": [
+        "Historia oral",
+        "Exilio cubano",
+        "Literatura cubana",
+        "Genealogía",
+        "Música cubana",
+        "Arte"
+      ],
+      "lugares": [
+        "Banes, Cuba",
+        "La Habana, Cuba",
+        "París, Francia"
+      ],
+      "instituciones": [
+        "Universidad de La Habana",
+        "Université Paris-Sorbonne",
+        "UNESCO",
+        "CubaNet",
+        "Rialta Ediciones",
+        "Société des Gens de Lettres"
+      ],
+      "fuentes": [
+        {
+          "titulo": "William Navarrete",
+          "entidad": "Rialta",
+          "url": "https://rialta.org/author/william-navarrete/",
+          "tipo": "Perfil editorial",
+          "resumen": "Bio y obra del escritor, formación, premios y bibliografía. Incluye la referencia del primer tomo de Como el ave fénix.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Archivo de artículos y entrevistas",
+          "entidad": "CubaNet",
+          "url": "https://www.cubanet.org/author/william-navarrete/",
+          "tipo": "Hemeroteca digital",
+          "resumen": "Acceso a la producción periodística y a las entrevistas originales disponibles en el medio. Enlaza a su perfil público.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Como el ave fénix: 50 historias de Cuba en exilio",
+          "entidad": "Miami Book Fair",
+          "url": "https://miamibookfair.com/es/event/william-navarrete-presenta-como-el-ave-fenix-50-historias-de-cuba-en-exilio/",
+          "tipo": "Presentación bibliográfica",
+          "resumen": "Describe la primera recopilación de testimonios, publicados entre 2021 y 2024, sobre la República y la diáspora.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Como el ave fénix II, 50 historias de Cuba en exilio",
+          "entidad": "Miami Book Fair",
+          "url": "https://miamibookfair.com/es/event/william-navarrete-presenta-como-el-ave-fenix-ii-50-historias-de-cuba-en-exilio/",
+          "tipo": "Presentación bibliográfica",
+          "resumen": "Presenta cincuenta nuevas entrevistas. Consultar en la fuente original la nómina parcial de participantes; no confundirla con un índice completo.",
+          "id": "F04"
+        },
+        {
+          "titulo": "William Navarrete presenta Como el ave fénix II en Miami",
+          "entidad": "14ymedio",
+          "url": "https://www.14ymedio.com/cartelera/william-navarrete-ave-fenix-ii-miami_1_1134723.html",
+          "tipo": "Noticia",
+          "resumen": "Describe los objetivos del segundo volumen y menciona personalidades entrevistadas.",
+          "id": "F05"
+        },
+        {
+          "titulo": "Voces de Cuba, programa 67",
+          "entidad": "Voces de Cuba",
+          "url": "https://www.vocesdecuba.org/programa67",
+          "tipo": "Entrevista",
+          "resumen": "Testimonio sobre su juventud, estudios, exilio francés, literatura, arte y compromiso cultural.",
+          "id": "F06"
+        },
+        {
+          "id": "F07",
+          "titulo": "Como el ave fénix: 50 historias de Cuba en exilio",
+          "entidad": "Rialta Ediciones",
+          "url": "https://rialta.org/como-el-ave-fenix-50-historias-de-cuba-en-exilio/",
+          "tipo": "Ficha editorial",
+          "resumen": "Descripción directa de la obra y su propósito testimonial: rescatar historias de vida de la República y del exilio."
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1968",
+      "lugar_nacimiento": "Banes, Cuba",
+      "emigracion": "1991, París",
+      "formacion": [
+        "Historia del Arte, Universidad de La Habana",
+        "Civilización Hispanoamericana, Université Paris-Sorbonne"
+      ],
+      "trayectoria": [
+        "Editor de la edición española de El Correo de la UNESCO; colaborador de El Nuevo Herald desde 1999.",
+        "El perfil editorial registra más de treinta libros; la presentación del segundo tomo en Miami Book Fair indica aproximadamente cuarenta."
+      ],
+      "reconocimientos": [
+        "Premio Eugenio Florit de poesía",
+        "Le Temps des Cerises (Francia, 2024)"
+      ],
+      "redes_sociales": [
+        {
+          "plataforma": "Facebook",
+          "url": "https://www.facebook.com/william.navarrete.31",
+          "nota": "Perfil enlazado por CubaNet; no se ha comprobado la cuenta de forma independiente."
+        }
+      ],
+      "relacionados": [
+        "WW-0004",
+        "WW-0007",
+        "WW-0013",
+        "WW-0014",
+        "WW-0015",
+        "WW-0016"
+      ],
+      "obras": [
+        {
+          "titulo": "Como el ave fénix: 50 historias de Cuba en exilio",
+          "fuente": "F07",
+          "responsabilidad": "Entrevistador y autor",
+          "anio": 2024,
+          "isbn": "9786076996454",
+          "editorial": "Rialta Ediciones",
+          "resumen": "Entrevistas a testigos históricos sobre la vida en Cuba y su reconstrucción en otros países."
+        },
+        {
+          "titulo": "Como el ave fénix II: 50 historias de Cuba en exilio",
+          "fuente": "F04",
+          "responsabilidad": "Entrevistador y autor",
+          "anio": 2026,
+          "editorial": "Rialta Ediciones",
+          "resumen": "Segunda selección de cincuenta testimonios; comprende escritores, historiadores, artistas y otras figuras."
+        },
+        {
+          "titulo": "Edad de miedo al frío",
+          "fuente": "F01",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Cuba Spleen",
+          "fuente": "F01",
+          "responsabilidad": "Autor"
+        }
+      ]
+    },
+    {
+      "id": "WW-0017",
+      "nombre": "Carlos Oliva",
+      "entrada": "Oliva, Carlos",
+      "resumen": "Cantante, percusionista, director de orquesta y productor que contribuyó al surgimiento del Sonido de Miami con Los Sobrinos del Juez. Sus entrevistas y su web oficial documentan la mezcla de música cubana, rock, jazz y otros ritmos latinoamericanos que caracterizó parte de la escena musical del sur de Florida.",
+      "profesiones": [
+        "Cantante",
+        "Músico",
+        "Compositor",
+        "Productor",
+        "Director de orquesta"
+      ],
+      "materias": [
+        "Sonido de Miami",
+        "Música cubana",
+        "Salsa",
+        "Industria musical",
+        "Historia oral"
+      ],
+      "lugares": [
+        "Sancti Spíritus, Cuba",
+        "Nueva York, Estados Unidos",
+        "Hialeah, Estados Unidos",
+        "Miami, Estados Unidos"
+      ],
+      "instituciones": [
+        "Los Sobrinos del Juez",
+        "ICCAS",
+        "Grandes Leyendas Musicales"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Biografía oficial",
+          "entidad": "Carlos Oliva",
+          "url": "https://www.carlosoliva.com/copy-of-biography",
+          "tipo": "Sitio oficial",
+          "resumen": "Historia artística desde Sancti Spíritus, colaboraciones con Julio Gutiérrez y desarrollo musical de Los Sobrinos del Juez.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Entrevista a Carlos Oliva por Eloy Cepero",
+          "entidad": "Grandes Leyendas Musicales",
+          "url": "https://www.youtube.com/watch?v=X97iG2zi2wo",
+          "tipo": "Entrevista audiovisual",
+          "resumen": "Testimonio sobre su vida musical, celebrado el 27 de enero de 2011 en ICCAS.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Resolution No. 2019-01",
+          "entidad": "City of Hialeah",
+          "url": "https://www.hialeahfl.gov/ArchiveCenter/ViewFile/Item/284#page=1",
+          "tipo": "Documento oficial",
+          "resumen": "Resolución que reconoce la trayectoria de Carlos Oliva, su emigración en 1961, la banda y la contribución al Miami Sound.",
+          "acceso": "PDF",
+          "id": "F03"
+        },
+        {
+          "titulo": "Libros de Eloy Cepero",
+          "entidad": "Goodreads",
+          "url": "https://www.goodreads.com/author/list/16197654.Eloy_Cepero",
+          "tipo": "Bibliografía",
+          "resumen": "Registra una biografía de Carlos Oliva y Los Sobrinos del Juez. Consultar la edición específica y sus créditos.",
+          "id": "F04"
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "lugar_nacimiento": "Sancti Spíritus, Cuba",
+      "emigracion": "1961, Estados Unidos",
+      "trayectoria": [
+        "Integró la orquesta de Julio Gutiérrez en Nueva York.",
+        "Fundador y director de Los Sobrinos del Juez."
+      ],
+      "reconocimientos": [
+        "Resolución de Hialeah 2019-01: reconocimiento Carlos Oliva Way"
+      ],
+      "sitio_web": "https://www.carlosoliva.com/copy-of-biography",
+      "relacionados": [
+        "WW-0002"
+      ],
+      "obras": [
+        {
+          "titulo": "Carlos Oliva y los Sobrinos del Juez: biografía",
+          "fuente": "F04",
+          "responsabilidad": "Biografiado",
+          "otros_responsables": [
+            "Eloy Cepero"
+          ],
+          "resumen": "Referencia de una biografía del músico y su agrupación."
+        }
+      ]
+    },
+    {
+      "id": "WW-0014",
+      "nombre": "José Prats Sariol",
+      "entrada": "Prats Sariol, José",
+      "resumen": "Escritor y profesor dedicado a la crítica literaria, la narrativa y la poesía cubana. Fue docente y editor en Cuba y posteriormente en México; su vínculo intelectual con José Lezama Lima y la crítica de la literatura cubana atraviesa sus publicaciones. Su obra narrativa también permite estudiar el exilio y los años de transformación social de la isla.",
+      "profesiones": [
+        "Escritor",
+        "Crítico literario",
+        "Ensayista",
+        "Profesor",
+        "Editor"
+      ],
+      "materias": [
+        "Literatura cubana",
+        "Crítica literaria",
+        "Poesía",
+        "José Lezama Lima",
+        "Novela",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Puebla, México",
+        "Miami, Estados Unidos"
+      ],
+      "instituciones": [
+        "Escuela Nacional de Arte",
+        "Universidad Iberoamericana",
+        "Universidad de las Américas",
+        "Aduana Vieja Editorial",
+        "University of South Florida (USF)"
+      ],
+      "fuentes": [
+        {
+          "titulo": "José Prats Sariol",
+          "entidad": "Aduana Vieja Editorial",
+          "url": "https://aduanavieja.com/autores/jose-prats-sariol/",
+          "tipo": "Perfil editorial",
+          "resumen": "Describe su trayectoria académica en Cuba, publicaciones, trabajo editorial y vínculo con la crítica literaria.",
+          "id": "F01"
+        },
+        {
+          "titulo": "La soledad del ladrón",
+          "entidad": "University of South Florida (USF) – Surco Sur",
+          "url": "https://digitalcommons.usf.edu/surcosur/vol8/iss11/9/",
+          "tipo": "Artículo / repositorio",
+          "resumen": "Texto y biografía del autor con referencias a novelas, ensayos, revistas y su docencia en México.",
+          "id": "F02"
+        },
+        {
+          "titulo": "A 50 años de Paradiso",
+          "entidad": "Miami Book Fair",
+          "url": "https://miamibookfair.com/event/a-50-anos-de-paradiso-1966-1916/",
+          "tipo": "Conversatorio",
+          "resumen": "Actividad dedicada al estudio de Paradiso y a José Lezama Lima.",
+          "id": "F03"
+        },
+        {
+          "titulo": "José Prats Sariol: archivo de autor",
+          "entidad": "Bookish & Co.",
+          "url": "https://www.bookishandcompany.com/author/jose-prats-sariol/",
+          "tipo": "Artículos / bibliografía",
+          "resumen": "Ofrece ensayos del autor y referencias a obras narrativas recientes.",
+          "id": "F04"
+        },
+        {
+          "titulo": "Mariel, de José Prats Sariol",
+          "entidad": "Cuba Encuentro",
+          "url": "https://www.cubaencuentro.com/cultura/articulos/mariel-de-jose-prats-sariol-322989",
+          "tipo": "Reseña literaria",
+          "resumen": "Analiza la versión ampliada de la novela, cuyo marco recorre el final de la República y décadas posteriores.",
+          "id": "F05"
+        },
+        {
+          "titulo": "Como el ave fénix II",
+          "entidad": "14ymedio",
+          "url": "https://www.14ymedio.com/cartelera/william-navarrete-ave-fenix-ii-miami_1_1134723.html",
+          "tipo": "Referencia de entrevista",
+          "resumen": "Menciona su participación en la segunda recopilación de entrevistas de Navarrete.",
+          "id": "F06"
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1946",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "trayectoria": [
+        "Dirigió El Placer de Leer; impartió docencia en México y fundó la revista Instantes.",
+        "Director de la colección Obra Selecta de Aduana Vieja."
+      ],
+      "reconocimientos": [
+        "Finalista del Premio Rómulo Gallegos por Mariel"
+      ],
+      "relacionados": [
+        "WW-0006"
+      ],
+      "obras": [
+        {
+          "titulo": "Mariel",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 1997,
+          "resumen": "Novela que reconstruye experiencias de Cuba durante los últimos años republicanos y las décadas posteriores."
+        },
+        {
+          "titulo": "Criticar al crítico",
+          "fuente": "F02",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Estudios de poesía cubana",
+          "fuente": "F02",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "No leas poesía",
+          "fuente": "F02",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Lezama Lima o el azar concurrente",
+          "fuente": "F02",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Leer por gusto",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "anio": 2016
+        },
+        {
+          "titulo": "Erritas agridulces",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "anio": 2016
+        },
+        {
+          "titulo": "Bagatelles",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "anio": 2019
+        },
+        {
+          "titulo": "Diarios para Stefan Zweig",
+          "fuente": "F04",
+          "responsabilidad": "Autor",
+          "anio": 2023
+        }
+      ]
+    },
+    {
+      "id": "WW-0020",
+      "nombre": "Arturo Sandoval",
+      "entrada": "Sandoval, Arturo",
+      "resumen": "Trompetista, pianista, compositor y educador cubano de proyección internacional. Integró Irakere y desarrolló una obra de jazz afrocubano, música clásica, bandas sonoras y docencia. Su vínculo con Dizzy Gillespie y sus experiencias en Estados Unidos se reflejan en textos autobiográficos y producciones musicales.",
+      "profesiones": [
+        "Trompetista",
+        "Pianista",
+        "Compositor",
+        "Educador",
+        "Escritor"
+      ],
+      "materias": [
+        "Jazz latino",
+        "Música afrocubana",
+        "Trompeta",
+        "Composición",
+        "Irakere",
+        "Bandas sonoras"
+      ],
+      "lugares": [
+        "Artemisa, Cuba",
+        "Estados Unidos",
+        "Miami, Estados Unidos"
+      ],
+      "instituciones": [
+        "Irakere",
+        "Kennedy Center",
+        "Adrienne Arsht Center",
+        "Houston Symphony"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Bio: Arturo Sandoval",
+          "entidad": "Arturo Sandoval",
+          "url": "https://arturosandoval.com/artist/",
+          "tipo": "Sitio oficial",
+          "resumen": "Contiene los principales hitos de formación, colaboraciones, música clásica, cine, enseñanza y literatura autobiográfica.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Music Discography",
+          "entidad": "Arturo Sandoval",
+          "url": "https://arturosandoval.com/discography/",
+          "tipo": "Discografía",
+          "resumen": "Repertorio oficial de álbumes y reconocimientos; remite al catálogo original en lugar de duplicarlo.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Arturo Sandoval",
+          "entidad": "Houston Symphony",
+          "url": "https://houstonsymphony.org/musicians/arturo-sandoval/",
+          "tipo": "Perfil institucional",
+          "resumen": "Recoge su formación, fundación de Irakere, premios, grabaciones sinfónicas y distinción Kennedy Center Honors en 2024.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Arturo Sandoval: A Master of Afro-Cuban Jazz",
+          "entidad": "Adrienne Arsht Center",
+          "url": "https://www.arshtcenter.org/digital-programs/currently-playing/all-digital-programs/jazz/arturo-sandoval/",
+          "tipo": "Programa de concierto",
+          "resumen": "Documenta el concierto del 11 de abril de 2025 en Miami, junto a Chucho Valdés y Dafnis Prieto, y ofrece antecedentes artísticos.",
+          "id": "F04"
+        },
+        {
+          "titulo": "NEA Jazz Masters: Chucho Valdés",
+          "entidad": "National Endowment for the Arts (NEA)",
+          "url": "https://www.arts.gov/honors/jazz/chucho-valdes",
+          "tipo": "Perfil institucional relacionado",
+          "resumen": "Describe la trayectoria del grupo Irakere, en el que participaron Sandoval y Paquito D’Rivera.",
+          "id": "F05"
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1949-11-06",
+      "lugar_nacimiento": "Artemisa, Cuba",
+      "formacion": [
+        "Estudios de trompeta clásica desde los 12 años"
+      ],
+      "trayectoria": [
+        "Miembro fundador de Irakere; desarrolló una carrera propia de interpretación, composición y enseñanza en Estados Unidos.",
+        "Realizó colaboraciones jazzísticas, repertorio clásico y música cinematográfica."
+      ],
+      "reconocimientos": [
+        "Presidential Medal of Freedom (2013)",
+        "Kennedy Center Honors (2024)",
+        "Premios Grammy, Billboard y Emmy"
+      ],
+      "sitio_web": "https://arturosandoval.com/artist/",
+      "relacionados": [
+        "WW-0019"
+      ],
+      "obras": [
+        {
+          "titulo": "The Man Who Changed My Life",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "resumen": "Relato autobiográfico centrado en su carrera y la influencia de Dizzy Gillespie."
+        },
+        {
+          "titulo": "Concerto for Trumpet & Orchestra",
+          "fuente": "F01",
+          "responsabilidad": "Compositor",
+          "tipo": "Obra musical"
+        },
+        {
+          "titulo": "For Love or Country",
+          "fuente": "F03",
+          "responsabilidad": "Compositor de música",
+          "tipo": "Producción audiovisual",
+          "resumen": "Banda sonora de la película sobre su trayectoria; obtuvo un Emmy."
+        }
+      ]
+    },
+    {
+      "id": "WW-0007",
+      "nombre": "Jaime Suchlicki",
+      "entrada": "Suchlicki, Jaime",
+      "resumen": "Historiador y especialista en Cuba, América Latina y relaciones internacionales. Desarrolló una prolongada carrera académica en la Universidad de Miami, donde dirigió ICCAS, y fundó el Cuban Studies Institute. El proyecto Cubans in America constituye otra fuente colectiva de perfiles que deben consultarse antes de emprender nuevas investigaciones biográficas.",
+      "profesiones": [
+        "Historiador",
+        "Profesor",
+        "Investigador",
+        "Autor"
+      ],
+      "materias": [
+        "Historia de Cuba",
+        "Política cubana",
+        "Relaciones internacionales",
+        "Cuban Americans",
+        "Bibliografía histórica",
+        "Estudios cubanos"
+      ],
+      "lugares": [
+        "Cuba",
+        "Miami, Estados Unidos",
+        "Coral Gables, Estados Unidos"
+      ],
+      "instituciones": [
+        "University of Miami (UM)",
+        "ICCAS",
+        "Casa Bacardí",
+        "Cuban Studies Institute"
+      ],
+      "fuentes": [
+        {
+          "titulo": "About the Cuban Studies Institute",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubaninstitute.org/about/",
+          "tipo": "Perfil institucional",
+          "resumen": "Información sobre el fundador, trayectoria académica, objetivos del instituto y títulos de sus libros.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Jaime Suchlicki",
+          "entidad": "University of Miami (UM)",
+          "url": "https://blogs.univmiami.net/experts/expert/jaime-suchlicki/",
+          "tipo": "Perfil académico histórico",
+          "resumen": "Descripción de sus especialidades y funciones en ICCAS durante su etapa en la universidad; no implica cargo vigente.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Cubans in America",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/",
+          "tipo": "Repertorio biográfico",
+          "resumen": "Índice digital de cubanos destacados y organizaciones en Estados Unidos. Remisión al repertorio original en lugar de transcribirlo.",
+          "id": "F03"
+        },
+        {
+          "titulo": "ICCAS: A Hub for Information on Cuba",
+          "entidad": "University of Miami (UM)",
+          "url": "https://news.miami.edu/stories/2017/10/iccas-a-hub-for-information-on-cuba-at-the-university-of-miami.html",
+          "tipo": "Historia institucional",
+          "resumen": "Describe programas de ICCAS, Casa Bacardí, contactos culturales y el proyecto de entrevistas musicales.",
+          "id": "F04"
+        },
+        {
+          "titulo": "Como el ave fénix II",
+          "entidad": "14ymedio",
+          "url": "https://www.14ymedio.com/cartelera/william-navarrete-ave-fenix-ii-miami_1_1134723.html",
+          "tipo": "Referencia de entrevista",
+          "resumen": "Identifica a Suchlicki como entrevistado del segundo tomo de Navarrete.",
+          "id": "F05"
+        },
+        {
+          "id": "F06",
+          "titulo": "Historical Dictionary of Cuba",
+          "entidad": "Open Library",
+          "url": "https://openlibrary.org/books/OL9350424M/Historical_Dictionary_of_Cuba",
+          "tipo": "Catálogo bibliotecario",
+          "resumen": "Registro de la edición de 2001 con identificadores de biblioteca; remisión al ejemplar digital según condiciones.",
+          "identificador": "OCLC 43526810; LCCN 00025051",
+          "signatura": "F1754.S83 2001"
+        },
+        {
+          "id": "F07",
+          "titulo": "Cuba: History and Culture – Reference Sources",
+          "entidad": "Yale University Library",
+          "url": "https://guides.library.yale.edu/c.php?g=711233&p=5060453",
+          "tipo": "Guía bibliográfica",
+          "resumen": "Incluye el diccionario histórico de Suchlicki entre los recursos de referencia sobre Cuba."
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "trayectoria": [
+        "Fundador y antiguo director de ICCAS (University of Miami).",
+        "Fundador del Cuban Studies Institute."
+      ],
+      "sitio_web": "https://cubaninstitute.org/about/",
+      "relacionados": [
+        "WW-0002",
+        "WW-0006"
+      ],
+      "obras": [
+        {
+          "titulo": "Cuba: From Columbus to Castro & Beyond",
+          "fuente": "F01",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Mexico: From Montezuma to the Rise of the PAN",
+          "fuente": "F01",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Breve Historia de Cuba",
+          "fuente": "F01",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "University Students and Revolution in Cuba, 1920–1968",
+          "fuente": "F01",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "Historical Dictionary of Cuba",
+          "fuente": "F06",
+          "responsabilidad": "Autor",
+          "anio": "1988; 2001",
+          "isbn": "9780810837799",
+          "editorial": "Scarecrow Press",
+          "resumen": "Diccionario de referencia sobre historia cubana. ISBN correspondiente a la edición de 2001."
+        },
+        {
+          "titulo": "The Cuban Military Under Castro",
+          "fuente": "F01",
+          "responsabilidad": "Autor"
+        },
+        {
+          "titulo": "The Cuban Revolution: A Documentary Bibliography, 1952–1968",
+          "fuente": "F01",
+          "responsabilidad": "Autor"
+        }
+      ]
+    },
+    {
+      "id": "WW-0018",
+      "nombre": "Roberto Torres",
+      "entrada": "Torres, Roberto",
+      "resumen": "Cantante, percusionista y productor discográfico nacido en Güines, activo en Nueva York y Miami. Su actividad contribuyó a preservar y difundir repertorios del son y otras expresiones afrocaribeñas mediante nuevas grabaciones y sellos discográficos. Se incluyen fuentes de autoridad, audio y hemerografía.",
+      "profesiones": [
+        "Cantante",
+        "Percusionista",
+        "Productor",
+        "Director de sello"
+      ],
+      "materias": [
+        "Son cubano",
+        "Salsa",
+        "Charanga",
+        "Vallenato",
+        "Discografía",
+        "Industria musical"
+      ],
+      "lugares": [
+        "Güines, Cuba",
+        "Nueva York, Estados Unidos",
+        "Miami, Estados Unidos"
+      ],
+      "instituciones": [
+        "Charanga Broadway",
+        "Sonora Matancera",
+        "Orquesta de José Fajardo",
+        "SAR Records",
+        "Guajiro Records"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Torres, Roberto, 1940-",
+          "entidad": "Library of Congress",
+          "url": "https://lccn.loc.gov/n92019933",
+          "tipo": "Registro de autoridad",
+          "resumen": "Identificación bibliográfica autorizada para distinguirlo de homónimos. El encabezamiento registra 1940.",
+          "identificador": "LCCN n92019933",
+          "id": "F01"
+        },
+        {
+          "titulo": "Buena Vista Social Club: Roberto Torres",
+          "entidad": "RTVE",
+          "url": "https://www.rtve.es/play/audios/buena-vista-social-club/buena-vista-social-club-roberto-torres-13-09-16/3718995/",
+          "tipo": "Audio / biografía",
+          "resumen": "Programa de radio de 2016 que aborda su inicio musical, actividad en la Sonora Matancera y producción de éxitos como El caminante y Caballo viejo.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Torres, Roberto",
+          "entidad": "Donald Clarke’s Encyclopedia of Popular Music",
+          "url": "https://www.donaldclarkemusicbox.com/encyclopedia/detail.php?s=3562",
+          "tipo": "Enciclopedia musical",
+          "resumen": "Describe el sello SAR, grabaciones y trabajo de producción con otros artistas cubanos.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Record World Latin American, 29 de diciembre de 1973",
+          "entidad": "World Radio History",
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/Record-World/70s/73/RW-1973-12-29.pdf#page=114",
+          "tipo": "Hemeroteca digital",
+          "resumen": "Perfil contemporáneo de sus primeros años musicales en Cuba; valioso como fuente histórica de época.",
+          "acceso": "PDF, página del visor 114",
+          "id": "F04"
+        },
+        {
+          "titulo": "Roberto Torres, compositor, cantante y productor cubano",
+          "entidad": "Libre Online",
+          "url": "https://libreonline.com/roberto-torres-compositor-cantante-y-productor-cubano/",
+          "tipo": "Perfil biográfico",
+          "resumen": "Testimonios sobre su formación musical y actividad inicial en la isla.",
+          "id": "F05"
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "nacimiento": "1940-02-10",
+      "lugar_nacimiento": "Güines, Cuba",
+      "trayectoria": [
+        "Integró agrupaciones cubanas y emigró a Estados Unidos; formó parte de Charanga Broadway y Sonora Matancera.",
+        "Cofundador del sello SAR en 1979, productor de grabaciones de múltiples músicos."
+      ],
+      "nota": "Algunas fuentes secundarias registran 1938; se adopta 1940 conforme al encabezamiento de autoridad de la Library of Congress y la fecha de RTVE. No se da por resuelta la discrepancia.",
+      "obras": [
+        {
+          "titulo": "El caminante",
+          "fuente": "F02",
+          "responsabilidad": "Intérprete",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "Caballo viejo",
+          "fuente": "F02",
+          "responsabilidad": "Intérprete",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "El Rey del Montuno",
+          "fuente": "F03",
+          "responsabilidad": "Intérprete y productor",
+          "tipo": "Álbum"
+        },
+        {
+          "titulo": "SAR All Stars Recorded Live in Club Ochentas",
+          "fuente": "F03",
+          "responsabilidad": "Productor",
+          "tipo": "Álbum"
+        }
+      ]
+    },
+    {
+      "id": "WW-0008",
+      "nombre": "Sam Verdeja",
+      "entrada": "Verdeja, Sam",
+      "resumen": "Ejecutivo de prensa y mercadeo, autor y editor vinculado a FACE. Su trayectoria profesional y su labor editorial ofrecen fuentes para entender el desarrollo de los medios hispanos y la historia social y económica de la comunidad cubana fuera de la isla.",
+      "profesiones": [
+        "Editor",
+        "Ejecutivo de medios",
+        "Autor",
+        "Promotor comunitario"
+      ],
+      "materias": [
+        "Exilio cubano",
+        "Prensa",
+        "Mercadeo",
+        "Empresarios cubanos",
+        "Memorias",
+        "Historia comunitaria"
+      ],
+      "lugares": [
+        "Matanzas, Cuba",
+        "Miami, Estados Unidos",
+        "Estados Unidos"
+      ],
+      "instituciones": [
+        "FACE",
+        "Miami Herald Publishing Company",
+        "Hispanic Publishing Group",
+        "Louisiana State University (LSU)"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Cubans: An Epic Journey: Genesis of a Book",
+          "entidad": "Association for the Study of the Cuban Economy",
+          "url": "https://ascecubadatabase.org/asce_proceedings/cubans-an-epic-journey-genesis-of-a-book/",
+          "tipo": "Ponencia / perfil",
+          "resumen": "Presenta la génesis de la recopilación y los antecedentes profesionales de ambos editores. El resultado indexado es consultable, pero la apertura directa estuvo protegida.",
+          "id": "F01"
+        },
+        {
+          "titulo": "About FACE",
+          "entidad": "FACE",
+          "url": "https://facecuba.org/about",
+          "tipo": "Perfil institucional",
+          "resumen": "Identifica a Verdeja como cofundador y explica la misión documental de la entidad.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición original; identifica a Sam Verdeja y Guillermo Martínez como editores y permite localizar bibliotecas.",
+          "acceso": "Consulta de registro y localización; existencias según biblioteca.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Cubans: An Epic Journey, segunda edición",
+          "entidad": "University of Miami (UM)",
+          "url": "https://events.miami.edu/event/Cubans_An_Epic_Journey",
+          "tipo": "Presentación bibliográfica",
+          "resumen": "Presentación de la edición ampliada de FACE, con estudios de 32 especialistas sobre la historia de Cuba, la emigración y sus aportes.",
+          "id": "F04"
+        },
+        {
+          "titulo": "My Journey: From Matanzas, Cuba to Freedom and Opportunities",
+          "entidad": "University of Miami (UM)",
+          "url": "https://events.miami.edu/event/my-journey-from-matanzas-cuba-to-freedom-and-opportunities",
+          "tipo": "Presentación bibliográfica",
+          "resumen": "Evento dedicado a las memorias de Verdeja publicadas en 2025, centradas en su vida y su experiencia en medios, negocios y liderazgo.",
+          "id": "F05"
+        },
+        {
+          "titulo": "Cubans: An Epic Journey (2022)",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans.html?id=sRjQzwEACAAJ",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición ampliada publicada por FACE en 2022, con 860 páginas.",
+          "id": "F06"
+        },
+        {
+          "id": "F07",
+          "titulo": "My Journey: From Matanzas, Cuba, to Freedom and Opportunities",
+          "entidad": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/244656009-my-journey",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Reseña de las memorias, incluida la época universitaria en LSU."
+        }
+      ],
+      "fecha_revision": "2026-12-22",
+      "formacion": [
+        "Louisiana State University (estudios, según reseña de sus memorias)"
+      ],
+      "trayectoria": [
+        "Ejecutivo de Miami Herald Publishing Company; editor y CEO de Hispanic Publishing Group; cofundador de FACE."
+      ],
+      "relacionados": [
+        "WW-0009",
+        "WW-0002"
+      ],
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "fuente": "F03",
+          "responsabilidad": "Editor",
+          "otros_responsables": [
+            "Guillermo Martínez"
+          ],
+          "resumen": "Ensayos de especialistas sobre las condiciones históricas del exilio cubano y su trayectoria en Estados Unidos y otros lugares."
+        },
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom (2.ª edición)",
+          "fuente": "F06",
+          "responsabilidad": "Editor",
+          "anio": 2022,
+          "otros_responsables": [
+            "Guillermo Martínez"
+          ],
+          "editorial": "FACE",
+          "resumen": "Edición ampliada de 860 páginas."
+        },
+        {
+          "titulo": "My Journey: From Matanzas, Cuba to Freedom and Opportunities",
+          "fuente": "F05",
+          "responsabilidad": "Autor",
+          "anio": 2025,
+          "resumen": "Memorias familiares y profesionales, desde Cuba hasta el trabajo en medios y empresas en Estados Unidos."
+        }
+      ]
+    }
+  ]
+}

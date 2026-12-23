@@ -1,0 +1,19 @@
+# Who's Who in the Cuban Exile
+
+**Quién es quién en el exilio cubano** — Repertorio bibliográfico y documental de Cubanos Exitosos en el Mundo.
+
+## Cómo consultar
+1. Descomprimir el ZIP en una carpeta.
+2. Abrir `index.html` en el navegador. Es una versión local autocontenida: el buscador no necesita conexión, aunque los enlaces externos sí.
+3. Buscar sin necesidad de escribir tildes. Se puede limitar la consulta a personalidad, título, autor, materia, institución, lugar o profesión. Pulsar una ficha para desplegar la información y consultar las fuentes.
+4. Los índices Markdown también se consultan por separado.
+
+## Cómo ampliar
+- `personas/`: fichas originales en Markdown con metadatos YAML y un ID permanente.
+- `INDICE.md`, `AUTORES.md`, `TITULOS.md`, `MATERIAS.md`, `INSTITUCIONES.md`, `LUGARES.md`, `PROFESIONES.md`, `FUENTES.md`: índices derivados.
+- `ESTANDAR.md`: modelo y criterios.
+- `datos.json`: estructura destinada a integración en un buscador.
+- `generar.py`: regeneración de los índices, cuerpo de fichas, JSON y página de consulta (Python 3 + PyYAML). Editar primero YAML; conservar ID y nomenclatura de fichas. Ejecutar desde la carpeta: `python3 generar.py`.
+
+## Estado de esta entrega
+Fase piloto inicial de veinte personas. Bibliografías selectivas, no exhaustivas. Se enlazan registros de biblioteca, perfiles, editoriales, entrevistas e inventarios ya localizados. Algunas plataformas impidieron comprobar el contenido directo; las limitaciones quedan anotadas en las fichas. No se certifican existencias en biblioteca o disponibilidad comercial. No se han añadido fotos ni transcrito masivamente los índices externos.
