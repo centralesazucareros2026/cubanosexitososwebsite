@@ -1,0 +1,68 @@
+---
+id: politica-economica
+materia: Política económica
+articulos_ids:
+- rgep-1835-12-t03-026
+- rgep-1835-12-t03-030
+- rgep-1835-12-t03-032
+- rgep-1835-12-t03-033
+- rgep-1835-12-t03-044
+- rgep-1835-12-t03-058
+- rgep-1835-12-t03-081
+- rgep-1835-10-t02-069
+- rgep-1835-10-t02-072
+- rgep-1835-10-t02-082
+- rgep-1835-10-t02-088
+- rgep-1835-10-t02-098
+- rgep-1835-10-t02-104
+- rgep-1835-08-t01-022
+- rgep-1835-08-t01-063
+- rgep-1835-08-t01-064
+- rgep-1835-08-t01-065
+- rgep-1835-08-t01-077
+- rgep-1835-08-t01-081
+- rgep-1835-08-t01-082
+- rgep-1835-08-t01-083
+- rgep-1835-08-t01-084
+- rgep-1835-08-t01-085
+- rgep-1835-08-t01-086
+- rgep-1835-08-t01-087
+- rgep-1835-08-t01-088
+- rgep-1835-08-t01-090
+- rgep-1835-08-t01-091
+- rgep-1835-08-t01-092
+- rgep-1835-08-t01-093
+---
+
+# Política económica
+
+- [Influencia de la acción gubernativa sobre los consumos](../articulos/rgep-1835-12-t03-026-influencia-de-la-accion-gubernativa-sobre-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 82, 83, 84 (capítulo)
+- [Medios prácticos para disminuir los consumos](../articulos/rgep-1835-12-t03-030-medios-practicos-para-disminuir-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 89, 90, 91, 92 (capítulo)
+- [Medios para aumentar los consumos](../articulos/rgep-1835-12-t03-032-medios-para-aumentar-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 94, 95 (capítulo)
+- [Objeciones contra la acción gubernativa sobre los consumos](../articulos/rgep-1835-12-t03-033-objeciones-contra-la-accion-gubernativa-sobre-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 95, 96, 97, 98, 99, 100, 101 (capítulo)
+- [Corrección del lujo excesivo por medio de la opinión](../articulos/rgep-1835-12-t03-044-correccion-del-lujo-excesivo-por-medio-de-la-opinion.md) — Revista General de la Economía Política, 1835-12, PDF 130, 131 (capítulo)
+- [De las contribuciones indirectas](../articulos/rgep-1835-12-t03-058-de-las-contribuciones-indirectas.md) — Revista General de la Economía Política, 1835-12, PDF 168, 169, 170, 171, 172, 173 (capítulo)
+- [Rápida ojeada sobre el estado actual de España en su parte económica](../articulos/rgep-1835-12-t03-081-rapida-ojeada-sobre-el-estado-actual-de-espana-en-su-parte-economica.md) — Revista General de la Economía Política, 1835-12, PDF 259, 260, 261, 262, 263 (capítulo)
+- [De la influencia gubernativa sobre el precio de los servicios](../articulos/rgep-1835-10-t02-069-de-la-influencia-gubernativa-sobre-el-precio-de-los-servicios.md) — Revista General de la Economía Política, 1835-10, PDF 178, 179, 180 (capítulo)
+- [De la influencia gubernativa sobre el alquiler de las cosas y especialmente del dinero](../articulos/rgep-1835-10-t02-072-de-la-influencia-gubernativa-sobre-el-alquiler-de-las-cosas-y-especialmente-del-dinero.md) — Revista General de la Economía Política, 1835-10, PDF 183, 184, 185 (capítulo)
+- [Influencia gubernativa sobre el precio de las cosas, y en particular sobre el de los granos](../articulos/rgep-1835-10-t02-082-influencia-gubernativa-sobre-el-precio-de-las-cosas-y-en-particular-sobre-el-de-los-granos.md) — Revista General de la Economía Política, 1835-10, PDF 205, 206, 207 (capítulo)
+- [Intervención del gobierno en el comercio de granos](../articulos/rgep-1835-10-t02-088-intervencion-del-gobierno-en-el-comercio-de-granos.md) — Revista General de la Economía Política, 1835-10, PDF 216, 217, 218, 219 (capítulo)
+- [Libertad media](../articulos/rgep-1835-10-t02-098-libertad-media.md) — Revista General de la Economía Política, 1835-10, PDF 239, 240, 241 (capítulo)
+- [Otros arbitrios para evitar la carestía](../articulos/rgep-1835-10-t02-104-otros-arbitrios-para-evitar-la-carestia.md) — Revista General de la Economía Política, 1835-10, PDF 259, 260 (capítulo)
+- [Dirección de los agentes naturales](../articulos/rgep-1835-08-t01-022-direccion-de-los-agentes-naturales.md) — Revista General de la Economía Política, 1835-08, PDF 89, 90 (capítulo)
+- [Del interés excitado por el Gobierno](../articulos/rgep-1835-08-t01-063-del-interes-excitado-por-el-gobierno.md) — Revista General de la Economía Política, 1835-08, PDF 189, 190 (capítulo)
+- [Duodécimo elemento de la economía: acción gubernativa](../articulos/rgep-1835-08-t01-064-duodecimo-elemento-de-la-economia-accion-gubernativa.md) — Revista General de la Economía Política, 1835-08, PDF 195, 196, 193 (capítulo)
+- [Necesidad de castigos](../articulos/rgep-1835-08-t01-065-necesidad-de-castigos.md) — Revista General de la Economía Política, 1835-08, PDF 193 (capítulo)
+- [De la acción gubernativa sobre la producción](../articulos/rgep-1835-08-t01-077-de-la-accion-gubernativa-sobre-la-produccion.md) — Revista General de la Economía Política, 1835-08, PDF 209, 210 (capítulo)
+- [Accion gubernativa en el aumento y dirección de los conocimientos a favor de la producción, cuyos ejemplos pueden servir de norma para que cada gobierno haga las aplicaciones que crea mas convenientes al bien de los pueblos](../articulos/rgep-1835-08-t01-081-accion-gubernativa-en-el-aumento-y-direccion-de-los-conocimientos-a-favor-de-la-produccion-cuyos-eje.md) — Revista General de la Economía Política, 1835-08, PDF 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230 (capítulo)
+- [Accion gubernativa en el aumento y dirección de la voluntad a favor de la producción](../articulos/rgep-1835-08-t01-082-accion-gubernativa-en-el-aumento-y-direccion-de-la-voluntad-a-favor-de-la-produccion.md) — Revista General de la Economía Política, 1835-08, PDF 231, 232, 233, 234, 235, 236 (capítulo)
+- [Necesidad de las órdenes del gobierno](../articulos/rgep-1835-08-t01-083-necesidad-de-las-ordenes-del-gobierno.md) — Revista General de la Economía Política, 1835-08, PDF 236, 237, 238 (capítulo)
+- [Accion gubernativa en el aumento y dirección del poder o sea de los capitales](../articulos/rgep-1835-08-t01-084-accion-gubernativa-en-el-aumento-y-direccion-del-poder-o-sea-de-los-capitales.md) — Revista General de la Economía Política, 1835-08, PDF 238, 239, 240 (capítulo)
+- [Modo de corregir los inconvenientes que se ofrecen a la proteccion del gobierno](../articulos/rgep-1835-08-t01-085-modo-de-corregir-los-inconvenientes-que-se-ofrecen-a-la-proteccion-del-gobierno.md) — Revista General de la Economía Política, 1835-08, PDF 240, 241, 242 (capítulo)
+- [De los privilegios](../articulos/rgep-1835-08-t01-086-de-los-privilegios.md) — Revista General de la Economía Política, 1835-08, PDF 243, 244, 245 (capítulo)
+- [Ejemplos de diversas clases de privilegios, en los que va envuelta una idea de utilidad, aunque no se exprese en algunos de ellos](../articulos/rgep-1835-08-t01-087-ejemplos-de-diversas-clases-de-privilegios-en-los-que-va-envuelta-una-idea-de-utilidad-aunque-no-se-.md) — Revista General de la Economía Política, 1835-08, PDF 246, 247 (capítulo)
+- [Ventajas de estos privilegios](../articulos/rgep-1835-08-t01-088-ventajas-de-estos-privilegios.md) — Revista General de la Economía Política, 1835-08, PDF 247, 248, 249 (capítulo)
+- [De las exenciones](../articulos/rgep-1835-08-t01-090-de-las-exenciones.md) — Revista General de la Economía Política, 1835-08, PDF 250, 251, 252, 253 (capítulo)
+- [De las ventajas de la libertad económica](../articulos/rgep-1835-08-t01-091-de-las-ventajas-de-la-libertad-economica.md) — Revista General de la Economía Política, 1835-08, PDF 254, 255 (capítulo)
+- [De los límites que deben ponerse a la libertad del comercio](../articulos/rgep-1835-08-t01-092-de-los-limites-que-deben-ponerse-a-la-libertad-del-comercio.md) — Revista General de la Economía Política, 1835-08, PDF 255, 256, 257, 258, 259 (capítulo)
+- [Utilidad de las restricciones impuestas al comercio](../articulos/rgep-1835-08-t01-093-utilidad-de-las-restricciones-impuestas-al-comercio.md) — Revista General de la Economía Política, 1835-08, PDF 259, 260, 261, 262 (capítulo)

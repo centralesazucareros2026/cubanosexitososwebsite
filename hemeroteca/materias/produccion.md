@@ -1,0 +1,140 @@
+---
+id: produccion
+materia: Producción
+articulos_ids:
+- rgep-1835-12-t03-002
+- rgep-1835-12-t03-003
+- rgep-1835-12-t03-008
+- rgep-1835-12-t03-013
+- rgep-1835-10-t02-028
+- rgep-1835-10-t02-056
+- rgep-1835-10-t02-058
+- rgep-1835-10-t02-059
+- rgep-1835-10-t02-064
+- rgep-1835-08-t01-004
+- rgep-1835-08-t01-005
+- rgep-1835-08-t01-006
+- rgep-1835-08-t01-007
+- rgep-1835-08-t01-008
+- rgep-1835-08-t01-009
+- rgep-1835-08-t01-010
+- rgep-1835-08-t01-011
+- rgep-1835-08-t01-012
+- rgep-1835-08-t01-013
+- rgep-1835-08-t01-014
+- rgep-1835-08-t01-015
+- rgep-1835-08-t01-016
+- rgep-1835-08-t01-018
+- rgep-1835-08-t01-019
+- rgep-1835-08-t01-020
+- rgep-1835-08-t01-021
+- rgep-1835-08-t01-023
+- rgep-1835-08-t01-026
+- rgep-1835-08-t01-028
+- rgep-1835-08-t01-029
+- rgep-1835-08-t01-030
+- rgep-1835-08-t01-031
+- rgep-1835-08-t01-032
+- rgep-1835-08-t01-034
+- rgep-1835-08-t01-035
+- rgep-1835-08-t01-037
+- rgep-1835-08-t01-039
+- rgep-1835-08-t01-054
+- rgep-1835-08-t01-056
+- rgep-1835-08-t01-057
+- rgep-1835-08-t01-059
+- rgep-1835-08-t01-060
+- rgep-1835-08-t01-063
+- rgep-1835-08-t01-068
+- rgep-1835-08-t01-069
+- rgep-1835-08-t01-070
+- rgep-1835-08-t01-071
+- rgep-1835-08-t01-072
+- rgep-1835-08-t01-073
+- rgep-1835-08-t01-074
+- rgep-1835-08-t01-075
+- rgep-1835-08-t01-076
+- rgep-1835-08-t01-077
+- rgep-1835-08-t01-078
+- rgep-1835-08-t01-079
+- rgep-1835-08-t01-080
+- rgep-1835-08-t01-081
+- rgep-1835-08-t01-082
+- rgep-1835-08-t01-083
+- rgep-1835-08-t01-084
+- rgep-1835-08-t01-085
+- rgep-1835-08-t01-088
+- rgep-1835-08-t01-091
+- rgep-1835-08-t01-094
+- rgep-1835-08-t01-097
+- rgep-1835-08-t01-099
+---
+
+# Producción
+
+- [División de este tomo tercero](../articulos/rgep-1835-12-t03-002-division-de-este-tomo-tercero.md) — Revista General de la Economía Política, 1835-12, PDF 8 (capítulo)
+- [Índole del consumo](../articulos/rgep-1835-12-t03-003-indole-del-consumo.md) — Revista General de la Economía Política, 1835-12, PDF 9, 10 (capítulo)
+- [Relaciones del consumo de las riquezas](../articulos/rgep-1835-12-t03-008-relaciones-del-consumo-de-las-riquezas.md) — Revista General de la Economía Política, 1835-12, PDF 26, 27, 28 (capítulo)
+- [Puntos de comparación del consumo con la sociedad](../articulos/rgep-1835-12-t03-013-puntos-de-comparacion-del-consumo-con-la-sociedad.md) — Revista General de la Economía Política, 1835-12, PDF 41, 42, 43, 44 (capítulo)
+- [Causas que favorecen los precios](../articulos/rgep-1835-10-t02-028-causas-que-favorecen-los-precios.md) — Revista General de la Economía Política, 1835-10, PDF 81, 82, 83 (capítulo)
+- [Indicación de los modos de ejecutar los trabajos](../articulos/rgep-1835-10-t02-056-indicacion-de-los-modos-de-ejecutar-los-trabajos.md) — Revista General de la Economía Política, 1835-10, PDF 147, 148, 149, 150 (capítulo)
+- [Dirección de los trabajos](../articulos/rgep-1835-10-t02-058-direccion-de-los-trabajos.md) — Revista General de la Economía Política, 1835-10, PDF 153, 154, 155 (capítulo)
+- [Ventajas de los empresarios](../articulos/rgep-1835-10-t02-059-ventajas-de-los-empresarios.md) — Revista General de la Economía Política, 1835-10, PDF 155 (capítulo)
+- [Paralelo entre los trabajos del hombre libre y del esclavo](../articulos/rgep-1835-10-t02-064-paralelo-entre-los-trabajos-del-hombre-libre-y-del-esclavo.md) — Revista General de la Economía Política, 1835-10, PDF 167, 168 (capítulo)
+- [Tabla de los principales axiomas económico-políticos](../articulos/rgep-1835-08-t01-004-tabla-de-los-principales-axiomas-economico-politicos.md) — Revista General de la Economía Política, 1835-08, PDF 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54 (tabla de axiomas)
+- [Definición y división de la riqueza](../articulos/rgep-1835-08-t01-005-definicion-y-division-de-la-riqueza.md) — Revista General de la Economía Política, 1835-08, PDF 56, 57 (capítulo)
+- [Subdivisión de la producción](../articulos/rgep-1835-08-t01-006-subdivision-de-la-produccion.md) — Revista General de la Economía Política, 1835-08, PDF 57, 58 (capítulo)
+- [Objeto de los deseos del hombre, o sea el lucro y la comodidad](../articulos/rgep-1835-08-t01-007-objeto-de-los-deseos-del-hombre-o-sea-el-lucro-y-la-comodidad.md) — Revista General de la Economía Política, 1835-08, PDF 58, 59, 60, 61 (capítulo)
+- [Ejecución de los deseos, o sea el trabajo](../articulos/rgep-1835-08-t01-008-ejecucion-de-los-deseos-o-sea-el-trabajo.md) — Revista General de la Economía Política, 1835-08, PDF 61, 62, 63, 64, 65 (capítulo)
+- [Medios para la ejecución de los deseos, o capitales](../articulos/rgep-1835-08-t01-009-medios-para-la-ejecucion-de-los-deseos-o-capitales.md) — Revista General de la Economía Política, 1835-08, PDF 66, 67 (capítulo)
+- [Del consumo de los capitales](../articulos/rgep-1835-08-t01-010-del-consumo-de-los-capitales.md) — Revista General de la Economía Política, 1835-08, PDF 68 (capítulo)
+- [Formación de capitales](../articulos/rgep-1835-08-t01-011-formacion-de-capitales.md) — Revista General de la Economía Política, 1835-08, PDF 69, 70, 71, 72, 73 (capítulo)
+- [Objetos de la Economía](../articulos/rgep-1835-08-t01-012-objetos-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 74 (capítulo)
+- [Primer objeto de la Economía](../articulos/rgep-1835-08-t01-013-primer-objeto-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 74, 75, 76 (capítulo)
+- [Segundo objeto de la Economía](../articulos/rgep-1835-08-t01-014-segundo-objeto-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 76, 77, 78 (capítulo)
+- [Tercer objeto de la Economía](../articulos/rgep-1835-08-t01-015-tercer-objeto-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 78 (capítulo)
+- [Observaciones críticas](../articulos/rgep-1835-08-t01-016-observaciones-criticas.md) — Revista General de la Economía Política, 1835-08, PDF 79, 80 (capítulo)
+- [Del poder](../articulos/rgep-1835-08-t01-018-del-poder.md) — Revista General de la Economía Política, 1835-08, PDF 83 (capítulo)
+- [De los agentes naturales](../articulos/rgep-1835-08-t01-019-de-los-agentes-naturales.md) — Revista General de la Economía Política, 1835-08, PDF 83, 84 (capítulo)
+- [Primer elemento de la Economía](../articulos/rgep-1835-08-t01-020-primer-elemento-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 85, 86, 87 (capítulo)
+- [Objeciones [lección 4, capítulo 4]](../articulos/rgep-1835-08-t01-021-objeciones-leccion-4-capitulo-4.md) — Revista General de la Economía Política, 1835-08, PDF 87, 88, 89 (capítulo)
+- [De las máquinas](../articulos/rgep-1835-08-t01-023-de-las-maquinas.md) — Revista General de la Economía Política, 1835-08, PDF 91, 92 (capítulo)
+- [Asociación de trabajos](../articulos/rgep-1835-08-t01-026-asociacion-de-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 99, 100, 101, 102 (capítulo)
+- [Necesidad esencial de la asociación de trabajos](../articulos/rgep-1835-08-t01-028-necesidad-esencial-de-la-asociacion-de-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 105, 106, 107 (capítulo)
+- [Casos en que es desventajosa la asociación de trabajos](../articulos/rgep-1835-08-t01-029-casos-en-que-es-desventajosa-la-asociacion-de-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 107 (capítulo)
+- [División de trabajos](../articulos/rgep-1835-08-t01-030-division-de-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 108, 109, 110 (capítulo)
+- [Opiniones de varios escritores sobre la división de trabajos](../articulos/rgep-1835-08-t01-031-opiniones-de-varios-escritores-sobre-la-division-de-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 110, 111 (capítulo)
+- [Origen de la división de trabajos](../articulos/rgep-1835-08-t01-032-origen-de-la-division-de-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 111, 112 (capítulo)
+- [Límites a la división de los trabajos](../articulos/rgep-1835-08-t01-034-limites-a-la-division-de-los-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 115, 116, 117 (capítulo)
+- [Acopios mercantiles](../articulos/rgep-1835-08-t01-035-acopios-mercantiles.md) — Revista General de la Economía Política, 1835-08, PDF 118, 119, 120 (capítulo)
+- [Confirmación de nuestro argumento](../articulos/rgep-1835-08-t01-037-confirmacion-de-nuestro-argumento.md) — Revista General de la Economía Política, 1835-08, PDF 123, 124 (capítulo)
+- [Continuación de las ventajas del dinero](../articulos/rgep-1835-08-t01-039-continuacion-de-las-ventajas-del-dinero.md) — Revista General de la Economía Política, 1835-08, PDF 127, 128 (capítulo)
+- [Conocimiento destructor de daños](../articulos/rgep-1835-08-t01-054-conocimiento-destructor-de-danos.md) — Revista General de la Economía Política, 1835-08, PDF 168, 169, 170 (capítulo)
+- [Victorias de la ilustración](../articulos/rgep-1835-08-t01-056-victorias-de-la-ilustracion.md) — Revista General de la Economía Política, 1835-08, PDF 173, 174 (capítulo)
+- [Conocimiento promotor de lucros](../articulos/rgep-1835-08-t01-057-conocimiento-promotor-de-lucros.md) — Revista General de la Economía Política, 1835-08, PDF 175, 176 (capítulo)
+- [Ventajas de la instrucción](../articulos/rgep-1835-08-t01-059-ventajas-de-la-instruccion.md) — Revista General de la Economía Política, 1835-08, PDF 179, 180 (capítulo)
+- [Del interés excitado por la seguridad](../articulos/rgep-1835-08-t01-060-del-interes-excitado-por-la-seguridad.md) — Revista General de la Economía Política, 1835-08, PDF 181, 182 (capítulo)
+- [Del interés excitado por el Gobierno](../articulos/rgep-1835-08-t01-063-del-interes-excitado-por-el-gobierno.md) — Revista General de la Economía Política, 1835-08, PDF 189, 190 (capítulo)
+- [Ventajas de la opinión](../articulos/rgep-1835-08-t01-068-ventajas-de-la-opinion.md) — Revista General de la Economía Política, 1835-08, PDF 197 (capítulo)
+- [Del trabajo](../articulos/rgep-1835-08-t01-069-del-trabajo.md) — Revista General de la Economía Política, 1835-08, PDF 198, 199 (capítulo)
+- [Los trabajos del militar son productivos](../articulos/rgep-1835-08-t01-070-los-trabajos-del-militar-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 200, 201 (capítulo)
+- [Los trabajos del jurisconsulto son productivos](../articulos/rgep-1835-08-t01-071-los-trabajos-del-jurisconsulto-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 201 (capítulo)
+- [Los trabajos del médico son productivos](../articulos/rgep-1835-08-t01-072-los-trabajos-del-medico-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 201, 202 (capítulo)
+- [Los trabajos de los profesores de moral, ciencias y artes, son productivos](../articulos/rgep-1835-08-t01-073-los-trabajos-de-los-profesores-de-moral-ciencias-y-artes-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 203, 204 (capítulo)
+- [Los trabajos de los funcionarios y empleados públicos son productivos](../articulos/rgep-1835-08-t01-074-los-trabajos-de-los-funcionarios-y-empleados-publicos-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 204, 205 (capítulo)
+- [Son también productivos los trabajos de los profesores de artes de agrado, y de los criados](../articulos/rgep-1835-08-t01-075-son-tambien-productivos-los-trabajos-de-los-profesores-de-artes-de-agrado-y-de-los-criados.md) — Revista General de la Economía Política, 1835-08, PDF 205, 206, 207 (capítulo)
+- [De los agentes auxiliares de la producción](../articulos/rgep-1835-08-t01-076-de-los-agentes-auxiliares-de-la-produccion.md) — Revista General de la Economía Política, 1835-08, PDF 207, 208 (capítulo)
+- [De la acción gubernativa sobre la producción](../articulos/rgep-1835-08-t01-077-de-la-accion-gubernativa-sobre-la-produccion.md) — Revista General de la Economía Política, 1835-08, PDF 209, 210 (capítulo)
+- [Obstáculos en que tropieza el hombre por falta de conocimientos](../articulos/rgep-1835-08-t01-078-obstaculos-en-que-tropieza-el-hombre-por-falta-de-conocimientos.md) — Revista General de la Economía Política, 1835-08, PDF 210, 211, 212 (capítulo)
+- [Obstáculos en que tropieza el hombre por falta de voluntad](../articulos/rgep-1835-08-t01-079-obstaculos-en-que-tropieza-el-hombre-por-falta-de-voluntad.md) — Revista General de la Economía Política, 1835-08, PDF 213, 214, 215, 216, 217 (capítulo)
+- [Obstáculos por falta de poder, o sea de capitales](../articulos/rgep-1835-08-t01-080-obstaculos-por-falta-de-poder-o-sea-de-capitales.md) — Revista General de la Economía Política, 1835-08, PDF 218, 219 (capítulo)
+- [Accion gubernativa en el aumento y dirección de los conocimientos a favor de la producción, cuyos ejemplos pueden servir de norma para que cada gobierno haga las aplicaciones que crea mas convenientes al bien de los pueblos](../articulos/rgep-1835-08-t01-081-accion-gubernativa-en-el-aumento-y-direccion-de-los-conocimientos-a-favor-de-la-produccion-cuyos-eje.md) — Revista General de la Economía Política, 1835-08, PDF 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230 (capítulo)
+- [Accion gubernativa en el aumento y dirección de la voluntad a favor de la producción](../articulos/rgep-1835-08-t01-082-accion-gubernativa-en-el-aumento-y-direccion-de-la-voluntad-a-favor-de-la-produccion.md) — Revista General de la Economía Política, 1835-08, PDF 231, 232, 233, 234, 235, 236 (capítulo)
+- [Necesidad de las órdenes del gobierno](../articulos/rgep-1835-08-t01-083-necesidad-de-las-ordenes-del-gobierno.md) — Revista General de la Economía Política, 1835-08, PDF 236, 237, 238 (capítulo)
+- [Accion gubernativa en el aumento y dirección del poder o sea de los capitales](../articulos/rgep-1835-08-t01-084-accion-gubernativa-en-el-aumento-y-direccion-del-poder-o-sea-de-los-capitales.md) — Revista General de la Economía Política, 1835-08, PDF 238, 239, 240 (capítulo)
+- [Modo de corregir los inconvenientes que se ofrecen a la proteccion del gobierno](../articulos/rgep-1835-08-t01-085-modo-de-corregir-los-inconvenientes-que-se-ofrecen-a-la-proteccion-del-gobierno.md) — Revista General de la Economía Política, 1835-08, PDF 240, 241, 242 (capítulo)
+- [Ventajas de estos privilegios](../articulos/rgep-1835-08-t01-088-ventajas-de-estos-privilegios.md) — Revista General de la Economía Política, 1835-08, PDF 247, 248, 249 (capítulo)
+- [De las ventajas de la libertad económica](../articulos/rgep-1835-08-t01-091-de-las-ventajas-de-la-libertad-economica.md) — Revista General de la Economía Política, 1835-08, PDF 254, 255 (capítulo)
+- [Leyes, costumbres, y usos contrarios a la producción](../articulos/rgep-1835-08-t01-094-leyes-costumbres-y-usos-contrarios-a-la-produccion.md) — Revista General de la Economía Política, 1835-08, PDF 263, 264, 265, 266, 267, 268, 269 (capítulo)
+- [De algunos usos y costumbres que limitan la producción en las artes](../articulos/rgep-1835-08-t01-097-de-algunos-usos-y-costumbres-que-limitan-la-produccion-en-las-artes.md) — Revista General de la Economía Política, 1835-08, PDF 273, 274, 275 (capítulo)
+- [De algunos usos y costumbres que limitan la producción en el comercio](../articulos/rgep-1835-08-t01-099-de-algunos-usos-y-costumbres-que-limitan-la-produccion-en-el-comercio.md) — Revista General de la Economía Política, 1835-08, PDF 278, 279, 280, 281 (capítulo)

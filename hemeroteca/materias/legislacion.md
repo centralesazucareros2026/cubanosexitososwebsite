@@ -3,8 +3,74 @@ id: legislacion
 materia: Legislación
 articulos_ids:
 - ti-19130426-002
+- rgep-1835-12-t03-026
+- rgep-1835-12-t03-027
+- rgep-1835-12-t03-029
+- rgep-1835-12-t03-033
+- rgep-1835-12-t03-038
+- rgep-1835-10-t02-013
+- rgep-1835-10-t02-014
+- rgep-1835-10-t02-038
+- rgep-1835-10-t02-042
+- rgep-1835-10-t02-074
+- rgep-1835-10-t02-075
+- rgep-1835-10-t02-076
+- rgep-1835-10-t02-079
+- rgep-1835-10-t02-080
+- rgep-1835-10-t02-081
+- rgep-1835-10-t02-084
+- rgep-1835-10-t02-085
+- rgep-1835-10-t02-089
+- rgep-1835-10-t02-091
+- rgep-1835-10-t02-093
+- rgep-1835-10-t02-094
+- rgep-1835-10-t02-103
+- rgep-1835-08-t01-062
+- rgep-1835-08-t01-065
+- rgep-1835-08-t01-083
+- rgep-1835-08-t01-086
+- rgep-1835-08-t01-087
+- rgep-1835-08-t01-090
+- rgep-1835-08-t01-093
+- rgep-1835-08-t01-094
+- rgep-1835-08-t01-096
+- rgep-1835-08-t01-098
+- rgep-1835-08-t01-099
 ---
 
 # Legislación
 
-- [Amenaza inminente. Peligro para las Sociedades de Recreo. También para los Cines](../articulos/ti-19130426-002-amenaza-inminente-peligro-para-las-sociedades-de-recreo-tambien-p.md) — 1913-04-26, PDF 5 (noticia)
+- [Amenaza inminente. Peligro para las Sociedades de Recreo. También para los Cines](../articulos/ti-19130426-002-amenaza-inminente-peligro-para-las-sociedades-de-recreo-tambien-p.md) — Tampa Ilustrado, 1913-04-26, PDF 5 (noticia)
+- [Influencia de la acción gubernativa sobre los consumos](../articulos/rgep-1835-12-t03-026-influencia-de-la-accion-gubernativa-sobre-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 82, 83, 84 (capítulo)
+- [Indicaciones de los consumos prohibidos](../articulos/rgep-1835-12-t03-027-indicaciones-de-los-consumos-prohibidos.md) — Revista General de la Economía Política, 1835-12, PDF 84, 85 (capítulo)
+- [Leyes suntuarias](../articulos/rgep-1835-12-t03-029-leyes-suntuarias.md) — Revista General de la Economía Política, 1835-12, PDF 86, 87, 88 (capítulo)
+- [Objeciones contra la acción gubernativa sobre los consumos](../articulos/rgep-1835-12-t03-033-objeciones-contra-la-accion-gubernativa-sobre-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 95, 96, 97, 98, 99, 100, 101 (capítulo)
+- [Leyes suntuarias y sus resultados](../articulos/rgep-1835-12-t03-038-leyes-suntuarias-y-sus-resultados.md) — Revista General de la Economía Política, 1835-12, PDF 112, 113 (capítulo)
+- [Fomento de los matrimonios](../articulos/rgep-1835-10-t02-013-fomento-de-los-matrimonios.md) — Revista General de la Economía Política, 1835-10, PDF 41, 42, 43 (capítulo)
+- [Objeciones [lección 3, capítulo 5]](../articulos/rgep-1835-10-t02-014-objeciones-leccion-3-capitulo-5.md) — Revista General de la Economía Política, 1835-10, PDF 43, 44 (capítulo)
+- [Inconvenientes en la prohibicion de la exportación metálica](../articulos/rgep-1835-10-t02-038-inconvenientes-en-la-prohibicion-de-la-exportacion-metalica.md) — Revista General de la Economía Política, 1835-10, PDF 106, 107, 108 (capítulo)
+- [Reglamentos monetarios](../articulos/rgep-1835-10-t02-042-reglamentos-monetarios.md) — Revista General de la Economía Política, 1835-10, PDF 115, 116, 117 (capítulo)
+- [Inconvenientes de fijar el interés del dinero](../articulos/rgep-1835-10-t02-074-inconvenientes-de-fijar-el-interes-del-dinero.md) — Revista General de la Economía Política, 1835-10, PDF 187, 188, 189 (capítulo)
+- [Reglas sobre el interés del dinero](../articulos/rgep-1835-10-t02-075-reglas-sobre-el-interes-del-dinero.md) — Revista General de la Economía Política, 1835-10, PDF 189, 190, 191 (capítulo)
+- [Intrigas de las usuras, y medios para evitarlas](../articulos/rgep-1835-10-t02-076-intrigas-de-las-usuras-y-medios-para-evitarlas.md) — Revista General de la Economía Política, 1835-10, PDF 191, 192, 193 (capítulo)
+- [Medios para aumentar la seguridad del pago](../articulos/rgep-1835-10-t02-079-medios-para-aumentar-la-seguridad-del-pago.md) — Revista General de la Economía Política, 1835-10, PDF 198, 199, 200 (capítulo)
+- [Arresto personal](../articulos/rgep-1835-10-t02-080-arresto-personal.md) — Revista General de la Economía Política, 1835-10, PDF 201, 202 (capítulo)
+- [Medios para impedir el daño de los deudores](../articulos/rgep-1835-10-t02-081-medios-para-impedir-el-dano-de-los-deudores.md) — Revista General de la Economía Política, 1835-10, PDF 202, 203, 204 (capítulo)
+- [Reglamentos gubernativos](../articulos/rgep-1835-10-t02-084-reglamentos-gubernativos.md) — Revista General de la Economía Política, 1835-10, PDF 208, 209, 210 (capítulo)
+- [Exclusión de algunas personas del comercio de granos](../articulos/rgep-1835-10-t02-085-exclusion-de-algunas-personas-del-comercio-de-granos.md) — Revista General de la Economía Política, 1835-10, PDF 210, 211 (capítulo)
+- [Reglamentos prohibitivos sobre el trigo y el pan](../articulos/rgep-1835-10-t02-089-reglamentos-prohibitivos-sobre-el-trigo-y-el-pan.md) — Revista General de la Economía Política, 1835-10, PDF 220, 221 (capítulo)
+- [Notificación de granos](../articulos/rgep-1835-10-t02-091-notificacion-de-granos.md) — Revista General de la Economía Política, 1835-10, PDF 225, 226 (capítulo)
+- [Falta absoluta de libertad o prohibiciones](../articulos/rgep-1835-10-t02-093-falta-absoluta-de-libertad-o-prohibiciones.md) — Revista General de la Economía Política, 1835-10, PDF 228, 229, 230 (capítulo)
+- [Falta de libertad en la exportación de otras mercaderías](../articulos/rgep-1835-10-t02-094-falta-de-libertad-en-la-exportacion-de-otras-mercaderias.md) — Revista General de la Economía Política, 1835-10, PDF 230, 231, 232 (capítulo)
+- [Examen de la ley inglesa de 1689](../articulos/rgep-1835-10-t02-103-examen-de-la-ley-inglesa-de-1689.md) — Revista General de la Economía Política, 1835-10, PDF 256, 257, 258, 259 (capítulo)
+- [Derecho de propiedad](../articulos/rgep-1835-08-t01-062-derecho-de-propiedad.md) — Revista General de la Economía Política, 1835-08, PDF 185, 186, 187, 188 (capítulo)
+- [Necesidad de castigos](../articulos/rgep-1835-08-t01-065-necesidad-de-castigos.md) — Revista General de la Economía Política, 1835-08, PDF 193 (capítulo)
+- [Necesidad de las órdenes del gobierno](../articulos/rgep-1835-08-t01-083-necesidad-de-las-ordenes-del-gobierno.md) — Revista General de la Economía Política, 1835-08, PDF 236, 237, 238 (capítulo)
+- [De los privilegios](../articulos/rgep-1835-08-t01-086-de-los-privilegios.md) — Revista General de la Economía Política, 1835-08, PDF 243, 244, 245 (capítulo)
+- [Ejemplos de diversas clases de privilegios, en los que va envuelta una idea de utilidad, aunque no se exprese en algunos de ellos](../articulos/rgep-1835-08-t01-087-ejemplos-de-diversas-clases-de-privilegios-en-los-que-va-envuelta-una-idea-de-utilidad-aunque-no-se-.md) — Revista General de la Economía Política, 1835-08, PDF 246, 247 (capítulo)
+- [De las exenciones](../articulos/rgep-1835-08-t01-090-de-las-exenciones.md) — Revista General de la Economía Política, 1835-08, PDF 250, 251, 252, 253 (capítulo)
+- [Utilidad de las restricciones impuestas al comercio](../articulos/rgep-1835-08-t01-093-utilidad-de-las-restricciones-impuestas-al-comercio.md) — Revista General de la Economía Política, 1835-08, PDF 259, 260, 261, 262 (capítulo)
+- [Leyes, costumbres, y usos contrarios a la producción](../articulos/rgep-1835-08-t01-094-leyes-costumbres-y-usos-contrarios-a-la-produccion.md) — Revista General de la Economía Política, 1835-08, PDF 263, 264, 265, 266, 267, 268, 269 (capítulo)
+- [Inconvenientes de las maestrías](../articulos/rgep-1835-08-t01-096-inconvenientes-de-las-maestrias.md) — Revista General de la Economía Política, 1835-08, PDF 271, 272 (capítulo)
+- [Leyes curiosas sobre esta materia](../articulos/rgep-1835-08-t01-098-leyes-curiosas-sobre-esta-materia.md) — Revista General de la Economía Política, 1835-08, PDF 275, 276, 277 (capítulo)
+- [De algunos usos y costumbres que limitan la producción en el comercio](../articulos/rgep-1835-08-t01-099-de-algunos-usos-y-costumbres-que-limitan-la-produccion-en-el-comercio.md) — Revista General de la Economía Política, 1835-08, PDF 278, 279, 280, 281 (capítulo)

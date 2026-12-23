@@ -3,16 +3,60 @@ id: profesiones
 materia: Profesiones
 articulos_ids:
 - ti-19121207-001
+- ti-19121214-001
+- ti-19121221-001
+- ti-19121228-001
+- ti-19130105-001
+- ti-19130111-001
+- ti-19130111-004
+- ti-19130118-001
+- ti-19130130-001
+- ti-19130210-001
+- ti-19130222-001
+- ti-19130312-001
 - ti-19130407-001
 - ti-19130417-001
 - ti-19130426-001
 - ti-19130430-001
+- rgep-1835-12-t03-057
+- rgep-1835-12-t03-069
+- rgep-1835-12-t03-074
+- rgep-1835-10-t02-065
+- rgep-1835-08-t01-070
+- rgep-1835-08-t01-071
+- rgep-1835-08-t01-072
+- rgep-1835-08-t01-073
+- rgep-1835-08-t01-074
+- rgep-1835-08-t01-075
+- rgep-1835-08-t01-096
 ---
 
 # Profesiones
 
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19121207-001-secciones-de-anuncios-agrupacion-editorial.md) — 1912-12-07, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130407-001-secciones-de-anuncios-agrupacion-editorial.md) — 1913-04-07, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130417-001-secciones-de-anuncios-agrupacion-editorial.md) — 1913-04-17, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130426-001-secciones-de-anuncios-agrupacion-editorial.md) — 1913-04-26, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130430-001-secciones-de-anuncios-agrupacion-editorial.md) — 1913-04-30, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19121207-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1912-12-07, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19121214-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1912-12-14, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19121221-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1912-12-21, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19121228-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1912-12-28, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130105-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-01-05, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130111-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-01-11, PDF 3, 4, 14, 15 (publicidad)
+- [El Dr. Fernández Ibarra.](../articulos/ti-19130111-004-el-dr-fernandez-ibarra.md) — Tampa Ilustrado, 1913-01-11, PDF 6 (noticia)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130118-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-01-18, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130130-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-01-30, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130210-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-02-10, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130222-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-02-22, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130312-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-03-12, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130407-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-04-07, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130417-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-04-17, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130426-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-04-26, PDF 3, 4, 14, 15 (publicidad)
+- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130430-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-04-30, PDF 3, 4, 14, 15 (publicidad)
+- [De la contribución sobre la industria personal](../articulos/rgep-1835-12-t03-057-de-la-contribucion-sobre-la-industria-personal.md) — Revista General de la Economía Política, 1835-12, PDF 165, 166, 167 (capítulo)
+- [Instrucciones para el impuesto sobre la industria, o sea contribución de patentes segun el plan de 1821](../articulos/rgep-1835-12-t03-069-instrucciones-para-el-impuesto-sobre-la-industria-o-sea-contribucion-de-patentes-segun-el-plan-de-18.md) — Revista General de la Economía Política, 1835-12, PDF 210, 211, 212, 213 (capítulo)
+- [Contribucion directa sobre la industria personal y sobre los capitales dedicados a las empresas agrícolas, fabriles y comerciales, conocida con el nombre de contribución de patentes](../articulos/rgep-1835-12-t03-074-contribucion-directa-sobre-la-industria-personal-y-sobre-los-capitales-dedicados-a-las-empresas-agri.md) — Revista General de la Economía Política, 1835-12, PDF 225, 226, 227, 228 (capítulo)
+- [Causas que influyen en el aumento del precio de los jornales](../articulos/rgep-1835-10-t02-065-causas-que-influyen-en-el-aumento-del-precio-de-los-jornales.md) — Revista General de la Economía Política, 1835-10, PDF 168, 169, 170 (capítulo)
+- [Los trabajos del militar son productivos](../articulos/rgep-1835-08-t01-070-los-trabajos-del-militar-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 200, 201 (capítulo)
+- [Los trabajos del jurisconsulto son productivos](../articulos/rgep-1835-08-t01-071-los-trabajos-del-jurisconsulto-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 201 (capítulo)
+- [Los trabajos del médico son productivos](../articulos/rgep-1835-08-t01-072-los-trabajos-del-medico-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 201, 202 (capítulo)
+- [Los trabajos de los profesores de moral, ciencias y artes, son productivos](../articulos/rgep-1835-08-t01-073-los-trabajos-de-los-profesores-de-moral-ciencias-y-artes-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 203, 204 (capítulo)
+- [Los trabajos de los funcionarios y empleados públicos son productivos](../articulos/rgep-1835-08-t01-074-los-trabajos-de-los-funcionarios-y-empleados-publicos-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 204, 205 (capítulo)
+- [Son también productivos los trabajos de los profesores de artes de agrado, y de los criados](../articulos/rgep-1835-08-t01-075-son-tambien-productivos-los-trabajos-de-los-profesores-de-artes-de-agrado-y-de-los-criados.md) — Revista General de la Economía Política, 1835-08, PDF 205, 206, 207 (capítulo)
+- [Inconvenientes de las maestrías](../articulos/rgep-1835-08-t01-096-inconvenientes-de-las-maestrias.md) — Revista General de la Economía Política, 1835-08, PDF 271, 272 (capítulo)

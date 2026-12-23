@@ -2,13 +2,149 @@
 id: trabajo
 materia: Trabajo
 articulos_ids:
+- ti-19121221-013
+- ti-19130118-005
+- ti-19130210-002
+- ti-19130210-011
 - ti-19130407-002
 - ti-19130417-008
 - ti-19130430-002
+- rgep-1835-12-t03-015
+- rgep-1835-12-t03-025
+- rgep-1835-12-t03-035
+- rgep-1835-12-t03-041
+- rgep-1835-12-t03-045
+- rgep-1835-12-t03-057
+- rgep-1835-10-t02-005
+- rgep-1835-10-t02-021
+- rgep-1835-10-t02-022
+- rgep-1835-10-t02-032
+- rgep-1835-10-t02-056
+- rgep-1835-10-t02-057
+- rgep-1835-10-t02-058
+- rgep-1835-10-t02-059
+- rgep-1835-10-t02-061
+- rgep-1835-10-t02-062
+- rgep-1835-10-t02-063
+- rgep-1835-10-t02-064
+- rgep-1835-10-t02-065
+- rgep-1835-10-t02-066
+- rgep-1835-10-t02-067
+- rgep-1835-10-t02-068
+- rgep-1835-10-t02-069
+- rgep-1835-10-t02-070
+- rgep-1835-10-t02-071
+- rgep-1835-08-t01-004
+- rgep-1835-08-t01-006
+- rgep-1835-08-t01-008
+- rgep-1835-08-t01-009
+- rgep-1835-08-t01-012
+- rgep-1835-08-t01-013
+- rgep-1835-08-t01-014
+- rgep-1835-08-t01-015
+- rgep-1835-08-t01-016
+- rgep-1835-08-t01-018
+- rgep-1835-08-t01-021
+- rgep-1835-08-t01-023
+- rgep-1835-08-t01-025
+- rgep-1835-08-t01-026
+- rgep-1835-08-t01-027
+- rgep-1835-08-t01-028
+- rgep-1835-08-t01-029
+- rgep-1835-08-t01-030
+- rgep-1835-08-t01-031
+- rgep-1835-08-t01-032
+- rgep-1835-08-t01-033
+- rgep-1835-08-t01-034
+- rgep-1835-08-t01-059
+- rgep-1835-08-t01-065
+- rgep-1835-08-t01-066
+- rgep-1835-08-t01-068
+- rgep-1835-08-t01-069
+- rgep-1835-08-t01-070
+- rgep-1835-08-t01-071
+- rgep-1835-08-t01-072
+- rgep-1835-08-t01-073
+- rgep-1835-08-t01-074
+- rgep-1835-08-t01-075
+- rgep-1835-08-t01-076
+- rgep-1835-08-t01-079
+- rgep-1835-08-t01-095
+- rgep-1835-08-t01-096
+- rgep-1835-08-t01-097
+- rgep-1835-08-t01-098
 ---
 
 # Trabajo
 
-- [Retoques.](../articulos/ti-19130407-002-retoques.md) — 1913-04-07, PDF 5 (editorial)
-- [Sucedido.](../articulos/ti-19130417-008-sucedido.md) — 1913-04-17, PDF 10 (noticia)
-- [The Loan Assosiation.](../articulos/ti-19130430-002-the-loan-assosiation.md) — 1913-04-30, PDF 5, 6 (editorial)
+- [Como se evita la vagancia en Suiza.](../articulos/ti-19121221-013-como-se-evita-la-vagancia-en-suiza.md) — Tampa Ilustrado, 1912-12-21, PDF 12 (artículo)
+- [La vida en el mar.](../articulos/ti-19130118-005-la-vida-en-el-mar.md) — Tampa Ilustrado, 1913-01-18, PDF 7 (artículo)
+- [La situación económica:](../articulos/ti-19130210-002-la-situacion-economica.md) — Tampa Ilustrado, 1913-02-10, PDF 5, 6 (editorial)
+- [Aurelia Bensanilla.](../articulos/ti-19130210-011-aurelia-bensanilla.md) — Tampa Ilustrado, 1913-02-10, PDF 10 (perfil)
+- [Retoques.](../articulos/ti-19130407-002-retoques.md) — Tampa Ilustrado, 1913-04-07, PDF 5 (editorial)
+- [Sucedido.](../articulos/ti-19130417-008-sucedido.md) — Tampa Ilustrado, 1913-04-17, PDF 10 (noticia)
+- [The Loan Assosiation.](../articulos/ti-19130430-002-the-loan-assosiation.md) — Tampa Ilustrado, 1913-04-30, PDF 5, 6 (editorial)
+- [Propiedades del lujo](../articulos/rgep-1835-12-t03-015-propiedades-del-lujo.md) — Revista General de la Economía Política, 1835-12, PDF 46, 47, 48, 49, 50 (capítulo)
+- [Camino de la fortuna, o la ciencia del buen Ricardo](../articulos/rgep-1835-12-t03-025-camino-de-la-fortuna-o-la-ciencia-del-buen-ricardo.md) — Revista General de la Economía Política, 1835-12, PDF 74, 75, 76, 77, 78, 79, 80, 81 (capítulo)
+- [Ventajas de los consumos](../articulos/rgep-1835-12-t03-035-ventajas-de-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 104, 105 (capítulo)
+- [Argumentos a favor del lujo](../articulos/rgep-1835-12-t03-041-argumentos-a-favor-del-lujo.md) — Revista General de la Economía Política, 1835-12, PDF 120, 121, 122 (capítulo)
+- [Siguen las opiniónes a favor del lujo](../articulos/rgep-1835-12-t03-045-siguen-las-opiniones-a-favor-del-lujo.md) — Revista General de la Economía Política, 1835-12, PDF 132, 133, 134, 135 (capítulo)
+- [De la contribución sobre la industria personal](../articulos/rgep-1835-12-t03-057-de-la-contribucion-sobre-la-industria-personal.md) — Revista General de la Economía Política, 1835-12, PDF 165, 166, 167 (capítulo)
+- [Argumentos sobre las ventajas o desventajas del aumento de población](../articulos/rgep-1835-10-t02-005-argumentos-sobre-las-ventajas-o-desventajas-del-aumento-de-poblacion.md) — Revista General de la Economía Política, 1835-10, PDF 16, 17, 18, 19, 20 (capítulo)
+- [Emigración](../articulos/rgep-1835-10-t02-021-emigracion.md) — Revista General de la Economía Política, 1835-10, PDF 60, 61, 62, 63 (capítulo)
+- [Variación de precios](../articulos/rgep-1835-10-t02-022-variacion-de-precios.md) — Revista General de la Economía Política, 1835-10, PDF 64, 65, 66, 67 (capítulo)
+- [Variación de precios en los trabajos agrarios](../articulos/rgep-1835-10-t02-032-variacion-de-precios-en-los-trabajos-agrarios.md) — Revista General de la Economía Política, 1835-10, PDF 93, 94 (capítulo)
+- [Indicación de los modos de ejecutar los trabajos](../articulos/rgep-1835-10-t02-056-indicacion-de-los-modos-de-ejecutar-los-trabajos.md) — Revista General de la Economía Política, 1835-10, PDF 147, 148, 149, 150 (capítulo)
+- [Apología de los hombres científicos](../articulos/rgep-1835-10-t02-057-apologia-de-los-hombres-cientificos.md) — Revista General de la Economía Política, 1835-10, PDF 150, 151, 152 (capítulo)
+- [Dirección de los trabajos](../articulos/rgep-1835-10-t02-058-direccion-de-los-trabajos.md) — Revista General de la Economía Política, 1835-10, PDF 153, 154, 155 (capítulo)
+- [Ventajas de los empresarios](../articulos/rgep-1835-10-t02-059-ventajas-de-los-empresarios.md) — Revista General de la Economía Política, 1835-10, PDF 155 (capítulo)
+- [Ejecución de los trabajos](../articulos/rgep-1835-10-t02-061-ejecucion-de-los-trabajos.md) — Revista General de la Economía Política, 1835-10, PDF 159, 160, 161, 162 (capítulo)
+- [Perjuicios de las rápidas variaciónes de los precios](../articulos/rgep-1835-10-t02-062-perjuicios-de-las-rapidas-variaciones-de-los-precios.md) — Revista General de la Economía Política, 1835-10, PDF 162, 163, 164 (capítulo)
+- [Variación en los precios de los jornales](../articulos/rgep-1835-10-t02-063-variacion-en-los-precios-de-los-jornales.md) — Revista General de la Economía Política, 1835-10, PDF 165, 166 (capítulo)
+- [Paralelo entre los trabajos del hombre libre y del esclavo](../articulos/rgep-1835-10-t02-064-paralelo-entre-los-trabajos-del-hombre-libre-y-del-esclavo.md) — Revista General de la Economía Política, 1835-10, PDF 167, 168 (capítulo)
+- [Causas que influyen en el aumento del precio de los jornales](../articulos/rgep-1835-10-t02-065-causas-que-influyen-en-el-aumento-del-precio-de-los-jornales.md) — Revista General de la Economía Política, 1835-10, PDF 168, 169, 170 (capítulo)
+- [Defensa y fomento de los trabajos](../articulos/rgep-1835-10-t02-066-defensa-y-fomento-de-los-trabajos.md) — Revista General de la Economía Política, 1835-10, PDF 171, 172, 173, 174 (capítulo)
+- [Modo de gozar del fruto de los trabajos de otro](../articulos/rgep-1835-10-t02-067-modo-de-gozar-del-fruto-de-los-trabajos-de-otro.md) — Revista General de la Economía Política, 1835-10, PDF 175, 176 (capítulo)
+- [Forzada participación de los ladrones](../articulos/rgep-1835-10-t02-068-forzada-participacion-de-los-ladrones.md) — Revista General de la Economía Política, 1835-10, PDF 177 (capítulo)
+- [De la influencia gubernativa sobre el precio de los servicios](../articulos/rgep-1835-10-t02-069-de-la-influencia-gubernativa-sobre-el-precio-de-los-servicios.md) — Revista General de la Economía Política, 1835-10, PDF 178, 179, 180 (capítulo)
+- [Servicios extraordinarios](../articulos/rgep-1835-10-t02-070-servicios-extraordinarios.md) — Revista General de la Economía Política, 1835-10, PDF 180, 181 (capítulo)
+- [Precauciones que deben tenerse presentes para fijar las recompensas](../articulos/rgep-1835-10-t02-071-precauciones-que-deben-tenerse-presentes-para-fijar-las-recompensas.md) — Revista General de la Economía Política, 1835-10, PDF 181, 182 (capítulo)
+- [Tabla de los principales axiomas económico-políticos](../articulos/rgep-1835-08-t01-004-tabla-de-los-principales-axiomas-economico-politicos.md) — Revista General de la Economía Política, 1835-08, PDF 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54 (tabla de axiomas)
+- [Subdivisión de la producción](../articulos/rgep-1835-08-t01-006-subdivision-de-la-produccion.md) — Revista General de la Economía Política, 1835-08, PDF 57, 58 (capítulo)
+- [Ejecución de los deseos, o sea el trabajo](../articulos/rgep-1835-08-t01-008-ejecucion-de-los-deseos-o-sea-el-trabajo.md) — Revista General de la Economía Política, 1835-08, PDF 61, 62, 63, 64, 65 (capítulo)
+- [Medios para la ejecución de los deseos, o capitales](../articulos/rgep-1835-08-t01-009-medios-para-la-ejecucion-de-los-deseos-o-capitales.md) — Revista General de la Economía Política, 1835-08, PDF 66, 67 (capítulo)
+- [Objetos de la Economía](../articulos/rgep-1835-08-t01-012-objetos-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 74 (capítulo)
+- [Primer objeto de la Economía](../articulos/rgep-1835-08-t01-013-primer-objeto-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 74, 75, 76 (capítulo)
+- [Segundo objeto de la Economía](../articulos/rgep-1835-08-t01-014-segundo-objeto-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 76, 77, 78 (capítulo)
+- [Tercer objeto de la Economía](../articulos/rgep-1835-08-t01-015-tercer-objeto-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 78 (capítulo)
+- [Observaciones críticas](../articulos/rgep-1835-08-t01-016-observaciones-criticas.md) — Revista General de la Economía Política, 1835-08, PDF 79, 80 (capítulo)
+- [Del poder](../articulos/rgep-1835-08-t01-018-del-poder.md) — Revista General de la Economía Política, 1835-08, PDF 83 (capítulo)
+- [Objeciones [lección 4, capítulo 4]](../articulos/rgep-1835-08-t01-021-objeciones-leccion-4-capitulo-4.md) — Revista General de la Economía Política, 1835-08, PDF 87, 88, 89 (capítulo)
+- [De las máquinas](../articulos/rgep-1835-08-t01-023-de-las-maquinas.md) — Revista General de la Economía Política, 1835-08, PDF 91, 92 (capítulo)
+- [Objeciones [lección 5, capítulo 3]](../articulos/rgep-1835-08-t01-025-objeciones-leccion-5-capitulo-3.md) — Revista General de la Economía Política, 1835-08, PDF 95, 96, 97, 98 (capítulo)
+- [Asociación de trabajos](../articulos/rgep-1835-08-t01-026-asociacion-de-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 99, 100, 101, 102 (capítulo)
+- [Tercer elemento de la Economía](../articulos/rgep-1835-08-t01-027-tercer-elemento-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 103, 104, 105 (capítulo)
+- [Necesidad esencial de la asociación de trabajos](../articulos/rgep-1835-08-t01-028-necesidad-esencial-de-la-asociacion-de-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 105, 106, 107 (capítulo)
+- [Casos en que es desventajosa la asociación de trabajos](../articulos/rgep-1835-08-t01-029-casos-en-que-es-desventajosa-la-asociacion-de-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 107 (capítulo)
+- [División de trabajos](../articulos/rgep-1835-08-t01-030-division-de-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 108, 109, 110 (capítulo)
+- [Opiniones de varios escritores sobre la división de trabajos](../articulos/rgep-1835-08-t01-031-opiniones-de-varios-escritores-sobre-la-division-de-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 110, 111 (capítulo)
+- [Origen de la división de trabajos](../articulos/rgep-1835-08-t01-032-origen-de-la-division-de-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 111, 112 (capítulo)
+- [Cuarto elemento de la Economía](../articulos/rgep-1835-08-t01-033-cuarto-elemento-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 113, 114, 115 (capítulo)
+- [Límites a la división de los trabajos](../articulos/rgep-1835-08-t01-034-limites-a-la-division-de-los-trabajos.md) — Revista General de la Economía Política, 1835-08, PDF 115, 116, 117 (capítulo)
+- [Ventajas de la instrucción](../articulos/rgep-1835-08-t01-059-ventajas-de-la-instruccion.md) — Revista General de la Economía Política, 1835-08, PDF 179, 180 (capítulo)
+- [Necesidad de castigos](../articulos/rgep-1835-08-t01-065-necesidad-de-castigos.md) — Revista General de la Economía Política, 1835-08, PDF 193 (capítulo)
+- [Del interés excitado por la opinión](../articulos/rgep-1835-08-t01-066-del-interes-excitado-por-la-opinion.md) — Revista General de la Economía Política, 1835-08, PDF 194 (capítulo)
+- [Ventajas de la opinión](../articulos/rgep-1835-08-t01-068-ventajas-de-la-opinion.md) — Revista General de la Economía Política, 1835-08, PDF 197 (capítulo)
+- [Del trabajo](../articulos/rgep-1835-08-t01-069-del-trabajo.md) — Revista General de la Economía Política, 1835-08, PDF 198, 199 (capítulo)
+- [Los trabajos del militar son productivos](../articulos/rgep-1835-08-t01-070-los-trabajos-del-militar-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 200, 201 (capítulo)
+- [Los trabajos del jurisconsulto son productivos](../articulos/rgep-1835-08-t01-071-los-trabajos-del-jurisconsulto-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 201 (capítulo)
+- [Los trabajos del médico son productivos](../articulos/rgep-1835-08-t01-072-los-trabajos-del-medico-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 201, 202 (capítulo)
+- [Los trabajos de los profesores de moral, ciencias y artes, son productivos](../articulos/rgep-1835-08-t01-073-los-trabajos-de-los-profesores-de-moral-ciencias-y-artes-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 203, 204 (capítulo)
+- [Los trabajos de los funcionarios y empleados públicos son productivos](../articulos/rgep-1835-08-t01-074-los-trabajos-de-los-funcionarios-y-empleados-publicos-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 204, 205 (capítulo)
+- [Son también productivos los trabajos de los profesores de artes de agrado, y de los criados](../articulos/rgep-1835-08-t01-075-son-tambien-productivos-los-trabajos-de-los-profesores-de-artes-de-agrado-y-de-los-criados.md) — Revista General de la Economía Política, 1835-08, PDF 205, 206, 207 (capítulo)
+- [De los agentes auxiliares de la producción](../articulos/rgep-1835-08-t01-076-de-los-agentes-auxiliares-de-la-produccion.md) — Revista General de la Economía Política, 1835-08, PDF 207, 208 (capítulo)
+- [Obstáculos en que tropieza el hombre por falta de voluntad](../articulos/rgep-1835-08-t01-079-obstaculos-en-que-tropieza-el-hombre-por-falta-de-voluntad.md) — Revista General de la Economía Política, 1835-08, PDF 213, 214, 215, 216, 217 (capítulo)
+- [De los gremios](../articulos/rgep-1835-08-t01-095-de-los-gremios.md) — Revista General de la Economía Política, 1835-08, PDF 269, 270 (capítulo)
+- [Inconvenientes de las maestrías](../articulos/rgep-1835-08-t01-096-inconvenientes-de-las-maestrias.md) — Revista General de la Economía Política, 1835-08, PDF 271, 272 (capítulo)
+- [De algunos usos y costumbres que limitan la producción en las artes](../articulos/rgep-1835-08-t01-097-de-algunos-usos-y-costumbres-que-limitan-la-produccion-en-las-artes.md) — Revista General de la Economía Política, 1835-08, PDF 273, 274, 275 (capítulo)
+- [Leyes curiosas sobre esta materia](../articulos/rgep-1835-08-t01-098-leyes-curiosas-sobre-esta-materia.md) — Revista General de la Economía Política, 1835-08, PDF 275, 276, 277 (capítulo)
