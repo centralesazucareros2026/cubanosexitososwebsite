@@ -9,6 +9,4 @@ articulos_ids:
 
 # Sr. Sigarrán
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Sucedido.](../articulos/ti-19130417-008-sucedido.md) — 1913-04-17, PDF 10 (noticia)
+- [Sucedido.](../articulos/ti-19130417-008-sucedido.md) — Tampa Ilustrado, 1913-04-17, PDF 10 (noticia)

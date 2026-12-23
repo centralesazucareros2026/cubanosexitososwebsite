@@ -9,6 +9,4 @@ articulos_ids:
 
 # Virgilio Medina Casanueva
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Virgilio Medina Casanueva](../articulos/ti-19121207-018-virgilio-medina-casanueva.md) — 1912-12-07, PDF 12 (retrato)
+- [Virgilio Medina Casanueva](../articulos/ti-19121207-018-virgilio-medina-casanueva.md) — Tampa Ilustrado, 1912-12-07, PDF 12 (retrato)

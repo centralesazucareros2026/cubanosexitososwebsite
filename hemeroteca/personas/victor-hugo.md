@@ -9,6 +9,4 @@ articulos_ids:
 
 # Victor Hugo
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Napoleón. Victor Hugo.](../articulos/ti-19130417-014-napoleon-victor-hugo.md) — 1913-04-17, PDF 12 (poesía)
+- [Napoleón. Victor Hugo.](../articulos/ti-19130417-014-napoleon-victor-hugo.md) — Tampa Ilustrado, 1913-04-17, PDF 12 (poesía)

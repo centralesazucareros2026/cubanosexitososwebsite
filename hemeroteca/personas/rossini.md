@@ -9,6 +9,4 @@ articulos_ids:
 
 # Rossini
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Anécdota.](../articulos/ti-19130426-019-anecdota.md) — 1913-04-26, PDF 13 (anécdota)
+- [Anécdota.](../articulos/ti-19130426-019-anecdota.md) — Tampa Ilustrado, 1913-04-26, PDF 13 (anécdota)
