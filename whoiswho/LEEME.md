@@ -5,7 +5,7 @@
 ## Cómo consultar
 1. Descomprimir el ZIP en una carpeta.
 2. Abrir `index.html` en el navegador. Es una versión local autocontenida: el buscador no necesita conexión, aunque los enlaces externos sí.
-3. Buscar sin necesidad de escribir tildes. Se puede limitar la consulta a personalidad, título, autor, materia, institución, lugar o profesión. Pulsar una ficha para desplegar la información y consultar las fuentes.
+3. La portada muestra el total, el buscador y las iniciales disponibles del apellido; no lista fichas. Escribir una consulta o pulsar una inicial para descubrir las fichas. Limpiar vuelve a ocultarlas. Buscar sin necesidad de escribir tildes. Se puede limitar la consulta a personalidad, título, autor, materia, institución, lugar o profesión. Pulsar una ficha para desplegar la información y consultar las fuentes.
 4. Los índices Markdown también se consultan por separado.
 
 ## Cómo ampliar
