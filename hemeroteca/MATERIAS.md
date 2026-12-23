@@ -1,203 +1,79 @@
-# Índice de materias
-
-- [Abastecimiento](materias/abastecimiento.md) (10)
-- [Administración pública](materias/administracion-publica.md) (9)
-- [Aduanas](materias/aduanas.md) (7)
-- [Aforismos](materias/aforismos.md) (3)
-- [Agricultura](materias/agricultura.md) (37)
-- [Ahorro](materias/ahorro.md) (6)
-- [Alimentación](materias/alimentacion.md) (1)
-- [Amor](materias/amor.md) (12)
-- [Amortización](materias/amortizacion.md) (1)
-- [Animales](materias/animales.md) (1)
-- [Año Nuevo](materias/ano-nuevo.md) (2)
-- [Arquitectura](materias/arquitectura.md) (8)
-- [Arte](materias/arte.md) (1)
-- [Artistas](materias/artistas.md) (4)
-- [Asociaciones](materias/asociaciones.md) (30)
-- [Azúcar](materias/azucar.md) (1)
-- [Baile](materias/baile.md) (7)
-- [Banca](materias/banca.md) (11)
-- [Beneficencia](materias/beneficencia.md) (7)
-- [Bibliografía](materias/bibliografia.md) (6)
-- [Bibliotecas](materias/bibliotecas.md) (1)
-- [Bienes económicos](materias/bienes-economicos.md) (2)
-- [Café](materias/cafe.md) (1)
-- [Capital](materias/capital.md) (12)
-- [Capitales](materias/capitales.md) (1)
-- [Carnaval](materias/carnaval.md) (4)
-- [Censos](materias/censos.md) (2)
-- [Censura](materias/censura.md) (1)
-- [Centro Español](materias/centro-espanol.md) (12)
-- [Cereales](materias/cereales.md) (17)
-- [Certámenes](materias/certamenes.md) (8)
-- [Ciencia](materias/ciencia.md) (14)
-- [Cine](materias/cine.md) (4)
-- [Cinematografía](materias/cinematografia.md) (1)
-- [Circulación monetaria](materias/circulacion-monetaria.md) (6)
-- [Círculo Cubano](materias/circulo-cubano.md) (9)
-- [Ciudades](materias/ciudades.md) (4)
-- [Comedia](materias/comedia.md) (1)
-- [Comercio](materias/comercio.md) (87)
-- [Concursos](materias/concursos.md) (2)
-- [Conferencias](materias/conferencias.md) (2)
-- [Conmemoraciones patrióticas](materias/conmemoraciones-patrioticas.md) (2)
-- [Consulado cubano](materias/consulado-cubano.md) (3)
-- [Consulado español](materias/consulado-espanol.md) (1)
-- [Consumo](materias/consumo.md) (38)
-- [Cooperación](materias/cooperacion.md) (4)
-- [Costumbres](materias/costumbres.md) (32)
-- [Crédito](materias/credito.md) (32)
-- [Crítica literaria](materias/critica-literaria.md) (1)
-- [Cultura](materias/cultura.md) (1)
-- [Cultura cubana](materias/cultura-cubana.md) (1)
-- [Curiosidades](materias/curiosidades.md) (9)
-- [Delincuencia](materias/delincuencia.md) (1)
-- [Demografía](materias/demografia.md) (12)
-- [Derecho](materias/derecho.md) (1)
-- [Deuda](materias/deuda.md) (2)
-- [Deuda pública](materias/deuda-publica.md) (3)
-- [Diplomacia](materias/diplomacia.md) (1)
-- [Distribución de la riqueza](materias/distribucion-de-la-riqueza.md) (9)
-- [Economía](materias/economia.md) (299)
-- [Economías de escala](materias/economias-de-escala.md) (1)
-- [Edición histórica](materias/edicion-historica.md) (7)
-- [Educación](materias/educacion.md) (21)
-- [Elecciones](materias/elecciones.md) (1)
-- [Emigración](materias/emigracion.md) (15)
-- [Empresarios](materias/empresarios.md) (3)
-- [Empresas](materias/empresas.md) (1)
-- [Enmienda Platt](materias/enmienda-platt.md) (1)
-- [Entretenimiento](materias/entretenimiento.md) (4)
-- [Esclavitud](materias/esclavitud.md) (2)
-- [Espectáculos](materias/espectaculos.md) (2)
-- [Especulación](materias/especulacion.md) (1)
-- [Estaciones](materias/estaciones.md) (1)
-- [Estadística](materias/estadistica.md) (5)
-- [Estados Unidos](materias/estados-unidos.md) (4)
-- [Ética](materias/etica.md) (9)
-- [Experimentos](materias/experimentos.md) (1)
-- [Exploración](materias/exploracion.md) (1)
-- [Exportaciones](materias/exportaciones.md) (10)
-- [Familia](materias/familia.md) (13)
-- [Ferrocarriles](materias/ferrocarriles.md) (1)
-- [Filosofía](materias/filosofia.md) (5)
-- [Finanzas personales](materias/finanzas-personales.md) (1)
-- [Fotografía](materias/fotografia.md) (33)
-- [Garantías](materias/garantias.md) (1)
-- [Gasto público](materias/gasto-publico.md) (1)
-- [Geografía](materias/geografia.md) (2)
-- [Gremios](materias/gremios.md) (3)
-- [Hacienda pública](materias/hacienda-publica.md) (28)
-- [Historia](materias/historia.md) (9)
-- [Historia cultural](materias/historia-cultural.md) (1)
-- [Historia de Cuba](materias/historia-de-cuba.md) (16)
-- [Historia de España](materias/historia-de-espana.md) (20)
-- [Historia del Caribe](materias/historia-del-caribe.md) (1)
-- [Hogar](materias/hogar.md) (1)
-- [Humor](materias/humor.md) (11)
-- [Ilustración](materias/ilustracion.md) (3)
-- [Imperialismo](materias/imperialismo.md) (3)
-- [Imperio otomano](materias/imperio-otomano.md) (1)
-- [Importaciones](materias/importaciones.md) (7)
-- [Incentivos](materias/incentivos.md) (6)
-- [Industria](materias/industria.md) (18)
-- [Industria azucarera](materias/industria-azucarera.md) (1)
-- [Industria tabacalera](materias/industria-tabacalera.md) (20)
-- [Infancia](materias/infancia.md) (17)
-- [Inflación](materias/inflacion.md) (1)
-- [Instituciones](materias/instituciones.md) (2)
-- [Interés del dinero](materias/interes-del-dinero.md) (10)
-- [Inversiones](materias/inversiones.md) (1)
-- [Legislación](materias/legislacion.md) (34)
-- [Lenguaje](materias/lenguaje.md) (2)
-- [Letras de cambio](materias/letras-de-cambio.md) (4)
-- [Libre comercio](materias/libre-comercio.md) (6)
-- [Literatura](materias/literatura.md) (39)
-- [Lujo](materias/lujo.md) (24)
-- [Máquinas](materias/maquinas.md) (3)
-- [Matrimonio](materias/matrimonio.md) (10)
-- [Medicina](materias/medicina.md) (10)
-- [Metales preciosos](materias/metales-preciosos.md) (4)
-- [Migración](materias/migracion.md) (1)
-- [Moda](materias/moda.md) (14)
-- [Moneda](materias/moneda.md) (22)
-- [Monopolios](materias/monopolios.md) (4)
-- [Montes de piedad](materias/montes-de-piedad.md) (2)
-- [Mortalidad](materias/mortalidad.md) (2)
-- [Mujeres](materias/mujeres.md) (32)
-- [Música](materias/musica.md) (28)
-- [Mutualismo](materias/mutualismo.md) (2)
-- [Narrativa](materias/narrativa.md) (7)
-- [Natalidad](materias/natalidad.md) (3)
-- [Naturaleza](materias/naturaleza.md) (1)
-- [Navidad](materias/navidad.md) (2)
-- [Nueva York](materias/nueva-york.md) (2)
-- [Obituarios](materias/obituarios.md) (3)
-- [Oferta y demanda](materias/oferta-y-demanda.md) (3)
-- [Ópera](materias/opera.md) (8)
-- [Opereta](materias/opereta.md) (1)
-- [Opinión pública](materias/opinion-publica.md) (4)
-- [Pan](materias/pan.md) (1)
-- [Papel moneda](materias/papel-moneda.md) (6)
-- [Pasatiempos](materias/pasatiempos.md) (9)
-- [Pensamiento económico](materias/pensamiento-economico.md) (15)
-- [Periodismo](materias/periodismo.md) (9)
-- [Personalidades](materias/personalidades.md) (4)
-- [Personalidades cubanas](materias/personalidades-cubanas.md) (5)
-- [Personalidades internacionales](materias/personalidades-internacionales.md) (1)
-- [Pesca](materias/pesca.md) (1)
-- [Población](materias/poblacion.md) (8)
-- [Pobreza](materias/pobreza.md) (4)
-- [Poesía](materias/poesia.md) (28)
-- [Política](materias/politica.md) (2)
-- [Política colonial](materias/politica-colonial.md) (1)
-- [Política cubana](materias/politica-cubana.md) (1)
-- [Política económica](materias/politica-economica.md) (30)
-- [Política internacional](materias/politica-internacional.md) (7)
-- [Política local](materias/politica-local.md) (1)
-- [Política social](materias/politica-social.md) (1)
-- [Precios](materias/precios.md) (23)
-- [Presupuesto público](materias/presupuesto-publico.md) (2)
-- [Privilegios comerciales](materias/privilegios-comerciales.md) (2)
-- [Producción](materias/produccion.md) (66)
-- [Productividad](materias/productividad.md) (18)
-- [Profesiones](materias/profesiones.md) (27)
-- [Propiedad](materias/propiedad.md) (5)
-- [Proteccionismo](materias/proteccionismo.md) (4)
-- [Psicología](materias/psicologia.md) (2)
-- [Publicidad histórica](materias/publicidad-historica.md) (15)
-- [Puertos](materias/puertos.md) (1)
-- [Recursos naturales](materias/recursos-naturales.md) (4)
-- [Reforma fiscal](materias/reforma-fiscal.md) (7)
-- [Regulación bancaria](materias/regulacion-bancaria.md) (1)
-- [Religión](materias/religion.md) (7)
-- [Remuneración](materias/remuneracion.md) (2)
-- [Renta](materias/renta.md) (6)
-- [República de Cuba](materias/republica-de-cuba.md) (1)
-- [Retratos](materias/retratos.md) (5)
-- [Riqueza](materias/riqueza.md) (9)
-- [Rusia](materias/rusia.md) (3)
-- [Salarios](materias/salarios.md) (5)
-- [Salud pública](materias/salud-publica.md) (1)
-- [Seguridad jurídica](materias/seguridad-juridica.md) (3)
-- [Simbolismo](materias/simbolismo.md) (2)
-- [Sociedad](materias/sociedad.md) (1)
-- [Subsidios](materias/subsidios.md) (3)
-- [Subsistencia](materias/subsistencia.md) (1)
-- [Sucesos](materias/sucesos.md) (3)
-- [Suscriptores](materias/suscriptores.md) (1)
-- [Tabaco](materias/tabaco.md) (2)
-- [Teatro](materias/teatro.md) (35)
-- [Tecnología](materias/tecnologia.md) (6)
-- [Trabajo](materias/trabajo.md) (71)
-- [Transporte ferroviario](materias/transporte-ferroviario.md) (1)
-- [Transporte marítimo](materias/transporte-maritimo.md) (1)
-- [Tratados comerciales](materias/tratados-comerciales.md) (1)
-- [Tributación](materias/tributacion.md) (27)
-- [Urbanización](materias/urbanizacion.md) (3)
-- [Usura](materias/usura.md) (6)
-- [Veteranos](materias/veteranos.md) (1)
-- [Vida cultural](materias/vida-cultural.md) (11)
-- [Vida social](materias/vida-social.md) (82)
-- [Vivienda](materias/vivienda.md) (2)
+# Materias
+- [Accidentes aéreos](materias/accidentes-aereos.md) — 1 fichas
+- [Actores](materias/actores.md) — 2 fichas
+- [Actrices](materias/actrices.md) — 5 fichas
+- [Actualidad](materias/actualidad.md) — 1 fichas
+- [Alimentos](materias/alimentos.md) — 1 fichas
+- [Artículos domésticos](materias/articulos-domesticos.md) — 2 fichas
+- [Artículos sanitarios](materias/articulos-sanitarios.md) — 1 fichas
+- [Asociaciones](materias/asociaciones.md) — 1 fichas
+- [Automóviles](materias/automoviles.md) — 5 fichas
+- [Automovilismo](materias/automovilismo.md) — 1 fichas
+- [Aviación](materias/aviacion.md) — 5 fichas
+- [Béisbol](materias/beisbol.md) — 11 fichas
+- [Bienes raíces](materias/bienes-raices.md) — 1 fichas
+- [Boxeo](materias/boxeo.md) — 5 fichas
+- [Campeonatos mundiales](materias/campeonatos-mundiales.md) — 2 fichas
+- [Carreras de caballos](materias/carreras-de-caballos.md) — 1 fichas
+- [Carteles](materias/carteles.md) — 1 fichas
+- [Cine](materias/cine.md) — 2 fichas
+- [Cine mudo](materias/cine-mudo.md) — 7 fichas
+- [Clubes deportivos](materias/clubes-deportivos.md) — 4 fichas
+- [Comercio](materias/comercio.md) — 10 fichas
+- [Compositores](materias/compositores.md) — 1 fichas
+- [Concursos de belleza](materias/concursos-de-belleza.md) — 1 fichas
+- [Costumbres](materias/costumbres.md) — 2 fichas
+- [Crónica deportiva](materias/cronica-deportiva.md) — 1 fichas
+- [Deportes](materias/deportes.md) — 7 fichas
+- [Deportistas cubanos](materias/deportistas-cubanos.md) — 5 fichas
+- [Distribución cinematográfica](materias/distribucion-cinematografica.md) — 2 fichas
+- [Ejército](materias/ejercito.md) — 1 fichas
+- [Esgrima](materias/esgrima.md) — 1 fichas
+- [Espectáculos](materias/espectaculos.md) — 1 fichas
+- [Estadios](materias/estadios.md) — 1 fichas
+- [Estadísticas deportivas](materias/estadisticas-deportivas.md) — 2 fichas
+- [Fotoperiodismo](materias/fotoperiodismo.md) — 3 fichas
+- [Grandes Ligas](materias/grandes-ligas.md) — 4 fichas
+- [Hípica](materias/hipica.md) — 1 fichas
+- [Historia de Cuba](materias/historia-de-cuba.md) — 1 fichas
+- [Historia de la aviación](materias/historia-de-la-aviacion.md) — 2 fichas
+- [Historia del deporte](materias/historia-del-deporte.md) — 1 fichas
+- [Humor](materias/humor.md) — 1 fichas
+- [Humor gráfico](materias/humor-grafico.md) — 2 fichas
+- [Industria automotriz](materias/industria-automotriz.md) — 3 fichas
+- [Jabones](materias/jabones.md) — 2 fichas
+- [Ligas menores](materias/ligas-menores.md) — 1 fichas
+- [Miramar](materias/miramar.md) — 1 fichas
+- [Moda](materias/moda.md) — 3 fichas
+- [Motores](materias/motores.md) — 1 fichas
+- [Música](materias/musica.md) — 2 fichas
+- [Neumáticos](materias/neumaticos.md) — 1 fichas
+- [Partituras](materias/partituras.md) — 1 fichas
+- [Periodismo deportivo](materias/periodismo-deportivo.md) — 1 fichas
+- [Platería](materias/plateria.md) — 1 fichas
+- [Playas](materias/playas.md) — 1 fichas
+- [Portadas](materias/portadas.md) — 1 fichas
+- [Prensa cubana](materias/prensa-cubana.md) — 1 fichas
+- [Prensa deportiva](materias/prensa-deportiva.md) — 2 fichas
+- [Prensa extranjera](materias/prensa-extranjera.md) — 1 fichas
+- [Publicaciones periódicas](materias/publicaciones-periodicas.md) — 1 fichas
+- [Publicidad histórica](materias/publicidad-historica.md) — 15 fichas
+- [Refrigeración](materias/refrigeracion.md) — 1 fichas
+- [Regatas](materias/regatas.md) — 2 fichas
+- [Remo](materias/remo.md) — 3 fichas
+- [Resultados deportivos](materias/resultados-deportivos.md) — 1 fichas
+- [Retratos](materias/retratos.md) — 11 fichas
+- [Seudónimos](materias/seudonimos.md) — 1 fichas
+- [Sociedad](materias/sociedad.md) — 1 fichas
+- [Tauromaquia](materias/tauromaquia.md) — 1 fichas
+- [Teatro](materias/teatro.md) — 2 fichas
+- [Tecnología](materias/tecnologia.md) — 2 fichas
+- [Trajes de baño](materias/trajes-de-bano.md) — 1 fichas
+- [Travesías aéreas](materias/travesias-aereas.md) — 1 fichas
+- [Turismo](materias/turismo.md) — 2 fichas
+- [Urbanización](materias/urbanizacion.md) — 1 fichas
+- [Valses](materias/valses.md) — 1 fichas
+- [Vida cotidiana](materias/vida-cotidiana.md) — 1 fichas
+- [Vida cultural](materias/vida-cultural.md) — 1 fichas
+- [Vida social](materias/vida-social.md) — 1 fichas
+- [Vivienda](materias/vivienda.md) — 1 fichas
