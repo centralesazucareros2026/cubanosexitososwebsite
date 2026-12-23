@@ -13,6 +13,7 @@ main{max-width:1100px;margin:0 auto;padding:39px 24px 50px}
 .intro{margin:0 0 23px;color:var(--muted)}
 label{display:block;margin:0 0 4px;color:#111}
 input{width:100%;font:inherit;border:1px solid var(--blue);border-radius:7px;padding:17px 14px;background:#fff;color:#202427;min-height:62px}
+.search-controls{display:flex;gap:10px;align-items:stretch}.search-controls input{flex:1;min-width:0}.search-controls button{flex-shrink:0;padding:9px 17px;text-decoration:none}
 input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #a8bdca;outline-offset:3px}
 #count{margin:3px 0 0;color:#141414}
 .letters,.indexes{display:flex;gap:8px;flex-wrap:wrap}
@@ -48,7 +49,10 @@ ul{list-style:none;margin:0;padding:0}
 <main>
 <p class="intro">Consulte las fichas por letra o busque por autor, título, año, revista y contenido.</p>
 <label for="query">Buscar en el índice</label>
+<div class="search-controls">
 <input type="search" id="query" placeholder="Autor, título, año o revista" autocomplete="off">
+<button type="button" id="clear-search" title="Borrar búsqueda y restablecer todos los filtros">Limpiar</button>
+</div>
 <p id="count" aria-live="polite"></p>
 <nav class="letters" id="letters" aria-label="Índice alfabético"></nav>
 <nav class="indexes" aria-label="Índices">
@@ -97,6 +101,13 @@ el('count').textContent=rows.length+(rows.length===1?' ficha':' fichas');if(sele
 rows=sortedRecords(rows);page=Math.min(page,Math.max(1,Math.ceil(rows.length/pageSize)));let list=make('ul');rows.slice((page-1)*pageSize,page*pageSize).forEach(r=>list.append(record(r)));output.append(list);paging(rows.length)}
 modeButtons.forEach(b=>b.onclick=()=>{mode=mode===b.dataset.mode?'':b.dataset.mode;letter='';selection=null;page=1;active=Boolean(mode||el('query').value);render()});
 el('query').addEventListener('input',()=>{mode='';letter='';selection=null;page=1;active=!!el('query').value;render()});
+function clearSearch(){
+  el('query').value='';mode='';letter='';selection=null;page=1;active=false;
+  if(location.hash&&typeof history!=='undefined')history.replaceState(null,'',location.pathname+location.search);
+  render();el('query').focus();
+}
+el('clear-search').addEventListener('click',clearSearch);
+el('query').addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();clearSearch()}});
 render();if(location.hash&&data.some(x=>x.id===location.hash.slice(1)))showRecord(location.hash.slice(1));
 </script>
 </body>
