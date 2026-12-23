@@ -1,39 +1,54 @@
 # Índice de personas
 
-82 entradas preliminares.
+105 entradas preliminares.
 
 - [Abiel Abbot](personas/abiel-abbot.md) — 1
 - [Adam](personas/adam.md) — 1
 - [Agustín Encinoso de Abreu](personas/agustin-encinoso-de-abreu.md) — 1
+- [Antonio Bachiller](personas/antonio-bachiller.md) — 1
+- [Antonio Noval](personas/antonio-noval.md) — 1
 - [Aristide Vincent](personas/aristide-vincent.md) — 1
+- [Bartolomé Vila](personas/bartolome-vila.md) — 1
+- [Bonafous](personas/bonafous.md) — 1
 - [Campomanes](personas/campomanes.md) — 1
 - [Carlos V](personas/carlos-v.md) — 1
 - [Ch. B. Depping](personas/ch-b-depping.md) — 1
+- [Chesney](personas/chesney.md) — 1
 - [Cid Campeador](personas/cid-campeador.md) — 1
 - [Conde de Fernandina](personas/conde-de-fernandina.md) — 1
 - [Conde de Jaruco](personas/conde-de-jaruco.md) — 1
+- [Conde de Villanueva](personas/conde-de-villanueva.md) — 1
 - [Desiderio Herrera](personas/desiderio-herrera.md) — 1
-- [Domingo del Monte](personas/domingo-del-monte.md) — 4
+- [Domingo del Monte](personas/domingo-del-monte.md) — 5
 - [Duque de Frías](personas/duque-de-frias.md) — 1
 - [El Editor](personas/el-editor.md) — 1
 - [Elio Antonio de Nebrija](personas/elio-antonio-de-nebrija.md) — 1
+- [Emilio Peyrellade](personas/emilio-peyrellade.md) — 1
 - [Escriche](personas/escriche.md) — 1
 - [Eugenio de Tapia](personas/eugenio-de-tapia.md) — 1
+- [Felipe Poey](personas/felipe-poey.md) — 4
 - [Fenimore Cooper](personas/fenimore-cooper.md) — 1
 - [Francisco Alonso y Fernández](personas/francisco-alonso-y-fernandez.md) — 1
+- [Francisco Corroy](personas/francisco-corroy.md) — 1
 - [Francisco Dionisio Vives](personas/francisco-dionisio-vives.md) — 1
+- [Francisco Ruiz](personas/francisco-ruiz.md) — 1
 - [Franckland](personas/franckland.md) — 1
 - [Gesenio](personas/gesenio.md) — 1
 - [Gualterio Scott](personas/gualterio-scott.md) — 2
+- [Henrique Brougham](personas/henrique-brougham.md) — 1
 - [Henry D. Inglis](personas/henry-d-inglis.md) — 1
+- [Hipólito Unanúe](personas/hipolito-unanue.md) — 1
 - [Homero](personas/homero.md) — 1
 - [Horacio](personas/horacio.md) — 1
+- [Howe](personas/howe.md) — 1
 - [J. Nicolás Böhl de Faber](personas/j-nicolas-bohl-de-faber.md) — 1
 - [Jacobo Grimm](personas/jacobo-grimm.md) — 1
 - [Joaquín Bernardo Campuzano](personas/joaquin-bernardo-campuzano.md) — 1
-- [José Antonio Saco](personas/jose-antonio-saco.md) — 4
+- [John Abercrombie](personas/john-abercrombie.md) — 1
+- [José Antonio Saco](personas/jose-antonio-saco.md) — 7
 - [José de la Luz](personas/jose-de-la-luz.md) — 1
-- [José de la Luz y Caballero](personas/jose-de-la-luz-y-caballero.md) — 1
+- [José de la Luz y Caballero](personas/jose-de-la-luz-y-caballero.md) — 4
+- [José Espaillat](personas/jose-espaillat.md) — 2
 - [José Fernández Madrid](personas/jose-fernandez-madrid.md) — 1
 - [José Gómez Hermosilla](personas/jose-gomez-hermosilla.md) — 1
 - [José López de la Huerta](personas/jose-lopez-de-la-huerta.md) — 1
@@ -42,16 +57,20 @@
 - [José Pizarro y Gardín](personas/jose-pizarro-y-gardin.md) — 1
 - [Juan Agustín Ceán Bermúdez](personas/juan-agustin-cean-bermudez.md) — 1
 - [Juan Bernardo O’Gavan](personas/juan-bernardo-ogavan.md) — 2
+- [Juan Francisco Calcagno](personas/juan-francisco-calcagno.md) — 1
 - [Juan Jorge Keil](personas/juan-jorge-keil.md) — 1
-- [Juan José Díaz de Espada y Landa](personas/juan-jose-diaz-de-espada-y-landa.md) — 3
+- [Juan José Díaz de Espada y Landa](personas/juan-jose-diaz-de-espada-y-landa.md) — 6
 - [Juan María Mauri](personas/juan-maria-mauri.md) — 1
 - [Juan Olivella y Sala](personas/juan-olivella-y-sala.md) — 1
 - [Lafont](personas/lafont.md) — 1
+- [Lalande](personas/lalande.md) — 1
 - [Lord Byron](personas/lord-byron.md) — 1
 - [Luis de Mata y Araujo](personas/luis-de-mata-y-araujo.md) — 1
 - [M. D’Argout](personas/m-dargout.md) — 1
 - [Madden](personas/madden.md) — 1
-- [Manuel González del Valle](personas/manuel-gonzalez-del-valle.md) — 1
+- [Manuel González del Valle](personas/manuel-gonzalez-del-valle.md) — 2
+- [Manuel José Quintana](personas/manuel-jose-quintana.md) — 1
+- [María de Jesús Aguirre](personas/maria-de-jesus-aguirre.md) — 2
 - [Mariano Cubí y Soler](personas/mariano-cubi-y-soler.md) — 3
 - [Mariano Torrente](personas/mariano-torrente.md) — 1
 - [Melchor Gaspar de Jovellanos](personas/melchor-gaspar-de-jovellanos.md) — 3
@@ -72,14 +91,18 @@
 - [R. Walsh](personas/r-walsh.md) — 1
 - [Rafael Humara y Salamanca](personas/rafael-humara-y-salamanca.md) — 1
 - [Ramón Campos](personas/ramon-campos.md) — 1
+- [Ramón de la Sagra](personas/ramon-de-la-sagra.md) — 1
 - [Ramón López Soler](personas/ramon-lopez-soler.md) — 1
 - [Samuel Rogers](personas/samuel-rogers.md) — 1
+- [Santiago Atanasio Fernández](personas/santiago-atanasio-fernandez.md) — 1
 - [Sefström](personas/sefstrom.md) — 1
 - [Spohr](personas/spohr.md) — 1
 - [Sr. Gallego](personas/sr-gallego.md) — 1
 - [Telesforo de Trueba y Cosío](personas/telesforo-de-trueba-y-cosio.md) — 3
 - [Tomás Romay](personas/tomas-romay.md) — 1
+- [Valz](personas/valz.md) — 1
 - [Vicente Salvá](personas/vicente-salva.md) — 1
+- [Virgilio](personas/virgilio.md) — 1
 - [Walsh](personas/walsh.md) — 1
 - [Washington Irving](personas/washington-irving.md) — 1
 - [Wenceslao Villa-Urrutia](personas/wenceslao-villa-urrutia.md) — 1

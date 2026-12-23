@@ -1,66 +1,88 @@
 # Índice de materias
 
-134 entradas preliminares.
+167 entradas preliminares.
 
 - [Academias](materias/academias.md) — 1
 - [Administración pública](materias/administracion-publica.md) — 1
-- [Agricultura](materias/agricultura.md) — 2
+- [Agricultura](materias/agricultura.md) — 4
 - [Agrimensura](materias/agrimensura.md) — 1
 - [Alfabetización](materias/alfabetizacion.md) — 2
-- [Arqueología](materias/arqueologia.md) — 1
+- [Amor](materias/amor.md) — 2
+- [Antigüedad romana](materias/antiguedad-romana.md) — 1
+- [Arqueología](materias/arqueologia.md) — 5
 - [Arte](materias/arte.md) — 2
+- [Astronomía](materias/astronomia.md) — 3
 - [Azúcar](materias/azucar.md) — 1
 - [Beneficencia](materias/beneficencia.md) — 1
 - [Biblia](materias/biblia.md) — 1
 - [Bibliografía](materias/bibliografia.md) — 3
 - [Bibliografía jurídica](materias/bibliografia-juridica.md) — 2
+- [Bibliografía médica](materias/bibliografia-medica.md) — 1
 - [Bibliotecas](materias/bibliotecas.md) — 1
-- [Biografía](materias/biografia.md) — 5
+- [Biografía](materias/biografia.md) — 6
 - [Botánica](materias/botanica.md) — 1
+- [Carbón mineral](materias/carbon-mineral.md) — 1
 - [Cartografía](materias/cartografia.md) — 1
-- [Ciencia](materias/ciencia.md) — 5
-- [Comercio](materias/comercio.md) — 4
+- [Ceguera](materias/ceguera.md) — 1
+- [Certámenes literarios](materias/certamenes-literarios.md) — 1
+- [Ciencia](materias/ciencia.md) — 7
+- [Civismo](materias/civismo.md) — 1
+- [Climatología](materias/climatologia.md) — 1
+- [Cólera](materias/colera.md) — 13
+- [Colonias](materias/colonias.md) — 1
+- [Comercio](materias/comercio.md) — 5
 - [Concursos literarios](materias/concursos-literarios.md) — 2
-- [Conocimiento](materias/conocimiento.md) — 1
+- [Conocimiento](materias/conocimiento.md) — 2
 - [Costumbres](materias/costumbres.md) — 1
 - [Cuba](materias/cuba.md) — 1
 - [Cultura](materias/cultura.md) — 3
-- [Demografía](materias/demografia.md) — 1
+- [Curiosidades](materias/curiosidades.md) — 1
+- [Demografía](materias/demografia.md) — 6
 - [Derecho](materias/derecho.md) — 5
 - [Derecho romano](materias/derecho-romano.md) — 1
 - [Desigualdad](materias/desigualdad.md) — 1
+- [Deuda pública](materias/deuda-publica.md) — 1
 - [Diccionarios](materias/diccionarios.md) — 1
-- [Economía](materias/economia.md) — 2
+- [Economía](materias/economia.md) — 4
 - [Economía cubana](materias/economia-cubana.md) — 3
-- [Edición](materias/edicion.md) — 4
-- [Educación](materias/educacion.md) — 12
+- [Edición](materias/edicion.md) — 6
+- [Educación](materias/educacion.md) — 14
 - [Educación científica](materias/educacion-cientifica.md) — 1
-- [Educación cubana](materias/educacion-cubana.md) — 1
+- [Educación cubana](materias/educacion-cubana.md) — 2
 - [Educación de la mujer](materias/educacion-de-la-mujer.md) — 1
+- [Educación especial](materias/educacion-especial.md) — 1
 - [Educación médica](materias/educacion-medica.md) — 1
 - [Educación militar](materias/educacion-militar.md) — 1
 - [Educación rural](materias/educacion-rural.md) — 1
+- [Enseñanza de idiomas](materias/ensenanza-de-idiomas.md) — 1
+- [Epidemias](materias/epidemias.md) — 1
 - [Escritores](materias/escritores.md) — 2
 - [Escuelas](materias/escuelas.md) — 1
+- [Escultura](materias/escultura.md) — 1
 - [Espectáculos](materias/espectaculos.md) — 1
-- [Estadísticas](materias/estadisticas.md) — 5
-- [Fe de erratas](materias/fe-de-erratas.md) — 3
-- [Filosofía](materias/filosofia.md) — 1
+- [Estadísticas](materias/estadisticas.md) — 16
+- [Fe de erratas](materias/fe-de-erratas.md) — 4
+- [Filantropía](materias/filantropia.md) — 1
+- [Filosofía](materias/filosofia.md) — 2
 - [Física](materias/fisica.md) — 1
-- [Geografía](materias/geografia.md) — 1
+- [Geografía](materias/geografia.md) — 2
 - [Geografía de Cuba](materias/geografia-de-cuba.md) — 1
 - [Gobierno colonial](materias/gobierno-colonial.md) — 1
 - [Gramática](materias/gramatica.md) — 2
 - [Hebreo](materias/hebreo.md) — 1
+- [Higiene](materias/higiene.md) — 1
+- [Historia de Argelia](materias/historia-de-argelia.md) — 1
 - [Historia de Brasil](materias/historia-de-brasil.md) — 1
-- [Historia de Cuba](materias/historia-de-cuba.md) — 5
+- [Historia de Cuba](materias/historia-de-cuba.md) — 12
 - [Historia de España](materias/historia-de-espana.md) — 2
 - [Historia de Estados Unidos](materias/historia-de-estados-unidos.md) — 1
+- [Historia de la ciencia](materias/historia-de-la-ciencia.md) — 2
 - [Historia de la literatura](materias/historia-de-la-literatura.md) — 1
-- [Historia de la medicina](materias/historia-de-la-medicina.md) — 2
-- [Historia de México](materias/historia-de-mexico.md) — 1
+- [Historia de la medicina](materias/historia-de-la-medicina.md) — 8
+- [Historia de la técnica](materias/historia-de-la-tecnica.md) — 1
+- [Historia de México](materias/historia-de-mexico.md) — 2
 - [Historia de Turquía](materias/historia-de-turquia.md) — 2
-- [Historia natural](materias/historia-natural.md) — 4
+- [Historia natural](materias/historia-natural.md) — 5
 - [Historia social de Cuba](materias/historia-social-de-cuba.md) — 1
 - [Historiografía](materias/historiografia.md) — 1
 - [Humor](materias/humor.md) — 1
@@ -71,56 +93,64 @@
 - [Industria](materias/industria.md) — 1
 - [Industria azucarera](materias/industria-azucarera.md) — 1
 - [Infancia](materias/infancia.md) — 1
-- [Instituciones culturales](materias/instituciones-culturales.md) — 5
-- [Instituciones educativas](materias/instituciones-educativas.md) — 2
+- [Instituciones culturales](materias/instituciones-culturales.md) — 7
+- [Instituciones educativas](materias/instituciones-educativas.md) — 4
 - [Instrucción pública](materias/instruccion-publica.md) — 1
 - [Justicia](materias/justicia.md) — 1
-- [Latín](materias/latin.md) — 1
+- [Latín](materias/latin.md) — 2
 - [Lectura](materias/lectura.md) — 1
 - [Legislación](materias/legislacion.md) — 1
 - [Lengua española](materias/lengua-espanola.md) — 3
 - [Lexicografía](materias/lexicografia.md) — 2
 - [Libertad de enseñanza](materias/libertad-de-ensenanza.md) — 2
 - [Libros](materias/libros.md) — 8
-- [Literatura](materias/literatura.md) — 18
+- [Literatura](materias/literatura.md) — 21
 - [Literatura alemana](materias/literatura-alemana.md) — 1
 - [Literatura china](materias/literatura-china.md) — 1
-- [Literatura clásica](materias/literatura-clasica.md) — 1
+- [Literatura clásica](materias/literatura-clasica.md) — 2
 - [Literatura española](materias/literatura-espanola.md) — 10
 - [Literatura estadounidense](materias/literatura-estadounidense.md) — 1
 - [Literatura francesa](materias/literatura-francesa.md) — 1
 - [Literatura hispanoamericana](materias/literatura-hispanoamericana.md) — 1
 - [Literatura portuguesa](materias/literatura-portuguesa.md) — 1
-- [Marina](materias/marina.md) — 1
+- [Litografía](materias/litografia.md) — 1
+- [Marina](materias/marina.md) — 2
 - [Matemáticas](materias/matematicas.md) — 1
-- [Medicina](materias/medicina.md) — 3
+- [Medicina](materias/medicina.md) — 5
 - [Memorias](materias/memorias.md) — 1
+- [Meteorología](materias/meteorologia.md) — 2
 - [Mineralogía](materias/mineralogia.md) — 1
 - [Monumentos](materias/monumentos.md) — 2
 - [Mujeres](materias/mujeres.md) — 1
 - [Música](materias/musica.md) — 1
+- [Naturaleza](materias/naturaleza.md) — 4
 - [Noticias internacionales](materias/noticias-internacionales.md) — 5
 - [Novela histórica](materias/novela-historica.md) — 1
-- [Obispos](materias/obispos.md) — 3
+- [Obispos](materias/obispos.md) — 5
 - [Obstetricia](materias/obstetricia.md) — 1
 - [Oratoria](materias/oratoria.md) — 1
 - [Ortografía](materias/ortografia.md) — 1
+- [Paisajes](materias/paisajes.md) — 1
+- [Patriotismo](materias/patriotismo.md) — 1
 - [Periodismo](materias/periodismo.md) — 2
-- [Poesía](materias/poesia.md) — 7
-- [Poesía cubana](materias/poesia-cubana.md) — 1
-- [Premios](materias/premios.md) — 2
+- [Perú](materias/peru.md) — 1
+- [Poesía](materias/poesia.md) — 8
+- [Poesía cubana](materias/poesia-cubana.md) — 5
+- [Premios](materias/premios.md) — 3
 - [Prensa](materias/prensa.md) — 8
-- [Prensa cubana](materias/prensa-cubana.md) — 11
+- [Prensa cubana](materias/prensa-cubana.md) — 15
 - [Productos coloniales](materias/productos-coloniales.md) — 1
 - [Propiedad](materias/propiedad.md) — 1
+- [Psicología](materias/psicologia.md) — 1
 - [Publicidad](materias/publicidad.md) — 2
-- [Química](materias/quimica.md) — 2
+- [Química](materias/quimica.md) — 3
 - [Rabia](materias/rabia.md) — 1
 - [Remolacha azucarera](materias/remolacha-azucarera.md) — 1
 - [Retórica](materias/retorica.md) — 1
 - [Romancero](materias/romancero.md) — 1
+- [Salud pública](materias/salud-publica.md) — 3
 - [Sinónimos](materias/sinonimos.md) — 1
-- [Sociedad](materias/sociedad.md) — 2
+- [Sociedad](materias/sociedad.md) — 3
 - [Sociedades científicas](materias/sociedades-cientificas.md) — 1
 - [Sociedades económicas](materias/sociedades-economicas.md) — 4
 - [Suscripciones](materias/suscripciones.md) — 4
@@ -128,11 +158,14 @@
 - [Teatro](materias/teatro.md) — 10
 - [Tecnología](materias/tecnologia.md) — 1
 - [Tipografía](materias/tipografia.md) — 1
-- [Traducción](materias/traduccion.md) — 4
+- [Traducción](materias/traduccion.md) — 5
 - [Transporte](materias/transporte.md) — 1
+- [Transportes](materias/transportes.md) — 1
 - [Universidades](materias/universidades.md) — 1
+- [Vacunación](materias/vacunacion.md) — 1
 - [Vagancia](materias/vagancia.md) — 1
 - [Viajes](materias/viajes.md) — 5
 - [Vino](materias/vino.md) — 1
 - [Violinistas](materias/violinistas.md) — 1
+- [Viruela](materias/viruela.md) — 1
 - [Zoología](materias/zoologia.md) — 1
