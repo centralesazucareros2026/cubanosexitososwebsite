@@ -1,0 +1,3 @@
+# Resultados deportivos
+
+- [El Vedado Tennis Club, champion de las competencias de remos en la playa de Marianao](../articulos/car-191907-n02-033-el-vedado-tennis-club-champion-de-las-competencias-de-remos-en-la-playa-de-marianao.md) — PDF 33

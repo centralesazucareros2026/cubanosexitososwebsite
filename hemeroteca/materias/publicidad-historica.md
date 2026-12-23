@@ -1,38 +1,17 @@
----
-id: publicidad-historica
-materia: Publicidad histórica
-articulos_ids:
-- ti-19121207-001
-- ti-19121214-001
-- ti-19121221-001
-- ti-19121228-001
-- ti-19130105-001
-- ti-19130111-001
-- ti-19130118-001
-- ti-19130130-001
-- ti-19130210-001
-- ti-19130222-001
-- ti-19130312-001
-- ti-19130407-001
-- ti-19130417-001
-- ti-19130426-001
-- ti-19130430-001
----
-
 # Publicidad histórica
 
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19121207-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1912-12-07, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19121214-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1912-12-14, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19121221-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1912-12-21, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19121228-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1912-12-28, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130105-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-01-05, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130111-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-01-11, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130118-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-01-18, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130130-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-01-30, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130210-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-02-10, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130222-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-02-22, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130312-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-03-12, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130407-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-04-07, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130417-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-04-17, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130426-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-04-26, PDF 3, 4, 14, 15 (publicidad)
-- [Secciones de anuncios [agrupación editorial]](../articulos/ti-19130430-001-secciones-de-anuncios-agrupacion-editorial.md) — Tampa Ilustrado, 1913-04-30, PDF 3, 4, 14, 15 (publicidad)
+- [Los resultados](../articulos/car-191907-n02-002-los-resultados.md) — PDF 2
+- [Jabón Novia](../articulos/car-191907-n02-003-jabon-novia.md) — PDF 3
+- [La mantequilla dinamarquesa «La Vaca»](../articulos/car-191907-n02-004-la-mantequilla-dinamarquesa-la-vaca.md) — PDF 4
+- [Películas Fox](../articulos/car-191907-n02-006-peliculas-fox.md) — PDF 6
+- [¡Coopere con nosotros!](../articulos/car-191907-n02-029-coopere-con-nosotros.md) — PDF 28
+- [Casanova y Cía.](../articulos/car-191907-n02-034-casanova-y-cia.md) — PDF 34
+- [Pons y Comp., S. en C.](../articulos/car-191907-n02-035-pons-y-comp-s-en-c.md) — PDF 34
+- [Community Plate](../articulos/car-191907-n02-038-community-plate.md) — PDF 35
+- [¡No, señora!](../articulos/car-191907-n02-039-no-senora.md) — PDF 36
+- [Knight Tires](../articulos/car-191907-n02-043-knight-tires.md) — PDF 38
+- [Jabón de hiel de vaca](../articulos/car-191907-n02-044-jabon-de-hiel-de-vaca.md) — PDF 39
+- [[Trajes de baño de «La Filosofía»]](../articulos/car-191907-n02-045-trajes-de-bano-de-la-filosofia.md) — PDF 40
+- [The Fair](../articulos/car-191907-n02-047-the-fair.md) — PDF 42
+- [¡Mucha nevera! White Frost](../articulos/car-191907-n02-054-mucha-nevera-white-frost.md) — PDF 47
+- [El Consejo de los Cuatro — Reparto Miramar](../articulos/car-191907-n02-055-el-consejo-de-los-cuatro-reparto-miramar.md) — PDF 48
