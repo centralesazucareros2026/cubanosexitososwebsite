@@ -6,6 +6,26 @@ articulos_ids:
 - ti-19121207-012
 - ti-19121207-017
 - ti-19121207-018
+- ti-19121214-012
+- ti-19121214-015
+- ti-19121214-016
+- ti-19121221-010
+- ti-19121221-017
+- ti-19121228-010
+- ti-19121228-016
+- ti-19121228-018
+- ti-19130105-012
+- ti-19130105-014
+- ti-19130105-015
+- ti-19130111-009
+- ti-19130111-010
+- ti-19130118-007
+- ti-19130118-008
+- ti-19130130-009
+- ti-19130210-006
+- ti-19130210-010
+- ti-19130222-011
+- ti-19130312-009
 - ti-19130407-010
 - ti-19130407-018
 - ti-19130407-019
@@ -19,16 +39,36 @@ articulos_ids:
 
 # Fotografía
 
-- [Srta. María Contreras](../articulos/ti-19121207-011-srta-maria-contreras.md) — 1912-12-07, PDF 9 (retrato)
-- [Sr. José de Urgelles](../articulos/ti-19121207-012-sr-jose-de-urgelles.md) — 1912-12-07, PDF 10 (retrato)
-- [Margot Casanueva](../articulos/ti-19121207-017-margot-casanueva.md) — 1912-12-07, PDF 12 (retrato)
-- [Virgilio Medina Casanueva](../articulos/ti-19121207-018-virgilio-medina-casanueva.md) — 1912-12-07, PDF 12 (retrato)
-- [Srta. Consuelo Blanco](../articulos/ti-19130407-010-srta-consuelo-blanco.md) — 1913-04-07, PDF 9 (retrato)
-- [Niña Edelvina Mesa](../articulos/ti-19130407-018-nina-edelvina-mesa.md) — 1913-04-07, PDF 11 (retrato)
-- [Niño Calixto Pérez](../articulos/ti-19130407-019-nino-calixto-perez.md) — 1913-04-07, PDF 11 (retrato)
-- [Certamen de Simpatía. Los Regalos](../articulos/ti-19130407-021-certamen-de-simpatia-los-regalos.md) — 1913-04-07, PDF 13 (noticia)
-- [Srta. Hortensia Rodríguez](../articulos/ti-19130417-007-srta-hortensia-rodriguez.md) — 1913-04-17, PDF 9 (retrato)
-- [La simpática niña Esperanza Calderón](../articulos/ti-19130417-012-la-simpatica-nina-esperanza-calderon.md) — 1913-04-17, PDF 11 (retrato)
-- [Srta. Isabel Méndez](../articulos/ti-19130426-009-srta-isabel-mendez.md) — 1913-04-26, PDF 9 (retrato)
-- [Luis Enrique, Alberto y Eloy Genaro Merino y Brito](../articulos/ti-19130426-010-luis-enrique-alberto-y-eloy-genaro-merino-y-brito.md) — 1913-04-26, PDF 10 (retrato)
-- [Srta. Lolita Fuente](../articulos/ti-19130430-010-srta-lolita-fuente.md) — 1913-04-30, PDF 9 (retrato)
+- [Srta. María Contreras](../articulos/ti-19121207-011-srta-maria-contreras.md) — Tampa Ilustrado, 1912-12-07, PDF 9 (retrato)
+- [Sr. José de Urgelles](../articulos/ti-19121207-012-sr-jose-de-urgelles.md) — Tampa Ilustrado, 1912-12-07, PDF 10 (retrato)
+- [Margot Casanueva](../articulos/ti-19121207-017-margot-casanueva.md) — Tampa Ilustrado, 1912-12-07, PDF 12 (retrato)
+- [Virgilio Medina Casanueva](../articulos/ti-19121207-018-virgilio-medina-casanueva.md) — Tampa Ilustrado, 1912-12-07, PDF 12 (retrato)
+- [Srta. Esperanza González](../articulos/ti-19121214-012-srta-esperanza-gonzalez.md) — Tampa Ilustrado, 1912-12-14, PDF 9 (retrato)
+- [Niña Zoila Estrella Regina García](../articulos/ti-19121214-015-nina-zoila-estrella-regina-garcia.md) — Tampa Ilustrado, 1912-12-14, PDF 11 (retrato)
+- [Niño Manuel María Vélez](../articulos/ti-19121214-016-nino-manuel-maria-velez.md) — Tampa Ilustrado, 1912-12-14, PDF 11 (retrato)
+- [Srta. Luisa Rivero](../articulos/ti-19121221-010-srta-luisa-rivero.md) — Tampa Ilustrado, 1912-12-21, PDF 9 (retrato)
+- [Los simpáticos bebitos Alberto y Aurelio Reyes](../articulos/ti-19121221-017-los-simpaticos-bebitos-alberto-y-aurelio-reyes.md) — Tampa Ilustrado, 1912-12-21, PDF 13 (retrato)
+- [Srta. Herminia González](../articulos/ti-19121228-010-srta-herminia-gonzalez.md) — Tampa Ilustrado, 1912-12-28, PDF 9 (retrato)
+- [Niño Roberto de Armas](../articulos/ti-19121228-016-nino-roberto-de-armas.md) — Tampa Ilustrado, 1912-12-28, PDF 11 (retrato)
+- [Niña Ana Luisa Barbón y Reyes](../articulos/ti-19121228-018-nina-ana-luisa-barbon-y-reyes.md) — Tampa Ilustrado, 1912-12-28, PDF 11 (retrato)
+- [Srta. Cristina González](../articulos/ti-19130105-012-srta-cristina-gonzalez.md) — Tampa Ilustrado, 1913-01-05, PDF 9 (retrato)
+- [La monísima bebita Digna Núñez](../articulos/ti-19130105-014-la-monisima-bebita-digna-nunez.md) — Tampa Ilustrado, 1913-01-05, PDF 11 (retrato)
+- [La simpática bebita Adelfa Fernández](../articulos/ti-19130105-015-la-simpatica-bebita-adelfa-fernandez.md) — Tampa Ilustrado, 1913-01-05, PDF 11 (retrato)
+- [Srta. Blanca Zaldívar](../articulos/ti-19130111-009-srta-blanca-zaldivar.md) — Tampa Ilustrado, 1913-01-11, PDF 9 (retrato)
+- [Niño Abdiel Silva](../articulos/ti-19130111-010-nino-abdiel-silva.md) — Tampa Ilustrado, 1913-01-11, PDF 10 (retrato)
+- [Edificio del Centro Español — West Tampa](../articulos/ti-19130118-007-edificio-del-centro-espanol-west-tampa.md) — Tampa Ilustrado, 1913-01-18, PDF 8 (ilustración)
+- [Srta. Carmela García](../articulos/ti-19130118-008-srta-carmela-garcia.md) — Tampa Ilustrado, 1913-01-18, PDF 9 (retrato)
+- [Srta. Carmelina Bussetti](../articulos/ti-19130130-009-srta-carmelina-bussetti.md) — Tampa Ilustrado, 1913-01-30, PDF 9 (retrato)
+- [Sra. Emilia Rico](../articulos/ti-19130210-006-sra-emilia-rico.md) — Tampa Ilustrado, 1913-02-10, PDF 8 (retrato)
+- [Srta. Cristina Martínez](../articulos/ti-19130210-010-srta-cristina-martinez.md) — Tampa Ilustrado, 1913-02-10, PDF 9 (retrato)
+- [Srta. Juanita Alichicherre](../articulos/ti-19130222-011-srta-juanita-alichicherre.md) — Tampa Ilustrado, 1913-02-22, PDF 9 (retrato)
+- [Srta. Juanita Muñiz](../articulos/ti-19130312-009-srta-juanita-muniz.md) — Tampa Ilustrado, 1913-03-12, PDF 9 (retrato)
+- [Srta. Consuelo Blanco](../articulos/ti-19130407-010-srta-consuelo-blanco.md) — Tampa Ilustrado, 1913-04-07, PDF 9 (retrato)
+- [Niña Edelvina Mesa](../articulos/ti-19130407-018-nina-edelvina-mesa.md) — Tampa Ilustrado, 1913-04-07, PDF 11 (retrato)
+- [Niño Calixto Pérez](../articulos/ti-19130407-019-nino-calixto-perez.md) — Tampa Ilustrado, 1913-04-07, PDF 11 (retrato)
+- [Certamen de Simpatía. Los Regalos](../articulos/ti-19130407-021-certamen-de-simpatia-los-regalos.md) — Tampa Ilustrado, 1913-04-07, PDF 13 (noticia)
+- [Srta. Hortensia Rodríguez](../articulos/ti-19130417-007-srta-hortensia-rodriguez.md) — Tampa Ilustrado, 1913-04-17, PDF 9 (retrato)
+- [La simpática niña Esperanza Calderón](../articulos/ti-19130417-012-la-simpatica-nina-esperanza-calderon.md) — Tampa Ilustrado, 1913-04-17, PDF 11 (retrato)
+- [Srta. Isabel Méndez](../articulos/ti-19130426-009-srta-isabel-mendez.md) — Tampa Ilustrado, 1913-04-26, PDF 9 (retrato)
+- [Luis Enrique, Alberto y Eloy Genaro Merino y Brito](../articulos/ti-19130426-010-luis-enrique-alberto-y-eloy-genaro-merino-y-brito.md) — Tampa Ilustrado, 1913-04-26, PDF 10 (retrato)
+- [Srta. Lolita Fuente](../articulos/ti-19130430-010-srta-lolita-fuente.md) — Tampa Ilustrado, 1913-04-30, PDF 9 (retrato)

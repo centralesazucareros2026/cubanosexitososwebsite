@@ -7,4 +7,4 @@ articulos_ids:
 
 # Censura
 
-- [El Cine y los Niños.](../articulos/ti-19130417-003-el-cine-y-los-ninos.md) — 1913-04-17, PDF 6, 7, 8 (artículo)
+- [El Cine y los Niños.](../articulos/ti-19130417-003-el-cine-y-los-ninos.md) — Tampa Ilustrado, 1913-04-17, PDF 6, 7, 8 (artículo)

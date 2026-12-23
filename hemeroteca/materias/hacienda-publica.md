@@ -1,0 +1,64 @@
+---
+id: hacienda-publica
+materia: Hacienda pública
+articulos_ids:
+- rgep-1835-12-t03-049
+- rgep-1835-12-t03-050
+- rgep-1835-12-t03-051
+- rgep-1835-12-t03-052
+- rgep-1835-12-t03-053
+- rgep-1835-12-t03-058
+- rgep-1835-12-t03-060
+- rgep-1835-12-t03-061
+- rgep-1835-12-t03-062
+- rgep-1835-12-t03-063
+- rgep-1835-12-t03-064
+- rgep-1835-12-t03-065
+- rgep-1835-12-t03-066
+- rgep-1835-12-t03-067
+- rgep-1835-12-t03-068
+- rgep-1835-12-t03-070
+- rgep-1835-12-t03-071
+- rgep-1835-12-t03-072
+- rgep-1835-12-t03-073
+- rgep-1835-12-t03-075
+- rgep-1835-12-t03-076
+- rgep-1835-12-t03-077
+- rgep-1835-12-t03-079
+- rgep-1835-12-t03-080
+- rgep-1835-12-t03-084
+- rgep-1835-12-t03-085
+- rgep-1835-10-t02-044
+- rgep-1835-08-t01-004
+---
+
+# Hacienda pública
+
+- [Definición de los consumos públicos](../articulos/rgep-1835-12-t03-049-definicion-de-los-consumos-publicos.md) — Revista General de la Economía Política, 1835-12, PDF 148, 149 (capítulo)
+- [Cualidades que se requieren para que las contribuciones sean justas](../articulos/rgep-1835-12-t03-050-cualidades-que-se-requieren-para-que-las-contribuciones-sean-justas.md) — Revista General de la Economía Política, 1835-12, PDF 149, 150, 151 (capítulo)
+- [Cualidades de las contribuciones y sus divisiones](../articulos/rgep-1835-12-t03-051-cualidades-de-las-contribuciones-y-sus-divisiones.md) — Revista General de la Economía Política, 1835-12, PDF 151, 152 (capítulo)
+- [Contribuciones directas](../articulos/rgep-1835-12-t03-052-contribuciones-directas.md) — Revista General de la Economía Política, 1835-12, PDF 152, 153, 154, 155, 156 (capítulo)
+- [De la contribución conocida en Inglaterra con el nombre de Land tax](../articulos/rgep-1835-12-t03-053-de-la-contribucion-conocida-en-inglaterra-con-el-nombre-de-land-tax.md) — Revista General de la Economía Política, 1835-12, PDF 156, 157 (capítulo)
+- [De las contribuciones indirectas](../articulos/rgep-1835-12-t03-058-de-las-contribuciones-indirectas.md) — Revista General de la Economía Política, 1835-12, PDF 168, 169, 170, 171, 172, 173 (capítulo)
+- [Proyecto de contribución en reemplazo de la de rentas provinciales](../articulos/rgep-1835-12-t03-060-proyecto-de-contribucion-en-reemplazo-de-la-de-rentas-provinciales.md) — Revista General de la Economía Política, 1835-12, PDF 179, 180, 181, 182 (capítulo)
+- [Segundo proyecto de contribución en reemplazo de las indirectas](../articulos/rgep-1835-12-t03-061-segundo-proyecto-de-contribucion-en-reemplazo-de-las-indirectas.md) — Revista General de la Economía Política, 1835-12, PDF 182, 183, 184 (capítulo)
+- [Tercer proyecto de contribución](../articulos/rgep-1835-12-t03-062-tercer-proyecto-de-contribucion.md) — Revista General de la Economía Política, 1835-12, PDF 184, 185, 186, 187, 188 (capítulo)
+- [Varios sistemas de hacienda. Abolición de las rentas provinciales por la junta central](../articulos/rgep-1835-12-t03-063-varios-sistemas-de-hacienda-abolicion-de-las-rentas-provinciales-por-la-junta-central.md) — Revista General de la Economía Política, 1835-12, PDF 189, 190, 191 (capítulo)
+- [Plan de hacienda propuesto por la comisión de las cortes extraordinarias de Cádiz en 1813, sobre la supresión de las contribuciones indirectas](../articulos/rgep-1835-12-t03-064-plan-de-hacienda-propuesto-por-la-comision-de-las-cortes-extraordinarias-de-cadiz-en-1813-sobre-la-s.md) — Revista General de la Economía Política, 1835-12, PDF 191, 192, 193 (capítulo)
+- [Discusión sobre el plan que antecede](../articulos/rgep-1835-12-t03-065-discusion-sobre-el-plan-que-antecede.md) — Revista General de la Economía Política, 1835-12, PDF 193, 194, 195, 196, 197 (capítulo)
+- [Sistema de hacienda conocido con el nombre de plan de D. Martín Garay](../articulos/rgep-1835-12-t03-066-sistema-de-hacienda-conocido-con-el-nombre-de-plan-de-d-martin-garay.md) — Revista General de la Economía Política, 1835-12, PDF 197, 198, 199, 200, 201 (capítulo)
+- [Plan de hacienda aprobado en noviembre de 1820](../articulos/rgep-1835-12-t03-067-plan-de-hacienda-aprobado-en-noviembre-de-1820.md) — Revista General de la Economía Política, 1835-12, PDF 202, 203, 204 (capítulo)
+- [Proyecto de otro sistema general de hacienda en 1821](../articulos/rgep-1835-12-t03-068-proyecto-de-otro-sistema-general-de-hacienda-en-1821.md) — Revista General de la Economía Política, 1835-12, PDF 204, 205, 206, 207, 208, 209 (capítulo)
+- [Plan general de hacienda presentado a las cortes ordinarias de 1822 por don Francisco Gallardo Fernández](../articulos/rgep-1835-12-t03-070-plan-general-de-hacienda-presentado-a-las-cortes-ordinarias-de-1822-por-don-francisco-gallardo-ferna.md) — Revista General de la Economía Política, 1835-12, PDF 213, 214, 215, 216 (capítulo)
+- [Presupuestos para el año de 1835 que dan una idea de la hacienda actual de España](../articulos/rgep-1835-12-t03-071-presupuestos-para-el-ano-de-1835-que-dan-una-idea-de-la-hacienda-actual-de-espana.md) — Revista General de la Economía Política, 1835-12, PDF 216, 217, 218, 219, 220 (capítulo)
+- [Nuestra opinión sobre las contribuciones que mas convienen a la España](../articulos/rgep-1835-12-t03-072-nuestra-opinion-sobre-las-contribuciones-que-mas-convienen-a-la-espana.md) — Revista General de la Economía Política, 1835-12, PDF 221, 222, 223, 224 (capítulo)
+- [De la contribución directa sobre los predios urbanos](../articulos/rgep-1835-12-t03-073-de-la-contribucion-directa-sobre-los-predios-urbanos.md) — Revista General de la Economía Política, 1835-12, PDF 224, 225 (capítulo)
+- [Contribuciones directas sobre los fondos eclesiásticos](../articulos/rgep-1835-12-t03-075-contribuciones-directas-sobre-los-fondos-eclesiasticos.md) — Revista General de la Economía Política, 1835-12, PDF 228, 229, 230, 231, 232 (capítulo)
+- [Siguen las contribuciones que mas convienen a la España](../articulos/rgep-1835-12-t03-076-siguen-las-contribuciones-que-mas-convienen-a-la-espana.md) — Revista General de la Economía Política, 1835-12, PDF 233, 234, 235, 236 (capítulo)
+- [Rentas de aduanas](../articulos/rgep-1835-12-t03-077-rentas-de-aduanas.md) — Revista General de la Economía Política, 1835-12, PDF 236, 237, 238, 239 (capítulo)
+- [Rentas estancadas](../articulos/rgep-1835-12-t03-079-rentas-estancadas.md) — Revista General de la Economía Política, 1835-12, PDF 243, 244, 245, 246, 247, 248, 249 (capítulo)
+- [Continuación de los ramos que constituyen las contribuciones indirectas](../articulos/rgep-1835-12-t03-080-continuacion-de-los-ramos-que-constituyen-las-contribuciones-indirectas.md) — Revista General de la Economía Política, 1835-12, PDF 249, 250, 251, 252, 253, 254, 255, 256, 257, 258 (capítulo)
+- [Tercera parte de nuestro discurso](../articulos/rgep-1835-12-t03-084-tercera-parte-de-nuestro-discurso.md) — Revista General de la Economía Política, 1835-12, PDF 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294 (capítulo)
+- [Conclusión de nuestro discurso](../articulos/rgep-1835-12-t03-085-conclusion-de-nuestro-discurso.md) — Revista General de la Economía Política, 1835-12, PDF 295, 296, 297, 298 (capítulo)
+- [Billetes del Estado](../articulos/rgep-1835-10-t02-044-billetes-del-estado.md) — Revista General de la Economía Política, 1835-10, PDF 119, 120 (capítulo)
+- [Tabla de los principales axiomas económico-políticos](../articulos/rgep-1835-08-t01-004-tabla-de-los-principales-axiomas-economico-politicos.md) — Revista General de la Economía Política, 1835-08, PDF 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54 (tabla de axiomas)

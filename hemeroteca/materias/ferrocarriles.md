@@ -1,0 +1,10 @@
+---
+id: ferrocarriles
+materia: Ferrocarriles
+articulos_ids:
+- rgep-1835-12-t03-084
+---
+
+# Ferrocarriles
+
+- [Tercera parte de nuestro discurso](../articulos/rgep-1835-12-t03-084-tercera-parte-de-nuestro-discurso.md) — Revista General de la Economía Política, 1835-12, PDF 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294 (capítulo)

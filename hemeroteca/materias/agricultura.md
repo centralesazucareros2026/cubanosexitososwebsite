@@ -1,0 +1,82 @@
+---
+id: agricultura
+materia: Agricultura
+articulos_ids:
+- rgep-1835-12-t03-053
+- rgep-1835-12-t03-054
+- rgep-1835-12-t03-056
+- rgep-1835-12-t03-072
+- rgep-1835-12-t03-074
+- rgep-1835-12-t03-082
+- rgep-1835-12-t03-083
+- rgep-1835-10-t02-020
+- rgep-1835-10-t02-032
+- rgep-1835-10-t02-047
+- rgep-1835-10-t02-048
+- rgep-1835-10-t02-082
+- rgep-1835-10-t02-083
+- rgep-1835-10-t02-084
+- rgep-1835-10-t02-086
+- rgep-1835-10-t02-087
+- rgep-1835-10-t02-091
+- rgep-1835-10-t02-096
+- rgep-1835-08-t01-004
+- rgep-1835-08-t01-019
+- rgep-1835-08-t01-020
+- rgep-1835-08-t01-022
+- rgep-1835-08-t01-024
+- rgep-1835-08-t01-027
+- rgep-1835-08-t01-033
+- rgep-1835-08-t01-036
+- rgep-1835-08-t01-040
+- rgep-1835-08-t01-045
+- rgep-1835-08-t01-050
+- rgep-1835-08-t01-055
+- rgep-1835-08-t01-058
+- rgep-1835-08-t01-061
+- rgep-1835-08-t01-064
+- rgep-1835-08-t01-067
+- rgep-1835-08-t01-078
+- rgep-1835-08-t01-093
+- rgep-1835-08-t01-094
+---
+
+# Agricultura
+
+- [De la contribución conocida en Inglaterra con el nombre de Land tax](../articulos/rgep-1835-12-t03-053-de-la-contribucion-conocida-en-inglaterra-con-el-nombre-de-land-tax.md) — Revista General de la Economía Política, 1835-12, PDF 156, 157 (capítulo)
+- [Contribucion sobre la renta de la tierra](../articulos/rgep-1835-12-t03-054-contribucion-sobre-la-renta-de-la-tierra.md) — Revista General de la Economía Política, 1835-12, PDF 157, 158, 159 (capítulo)
+- [Contribucion sobre el capital empleado en la industria agrícola, fabril y comercial](../articulos/rgep-1835-12-t03-056-contribucion-sobre-el-capital-empleado-en-la-industria-agricola-fabril-y-comercial.md) — Revista General de la Economía Política, 1835-12, PDF 162, 163, 164, 165 (capítulo)
+- [Nuestra opinión sobre las contribuciones que mas convienen a la España](../articulos/rgep-1835-12-t03-072-nuestra-opinion-sobre-las-contribuciones-que-mas-convienen-a-la-espana.md) — Revista General de la Economía Política, 1835-12, PDF 221, 222, 223, 224 (capítulo)
+- [Contribucion directa sobre la industria personal y sobre los capitales dedicados a las empresas agrícolas, fabriles y comerciales, conocida con el nombre de contribución de patentes](../articulos/rgep-1835-12-t03-074-contribucion-directa-sobre-la-industria-personal-y-sobre-los-capitales-dedicados-a-las-empresas-agri.md) — Revista General de la Economía Política, 1835-12, PDF 225, 226, 227, 228 (capítulo)
+- [Primera parte de este discurso](../articulos/rgep-1835-12-t03-082-primera-parte-de-este-discurso.md) — Revista General de la Economía Política, 1835-12, PDF 263, 264, 265, 266, 267, 268, 269, 270, 271 (capítulo)
+- [Segunda parte de nuestro discurso](../articulos/rgep-1835-12-t03-083-segunda-parte-de-nuestro-discurso.md) — Revista General de la Economía Política, 1835-12, PDF 271, 272, 273, 274, 275, 276, 277, 278 (capítulo)
+- [Puntos de comparación entre los habitantes de la ciudad y del campo, y entre la población y el territorio](../articulos/rgep-1835-10-t02-020-puntos-de-comparacion-entre-los-habitantes-de-la-ciudad-y-del-campo-y-entre-la-poblacion-y-el-territ.md) — Revista General de la Economía Política, 1835-10, PDF 58, 59, 60 (capítulo)
+- [Variación de precios en los trabajos agrarios](../articulos/rgep-1835-10-t02-032-variacion-de-precios-en-los-trabajos-agrarios.md) — Revista General de la Economía Política, 1835-10, PDF 93, 94 (capítulo)
+- [Renta de fondos](../articulos/rgep-1835-10-t02-047-renta-de-fondos.md) — Revista General de la Economía Política, 1835-10, PDF 128, 129, 130, 131 (capítulo)
+- [Arrendamiento de tierras](../articulos/rgep-1835-10-t02-048-arrendamiento-de-tierras.md) — Revista General de la Economía Política, 1835-10, PDF 131, 132, 133, 134 (capítulo)
+- [Influencia gubernativa sobre el precio de las cosas, y en particular sobre el de los granos](../articulos/rgep-1835-10-t02-082-influencia-gubernativa-sobre-el-precio-de-las-cosas-y-en-particular-sobre-el-de-los-granos.md) — Revista General de la Economía Política, 1835-10, PDF 205, 206, 207 (capítulo)
+- [Libertad en el comercio de granos](../articulos/rgep-1835-10-t02-083-libertad-en-el-comercio-de-granos.md) — Revista General de la Economía Política, 1835-10, PDF 207, 208 (capítulo)
+- [Reglamentos gubernativos](../articulos/rgep-1835-10-t02-084-reglamentos-gubernativos.md) — Revista General de la Economía Política, 1835-10, PDF 208, 209, 210 (capítulo)
+- [Cuestiones sobre el comercio de granos](../articulos/rgep-1835-10-t02-086-cuestiones-sobre-el-comercio-de-granos.md) — Revista General de la Economía Política, 1835-10, PDF 212, 213, 214 (capítulo)
+- [Objeciones contra el libre comercio de granos](../articulos/rgep-1835-10-t02-087-objeciones-contra-el-libre-comercio-de-granos.md) — Revista General de la Economía Política, 1835-10, PDF 214, 215, 216 (capítulo)
+- [Notificación de granos](../articulos/rgep-1835-10-t02-091-notificacion-de-granos.md) — Revista General de la Economía Política, 1835-10, PDF 225, 226 (capítulo)
+- [Libertad absoluta en los granos](../articulos/rgep-1835-10-t02-096-libertad-absoluta-en-los-granos.md) — Revista General de la Economía Política, 1835-10, PDF 235, 236 (capítulo)
+- [Tabla de los principales axiomas económico-políticos](../articulos/rgep-1835-08-t01-004-tabla-de-los-principales-axiomas-economico-politicos.md) — Revista General de la Economía Política, 1835-08, PDF 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54 (tabla de axiomas)
+- [De los agentes naturales](../articulos/rgep-1835-08-t01-019-de-los-agentes-naturales.md) — Revista General de la Economía Política, 1835-08, PDF 83, 84 (capítulo)
+- [Primer elemento de la Economía](../articulos/rgep-1835-08-t01-020-primer-elemento-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 85, 86, 87 (capítulo)
+- [Dirección de los agentes naturales](../articulos/rgep-1835-08-t01-022-direccion-de-los-agentes-naturales.md) — Revista General de la Economía Política, 1835-08, PDF 89, 90 (capítulo)
+- [Segundo elemento](../articulos/rgep-1835-08-t01-024-segundo-elemento.md) — Revista General de la Economía Política, 1835-08, PDF 93, 94, 95 (capítulo)
+- [Tercer elemento de la Economía](../articulos/rgep-1835-08-t01-027-tercer-elemento-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 103, 104, 105 (capítulo)
+- [Cuarto elemento de la Economía](../articulos/rgep-1835-08-t01-033-cuarto-elemento-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 113, 114, 115 (capítulo)
+- [Quinto elemento de la Economía](../articulos/rgep-1835-08-t01-036-quinto-elemento-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 121, 122, 123 (capítulo)
+- [Sexto elemento](../articulos/rgep-1835-08-t01-040-sexto-elemento.md) — Revista General de la Economía Política, 1835-08, PDF 129, 130, 131 (capítulo)
+- [Séptimo elemento](../articulos/rgep-1835-08-t01-045-septimo-elemento.md) — Revista General de la Economía Política, 1835-08, PDF 145, 146, 147 (capítulo)
+- [Octavo elemento](../articulos/rgep-1835-08-t01-050-octavo-elemento.md) — Revista General de la Economía Política, 1835-08, PDF 159, 160, 161 (capítulo)
+- [Noveno elemento de la Economía](../articulos/rgep-1835-08-t01-055-noveno-elemento-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 171, 172, 173 (capítulo)
+- [Décimo elemento de la Economía](../articulos/rgep-1835-08-t01-058-decimo-elemento-de-la-economia.md) — Revista General de la Economía Política, 1835-08, PDF 177, 178, 179 (capítulo)
+- [Undécimo elemento de la economía: seguridad](../articulos/rgep-1835-08-t01-061-undecimo-elemento-de-la-economia-seguridad.md) — Revista General de la Economía Política, 1835-08, PDF 183, 184, 185 (capítulo)
+- [Duodécimo elemento de la economía: acción gubernativa](../articulos/rgep-1835-08-t01-064-duodecimo-elemento-de-la-economia-accion-gubernativa.md) — Revista General de la Economía Política, 1835-08, PDF 195, 196, 193 (capítulo)
+- [Decimotercer elemento de la economía: opinión](../articulos/rgep-1835-08-t01-067-decimotercer-elemento-de-la-economia-opinion.md) — Revista General de la Economía Política, 1835-08, PDF 191, 192, 197 (capítulo)
+- [Obstáculos en que tropieza el hombre por falta de conocimientos](../articulos/rgep-1835-08-t01-078-obstaculos-en-que-tropieza-el-hombre-por-falta-de-conocimientos.md) — Revista General de la Economía Política, 1835-08, PDF 210, 211, 212 (capítulo)
+- [Utilidad de las restricciones impuestas al comercio](../articulos/rgep-1835-08-t01-093-utilidad-de-las-restricciones-impuestas-al-comercio.md) — Revista General de la Economía Política, 1835-08, PDF 259, 260, 261, 262 (capítulo)
+- [Leyes, costumbres, y usos contrarios a la producción](../articulos/rgep-1835-08-t01-094-leyes-costumbres-y-usos-contrarios-a-la-produccion.md) — Revista General de la Economía Política, 1835-08, PDF 263, 264, 265, 266, 267, 268, 269 (capítulo)

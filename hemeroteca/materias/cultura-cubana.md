@@ -7,4 +7,4 @@ articulos_ids:
 
 # Cultura cubana
 
-- [Revoltillo criollo.](../articulos/ti-19130426-012-revoltillo-criollo.md) — 1913-04-26, PDF 11 (poesía)
+- [Revoltillo criollo.](../articulos/ti-19130426-012-revoltillo-criollo.md) — Tampa Ilustrado, 1913-04-26, PDF 11 (poesía)

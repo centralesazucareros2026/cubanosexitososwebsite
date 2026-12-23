@@ -1,0 +1,72 @@
+---
+id: credito
+materia: Crédito
+articulos_ids:
+- rgep-1835-12-t03-084
+- rgep-1835-10-t02-043
+- rgep-1835-10-t02-045
+- rgep-1835-10-t02-049
+- rgep-1835-10-t02-050
+- rgep-1835-10-t02-051
+- rgep-1835-10-t02-052
+- rgep-1835-10-t02-053
+- rgep-1835-10-t02-054
+- rgep-1835-10-t02-055
+- rgep-1835-10-t02-072
+- rgep-1835-10-t02-073
+- rgep-1835-10-t02-074
+- rgep-1835-10-t02-075
+- rgep-1835-10-t02-076
+- rgep-1835-10-t02-077
+- rgep-1835-10-t02-078
+- rgep-1835-10-t02-079
+- rgep-1835-10-t02-080
+- rgep-1835-10-t02-081
+- rgep-1835-08-t01-043
+- rgep-1835-08-t01-044
+- rgep-1835-08-t01-045
+- rgep-1835-08-t01-046
+- rgep-1835-08-t01-047
+- rgep-1835-08-t01-048
+- rgep-1835-08-t01-049
+- rgep-1835-08-t01-050
+- rgep-1835-08-t01-051
+- rgep-1835-08-t01-052
+- rgep-1835-08-t01-053
+- rgep-1835-08-t01-080
+---
+
+# Crédito
+
+- [Tercera parte de nuestro discurso](../articulos/rgep-1835-12-t03-084-tercera-parte-de-nuestro-discurso.md) — Revista General de la Economía Política, 1835-12, PDF 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294 (capítulo)
+- [De la circulación del papel moneda](../articulos/rgep-1835-10-t02-043-de-la-circulacion-del-papel-moneda.md) — Revista General de la Economía Política, 1835-10, PDF 118, 119 (capítulo)
+- [Banco de Law, asignados, papel moneda de Inglaterra y Rusia](../articulos/rgep-1835-10-t02-045-banco-de-law-asignados-papel-moneda-de-inglaterra-y-rusia.md) — Revista General de la Economía Política, 1835-10, PDF 121, 122, 123, 124 (capítulo)
+- [Interés de los capitales](../articulos/rgep-1835-10-t02-049-interes-de-los-capitales.md) — Revista General de la Economía Política, 1835-10, PDF 135, 136, 137 (capítulo)
+- [Argumentos a favor del interés del dinero](../articulos/rgep-1835-10-t02-050-argumentos-a-favor-del-interes-del-dinero.md) — Revista General de la Economía Política, 1835-10, PDF 137, 138 (capítulo)
+- [Objeciones [lección 12, capítulo 3]](../articulos/rgep-1835-10-t02-051-objeciones-leccion-12-capitulo-3.md) — Revista General de la Economía Política, 1835-10, PDF 138, 139 (capítulo)
+- [Variaciónes del interés del dinero](../articulos/rgep-1835-10-t02-052-variaciones-del-interes-del-dinero.md) — Revista General de la Economía Política, 1835-10, PDF 139, 140, 141, 142, 143 (capítulo)
+- [Anomalías en el interés del dinero](../articulos/rgep-1835-10-t02-053-anomalias-en-el-interes-del-dinero.md) — Revista General de la Economía Política, 1835-10, PDF 143, 144 (capítulo)
+- [Montes de piedad y bancos de usura](../articulos/rgep-1835-10-t02-054-montes-de-piedad-y-bancos-de-usura.md) — Revista General de la Economía Política, 1835-10, PDF 144, 145 (capítulo)
+- [Inoportunas declamaciones contra el préstamo a interés](../articulos/rgep-1835-10-t02-055-inoportunas-declamaciones-contra-el-prestamo-a-interes.md) — Revista General de la Economía Política, 1835-10, PDF 145, 146 (capítulo)
+- [De la influencia gubernativa sobre el alquiler de las cosas y especialmente del dinero](../articulos/rgep-1835-10-t02-072-de-la-influencia-gubernativa-sobre-el-alquiler-de-las-cosas-y-especialmente-del-dinero.md) — Revista General de la Economía Política, 1835-10, PDF 183, 184, 185 (capítulo)
+- [De las usuras](../articulos/rgep-1835-10-t02-073-de-las-usuras.md) — Revista General de la Economía Política, 1835-10, PDF 185, 186, 187 (capítulo)
+- [Inconvenientes de fijar el interés del dinero](../articulos/rgep-1835-10-t02-074-inconvenientes-de-fijar-el-interes-del-dinero.md) — Revista General de la Economía Política, 1835-10, PDF 187, 188, 189 (capítulo)
+- [Reglas sobre el interés del dinero](../articulos/rgep-1835-10-t02-075-reglas-sobre-el-interes-del-dinero.md) — Revista General de la Economía Política, 1835-10, PDF 189, 190, 191 (capítulo)
+- [Intrigas de las usuras, y medios para evitarlas](../articulos/rgep-1835-10-t02-076-intrigas-de-las-usuras-y-medios-para-evitarlas.md) — Revista General de la Economía Política, 1835-10, PDF 191, 192, 193 (capítulo)
+- [Medios generales para disminuir la usura](../articulos/rgep-1835-10-t02-077-medios-generales-para-disminuir-la-usura.md) — Revista General de la Economía Política, 1835-10, PDF 194, 195, 196 (capítulo)
+- [Creación de los Montes de Piedad](../articulos/rgep-1835-10-t02-078-creacion-de-los-montes-de-piedad.md) — Revista General de la Economía Política, 1835-10, PDF 196, 197, 198 (capítulo)
+- [Medios para aumentar la seguridad del pago](../articulos/rgep-1835-10-t02-079-medios-para-aumentar-la-seguridad-del-pago.md) — Revista General de la Economía Política, 1835-10, PDF 198, 199, 200 (capítulo)
+- [Arresto personal](../articulos/rgep-1835-10-t02-080-arresto-personal.md) — Revista General de la Economía Política, 1835-10, PDF 201, 202 (capítulo)
+- [Medios para impedir el daño de los deudores](../articulos/rgep-1835-10-t02-081-medios-para-impedir-el-dano-de-los-deudores.md) — Revista General de la Economía Política, 1835-10, PDF 202, 203, 204 (capítulo)
+- [Letras de cambio y crédito](../articulos/rgep-1835-08-t01-043-letras-de-cambio-y-credito.md) — Revista General de la Economía Política, 1835-08, PDF 140, 141 (capítulo)
+- [Origen de las letras de cambio](../articulos/rgep-1835-08-t01-044-origen-de-las-letras-de-cambio.md) — Revista General de la Economía Política, 1835-08, PDF 142, 143, 144 (capítulo)
+- [Séptimo elemento](../articulos/rgep-1835-08-t01-045-septimo-elemento.md) — Revista General de la Economía Política, 1835-08, PDF 145, 146, 147 (capítulo)
+- [Aclaraciones sobre el crédito](../articulos/rgep-1835-08-t01-046-aclaraciones-sobre-el-credito.md) — Revista General de la Economía Política, 1835-08, PDF 147, 148, 149 (capítulo)
+- [Argumentos sobre el crédito](../articulos/rgep-1835-08-t01-047-argumentos-sobre-el-credito.md) — Revista General de la Economía Política, 1835-08, PDF 149, 150, 151 (capítulo)
+- [De los bancos](../articulos/rgep-1835-08-t01-048-de-los-bancos.md) — Revista General de la Economía Política, 1835-08, PDF 152, 153, 154 (capítulo)
+- [Origen de los bancos de circulación](../articulos/rgep-1835-08-t01-049-origen-de-los-bancos-de-circulacion.md) — Revista General de la Economía Política, 1835-08, PDF 155, 156, 157, 158 (capítulo)
+- [Octavo elemento](../articulos/rgep-1835-08-t01-050-octavo-elemento.md) — Revista General de la Economía Política, 1835-08, PDF 159, 160, 161 (capítulo)
+- [Objeciones sobre estos bancos](../articulos/rgep-1835-08-t01-051-objeciones-sobre-estos-bancos.md) — Revista General de la Economía Política, 1835-08, PDF 161, 162, 163 (capítulo)
+- [Precauciones que deben tomarse sobre dichos bancos](../articulos/rgep-1835-08-t01-052-precauciones-que-deben-tomarse-sobre-dichos-bancos.md) — Revista General de la Economía Política, 1835-08, PDF 163, 164, 165 (capítulo)
+- [Defectos de estos bancos](../articulos/rgep-1835-08-t01-053-defectos-de-estos-bancos.md) — Revista General de la Economía Política, 1835-08, PDF 166, 167 (capítulo)
+- [Obstáculos por falta de poder, o sea de capitales](../articulos/rgep-1835-08-t01-080-obstaculos-por-falta-de-poder-o-sea-de-capitales.md) — Revista General de la Economía Política, 1835-08, PDF 218, 219 (capítulo)

@@ -1,0 +1,84 @@
+---
+id: consumo
+materia: Consumo
+articulos_ids:
+- rgep-1835-12-t03-002
+- rgep-1835-12-t03-003
+- rgep-1835-12-t03-004
+- rgep-1835-12-t03-005
+- rgep-1835-12-t03-006
+- rgep-1835-12-t03-007
+- rgep-1835-12-t03-008
+- rgep-1835-12-t03-009
+- rgep-1835-12-t03-010
+- rgep-1835-12-t03-011
+- rgep-1835-12-t03-012
+- rgep-1835-12-t03-013
+- rgep-1835-12-t03-014
+- rgep-1835-12-t03-015
+- rgep-1835-12-t03-016
+- rgep-1835-12-t03-017
+- rgep-1835-12-t03-018
+- rgep-1835-12-t03-019
+- rgep-1835-12-t03-020
+- rgep-1835-12-t03-021
+- rgep-1835-12-t03-024
+- rgep-1835-12-t03-026
+- rgep-1835-12-t03-027
+- rgep-1835-12-t03-030
+- rgep-1835-12-t03-032
+- rgep-1835-12-t03-033
+- rgep-1835-12-t03-034
+- rgep-1835-12-t03-035
+- rgep-1835-12-t03-036
+- rgep-1835-12-t03-039
+- rgep-1835-12-t03-040
+- rgep-1835-12-t03-041
+- rgep-1835-12-t03-047
+- rgep-1835-12-t03-048
+- rgep-1835-12-t03-076
+- rgep-1835-08-t01-004
+- rgep-1835-08-t01-007
+- rgep-1835-08-t01-010
+---
+
+# Consumo
+
+- [División de este tomo tercero](../articulos/rgep-1835-12-t03-002-division-de-este-tomo-tercero.md) — Revista General de la Economía Política, 1835-12, PDF 8 (capítulo)
+- [Índole del consumo](../articulos/rgep-1835-12-t03-003-indole-del-consumo.md) — Revista General de la Economía Política, 1835-12, PDF 9, 10 (capítulo)
+- [Objetos económicos sujetos a consumo](../articulos/rgep-1835-12-t03-004-objetos-economicos-sujetos-a-consumo.md) — Revista General de la Economía Política, 1835-12, PDF 10, 11, 12, 13, 14 (capítulo)
+- [Duración y extensión de los consumos](../articulos/rgep-1835-12-t03-005-duracion-y-extension-de-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 14, 15, 16, 17 (capítulo)
+- [Cálculo de los consumos](../articulos/rgep-1835-12-t03-006-calculo-de-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 18, 19, 20, 21 (capítulo)
+- [Advertencias particulares en el cálculo de los consumos](../articulos/rgep-1835-12-t03-007-advertencias-particulares-en-el-calculo-de-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 21, 22, 23, 24, 25 (capítulo)
+- [Relaciones del consumo de las riquezas](../articulos/rgep-1835-12-t03-008-relaciones-del-consumo-de-las-riquezas.md) — Revista General de la Economía Política, 1835-12, PDF 26, 27, 28 (capítulo)
+- [Relaciones del consumo con el consumidor](../articulos/rgep-1835-12-t03-009-relaciones-del-consumo-con-el-consumidor.md) — Revista General de la Economía Política, 1835-12, PDF 28, 29, 30 (capítulo)
+- [Causas principales de la censura de los consumos](../articulos/rgep-1835-12-t03-010-causas-principales-de-la-censura-de-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 30, 31, 32, 33 (capítulo)
+- [Varias consideraciones sobre los consumos](../articulos/rgep-1835-12-t03-011-varias-consideraciones-sobre-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 34, 35, 36 (capítulo)
+- [Opiniones diversas sobre los consumos comprendidos bajo la denominación de lujo](../articulos/rgep-1835-12-t03-012-opiniones-diversas-sobre-los-consumos-comprendidos-bajo-la-denominacion-de-lujo.md) — Revista General de la Economía Política, 1835-12, PDF 37, 38, 39, 40 (capítulo)
+- [Puntos de comparación del consumo con la sociedad](../articulos/rgep-1835-12-t03-013-puntos-de-comparacion-del-consumo-con-la-sociedad.md) — Revista General de la Economía Política, 1835-12, PDF 41, 42, 43, 44 (capítulo)
+- [Objeciones contra los consumos](../articulos/rgep-1835-12-t03-014-objeciones-contra-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 45, 46 (capítulo)
+- [Propiedades del lujo](../articulos/rgep-1835-12-t03-015-propiedades-del-lujo.md) — Revista General de la Economía Política, 1835-12, PDF 46, 47, 48, 49, 50 (capítulo)
+- [Objeciones de Say contra los consumos](../articulos/rgep-1835-12-t03-016-objeciones-de-say-contra-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 50, 51, 52, 53, 54, 55 (capítulo)
+- [Objeciones de Rousseau contra los consumos](../articulos/rgep-1835-12-t03-017-objeciones-de-rousseau-contra-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 56, 57 (capítulo)
+- [Continuación de las objeciones [lección VI, capítulo 2]](../articulos/rgep-1835-12-t03-018-continuacion-de-las-objeciones-leccion-vi-capitulo-2.md) — Revista General de la Economía Política, 1835-12, PDF 57, 58, 59, 60, 61 (capítulo)
+- [Continuación de las objeciones [lección VI, capítulo 3]](../articulos/rgep-1835-12-t03-019-continuacion-de-las-objeciones-leccion-vi-capitulo-3.md) — Revista General de la Economía Política, 1835-12, PDF 61, 62 (capítulo)
+- [Consumos que dependen del grado de riqueza](../articulos/rgep-1835-12-t03-020-consumos-que-dependen-del-grado-de-riqueza.md) — Revista General de la Economía Política, 1835-12, PDF 63, 64 (capítulo)
+- [De las mercaderías extranjeras](../articulos/rgep-1835-12-t03-021-de-las-mercaderias-extranjeras.md) — Revista General de la Economía Política, 1835-12, PDF 64, 65, 66 (capítulo)
+- [Calidad de los consumos](../articulos/rgep-1835-12-t03-024-calidad-de-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 71, 72, 73 (capítulo)
+- [Influencia de la acción gubernativa sobre los consumos](../articulos/rgep-1835-12-t03-026-influencia-de-la-accion-gubernativa-sobre-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 82, 83, 84 (capítulo)
+- [Indicaciones de los consumos prohibidos](../articulos/rgep-1835-12-t03-027-indicaciones-de-los-consumos-prohibidos.md) — Revista General de la Economía Política, 1835-12, PDF 84, 85 (capítulo)
+- [Medios prácticos para disminuir los consumos](../articulos/rgep-1835-12-t03-030-medios-practicos-para-disminuir-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 89, 90, 91, 92 (capítulo)
+- [Medios para aumentar los consumos](../articulos/rgep-1835-12-t03-032-medios-para-aumentar-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 94, 95 (capítulo)
+- [Objeciones contra la acción gubernativa sobre los consumos](../articulos/rgep-1835-12-t03-033-objeciones-contra-la-accion-gubernativa-sobre-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 95, 96, 97, 98, 99, 100, 101 (capítulo)
+- [Inconvenientes en los consumos](../articulos/rgep-1835-12-t03-034-inconvenientes-en-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 101, 102, 103, 104 (capítulo)
+- [Ventajas de los consumos](../articulos/rgep-1835-12-t03-035-ventajas-de-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 104, 105 (capítulo)
+- [Opiniones de varios escritores contra los consumos](../articulos/rgep-1835-12-t03-036-opiniones-de-varios-escritores-contra-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 106, 107, 108 (capítulo)
+- [Objeciones contra el lujo](../articulos/rgep-1835-12-t03-039-objeciones-contra-el-lujo.md) — Revista General de la Economía Política, 1835-12, PDF 113, 114, 115 (capítulo)
+- [Siguen las objeciones contra el lujo](../articulos/rgep-1835-12-t03-040-siguen-las-objeciones-contra-el-lujo.md) — Revista General de la Economía Política, 1835-12, PDF 115, 116, 117, 118, 119 (capítulo)
+- [Argumentos a favor del lujo](../articulos/rgep-1835-12-t03-041-argumentos-a-favor-del-lujo.md) — Revista General de la Economía Política, 1835-12, PDF 120, 121, 122 (capítulo)
+- [Concluyen los argumentos a favor del lujo](../articulos/rgep-1835-12-t03-047-concluyen-los-argumentos-a-favor-del-lujo.md) — Revista General de la Economía Política, 1835-12, PDF 138, 139, 140, 141, 142, 143 (capítulo)
+- [Corolarios de las precedentes teorías, que pueden servir de útiles lecciones para los que condenan el lujo porque no lo pueden usar](../articulos/rgep-1835-12-t03-048-corolarios-de-las-precedentes-teorias-que-pueden-servir-de-utiles-lecciones-para-los-que-condenan-el.md) — Revista General de la Economía Política, 1835-12, PDF 143, 144, 145, 146, 147 (capítulo)
+- [Siguen las contribuciones que mas convienen a la España](../articulos/rgep-1835-12-t03-076-siguen-las-contribuciones-que-mas-convienen-a-la-espana.md) — Revista General de la Economía Política, 1835-12, PDF 233, 234, 235, 236 (capítulo)
+- [Tabla de los principales axiomas económico-políticos](../articulos/rgep-1835-08-t01-004-tabla-de-los-principales-axiomas-economico-politicos.md) — Revista General de la Economía Política, 1835-08, PDF 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54 (tabla de axiomas)
+- [Objeto de los deseos del hombre, o sea el lucro y la comodidad](../articulos/rgep-1835-08-t01-007-objeto-de-los-deseos-del-hombre-o-sea-el-lucro-y-la-comodidad.md) — Revista General de la Economía Política, 1835-08, PDF 58, 59, 60, 61 (capítulo)
+- [Del consumo de los capitales](../articulos/rgep-1835-08-t01-010-del-consumo-de-los-capitales.md) — Revista General de la Economía Política, 1835-08, PDF 68 (capítulo)
