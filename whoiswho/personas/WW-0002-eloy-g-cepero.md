@@ -123,7 +123,27 @@ fuentes:
   url: https://www.ebay.com/itm/336948366416
   tipo: Compra de segunda mano
   resumen: Oferta indexada de ejemplar usado; su disponibilidad y precio pueden cambiar.
-fecha_revision: '2026-12-22'
+- id: F14
+  titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  entidad: Smithsonian Libraries and Archives
+  url: https://www.si.edu/object/siris_sil_1056642
+  tipo: Registro bibliográfico
+  resumen: Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.
+  acceso: Registro de catálogo; el enlace directo no abrió en la consulta.
+- id: F15
+  titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  entidad: Google Books
+  url: https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC
+  tipo: Registro bibliográfico / vista previa
+  resumen: Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible.
+- id: F16
+  titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  entidad: WorldCat
+  url: https://search.worldcat.org/title/773664513
+  tipo: Catálogo colectivo
+  resumen: Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.
+  identificador: OCLC 773664513
+fecha_revision: '2026-12-23'
 nacimiento: '1945'
 lugar_nacimiento: Bahía Honda, Cuba
 emigracion: 1962-06-11, Operación Pedro Pan
@@ -180,10 +200,31 @@ obras:
   responsabilidad: Coautor
   otros_responsables:
   - Daniel Motola-Pedroso
-- titulo: 'Cubans: An Epic Journey'
+- titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
   fuente: F02
   responsabilidad: Colaborador
   resumen: Capítulo sobre la música cubana en Estados Unidos.
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  isbn: '9781935806202'
+- titulo: Popular Music
+  responsabilidad: Coautor
+  fuente: F15
+  tipo: Capítulo de libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 25, página inicial 417. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
+  otros_responsables:
+  - Sonia Frías
+- titulo: Classical Music and Ballet
+  responsabilidad: Coautor
+  fuente: F15
+  tipo: Capítulo de libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 26, página inicial 434. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
+  otros_responsables:
+  - Sonia Frías
 ---
 
 # Eloy G. Cepero
@@ -213,7 +254,9 @@ Banquero y promotor cultural nacido en Bahía Honda, establecido en Miami tras l
 - **Las Poesías de mi familia y amigos**. Autor. [Referencia F06](https://www.goodreads.com/author/list/16197654.Eloy_Cepero).
 - **Celia Cruz: 100 años inolvidables**. Autor · 2026 · ISBN 9798248424979. [Referencia F11](https://bookwire.bowker.com/books/all/cepero?pn=1&ps=20).
 - **100 años inolvidables de la Sonora Matancera: Homenaje**. Coautor · Otros responsables: Daniel Motola-Pedroso. [Referencia F06](https://www.goodreads.com/author/list/16197654.Eloy_Cepero).
-- **Cubans: An Epic Journey**. Colaborador. [Referencia F02](https://www.eloycepero.com/Resume). Capítulo sobre la música cubana en Estados Unidos.
+- **Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom**. Colaborador · 2011 · Facts About Cuban Exiles / Reedy Press · ISBN 9781935806202. [Referencia F02](https://www.eloycepero.com/Resume). Capítulo sobre la música cubana en Estados Unidos.
+- **Popular Music**. Coautor · Capítulo de libro · 2011 · Facts About Cuban Exiles / Reedy Press · Otros responsables: Sonia Frías. [Referencia F15](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 25, página inicial 417. Referencia recuperada del sumario; el texto del aporte no fue consultado.
+- **Classical Music and Ballet**. Coautor · Capítulo de libro · 2011 · Facts About Cuban Exiles / Reedy Press · Otros responsables: Sonia Frías. [Referencia F15](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 26, página inicial 434. Referencia recuperada del sumario; el texto del aporte no fue consultado.
 
 ## Fuentes documentales y localización
 
@@ -318,6 +361,29 @@ Cita Cuba 1898–1915: un viaje a través de postales, publicado en Miami en 200
 Oferta indexada de ejemplar usado; su disponibilidad y precio pueden cambiar.
 
 
+### F14 — [Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom](https://www.si.edu/object/siris_sil_1056642)
+
+**Entidad:** Smithsonian Libraries and Archives · **Tipo:** Registro bibliográfico
+
+Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.
+
+- **Acceso:** Registro de catálogo; el enlace directo no abrió en la consulta.
+
+### F15 — [Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
+
+**Entidad:** Google Books · **Tipo:** Registro bibliográfico / vista previa
+
+Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible.
+
+
+### F16 — [Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom](https://search.worldcat.org/title/773664513)
+
+**Entidad:** WorldCat · **Tipo:** Catálogo colectivo
+
+Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.
+
+- **Identificador:** OCLC 773664513
+
 ## Personalidades relacionadas
 
 - [Enrique Chía](WW-0003-enrique-chia.md)
@@ -330,6 +396,6 @@ Oferta indexada de ejemplar usado; su disponibilidad y precio pueden cambiar.
 
 Su biografía oficial indica tres libros propios; los catálogos comerciales incluyen colaboraciones. El equipo editorial sitúa el conjunto de entrevistas en alrededor de 283, cifra no corroborada en el inventario institucional y que no debe atribuirse al fondo CHC5286. Consultar el índice original de la universidad y el canal audiovisual.
 
-*Fecha de revisión bibliográfica: 2026-12-22.*
+*Fecha de revisión bibliográfica: 2026-12-23.*
 
 [Volver al índice](../INDICE.md)

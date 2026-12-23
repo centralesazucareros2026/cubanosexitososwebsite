@@ -151,6 +151,122 @@
       ]
     },
     {
+      "id": "WW-0038",
+      "nombre": "José Cancela",
+      "entrada": "Cancela, José",
+      "resumen": "Ejecutivo de medios cubanoamericano que creció en la Pequeña Habana tras llegar a Estados Unidos durante la infancia. Desarrolló una carrera en estaciones de televisión hispana, radio y gestión de operaciones de Telemundo. Su experiencia profesional contribuye a documentar la consolidación de los medios en español.",
+      "profesiones": [
+        "Ejecutivo de medios",
+        "Autor"
+      ],
+      "materias": [
+        "Televisión hispana",
+        "Radio en español",
+        "Medios de comunicación",
+        "Cubanamericanos"
+      ],
+      "lugares": [
+        "Cuba",
+        "Miami, Estados Unidos",
+        "Puerto Rico"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Jose Cancela",
+          "entidad": "Univision: historia por Rubén Soto",
+          "url": "https://univisionhistory.wordpress.com/2015/03/14/jose-cancela/",
+          "tipo": "Perfil biográfico",
+          "resumen": "Crónica de su llegada a Estados Unidos a los cuatro años y de sus funciones en Univision, Telemundo y Radio Única."
+        },
+        {
+          "id": "F02",
+          "titulo": "Telemundo executive shares insights into career in media, politics",
+          "entidad": "Cornell University",
+          "url": "https://as.cornell.edu/index.php/news/telemundo-executive-shares-insights-career-media-politics",
+          "tipo": "Noticia institucional",
+          "resumen": "Relato de una visita universitaria en la que Cancela explicó su carrera televisiva y la respuesta informativa de Telemundo Puerto Rico tras el huracán María."
+        },
+        {
+          "id": "F03",
+          "titulo": "Jose Cancela",
+          "entidad": "LinkedIn",
+          "url": "https://www.linkedin.com/in/jose-cancela-7693765",
+          "tipo": "Perfil profesional",
+          "resumen": "Perfil público del ejecutivo, útil para consultar cargos declarados por el propio profesional."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "emigracion": "Estados Unidos durante la infancia (a los cuatro años).",
+      "instituciones": [
+        "Univision",
+        "Telemundo",
+        "Radio Única"
+      ],
+      "redes_sociales": [
+        {
+          "plataforma": "LinkedIn",
+          "url": "https://www.linkedin.com/in/jose-cancela-7693765",
+          "nota": "Perfil profesional público."
+        }
+      ],
+      "relacionados": [
+        "WW-0037",
+        "WW-0009"
+      ],
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F05",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Electronic Media",
+          "responsabilidad": "Coautor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 30, página inicial 501. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Alberto Armando Vilar y Zayas",
+            "Guillermo Martínez"
+          ]
+        }
+      ]
+    },
+    {
       "id": "WW-0002",
       "nombre": "Eloy G. Cepero",
       "entrada": "Cepero, Eloy G.",
@@ -304,9 +420,35 @@
           "url": "https://www.ebay.com/itm/336948366416",
           "tipo": "Compra de segunda mano",
           "resumen": "Oferta indexada de ejemplar usado; su disponibilidad y precio pueden cambiar."
+        },
+        {
+          "id": "F14",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F15",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F16",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
         }
       ],
-      "fecha_revision": "2026-12-22",
+      "fecha_revision": "2026-12-23",
       "nacimiento": "1945",
       "lugar_nacimiento": "Bahía Honda, Cuba",
       "emigracion": "1962-06-11, Operación Pedro Pan",
@@ -383,11 +525,204 @@
           ]
         },
         {
-          "titulo": "Cubans: An Epic Journey",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
           "fuente": "F02",
           "responsabilidad": "Colaborador",
-          "resumen": "Capítulo sobre la música cubana en Estados Unidos."
+          "resumen": "Capítulo sobre la música cubana en Estados Unidos.",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202"
+        },
+        {
+          "titulo": "Popular Music",
+          "responsabilidad": "Coautor",
+          "fuente": "F15",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 25, página inicial 417. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Sonia Frías"
+          ]
+        },
+        {
+          "titulo": "Classical Music and Ballet",
+          "responsabilidad": "Coautor",
+          "fuente": "F15",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 26, página inicial 434. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Sonia Frías"
+          ]
         }
+      ]
+    },
+    {
+      "id": "WW-0046",
+      "nombre": "Raúl Eduardo Chao",
+      "entrada": "Chao, Raúl Eduardo",
+      "resumen": "Ingeniero químico, profesor y autor dedicado al estudio de la historia cubana. Tras salir de Cuba en 1959 desarrolló su carrera técnica y universitaria en el exterior, mientras publicaba libros de historia. Fue miembro de la Academia de la Historia de Cuba en el Exilio y colaborador de Herencia.",
+      "profesiones": [
+        "Ingeniero químico",
+        "Profesor",
+        "Historiador",
+        "Autor"
+      ],
+      "materias": [
+        "Historia de Cuba",
+        "Exilio cubano",
+        "Ingeniería química",
+        "Patrimonio cultural cubano"
+      ],
+      "lugares": [
+        "Cuba",
+        "Puerto Rico",
+        "Detroit, Estados Unidos",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Fallece el académico Raúl Eduardo Chao",
+          "entidad": "Academia de la Historia de Cuba en el Exilio",
+          "url": "https://blogacademiaahce.blogspot.com/2023/11/fallece-el-academico-raul-eduardo-chao.html",
+          "tipo": "Obituario institucional",
+          "resumen": "Reseña de su condición de exiliado, carrera técnica, labor historiográfica y admisión como académico numerario en 2018."
+        },
+        {
+          "id": "F02",
+          "titulo": "Presentation of Republican Cuba by Raul Chao",
+          "entidad": "Herencia Cultural Cubana",
+          "url": "https://herenciaculturalcubana.blogspot.com/2012/01/presentation-of-republican-cuba-by-raul.html?m=1",
+          "tipo": "Noticia cultural",
+          "resumen": "Documenta la presentación de uno de sus libros en Casa Bacardí con académicos del exilio."
+        },
+        {
+          "id": "F03",
+          "titulo": "Raíces Cubanas",
+          "entidad": "AllBookstores",
+          "url": "https://www.allbookstores.com/RA%C3%8DCES-CUBANAS-Spanish-Edition-RAUL/9781593882730",
+          "tipo": "Registro comercial",
+          "resumen": "Identifica una publicación de Ediciones Universal y su relación con tres obras anteriores de historia cubana."
+        },
+        {
+          "id": "F04",
+          "titulo": "Exiled Cuba",
+          "entidad": "SelgasArt / Ediciones Universal",
+          "url": "https://selgasart.blogspot.com/search/label/Ediciones%20Universal?m=0",
+          "tipo": "Presentación editorial",
+          "resumen": "Entrada que documenta una de sus crónicas de historia del exilio y otros títulos del autor."
+        },
+        {
+          "id": "F05",
+          "titulo": "Herencia, vol. 27, n.º 2",
+          "entidad": "Herencia Cultural Cubana",
+          "url": "https://herenciaculturalcubana.org/wp-content/uploads/2021/10/Herencia-27.2.pdf#page=80",
+          "tipo": "Revista",
+          "resumen": "Nota de reconocimiento a Chao y Olga Nodarse por su trabajo de preservación y difusión patrimonial."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F07",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F08",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1939",
+      "fallecimiento": "2023",
+      "emigracion": "1959",
+      "instituciones": [
+        "Academia de la Historia de Cuba en el Exilio",
+        "Herencia Cultural Cubana",
+        "University of Detroit",
+        "Universidad de Puerto Rico"
+      ],
+      "nombre_alternativo": [
+        "Raúl Chao"
+      ],
+      "formacion": [
+        "Doctorado, Johns Hopkins University."
+      ],
+      "trayectoria": [
+        "Docencia, dirección de departamentos de ingeniería y consultoría técnica.",
+        "Académico numerario desde 2018."
+      ],
+      "reconocimientos": [
+        "Premio Herencia, anunciado en Herencia vol. 27 n.º 2."
+      ],
+      "obras": [
+        {
+          "titulo": "Republican Cuba",
+          "responsabilidad": "Autor",
+          "fuente": "F02",
+          "tipo": "Libro"
+        },
+        {
+          "titulo": "Raíces Cubanas",
+          "responsabilidad": "Autor",
+          "fuente": "F03",
+          "tipo": "Libro",
+          "anio": "2015",
+          "editorial": "Ediciones Universal",
+          "isbn": "9781593882730"
+        },
+        {
+          "titulo": "Colonial Cuba",
+          "responsabilidad": "Autor",
+          "fuente": "F03",
+          "tipo": "Libro"
+        },
+        {
+          "titulo": "Exiled Cuba: A Chronicle of the Years of Exile from 1959 to the Present",
+          "responsabilidad": "Autor",
+          "fuente": "F04",
+          "tipo": "Libro"
+        },
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F07",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "The Cuban Nation",
+          "responsabilidad": "Autor del epílogo",
+          "fuente": "F07",
+          "tipo": "Contribución a libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Epílogo, página inicial 695. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        }
+      ],
+      "relacionados": [
+        "WW-0032"
       ]
     },
     {
@@ -517,6 +852,165 @@
         }
       ],
       "nota": "El obituario familiar indica fallecimiento el 16 de diciembre de 2026. Una noticia periodística lo sitúa en la noche del día 15; se adopta la fecha de la familia."
+    },
+    {
+      "id": "WW-0030",
+      "nombre": "Juan M. Clark",
+      "entrada": "Clark, Juan M.",
+      "resumen": "Sociólogo cubano cuya investigación en Estados Unidos se centró en las migraciones de la isla y la situación de los derechos humanos. Fue profesor en Miami Dade College y reunió testimonios y documentación del exilio. Su obra incluye estudios extensos sobre la transformación social de Cuba después de 1959.",
+      "profesiones": [
+        "Sociólogo",
+        "Profesor",
+        "Autor"
+      ],
+      "materias": [
+        "Exilio cubano",
+        "Migraciones cubanas",
+        "Derechos humanos",
+        "Sociología"
+      ],
+      "lugares": [
+        "Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Interview with Juan M. Clark",
+          "entidad": "Cuban Heritage Collection, University of Miami",
+          "url": "https://digitalcollections.library.miami.edu/digital/collection/chc5212/id/595/",
+          "tipo": "Entrevista / inventario",
+          "resumen": "Descripción de una entrevista recogida por el proyecto Luis J. Botifoll, con información sobre investigación académica y experiencia personal.",
+          "signatura": "5212.0053"
+        },
+        {
+          "id": "F02",
+          "titulo": "Juan M. Clark, perfil curricular",
+          "entidad": "Miami-Dade County",
+          "url": "https://www.miamidade.gov/govaction/legistarfiles/Matters/Y2007/071250.pdf#page=2",
+          "tipo": "Documento institucional",
+          "resumen": "Currículo presentado ante el condado que enumera docencia, proyectos de investigación y actividades profesionales."
+        },
+        {
+          "id": "F03",
+          "titulo": "Juan Clark, Cuba scholar and Bay of Pigs vet, dies",
+          "entidad": "Miami Dade College / Miami Herald",
+          "url": "https://www.mdc.edu/main/images/JuanClarkCubascholarandBayofPigsvetdies_tcm6-76369.pdf",
+          "tipo": "Obituario",
+          "resumen": "Artículo de prensa conservado por el centro universitario; contextualiza su investigación social y sus publicaciones."
+        },
+        {
+          "id": "F04",
+          "titulo": "Juan M. Clark",
+          "entidad": "Amigos del País / Guaracabuya",
+          "url": "https://amigospais-guaracabuya.org/g_clark.php",
+          "tipo": "Perfil biográfico",
+          "resumen": "Describe su doctorado en sociología y los principales temas de su producción bibliográfica."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cuban Refugee Center Records",
+          "entidad": "Cuban Heritage Collection, University of Miami",
+          "url": "https://atom.library.miami.edu/downloads/chc0218.pdf",
+          "tipo": "Inventario archivístico",
+          "resumen": "Guía de documentos del centro de atención a refugiados; recoge la intervención de Clark en la transferencia de sus fondos a la universidad.",
+          "signatura": "CHC0218"
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F07",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F08",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1938",
+      "fallecimiento": "2013",
+      "instituciones": [
+        "Miami Dade College",
+        "University of Florida",
+        "Cuban Heritage Collection"
+      ],
+      "formacion": [
+        "Doctorado en Sociología, University of Florida (1975)."
+      ],
+      "nombre_alternativo": [
+        "Juan Clark",
+        "Johnny Clark"
+      ],
+      "obras": [
+        {
+          "titulo": "Cuba, mito y realidad: testimonios de un pueblo",
+          "responsabilidad": "Autor",
+          "fuente": "F03",
+          "anio": "1990",
+          "tipo": "Libro"
+        },
+        {
+          "titulo": "The Exodus from Revolutionary Cuba (1959–1974): A Sociological Analysis",
+          "responsabilidad": "Autor",
+          "fuente": "F04",
+          "anio": "1975",
+          "tipo": "Tesis doctoral"
+        },
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F07",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Executions and Political Prisoners",
+          "responsabilidad": "Autor",
+          "fuente": "F07",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 14, página inicial 213. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        },
+        {
+          "titulo": "The Defense of Human Rights by the Exiles",
+          "responsabilidad": "Autor",
+          "fuente": "F07",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 15, página inicial 238. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        },
+        {
+          "titulo": "Human Rights Violations in Cuba",
+          "responsabilidad": "Autor del apéndice",
+          "fuente": "F07",
+          "tipo": "Contribución a libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Apéndice IV, página inicial 734. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        }
+      ]
     },
     {
       "id": "WW-0027",
@@ -688,9 +1182,35 @@
           "tipo": "Entrevista",
           "resumen": "Conversación de 2018 que proporciona un testimonio profesional de su trabajo y su formación.",
           "id": "F02"
+        },
+        {
+          "id": "F03",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
         }
       ],
-      "fecha_revision": "2026-12-22",
+      "fecha_revision": "2026-12-23",
       "lugar_nacimiento": "La Habana, Cuba",
       "formacion": [
         "Doctorado en lenguas romances, University of Pennsylvania (1980); tesis sobre Octavio Paz."
@@ -719,6 +1239,25 @@
           "responsabilidad": "Colaboradora",
           "anio": 2008,
           "resumen": "Obra colectiva de referencia sobre el español en Estados Unidos."
+        },
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F04",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Cuba’s Wandering Literature",
+          "responsabilidad": "Autor",
+          "fuente": "F04",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 21, página inicial 334. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
     },
@@ -844,6 +1383,111 @@
           "responsabilidad": "Autor",
           "anio": 1999,
           "resumen": "Referencia cartográfica registrada en el repertorio bibliográfico de la asociación."
+        }
+      ]
+    },
+    {
+      "id": "WW-0044",
+      "nombre": "Carlos Curbelo",
+      "entrada": "Curbelo, Carlos",
+      "resumen": "Político estadounidense nacido en Miami, hijo de refugiados cubanos. Estudió en University of Miami, trabajó en comunicación y asuntos públicos, integró la junta escolar de Miami-Dade y representó al sur de Florida en la Cámara de Representantes federal. Su inclusión refleja la continuidad intergeneracional de la comunidad del exilio.",
+      "profesiones": [
+        "Político",
+        "Comunicador",
+        "Autor"
+      ],
+      "materias": [
+        "Cubanamericanos",
+        "Política estadounidense",
+        "Exilio cubano",
+        "Participación cívica"
+      ],
+      "lugares": [
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Curbelo, Carlos",
+          "entidad": "U.S. House of Representatives, History, Art & Archives",
+          "url": "https://history.house.gov/People/Detail/15032409531",
+          "tipo": "Registro biográfico institucional",
+          "resumen": "Ficha histórica del exrepresentante federal con origen, formación y trayectoria pública."
+        },
+        {
+          "id": "F02",
+          "titulo": "Carlos Curbelo",
+          "entidad": "Harvard Institute of Politics",
+          "url": "https://iop.harvard.edu/fellows/carlos-curbelo",
+          "tipo": "Perfil institucional",
+          "resumen": "Descripción de su origen familiar cubano, carrera en comunicación y servicio en el Congreso."
+        },
+        {
+          "id": "F03",
+          "titulo": "Carlos Curbelo",
+          "entidad": "U.S. House of Representatives",
+          "url": "https://docs.house.gov/meetings/HA/HA08/20220428/114642/HHRG-117-HA08-Bio-CurbeloC-20220428.pdf",
+          "tipo": "Documento institucional",
+          "resumen": "Currículo público para una comparecencia congresual; acredita su participación previa en la junta escolar y la Cámara."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1980-03-01",
+      "lugar_nacimiento": "Miami, Estados Unidos",
+      "formacion": [
+        "University of Miami."
+      ],
+      "instituciones": [
+        "U.S. House of Representatives",
+        "Miami-Dade County School Board",
+        "Harvard Institute of Politics"
+      ],
+      "nota": "Descendiente de exiliados cubanos nacido en Estados Unidos. No emigró personalmente de Cuba.",
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F05",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Exiles in U.S. Politics",
+          "responsabilidad": "Autor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 38, página inicial 656. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
     },
@@ -1378,6 +2022,119 @@
       ]
     },
     {
+      "id": "WW-0045",
+      "nombre": "José Ramón Garrigó",
+      "entrada": "Garrigó, José Ramón",
+      "resumen": "Banquero y participante en organizaciones cívicas del exilio cubano en Miami. Fuentes de época lo identifican como vicepresidente de Pan American Bank y dirigente de una asociación empresarial. Su actividad ayuda a documentar tanto el desarrollo financiero como la integración social de los refugiados de la primera etapa del exilio.",
+      "profesiones": [
+        "Banquero",
+        "Dirigente cívico",
+        "Autor"
+      ],
+      "materias": [
+        "Banca",
+        "Organizaciones cívicas",
+        "Exilio cubano",
+        "Empresarios cubanos"
+      ],
+      "lugares": [
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Hombres de empresa rinden tributo a The Voice",
+          "entidad": "St. Thomas University Library",
+          "url": "https://repository.stu.edu/ulma/va/3005/1970/09-11-1970.pdf#page=24",
+          "tipo": "Hemeroteca digital",
+          "resumen": "Crónica de 1970 que registra su función de vicepresidente de Pan American Bank y su actividad en la asociación interamericana empresarial."
+        },
+        {
+          "id": "F02",
+          "titulo": "Voice of Readers, 17 de julio de 1970",
+          "entidad": "St. Thomas University Library",
+          "url": "https://repository.stu.edu/ulma/va/3005/1970/07-17-1970.pdf#page=4",
+          "tipo": "Carta publicada",
+          "resumen": "Carta firmada por Garrigó en la que se identifica como cubano y defiende a la comunidad refugiada."
+        },
+        {
+          "id": "F03",
+          "titulo": "Exiliados cubanos preparan homenaje al Arzobispo Carroll",
+          "entidad": "St. Thomas University Library",
+          "url": "https://repository.stu.edu/ulma/va/3005/1973/11-03-1972.pdf#page=20",
+          "tipo": "Hemeroteca digital",
+          "resumen": "Noticia histórica que lo identifica entre los organizadores de un reconocimiento de los refugiados al arzobispo de Miami."
+        },
+        {
+          "id": "F04",
+          "titulo": "2024 Hall of Fame Honorees",
+          "entidad": "Cuban Banking Study Group",
+          "url": "https://cubanbankingstudygroup.com/wp-content/uploads/2024/08/CBSG-2024-HONOREES.pdf#page=1",
+          "tipo": "Reconocimiento institucional",
+          "resumen": "Programa del homenaje de 2024 que incluye a José Ramón Garrigó entre las figuras distinguidas de la banca."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F07",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nombre_alternativo": [
+        "José R. Garrigó"
+      ],
+      "instituciones": [
+        "Pan American Bank",
+        "Asociación Interamericana de Hombres de Empresa",
+        "Cuban Banking Study Group"
+      ],
+      "reconocimientos": [
+        "Hall of Fame, Cuban Banking Study Group (2024)."
+      ],
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F06",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Exile Civic and Social Organizations",
+          "responsabilidad": "Autor",
+          "fuente": "F06",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 39, página inicial 671. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        }
+      ]
+    },
+    {
       "id": "WW-0013",
       "nombre": "Orlando González Esteva",
       "entrada": "González Esteva, Orlando",
@@ -1504,6 +2261,109 @@
       ]
     },
     {
+      "id": "WW-0036",
+      "nombre": "Armando I. González",
+      "entrada": "González, Armando I.",
+      "resumen": "Ingeniero mecánico cubano que emigró a Estados Unidos en 1968 y trabajó durante más de tres décadas en el Miami Herald. Apoyó la modernización de sus instalaciones de impresión y llegó a dirigir el área de ingeniería. Tras retirarse escribió textos de opinión y participó en FACE.",
+      "profesiones": [
+        "Ingeniero",
+        "Autor",
+        "Colaborador de prensa"
+      ],
+      "materias": [
+        "Prensa escrita",
+        "Ingeniería mecánica",
+        "Exilio cubano",
+        "Medios de comunicación"
+      ],
+      "lugares": [
+        "Cárdenas, Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Armando I. Gonzalez, obituary",
+          "entidad": "Miami Herald / Legacy",
+          "url": "https://www.legacy.com/us/obituaries/herald/name/armando-gonzalez-obituary?id=32099424",
+          "tipo": "Obituario",
+          "resumen": "Semblanza familiar publicada en el Herald que acredita su formación, emigración, dirección de ingeniería y participación en FACE."
+        },
+        {
+          "id": "F02",
+          "titulo": "La despedida del periodista cubano Carlos Alberto Montaner",
+          "entidad": "Entelevisión",
+          "url": "https://entelevision.com/noticia.php?id=303652&url=la-despedida-del-periodista-cubano-carlos-alberto-montaner-en-mi-ultima-columna%2F",
+          "tipo": "Artículo testimonial",
+          "resumen": "Texto de Montaner que menciona a Armando González entre las personas relacionadas con los primeros años de El Nuevo Herald."
+        },
+        {
+          "id": "F03",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1939-12-28",
+      "fallecimiento": "2021-12-20",
+      "lugar_nacimiento": "Cárdenas, Cuba",
+      "emigracion": "Estados Unidos, 1968",
+      "formacion": [
+        "Ingeniería Mecánica, Louisiana State University (1960)."
+      ],
+      "instituciones": [
+        "The Miami Herald",
+        "El Nuevo Herald",
+        "Facts About Cuban Exiles (FACE)"
+      ],
+      "nombre_alternativo": [
+        "Armando González",
+        "Manny Gonzalez"
+      ],
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F04",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Print Media",
+          "responsabilidad": "Autor",
+          "fuente": "F04",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 29, página inicial 486. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        }
+      ]
+    },
+    {
       "id": "WW-0016",
       "nombre": "Luisa María Güell",
       "entrada": "Güell, Luisa María",
@@ -1614,6 +2474,141 @@
           "responsabilidad": "Intérprete",
           "tipo": "Canción"
         }
+      ]
+    },
+    {
+      "id": "WW-0040",
+      "nombre": "Federico R. Justiniani",
+      "entrada": "Justiniani, Federico R.",
+      "resumen": "Médico internista y educador cubano que se estableció en Miami en 1964. Trabajó en Mount Sinai y en la formación de profesionales de la medicina. Paralelamente investigó la evolución histórica de los hospitales habaneros y dejó un relato autobiográfico de su trayectoria.",
+      "profesiones": [
+        "Médico",
+        "Profesor",
+        "Historiador",
+        "Autor"
+      ],
+      "materias": [
+        "Medicina",
+        "Educación médica",
+        "Hospitales de La Habana",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Federico R. Justiniani, obituary",
+          "entidad": "Dignity Memorial",
+          "url": "https://www.dignitymemorial.com/obituaries/miami-fl/federico-justiniani-13052818",
+          "tipo": "Obituario",
+          "resumen": "Documento familiar con fechas vitales, formación médica, emigración y carrera hospitalaria."
+        },
+        {
+          "id": "F02",
+          "titulo": "Apuntes para la historia de los hospitales de La Habana",
+          "entidad": "Centro Cultural Cubano de Nueva York",
+          "url": "https://www.cubanculturalcenter.org/events/2021/04/apuntes-para-la-historia-de-los-hospitales-de-la-habana/",
+          "tipo": "Presentación de libro",
+          "resumen": "Presentación del estudio del autor sobre las instituciones hospitalarias de la capital cubana y su propio recorrido profesional."
+        },
+        {
+          "id": "F03",
+          "titulo": "Historia de los cementerios de Cuba",
+          "entidad": "Asociación Nacional de Educadores Cubano-Americanos / Wenceslao Cruz",
+          "url": "https://www.youtube.com/watch?v=WylHqZJT6Aw",
+          "tipo": "Conferencia audiovisual",
+          "resumen": "Conferencia presentada por NACAE; la descripción documenta su labor de formación médica y actividad intelectual."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1929-08-15",
+      "fallecimiento": "2026-09-26",
+      "lugar_nacimiento": "Cuba",
+      "emigracion": "Estados Unidos, 1964",
+      "formacion": [
+        "Medicina, Universidad de La Habana.",
+        "Residencia en Medicina Interna, Hospital General Calixto García."
+      ],
+      "instituciones": [
+        "Mount Sinai Medical Center",
+        "University of Miami",
+        "Asociación Nacional de Educadores Cubano-Americanos"
+      ],
+      "obras": [
+        {
+          "titulo": "Apuntes para la historia de los hospitales de La Habana",
+          "responsabilidad": "Autor",
+          "fuente": "F02",
+          "tipo": "Libro"
+        },
+        {
+          "titulo": "Memories: An Illustrated Autobiography",
+          "responsabilidad": "Autor",
+          "fuente": "F01",
+          "tipo": "Autobiografía"
+        },
+        {
+          "titulo": "Historia de los cementerios de Cuba",
+          "responsabilidad": "Autor",
+          "fuente": "F03",
+          "tipo": "Conferencia"
+        },
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F05",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Education",
+          "responsabilidad": "Coautor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 36, página inicial 606. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Rogelio A. de la Torre",
+            "Eduardo Zayas-Bazán Loret de Mola"
+          ]
+        }
+      ],
+      "relacionados": [
+        "WW-0042",
+        "WW-0041"
       ]
     },
     {
@@ -1922,9 +2917,35 @@
           "url": "https://miamibookfair.com/es/event/william-navarrete-presenta-como-el-ave-fenix-ii-50-historias-de-cuba-en-exilio/",
           "tipo": "Referencia de entrevista",
           "resumen": "Identifica a Aida Levitán entre los entrevistados de Florida incluidos en el segundo volumen del proyecto de William Navarrete."
+        },
+        {
+          "id": "F07",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F08",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F09",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
         }
       ],
-      "fecha_revision": "2026-12-22",
+      "fecha_revision": "2026-12-23",
       "nombre_alternativo": [
         "Aida T. Levitan",
         "Aida Levitán"
@@ -1945,6 +2966,123 @@
       ],
       "relacionados": [
         "WW-0006"
+      ],
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F08",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Advertising and Public Relations",
+          "responsabilidad": "Autor",
+          "fuente": "F08",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 31, página inicial 522. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        }
+      ]
+    },
+    {
+      "id": "WW-0034",
+      "nombre": "Roly Martín",
+      "entrada": "Martín, Roly",
+      "resumen": "Locutor y comentarista de deportes en medios hispanos de Miami. Es conocido por su amplia trayectoria en las transmisiones radiofónicas en español del equipo Miami Dolphins. En su colaboración para FACE aborda la historia del deporte cubano.",
+      "profesiones": [
+        "Locutor",
+        "Comentarista deportivo",
+        "Autor"
+      ],
+      "materias": [
+        "Deportes cubanos",
+        "Radio en español",
+        "Fútbol americano"
+      ],
+      "lugares": [
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Miami Dolphins Announce 2020 Broadcast Team",
+          "entidad": "Miami Dolphins",
+          "url": "https://www.miamidolphins.com/news/jason-taylor-joins-dolphins-radio-broadcast-team",
+          "tipo": "Comunicado institucional",
+          "resumen": "Anuncio del equipo de transmisiones de la temporada 2020; identifica a Martín como narrador en español."
+        },
+        {
+          "id": "F02",
+          "titulo": "iHM, Dolphins Ink Multi-Year Spanish Language Broadcast Deal",
+          "entidad": "Radio Online",
+          "url": "https://news.radio-online.com/articles/n43784/iHM-Dolphins-Ink-Multi-Year-Spanish-Language-Broadcast-Deal",
+          "tipo": "Prensa especializada",
+          "resumen": "Resume su incorporación al equipo de radio de los Dolphins en 1985 y la evolución de sus funciones."
+        },
+        {
+          "id": "F03",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "instituciones": [
+        "Miami Dolphins",
+        "Univision Deportes Radio"
+      ],
+      "nombre_alternativo": [
+        "Roly Martin"
+      ],
+      "trayectoria": [
+        "Integró el equipo de radio de los Dolphins desde 1985 y asumió funciones de narración y comentarios."
+      ],
+      "nota": "La trayectoria radiofónica está confirmada; no se incorporan fecha ni lugar de nacimiento por faltar una referencia institucional fiable.",
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F04",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Cuban Sports Before and After the Revolution",
+          "responsabilidad": "Autor",
+          "fuente": "F04",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 27, página inicial 443. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        }
       ]
     },
     {
@@ -2015,9 +3153,26 @@
           "tipo": "Noticia audiovisual",
           "resumen": "Obituario televisivo que recuerda su trabajo en medios del sur de Florida.",
           "id": "F05"
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F07",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
         }
       ],
-      "fecha_revision": "2026-12-22",
+      "fecha_revision": "2026-12-23",
       "nacimiento": "1941-07-11",
       "lugar_nacimiento": "La Habana, Cuba",
       "fallecimiento": "2022-02-13",
@@ -2051,6 +3206,116 @@
             "Sam Verdeja"
           ],
           "editorial": "FACE"
+        },
+        {
+          "titulo": "Cuba: Before the Revolution",
+          "responsabilidad": "Coautor",
+          "fuente": "F07",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 1, página inicial 5. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Batista Flees, Castro Takes Over",
+          "responsabilidad": "Coautor",
+          "fuente": "F07",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 3, página inicial 30. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "The First Exiles",
+          "responsabilidad": "Coautor",
+          "fuente": "F07",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 4, página inicial 47. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "The Missile Crisis",
+          "responsabilidad": "Coautor",
+          "fuente": "F07",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 8, página inicial 102. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Camarioca to the Diálogo",
+          "responsabilidad": "Coautor",
+          "fuente": "F07",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 9, página inicial 122. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Not My-Ami",
+          "responsabilidad": "Coautor",
+          "fuente": "F07",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 11, página inicial 159. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Silvia M. Unzueta"
+          ]
+        },
+        {
+          "titulo": "Balseros",
+          "responsabilidad": "Coautor",
+          "fuente": "F07",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 12, página inicial 175. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Francisco Rodríguez",
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Elián",
+          "responsabilidad": "Coautor",
+          "fuente": "F07",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 13, página inicial 192. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Electronic Media",
+          "responsabilidad": "Coautor",
+          "fuente": "F07",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 30, página inicial 501. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Alberto Armando Vilar y Zayas",
+            "José Cancela"
+          ]
         }
       ]
     },
@@ -2133,9 +3398,35 @@
           "tipo": "Perfil / artículos",
           "resumen": "Información del autor y sus trabajos publicados en la revista académica.",
           "id": "F06"
+        },
+        {
+          "id": "F07",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F08",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F09",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
         }
       ],
-      "fecha_revision": "2026-12-22",
+      "fecha_revision": "2026-12-23",
       "nacimiento": "1943-04-03",
       "lugar_nacimiento": "La Habana, Cuba",
       "fallecimiento": "2023-06-29",
@@ -2195,6 +3486,133 @@
           "anio": 2015,
           "isbn": "9789876283694",
           "editorial": "Edhasa"
+        },
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F08",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Introduction",
+          "responsabilidad": "Autor de la introducción",
+          "fuente": "F08",
+          "tipo": "Contribución a libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Introducción, página inicial xiii. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        }
+      ]
+    },
+    {
+      "id": "WW-0043",
+      "nombre": "René V. Murai",
+      "entrada": "Murai, René V.",
+      "resumen": "Abogado nacido en La Habana que desarrolló su práctica profesional en Estados Unidos, con especial atención al derecho empresarial, bancario e inmobiliario. Ha participado en organizaciones jurídicas y cívicas de Florida y en la gobernanza de instituciones de salud.",
+      "profesiones": [
+        "Abogado",
+        "Autor"
+      ],
+      "materias": [
+        "Derecho",
+        "Banca",
+        "Profesionales cubanos",
+        "Organizaciones cívicas"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Nueva York, Estados Unidos",
+        "Coral Gables, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Rene Murai, Partner",
+          "entidad": "Avila Law",
+          "url": "https://avilalaw.com/lawyers/rene-murai/",
+          "tipo": "Perfil profesional oficial",
+          "resumen": "Biografía profesional con estudios universitarios, empleo en bufetes y responsabilidades en entidades cívicas."
+        },
+        {
+          "id": "F02",
+          "titulo": "Mr. Rene V. Murai",
+          "entidad": "Lawyers.com",
+          "url": "https://www.lawyers.com/miami/florida/rene-v-murai-807681-a/",
+          "tipo": "Directorio profesional",
+          "resumen": "Registro que proporciona lugar y fecha de nacimiento, formación jurídica y asociación profesional."
+        },
+        {
+          "id": "F03",
+          "titulo": "Rene Murai, Esq., Elected Chairman of the Board",
+          "entidad": "Nicklaus Children's Hospital",
+          "url": "https://legacy.nicklauschildrens.org/news-and-events/press-releases/rene-murai%2C-esq-%2C-elected-chairman-of-the-board-fo?lang=en",
+          "tipo": "Comunicado institucional",
+          "resumen": "Anuncio de su elección para dirigir el consejo de Miami Children's Hospital."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1945-03-11",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "formacion": [
+        "B.A., Brown University.",
+        "J.D., Columbia University Law School."
+      ],
+      "instituciones": [
+        "Avila Law",
+        "Cuban American Bar Association",
+        "Miami Children's Hospital",
+        "Florida Bar Foundation"
+      ],
+      "sitio_web": "https://avilalaw.com/lawyers/rene-murai/",
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F05",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Lawyers and Judges",
+          "responsabilidad": "Autor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 37, página inicial 636. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
     },
@@ -2347,6 +3765,104 @@
           "titulo": "Cuba Spleen",
           "fuente": "F01",
           "responsabilidad": "Autor"
+        }
+      ]
+    },
+    {
+      "id": "WW-0032",
+      "nombre": "Olga Isabel Nodarse",
+      "entrada": "Nodarse, Olga Isabel",
+      "resumen": "Tasadora de artes plásticas y coleccionista cubana. Ha contribuido a preservar libros antiguos y documentos sobre Cuba junto con Raúl Eduardo Chao. Su capítulo en la obra de FACE introduce la dimensión de las artes visuales en el repertorio del exilio.",
+      "profesiones": [
+        "Tasadora de arte",
+        "Coleccionista",
+        "Autora"
+      ],
+      "materias": [
+        "Artes plásticas",
+        "Coleccionismo",
+        "Patrimonio cultural cubano"
+      ],
+      "lugares": [
+        "Cuba",
+        "Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Herencia, vol. 27, n.º 2",
+          "entidad": "Herencia Cultural Cubana",
+          "url": "https://herenciaculturalcubana.org/wp-content/uploads/2021/10/Herencia-27.2.pdf#page=80",
+          "tipo": "Revista",
+          "resumen": "Página que identifica a Nodarse Chao como profesional de tasación artística y coleccionista, al anunciar los reconocimientos de Herencia."
+        },
+        {
+          "id": "F02",
+          "titulo": "The Voice, 9 de agosto de 1963",
+          "entidad": "St. Thomas University Library",
+          "url": "https://repository.stu.edu/ulma/va/3005/1963/08-09-1963.pdf#page=24",
+          "tipo": "Hemeroteca digital",
+          "resumen": "Noticia sobre Olga Nodarse, estudiante cubana de Trinity College, y su participación en organizaciones estudiantiles. Es una atribución probable, no se incorpora como formación definitiva."
+        },
+        {
+          "id": "F03",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nombre_alternativo": [
+        "Olga I. Nodarse",
+        "Olga Isabel Nodarse Chao",
+        "Olga Nodarse Chao"
+      ],
+      "instituciones": [
+        "Herencia Cultural Cubana"
+      ],
+      "nota": "El vínculo con la estudiante de igual nombre de 1963 queda pendiente de confirmar; no se atribuyen estudios concretos.",
+      "relacionados": [
+        "WW-0046"
+      ],
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F04",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Plastic Arts",
+          "responsabilidad": "Autor",
+          "fuente": "F04",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 22, página inicial 355. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
     },
@@ -2587,6 +4103,734 @@
           "fuente": "F04",
           "responsabilidad": "Autor",
           "anio": 2023
+        }
+      ]
+    },
+    {
+      "id": "WW-0035",
+      "nombre": "Marcos Antonio Ramos",
+      "entrada": "Ramos, Marcos Antonio",
+      "resumen": "Historiador, ministro religioso y ensayista nacido en Matanzas. Su labor intelectual en Estados Unidos se ha centrado en la historia de las islas del Caribe de lengua española y en las tradiciones religiosas de la región. Ha participado en proyectos de investigación, revistas y academias vinculados al patrimonio hispano.",
+      "profesiones": [
+        "Historiador",
+        "Clérigo",
+        "Profesor",
+        "Ensayista"
+      ],
+      "materias": [
+        "Historia de Cuba",
+        "Religión",
+        "Historia de las Antillas",
+        "Patrimonio cultural cubano"
+      ],
+      "lugares": [
+        "Colón, Matanzas, Cuba",
+        "Estados Unidos",
+        "República Dominicana"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Marcos Antonio Ramos",
+          "entidad": "Academia Norteamericana de la Lengua Española",
+          "url": "https://www.anle.us/nuestra-academia/miembros/academicos-de-numero/marcos-antonio-ramos/",
+          "tipo": "Perfil institucional",
+          "resumen": "Currículo académico con datos sobre su especialidad, producción escrita y participación en instituciones culturales."
+        },
+        {
+          "id": "F02",
+          "titulo": "Marcos Antonio Ramos",
+          "entidad": "Asociación de Academias de la Lengua Española",
+          "url": "https://temporalweb.asale.org/academico/marcos-antonio-ramos",
+          "tipo": "Perfil institucional",
+          "resumen": "Presentación de sus estudios sobre la historia antillana, religión y relaciones entre Cuba y República Dominicana."
+        },
+        {
+          "id": "F03",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1944",
+      "lugar_nacimiento": "Colón, Matanzas, Cuba",
+      "formacion": [
+        "Doctorado en Historia y Teología."
+      ],
+      "instituciones": [
+        "Academia Norteamericana de la Lengua Española",
+        "Real Academia Española",
+        "Herencia Cultural Cubana",
+        "University of Miami"
+      ],
+      "reconocimientos": [
+        "Premio Nacional de Periodismo por reportaje internacional, Santo Domingo (1989)."
+      ],
+      "obras": [
+        {
+          "titulo": "Historia General de América Latina, volumen VII",
+          "responsabilidad": "Colaborador",
+          "fuente": "F01",
+          "tipo": "Libro",
+          "editorial": "Trotta / UNESCO"
+        },
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F04",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Religion",
+          "responsabilidad": "Autor",
+          "fuente": "F04",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 28, página inicial 467. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        }
+      ]
+    },
+    {
+      "id": "WW-0033",
+      "nombre": "Alejandro Ríos",
+      "entrada": "Ríos, Alejandro",
+      "resumen": "Crítico de cine y periodista habanero radicado en Estados Unidos desde 1992. Ha promovido la circulación de obras cinematográficas cubanas en Miami mediante programación de festivales, columnas sobre cultura y espacios televisivos. Su trabajo permite estudiar el cine cubano dentro y fuera de la isla.",
+      "profesiones": [
+        "Crítico de cine",
+        "Periodista",
+        "Curador",
+        "Autor"
+      ],
+      "materias": [
+        "Cine cubano",
+        "Documentales",
+        "Periodismo cultural",
+        "Festivales de cine"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Alejandro Ríos",
+          "entidad": "Miami Book Fair",
+          "url": "https://miamibookfair.com/es/mbf-author/alejandro-rios/",
+          "tipo": "Perfil institucional",
+          "resumen": "Presentación del periodista que identifica su trabajo en el Festival de Cine de Miami, la prensa y la televisión."
+        },
+        {
+          "id": "F02",
+          "titulo": "Alejandro Ríos",
+          "entidad": "Editorial Hypermedia",
+          "url": "https://editorialhypermedia.com/autores/alejandro-rios/",
+          "tipo": "Perfil editorial",
+          "resumen": "Semblanza que aporta datos de nacimiento, exilio y actividad profesional en Miami Dade College."
+        },
+        {
+          "id": "F03",
+          "titulo": "La mirada indiscreta",
+          "entidad": "Editorial Hypermedia",
+          "url": "https://editorialhypermedia.com/wp-content/uploads/2024/11/La-mirada-indiscreta-Alejandro-Rios-Interior.pdf#page=3",
+          "tipo": "Vista previa editorial",
+          "resumen": "Documento de presentación de su libro y trayectoria como comentarista cinematográfico."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1952",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "emigracion": "Estados Unidos, 1992",
+      "instituciones": [
+        "Miami Dade College",
+        "Miami Film Festival",
+        "Miami Book Fair",
+        "El Nuevo Herald",
+        "AméricaTeVé",
+        "CubaNet"
+      ],
+      "obras": [
+        {
+          "titulo": "La mirada indiscreta",
+          "responsabilidad": "Autor",
+          "fuente": "F03",
+          "tipo": "Libro"
+        },
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F05",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Movies and Documentaries",
+          "responsabilidad": "Autor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 24, página inicial 398. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        }
+      ]
+    },
+    {
+      "id": "WW-0028",
+      "nombre": "Francisco Rodríguez",
+      "entrada": "Rodríguez, Francisco",
+      "resumen": "Comentarista de medios de difusión y colaborador editorial del proyecto de FACE sobre el exilio cubano. Sus aportes bibliográficos abarcan historia de la emigración, actividad empresarial y teatro. La documentación disponible permite establecer la autoría, pero no reconstruir aún su biografía personal.",
+      "profesiones": [
+        "Comentarista",
+        "Autor"
+      ],
+      "materias": [
+        "Exilio cubano",
+        "Historia de Cuba",
+        "Empresarios cubanos",
+        "Teatro"
+      ],
+      "lugares": [
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Cubans: An Epic Journey",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico",
+          "resumen": "La descripción editorial identifica a Rodríguez como comentarista de medios y participante en la obra colectiva."
+        },
+        {
+          "id": "F02",
+          "titulo": "Conversando con Aida Levitan",
+          "entidad": "Baquiana",
+          "url": "https://baquiana.com/xxiv-125-126-enero-junio-2023-entrevista-i/",
+          "tipo": "Entrevista",
+          "resumen": "Levitan sitúa a Rodríguez entre los colaboradores de la iniciativa editorial de FACE."
+        },
+        {
+          "id": "F03",
+          "titulo": "Presentación de Cuba: Chronological History",
+          "entidad": "Yendi Valdes / FACE",
+          "url": "https://www.linkedin.com/posts/yendiism_thank-you-to-all-who-attended-last-night-activity-7174777398624710656-LXCR",
+          "tipo": "Anuncio institucional",
+          "resumen": "Publicación de la presentación de la cronología de Verdeja y Leonardo Rodríguez; identifica a Francisco Rodríguez como responsable del prefacio."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "instituciones": [
+        "Facts About Cuban Exiles (FACE)"
+      ],
+      "nota": "Registro de un colaborador documental. El lugar de nacimiento y su condición migratoria personal no se han establecido; no confundir con otros periodistas homónimos.",
+      "obras": [
+        {
+          "titulo": "Cuba: Chronological History",
+          "responsabilidad": "Autor del prefacio",
+          "fuente": "F03",
+          "tipo": "Libro",
+          "anio": "2024"
+        },
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F01",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Preface",
+          "responsabilidad": "Autor del prefacio",
+          "fuente": "F01",
+          "tipo": "Contribución a libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Prefacio, página inicial ix. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        },
+        {
+          "titulo": "Balseros",
+          "responsabilidad": "Coautor",
+          "fuente": "F01",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 12, página inicial 175. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Guillermo Martínez",
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Cuban Exiles’ Impact in Banking",
+          "responsabilidad": "Coautor",
+          "fuente": "F01",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 17, página inicial 278. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Leonardo Rodríguez",
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Entrepreneurs: The Pioneers",
+          "responsabilidad": "Coautor",
+          "fuente": "F01",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 18, página inicial 288. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Leonardo Rodríguez",
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Entrepreneurs: The New Generation",
+          "responsabilidad": "Coautor",
+          "fuente": "F01",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 19, página inicial 312. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Leonardo Rodríguez",
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Leaders in Corporate America",
+          "responsabilidad": "Coautor",
+          "fuente": "F01",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 20, página inicial 325. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Leonardo Rodríguez",
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Theater",
+          "responsabilidad": "Autor",
+          "fuente": "F01",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 23, página inicial 384. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        }
+      ],
+      "relacionados": [
+        "WW-0008",
+        "WW-0031",
+        "WW-0009"
+      ]
+    },
+    {
+      "id": "WW-0031",
+      "nombre": "Leonardo Rodríguez",
+      "entrada": "Rodríguez, Leonardo",
+      "resumen": "Profesor emérito de contabilidad y negocios internacionales en Florida International University. Estudió el desarrollo de empresas hispanas del sur de Florida, incluidas las establecidas por cubanos. Participó en los proyectos de FACE dedicados a documentar la economía y la historia de la diáspora.",
+      "profesiones": [
+        "Profesor",
+        "Investigador",
+        "Autor"
+      ],
+      "materias": [
+        "Exilio cubano",
+        "Economía",
+        "Contabilidad",
+        "Empresarios cubanos",
+        "Historia de Cuba"
+      ],
+      "lugares": [
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Business Accents, 2006",
+          "entidad": "Florida International University, College of Business Administration",
+          "url": "https://business.fiu.edu/_assets/docs/business-accents_2006.pdf#page=34",
+          "tipo": "Perfil institucional",
+          "resumen": "Artículo sobre sus estudios de pequeñas y medianas empresas hispanas y su carrera universitaria hasta su retiro en 2005."
+        },
+        {
+          "id": "F02",
+          "titulo": "The Contribution of the Cuban Diaspora in Business and Finance",
+          "entidad": "Association for the Study of the Cuban Economy",
+          "url": "https://ascecubadatabase.org/asce_proceedings/the-contribution-of-the-cuban-diaspora-in-business-and-finance/",
+          "tipo": "Ponencia",
+          "resumen": "Trabajo sobre la aportación empresarial y financiera de la diáspora, con identificación de su condición de profesor emérito."
+        },
+        {
+          "id": "F03",
+          "titulo": "Cuba: Chronological History",
+          "entidad": "Facts About Cuban Exiles (FACE)",
+          "url": "https://facecuba.org/marketplace/cuba-chronological-history",
+          "tipo": "Registro editorial",
+          "resumen": "Ficha comercial de la cronología histórica coescrita con Sam Verdeja."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "instituciones": [
+        "Florida International University",
+        "Facts About Cuban Exiles (FACE)",
+        "Association for the Study of the Cuban Economy"
+      ],
+      "formacion": [
+        "Doctorado en Administración de Empresas (DBA)."
+      ],
+      "trayectoria": [
+        "Más de tres décadas de carrera en FIU; retiro en 2005.",
+        "Investigaciones sobre negocios de origen hispano y cubano."
+      ],
+      "nota": "No se ha localizado una fuente institucional que confirme su lugar de nacimiento o fecha de emigración; se cataloga por su aportación documentada al estudio del exilio.",
+      "obras": [
+        {
+          "titulo": "The Contribution of the Cuban Diaspora in Business and Finance",
+          "responsabilidad": "Autor",
+          "fuente": "F02",
+          "tipo": "Ponencia",
+          "anio": "2012"
+        },
+        {
+          "titulo": "Cuba: Chronological History",
+          "responsabilidad": "Coautor",
+          "fuente": "F03",
+          "tipo": "Libro",
+          "otros_responsables": [
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F05",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "The Cuban Diaspora",
+          "responsabilidad": "Autor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 16, página inicial 247. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        },
+        {
+          "titulo": "Cuban Exiles’ Impact in Banking",
+          "responsabilidad": "Coautor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 17, página inicial 278. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Francisco Rodríguez",
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Entrepreneurs: The Pioneers",
+          "responsabilidad": "Coautor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 18, página inicial 288. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Francisco Rodríguez",
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Entrepreneurs: The New Generation",
+          "responsabilidad": "Coautor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 19, página inicial 312. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Francisco Rodríguez",
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Leaders in Corporate America",
+          "responsabilidad": "Coautor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 20, página inicial 325. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Francisco Rodríguez",
+            "Sam Verdeja"
+          ]
+        },
+        {
+          "titulo": "Accountants in Exile",
+          "responsabilidad": "Coautor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 35, página inicial 596. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Enrique Viciana"
+          ]
+        },
+        {
+          "titulo": "Timeline of the History of Cuba: A Chronology of Key Events, 1940–2011",
+          "responsabilidad": "Autor del apéndice",
+          "fuente": "F05",
+          "tipo": "Contribución a libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Apéndice I, página inicial 716. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        },
+        {
+          "titulo": "Cuba 1958: By the Numbers",
+          "responsabilidad": "Autor del apéndice",
+          "fuente": "F05",
+          "tipo": "Contribución a libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Apéndice II, página inicial 725. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        },
+        {
+          "titulo": "Cuban-American Community in the United States: By the Numbers",
+          "responsabilidad": "Autor del apéndice",
+          "fuente": "F05",
+          "tipo": "Contribución a libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Apéndice III, página inicial 731. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        },
+        {
+          "titulo": "The Cuban Diaspora: By the Numbers",
+          "responsabilidad": "Autor del apéndice",
+          "fuente": "F05",
+          "tipo": "Contribución a libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Apéndice V, página inicial 749. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        }
+      ],
+      "relacionados": [
+        "WW-0008",
+        "WW-0028"
+      ]
+    },
+    {
+      "id": "WW-0039",
+      "nombre": "Raúl L. Rodríguez",
+      "entrada": "Rodríguez, Raúl L.",
+      "resumen": "Arquitecto cubanoamericano establecido en Florida. Su oficina ha intervenido en obras urbanas y edificios públicos del sur de Florida. Su trayectoria conecta el diseño arquitectónico, la conservación de elementos históricos y la presencia profesional de los cubanos en Miami.",
+      "profesiones": [
+        "Arquitecto",
+        "Autor"
+      ],
+      "materias": [
+        "Arquitectura",
+        "Urbanismo",
+        "Patrimonio arquitectónico",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Coral Gables, Estados Unidos",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Raul L. Rodriguez, AIA",
+          "entidad": "Rodriguez & Quiroga Architects",
+          "url": "https://www.rodriguezquiroga.com/?page_id=32",
+          "tipo": "Perfil profesional oficial",
+          "resumen": "Biografía de la firma que documenta su trabajo en proyectos públicos y sus responsabilidades en organismos de arquitectura y patrimonio."
+        },
+        {
+          "id": "F02",
+          "titulo": "Raúl L. Rodríguez",
+          "entidad": "Cubanos Famosos",
+          "url": "https://www.cubanosfamosos.com/es/biografia/raul-l-rodriguez",
+          "tipo": "Perfil biográfico",
+          "resumen": "Artículo que recoge su salida de Cuba durante la niñez y su participación en obras culturales y de rehabilitación de edificios."
+        },
+        {
+          "id": "F03",
+          "titulo": "Ronald W. Reagan Presidential House",
+          "entidad": "Florida International University",
+          "url": "https://president.fiu.edu/about/presidential-house/index.html",
+          "tipo": "Documento institucional",
+          "resumen": "Identifica a Rodríguez y su firma como responsables del diseño de este edificio universitario."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "emigracion": "Salió de Cuba a los once años, según perfil biográfico.",
+      "instituciones": [
+        "Rodriguez & Quiroga Architects",
+        "Florida Building Commission",
+        "Miami-Dade County Art in Public Places Trust"
+      ],
+      "sitio_web": "https://www.rodriguezquiroga.com/?page_id=32",
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F05",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Architecture",
+          "responsabilidad": "Autor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 34, página inicial 587. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
     },
@@ -2970,6 +5214,124 @@
       ]
     },
     {
+      "id": "WW-0041",
+      "nombre": "Rogelio A. de la Torre",
+      "entrada": "Torre, Rogelio A. de la",
+      "resumen": "Educador cubano que enseñó Derecho en la Universidad de La Habana antes de su exilio. En Estados Unidos ejerció la docencia universitaria en Indiana hasta 1994 y mantuvo una actividad pública ligada a la difusión cultural hispana mediante publicaciones y radio.",
+      "profesiones": [
+        "Educador",
+        "Profesor",
+        "Autor",
+        "Comunicador"
+      ],
+      "materias": [
+        "Educación",
+        "Derecho",
+        "Exilio cubano",
+        "Cultura hispana"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "South Bend, Estados Unidos",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Rogelio A. de la Torre, obituary",
+          "entidad": "South Bend Tribune / Legacy",
+          "url": "https://www.legacy.com/us/obituaries/southbendtribune/name/rogelio-de-la-torre-obituary?id=13062308",
+          "tipo": "Obituario",
+          "resumen": "Nota que acredita la docencia de Derecho en Cuba, su carrera en Indiana y su fallecimiento en Miami."
+        },
+        {
+          "id": "F02",
+          "titulo": "Vidas notables",
+          "entidad": "Herencia Cultural Cubana",
+          "url": "https://herenciaculturalcubana.org/wp-content/uploads/2021/10/Herencia-20.1.pdf#page=82",
+          "tipo": "Revista",
+          "resumen": "Sección necrológica que recuerda su trayectoria docente y el Premio Herencia de 2007."
+        },
+        {
+          "id": "F03",
+          "titulo": "La Florida y España: intervención de Rogelio de la Torre",
+          "entidad": "Wenceslao Cruz / ICCAS",
+          "url": "https://www.youtube.com/watch?v=biJehUwBZ0Q",
+          "tipo": "Conferencia audiovisual",
+          "resumen": "Registro de una conferencia sobre la herencia española en Florida con la intervención del profesor emérito."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "fallecimiento": "2014-01-27",
+      "lugar_fallecimiento": "Miami, Estados Unidos",
+      "instituciones": [
+        "Universidad de La Habana",
+        "Indiana University South Bend",
+        "Herencia Cultural Cubana"
+      ],
+      "nombre_alternativo": [
+        "Rogelio de la Torre"
+      ],
+      "reconocimientos": [
+        "Premio Herencia (2007)."
+      ],
+      "relacionados": [
+        "WW-0040",
+        "WW-0042"
+      ],
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F05",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Education",
+          "responsabilidad": "Coautor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 36, página inicial 606. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Federico R. Justiniani",
+            "Eduardo Zayas-Bazán Loret de Mola"
+          ]
+        }
+      ]
+    },
+    {
       "id": "WW-0023",
       "nombre": "Juan Pablo Torres",
       "entrada": "Torres, Juan Pablo",
@@ -3199,6 +5561,124 @@
       ]
     },
     {
+      "id": "WW-0029",
+      "nombre": "Silvia M. Unzueta",
+      "entrada": "Unzueta, Silvia M.",
+      "resumen": "Funcionaria y autora cubana de la diáspora, vinculada a la administración pública de Miami-Dade. Durante la crisis del Mariel participó en la coordinación de asistencia a refugiados. Más tarde intervino en la creación de The Women's Park, iniciativa de reconocimiento a las mujeres del condado.",
+      "profesiones": [
+        "Funcionaria pública",
+        "Autora"
+      ],
+      "materias": [
+        "Éxodo del Mariel",
+        "Refugiados cubanos",
+        "Administración pública",
+        "Mujeres"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Silvia Maria Unzueta",
+          "entidad": "Prabook",
+          "url": "https://prabook.com/web/silvia_maria.unzueta/245282",
+          "tipo": "Perfil biográfico",
+          "resumen": "Ficha biográfica secundaria que identifica su origen habanero y registra puestos de administración pública; contrastar datos personales con fuentes oficiales."
+        },
+        {
+          "id": "F02",
+          "titulo": "The Miami News, 29 de agosto de 1980",
+          "entidad": "Latin American Studies",
+          "url": "https://www.latinamericanstudies.org/exile/miami-aug-16-31-1980.pdf#page=123",
+          "tipo": "Hemeroteca digital",
+          "resumen": "Crónica contemporánea que identifica a Unzueta como representante del equipo de apoyo a los refugiados de origen cubano."
+        },
+        {
+          "id": "F03",
+          "titulo": "In the Company of Women Awards 2025",
+          "entidad": "Miami-Dade County",
+          "url": "https://www.miamidade.gov/resources/parks/documents/2025-03-13-pros-in-the-company-of-women-program-book.pdf#page=14",
+          "tipo": "Documento institucional",
+          "resumen": "Programa que reconoce su participación como antigua superintendente de parques en el establecimiento de The Women's Park."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nombre_alternativo": [
+        "Silvia María Unzueta"
+      ],
+      "lugar_nacimiento": "La Habana, Cuba",
+      "instituciones": [
+        "Miami-Dade County",
+        "The Women's Park"
+      ],
+      "trayectoria": [
+        "Participó en la respuesta local al éxodo del Mariel en 1980.",
+        "Ocupó responsabilidades en la administración de parques del condado de Miami-Dade."
+      ],
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F05",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "The Mariel Exodus",
+          "responsabilidad": "Autor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 10, página inicial 142. Referencia recuperada del sumario; el texto del aporte no fue consultado."
+        },
+        {
+          "titulo": "Not My-Ami",
+          "responsabilidad": "Coautor",
+          "fuente": "F05",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 11, página inicial 159. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Guillermo Martínez"
+          ]
+        }
+      ]
+    },
+    {
       "id": "WW-0024",
       "nombre": "Bebo Valdés",
       "entrada": "Valdés, Bebo",
@@ -3420,9 +5900,34 @@
           "url": "https://www.goodreads.com/book/show/244656009-my-journey",
           "tipo": "Registro bibliográfico",
           "resumen": "Reseña de las memorias, incluida la época universitaria en LSU."
+        },
+        {
+          "id": "F08",
+          "titulo": "Cuba: Chronological History",
+          "entidad": "Facts About Cuban Exiles (FACE)",
+          "url": "https://facecuba.org/marketplace/cuba-chronological-history",
+          "tipo": "Registro editorial",
+          "resumen": "Ficha comercial de la cronología histórica coescrita con Sam Verdeja."
+        },
+        {
+          "id": "F09",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F10",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
         }
       ],
-      "fecha_revision": "2026-12-22",
+      "fecha_revision": "2026-12-23",
       "formacion": [
         "Louisiana State University (estudios, según reseña de sus memorias)"
       ],
@@ -3431,7 +5936,9 @@
       ],
       "relacionados": [
         "WW-0009",
-        "WW-0002"
+        "WW-0002",
+        "WW-0031",
+        "WW-0028"
       ],
       "obras": [
         {
@@ -3460,6 +5967,382 @@
           "responsabilidad": "Autor",
           "anio": 2025,
           "resumen": "Memorias familiares y profesionales, desde Cuba hasta el trabajo en medios y empresas en Estados Unidos."
+        },
+        {
+          "titulo": "Cuba: Chronological History",
+          "responsabilidad": "Coautor",
+          "fuente": "F08",
+          "tipo": "Libro",
+          "otros_responsables": [
+            "Leonardo Rodríguez"
+          ]
+        },
+        {
+          "titulo": "Cuba: Before the Revolution",
+          "responsabilidad": "Coautor",
+          "fuente": "F10",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 1, página inicial 5. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Guillermo Martínez"
+          ]
+        },
+        {
+          "titulo": "Batista Flees, Castro Takes Over",
+          "responsabilidad": "Coautor",
+          "fuente": "F10",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 3, página inicial 30. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Guillermo Martínez"
+          ]
+        },
+        {
+          "titulo": "The First Exiles",
+          "responsabilidad": "Coautor",
+          "fuente": "F10",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 4, página inicial 47. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Guillermo Martínez"
+          ]
+        },
+        {
+          "titulo": "The Missile Crisis",
+          "responsabilidad": "Coautor",
+          "fuente": "F10",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 8, página inicial 102. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Guillermo Martínez"
+          ]
+        },
+        {
+          "titulo": "Camarioca to the Diálogo",
+          "responsabilidad": "Coautor",
+          "fuente": "F10",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 9, página inicial 122. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Guillermo Martínez"
+          ]
+        },
+        {
+          "titulo": "Balseros",
+          "responsabilidad": "Coautor",
+          "fuente": "F10",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 12, página inicial 175. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Guillermo Martínez",
+            "Francisco Rodríguez"
+          ]
+        },
+        {
+          "titulo": "Elián",
+          "responsabilidad": "Coautor",
+          "fuente": "F10",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 13, página inicial 192. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Guillermo Martínez"
+          ]
+        },
+        {
+          "titulo": "Cuban Exiles’ Impact in Banking",
+          "responsabilidad": "Coautor",
+          "fuente": "F10",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 17, página inicial 278. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Francisco Rodríguez",
+            "Leonardo Rodríguez"
+          ]
+        },
+        {
+          "titulo": "Entrepreneurs: The Pioneers",
+          "responsabilidad": "Coautor",
+          "fuente": "F10",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 18, página inicial 288. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Francisco Rodríguez",
+            "Leonardo Rodríguez"
+          ]
+        },
+        {
+          "titulo": "Entrepreneurs: The New Generation",
+          "responsabilidad": "Coautor",
+          "fuente": "F10",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 19, página inicial 312. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Francisco Rodríguez",
+            "Leonardo Rodríguez"
+          ]
+        },
+        {
+          "titulo": "Leaders in Corporate America",
+          "responsabilidad": "Coautor",
+          "fuente": "F10",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 20, página inicial 325. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Francisco Rodríguez",
+            "Leonardo Rodríguez"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "WW-0037",
+      "nombre": "Alberto Armando Vilar y Zayas",
+      "entrada": "Vilar y Zayas, Alberto Armando",
+      "resumen": "Profesional de la publicidad y los medios audiovisuales nacido en La Habana. Formó parte del entorno que impulsó los inicios de la televisión cubana y desarrolló una trayectoria vinculada a la radiodifusión en Cuba y América Latina. Colaboró con FACE en la documentación de los medios electrónicos.",
+      "profesiones": [
+        "Publicitario",
+        "Profesional de radio y televisión",
+        "Autor"
+      ],
+      "materias": [
+        "Radio cubana",
+        "Televisión cubana",
+        "Publicidad",
+        "Medios de comunicación"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Alberto A. Vilar, obituary",
+          "entidad": "Dignity Memorial",
+          "url": "https://www.dignitymemorial.com/obituaries/miami-fl/alberto-vilar-10054280",
+          "tipo": "Obituario",
+          "resumen": "Identifica su nombre completo, origen habanero, fechas vitales y relación profesional con radio y televisión."
+        },
+        {
+          "id": "F02",
+          "titulo": "Radio and Television in Cuba: The Pre-Castro Era",
+          "entidad": "World Radio History",
+          "url": "https://www.worldradiohistory.com/BOOKSHELF-ARH/History/Radio-and-Television-in-Cuba-Salwen-1994-Original.pdf#page=63",
+          "tipo": "Libro digitalizado",
+          "resumen": "Estudio de Michael Brian Salwen sobre el surgimiento de la televisión en Cuba; menciona la experiencia publicitaria de Vilar en su equipo inicial."
+        },
+        {
+          "id": "F03",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1925-04-11",
+      "fallecimiento": "2021-02-12",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "nombre_alternativo": [
+        "Alberto Vilar",
+        "Carioca"
+      ],
+      "nota": "No confundir con el empresario estadounidense Albert Vilar (1940–2021), de nombre similar.",
+      "relacionados": [
+        "WW-0038",
+        "WW-0009"
+      ],
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F04",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Electronic Media",
+          "responsabilidad": "Coautor",
+          "fuente": "F04",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 30, página inicial 501. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "José Cancela",
+            "Guillermo Martínez"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "WW-0042",
+      "nombre": "Eduardo Zayas-Bazán Loret de Mola",
+      "entrada": "Zayas-Bazán Loret de Mola, Eduardo",
+      "resumen": "Pedagogo, abogado y autor camagüeyano. Reorientó su carrera en Estados Unidos hacia la enseñanza del español y la formación universitaria, llegando a ser profesor emérito de East Tennessee State University. Sus testimonios y publicaciones vinculan la experiencia del exilio a la educación y a la actividad cívica.",
+      "profesiones": [
+        "Profesor",
+        "Pedagogo",
+        "Abogado",
+        "Autor"
+      ],
+      "materias": [
+        "Educación",
+        "Enseñanza de español",
+        "Exilio cubano",
+        "Memoria oral"
+      ],
+      "lugares": [
+        "Camagüey, Cuba",
+        "Johnson City, Estados Unidos",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Eduardo Zayas Bazán Loret de Mola (1935)",
+          "entidad": "Memory of Nations / Paměť národa",
+          "url": "https://www.pametnaroda.cz/en/zayas-bazan-loret-de-mola-eduardo-1935?clipId=203383",
+          "tipo": "Historia oral",
+          "resumen": "Testimonio biográfico con su fecha de nacimiento y etapas de formación y vida en el exilio."
+        },
+        {
+          "id": "F02",
+          "titulo": "2016 Robert G. Mead Distinguished Leadership Award",
+          "entidad": "American Association of Teachers of Spanish and Portuguese",
+          "url": "https://www.aatsp.org/page/2016awardLeadership",
+          "tipo": "Reconocimiento profesional",
+          "resumen": "Identifica a Zayas-Bazán como profesor emérito y recoge su liderazgo en la asociación de docentes."
+        },
+        {
+          "id": "F03",
+          "titulo": "Entrevista al pedagogo Eduardo Zayas-Bazán Loret de Mola",
+          "entidad": "William Navarrete",
+          "url": "https://blogdewilliamnavarrete.blogspot.com/2024/07/entrevista-al-pedagogo-eduardo-zayas.html",
+          "tipo": "Entrevista",
+          "resumen": "Conversación sobre su reorientación hacia la docencia y sus experiencias en el exilio cubano."
+        },
+        {
+          "id": "F04",
+          "titulo": "La Unión Liberal Cubana elige al profesor Eduardo Zayas-Bazán como su nuevo presidente",
+          "entidad": "14ymedio",
+          "url": "https://www.14ymedio.com/cuba/union-liberal-cubana-eduardo-zayas-bazan_1_1090863.html",
+          "tipo": "Noticia",
+          "resumen": "Información de 2023 sobre su participación en la Unión Liberal Cubana y datos de trayectoria."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Smithsonian Libraries and Archives",
+          "url": "https://www.si.edu/object/siris_sil_1056642",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.",
+          "acceso": "Registro de catálogo; el enlace directo no abrió en la consulta."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC",
+          "tipo": "Registro bibliográfico / vista previa",
+          "resumen": "Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible."
+        },
+        {
+          "id": "F07",
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "entidad": "WorldCat",
+          "url": "https://search.worldcat.org/title/773664513",
+          "tipo": "Catálogo colectivo",
+          "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
+          "identificador": "OCLC 773664513"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1935-11-17",
+      "lugar_nacimiento": "Camagüey, Cuba",
+      "instituciones": [
+        "East Tennessee State University",
+        "American Association of Teachers of Spanish and Portuguese",
+        "Unión Liberal Cubana"
+      ],
+      "nombre_alternativo": [
+        "Eduardo Zayas-Bazán",
+        "Eduardo Zayas Bazán"
+      ],
+      "reconocimientos": [
+        "Robert G. Mead Distinguished Leadership Award (2016)."
+      ],
+      "relacionados": [
+        "WW-0040",
+        "WW-0041"
+      ],
+      "obras": [
+        {
+          "titulo": "Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom",
+          "responsabilidad": "Colaborador",
+          "fuente": "F06",
+          "tipo": "Libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "isbn": "9781935806202",
+          "resumen": "Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha."
+        },
+        {
+          "titulo": "Education",
+          "responsabilidad": "Coautor",
+          "fuente": "F06",
+          "tipo": "Capítulo de libro",
+          "anio": "2011",
+          "editorial": "Facts About Cuban Exiles / Reedy Press",
+          "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 36, página inicial 606. Referencia recuperada del sumario; el texto del aporte no fue consultado.",
+          "otros_responsables": [
+            "Federico R. Justiniani",
+            "Rogelio A. de la Torre"
+          ]
         }
       ]
     }

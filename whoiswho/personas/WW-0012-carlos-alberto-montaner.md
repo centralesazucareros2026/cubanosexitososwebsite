@@ -62,7 +62,27 @@ fuentes:
   tipo: Perfil / artículos
   resumen: Información del autor y sus trabajos publicados en la revista académica.
   id: F06
-fecha_revision: '2026-12-22'
+- id: F07
+  titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  entidad: Smithsonian Libraries and Archives
+  url: https://www.si.edu/object/siris_sil_1056642
+  tipo: Registro bibliográfico
+  resumen: Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.
+  acceso: Registro de catálogo; el enlace directo no abrió en la consulta.
+- id: F08
+  titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  entidad: Google Books
+  url: https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC
+  tipo: Registro bibliográfico / vista previa
+  resumen: Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible.
+- id: F09
+  titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  entidad: WorldCat
+  url: https://search.worldcat.org/title/773664513
+  tipo: Catálogo colectivo
+  resumen: Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.
+  identificador: OCLC 773664513
+fecha_revision: '2026-12-23'
 nacimiento: '1943-04-03'
 lugar_nacimiento: La Habana, Cuba
 fallecimiento: '2023-06-29'
@@ -105,6 +125,21 @@ obras:
   anio: 2015
   isbn: '9789876283694'
   editorial: Edhasa
+- titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  responsabilidad: Colaborador
+  fuente: F08
+  tipo: Libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  isbn: '9781935806202'
+  resumen: Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha.
+- titulo: Introduction
+  responsabilidad: Autor de la introducción
+  fuente: F08
+  tipo: Contribución a libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Introducción, página inicial xiii. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
 ---
 
 # Carlos Alberto Montaner
@@ -134,6 +169,8 @@ Escritor, periodista y ensayista nacido en La Habana y radicado durante décadas
 - **Perromundo**. Autor. [Referencia F03](https://www.cubanet.org/author/carlos-alberto-montaner/).
 - **1898: La trama**. Autor. [Referencia F03](https://www.cubanet.org/author/carlos-alberto-montaner/).
 - **Tiempo de canallas: El amor y la muerte en medio de la Guerra Fría**. Autor · 2015 · Edhasa · ISBN 9789876283694. [Referencia F04](https://catalogobibliotecas.buenosaires.gob.ar/pergamo/opac.php?a=bsqAutor&n=Montaner%2C+Carlos+Alberto).
+- **Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom**. Colaborador · Libro · 2011 · Facts About Cuban Exiles / Reedy Press · ISBN 9781935806202. [Referencia F08](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha.
+- **Introduction**. Autor de la introducción · Contribución a libro · 2011 · Facts About Cuban Exiles / Reedy Press. [Referencia F08](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Introducción, página inicial xiii. Referencia recuperada del sumario; el texto del aporte no fue consultado.
 
 ## Fuentes documentales y localización
 
@@ -179,7 +216,30 @@ Informa datos de nacimiento y fallecimiento, según comunicado familiar.
 Información del autor y sus trabajos publicados en la revista académica.
 
 
+### F07 — [Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom](https://www.si.edu/object/siris_sil_1056642)
 
-*Fecha de revisión bibliográfica: 2026-12-22.*
+**Entidad:** Smithsonian Libraries and Archives · **Tipo:** Registro bibliográfico
+
+Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.
+
+- **Acceso:** Registro de catálogo; el enlace directo no abrió en la consulta.
+
+### F08 — [Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
+
+**Entidad:** Google Books · **Tipo:** Registro bibliográfico / vista previa
+
+Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible.
+
+
+### F09 — [Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom](https://search.worldcat.org/title/773664513)
+
+**Entidad:** WorldCat · **Tipo:** Catálogo colectivo
+
+Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.
+
+- **Identificador:** OCLC 773664513
+
+
+*Fecha de revisión bibliográfica: 2026-12-23.*
 
 [Volver al índice](../INDICE.md)

@@ -53,7 +53,20 @@ fuentes:
   tipo: Noticia audiovisual
   resumen: Obituario televisivo que recuerda su trabajo en medios del sur de Florida.
   id: F05
-fecha_revision: '2026-12-22'
+- id: F06
+  titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  entidad: Smithsonian Libraries and Archives
+  url: https://www.si.edu/object/siris_sil_1056642
+  tipo: Registro bibliográfico
+  resumen: Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.
+  acceso: Registro de catálogo; el enlace directo no abrió en la consulta.
+- id: F07
+  titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  entidad: Google Books
+  url: https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC
+  tipo: Registro bibliográfico / vista previa
+  resumen: Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible.
+fecha_revision: '2026-12-23'
 nacimiento: '1941-07-11'
 lugar_nacimiento: La Habana, Cuba
 fallecimiento: '2022-02-13'
@@ -79,6 +92,89 @@ obras:
   otros_responsables:
   - Sam Verdeja
   editorial: FACE
+- titulo: 'Cuba: Before the Revolution'
+  responsabilidad: Coautor
+  fuente: F07
+  tipo: Capítulo de libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 1, página inicial 5. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
+  otros_responsables:
+  - Sam Verdeja
+- titulo: Batista Flees, Castro Takes Over
+  responsabilidad: Coautor
+  fuente: F07
+  tipo: Capítulo de libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 3, página inicial 30. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
+  otros_responsables:
+  - Sam Verdeja
+- titulo: The First Exiles
+  responsabilidad: Coautor
+  fuente: F07
+  tipo: Capítulo de libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 4, página inicial 47. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
+  otros_responsables:
+  - Sam Verdeja
+- titulo: The Missile Crisis
+  responsabilidad: Coautor
+  fuente: F07
+  tipo: Capítulo de libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 8, página inicial 102. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
+  otros_responsables:
+  - Sam Verdeja
+- titulo: Camarioca to the Diálogo
+  responsabilidad: Coautor
+  fuente: F07
+  tipo: Capítulo de libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 9, página inicial 122. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
+  otros_responsables:
+  - Sam Verdeja
+- titulo: Not My-Ami
+  responsabilidad: Coautor
+  fuente: F07
+  tipo: Capítulo de libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 11, página inicial 159. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
+  otros_responsables:
+  - Silvia M. Unzueta
+- titulo: Balseros
+  responsabilidad: Coautor
+  fuente: F07
+  tipo: Capítulo de libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 12, página inicial 175. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
+  otros_responsables:
+  - Francisco Rodríguez
+  - Sam Verdeja
+- titulo: Elián
+  responsabilidad: Coautor
+  fuente: F07
+  tipo: Capítulo de libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 13, página inicial 192. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
+  otros_responsables:
+  - Sam Verdeja
+- titulo: Electronic Media
+  responsabilidad: Coautor
+  fuente: F07
+  tipo: Capítulo de libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 30, página inicial 501. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
+  otros_responsables:
+  - Alberto Armando Vilar y Zayas
+  - José Cancela
 ---
 
 # Guillermo Martínez
@@ -102,6 +198,15 @@ Periodista cubanoamericano que trabajó en prensa, radio y televisión. Particip
 
 - **Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom**. Editor · Otros responsables: Sam Verdeja. [Referencia F03](https://search.worldcat.org/title/773664513). Colección de estudios históricos y sectoriales sobre los cubanos exiliados.
 - **Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom (2.ª edición)**. Editor · 2022 · FACE · Otros responsables: Sam Verdeja. [Referencia F04](https://events.miami.edu/event/Cubans_An_Epic_Journey).
+- **Cuba: Before the Revolution**. Coautor · Capítulo de libro · 2011 · Facts About Cuban Exiles / Reedy Press · Otros responsables: Sam Verdeja. [Referencia F07](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 1, página inicial 5. Referencia recuperada del sumario; el texto del aporte no fue consultado.
+- **Batista Flees, Castro Takes Over**. Coautor · Capítulo de libro · 2011 · Facts About Cuban Exiles / Reedy Press · Otros responsables: Sam Verdeja. [Referencia F07](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 3, página inicial 30. Referencia recuperada del sumario; el texto del aporte no fue consultado.
+- **The First Exiles**. Coautor · Capítulo de libro · 2011 · Facts About Cuban Exiles / Reedy Press · Otros responsables: Sam Verdeja. [Referencia F07](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 4, página inicial 47. Referencia recuperada del sumario; el texto del aporte no fue consultado.
+- **The Missile Crisis**. Coautor · Capítulo de libro · 2011 · Facts About Cuban Exiles / Reedy Press · Otros responsables: Sam Verdeja. [Referencia F07](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 8, página inicial 102. Referencia recuperada del sumario; el texto del aporte no fue consultado.
+- **Camarioca to the Diálogo**. Coautor · Capítulo de libro · 2011 · Facts About Cuban Exiles / Reedy Press · Otros responsables: Sam Verdeja. [Referencia F07](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 9, página inicial 122. Referencia recuperada del sumario; el texto del aporte no fue consultado.
+- **Not My-Ami**. Coautor · Capítulo de libro · 2011 · Facts About Cuban Exiles / Reedy Press · Otros responsables: Silvia M. Unzueta. [Referencia F07](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 11, página inicial 159. Referencia recuperada del sumario; el texto del aporte no fue consultado.
+- **Balseros**. Coautor · Capítulo de libro · 2011 · Facts About Cuban Exiles / Reedy Press · Otros responsables: Francisco Rodríguez, Sam Verdeja. [Referencia F07](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 12, página inicial 175. Referencia recuperada del sumario; el texto del aporte no fue consultado.
+- **Elián**. Coautor · Capítulo de libro · 2011 · Facts About Cuban Exiles / Reedy Press · Otros responsables: Sam Verdeja. [Referencia F07](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 13, página inicial 192. Referencia recuperada del sumario; el texto del aporte no fue consultado.
+- **Electronic Media**. Coautor · Capítulo de libro · 2011 · Facts About Cuban Exiles / Reedy Press · Otros responsables: Alberto Armando Vilar y Zayas, José Cancela. [Referencia F07](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 30, página inicial 501. Referencia recuperada del sumario; el texto del aporte no fue consultado.
 
 ## Fuentes documentales y localización
 
@@ -140,6 +245,21 @@ Informa sobre la edición ampliada y la participación de especialistas en múlt
 Obituario televisivo que recuerda su trabajo en medios del sur de Florida.
 
 
+### F06 — [Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom](https://www.si.edu/object/siris_sil_1056642)
+
+**Entidad:** Smithsonian Libraries and Archives · **Tipo:** Registro bibliográfico
+
+Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.
+
+- **Acceso:** Registro de catálogo; el enlace directo no abrió en la consulta.
+
+### F07 — [Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
+
+**Entidad:** Google Books · **Tipo:** Registro bibliográfico / vista previa
+
+Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible.
+
+
 ## Personalidades relacionadas
 
 - [Sam Verdeja](WW-0008-sam-verdeja.md)
@@ -148,6 +268,6 @@ Obituario televisivo que recuerda su trabajo en medios del sur de Florida.
 
 No confundir con Guillermo Martínez Márquez (periodista de otra generación).
 
-*Fecha de revisión bibliográfica: 2026-12-22.*
+*Fecha de revisión bibliográfica: 2026-12-23.*
 
 [Volver al índice](../INDICE.md)

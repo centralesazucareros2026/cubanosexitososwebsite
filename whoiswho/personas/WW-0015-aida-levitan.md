@@ -67,7 +67,27 @@ fuentes:
   url: https://miamibookfair.com/es/event/william-navarrete-presenta-como-el-ave-fenix-ii-50-historias-de-cuba-en-exilio/
   tipo: Referencia de entrevista
   resumen: Identifica a Aida Levitán entre los entrevistados de Florida incluidos en el segundo volumen del proyecto de William Navarrete.
-fecha_revision: '2026-12-22'
+- id: F07
+  titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  entidad: Smithsonian Libraries and Archives
+  url: https://www.si.edu/object/siris_sil_1056642
+  tipo: Registro bibliográfico
+  resumen: Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.
+  acceso: Registro de catálogo; el enlace directo no abrió en la consulta.
+- id: F08
+  titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  entidad: Google Books
+  url: https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC
+  tipo: Registro bibliográfico / vista previa
+  resumen: Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible.
+- id: F09
+  titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  entidad: WorldCat
+  url: https://search.worldcat.org/title/773664513
+  tipo: Catálogo colectivo
+  resumen: Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.
+  identificador: OCLC 773664513
+fecha_revision: '2026-12-23'
 nombre_alternativo:
 - Aida T. Levitan
 - Aida Levitán
@@ -84,6 +104,22 @@ reconocimientos:
 - Forbes 50 Over 50 (2022)
 relacionados:
 - WW-0006
+obras:
+- titulo: 'Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom'
+  responsabilidad: Colaborador
+  fuente: F08
+  tipo: Libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  isbn: '9781935806202'
+  resumen: Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha.
+- titulo: Advertising and Public Relations
+  responsabilidad: Autor
+  fuente: F08
+  tipo: Capítulo de libro
+  anio: '2011'
+  editorial: Facts About Cuban Exiles / Reedy Press
+  resumen: 'En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 31, página inicial 522. Referencia recuperada del sumario; el texto del aporte no fue consultado.'
 ---
 
 # Aida Levitan
@@ -102,6 +138,11 @@ Empresaria de publicidad y relaciones públicas, promotora de las artes y dirige
 - **Instituciones relacionadas:** U.S. Century Bank; ArtesMiami; The Levitan Group; Sánchez & Levitan; FACE; Pérez Art Museum Miami; Cuban Heritage Collection; Emory University; University of Miami (UM); Council on Foreign Relations
 - **Lugares:** La Habana, Cuba; Miami, Estados Unidos; Atlanta, Estados Unidos
 - **Materias:** Publicidad hispana; Arte latinoamericano; Banca; Promoción cultural; Operación Pedro Pan; Exilio cubano
+
+## Obras y responsabilidades documentadas
+
+- **Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom**. Colaborador · Libro · 2011 · Facts About Cuban Exiles / Reedy Press · ISBN 9781935806202. [Referencia F08](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). Participación comprobada en el sumario; consultar las entradas de capítulos indicadas en esta ficha.
+- **Advertising and Public Relations**. Autor · Capítulo de libro · 2011 · Facts About Cuban Exiles / Reedy Press. [Referencia F08](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC). En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 31, página inicial 522. Referencia recuperada del sumario; el texto del aporte no fue consultado.
 
 ## Fuentes documentales y localización
 
@@ -147,10 +188,33 @@ Describe proyectos culturales en Miami, iniciativas de difusión y reconocimient
 Identifica a Aida Levitán entre los entrevistados de Florida incluidos en el segundo volumen del proyecto de William Navarrete.
 
 
+### F07 — [Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom](https://www.si.edu/object/siris_sil_1056642)
+
+**Entidad:** Smithsonian Libraries and Archives · **Tipo:** Registro bibliográfico
+
+Registro de la edición original con relación de contenidos; la paginación y atribuciones específicas se corroboran con el sumario de cuatro páginas aportado por el editor. No se consultó el texto íntegro.
+
+- **Acceso:** Registro de catálogo; el enlace directo no abrió en la consulta.
+
+### F08 — [Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
+
+**Entidad:** Google Books · **Tipo:** Registro bibliográfico / vista previa
+
+Identifica a los editores, edición y extensión; permite localizar el libro y la vista previa disponible.
+
+
+### F09 — [Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom](https://search.worldcat.org/title/773664513)
+
+**Entidad:** WorldCat · **Tipo:** Catálogo colectivo
+
+Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.
+
+- **Identificador:** OCLC 773664513
+
 ## Personalidades relacionadas
 
 - [William Navarrete](WW-0006-william-navarrete.md)
 
-*Fecha de revisión bibliográfica: 2026-12-22.*
+*Fecha de revisión bibliográfica: 2026-12-23.*
 
 [Volver al índice](../INDICE.md)

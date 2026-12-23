@@ -4,6 +4,11 @@
 
 Las funciones se distinguen; un autor externo no implica una ficha personal propia.
 
+## Alberto Armando Vilar y Zayas
+
+- Electronic Media — Responsabilidad relacionada; consultar edición · [Cancela, José](personas/WW-0038-jose-cancela.md)
+- Electronic Media — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+
 ## Aragón, Uva de
 
 - Morir de exilio. Lejos de Cuba — Autor · [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md)
@@ -17,6 +22,11 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Entresemáforos. Poemas escritos en ruta — Autor · [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md)
 - Los nombres del amor — Autor · [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md)
 
+## Cancela, José
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Cancela, José](personas/WW-0038-jose-cancela.md)
+- Electronic Media — Coautor · [Cancela, José](personas/WW-0038-jose-cancela.md)
+
 ## Cepero, Eloy G.
 
 - Cuba 1902–1962: un viaje a través de postales: memorias de un Pedro Pan — Autor · [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
@@ -26,7 +36,27 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Las Poesías de mi familia y amigos — Autor · [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 - Celia Cruz: 100 años inolvidables — Autor · [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 - 100 años inolvidables de la Sonora Matancera: Homenaje — Coautor · [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
-- Cubans: An Epic Journey — Colaborador · [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
+- Popular Music — Coautor · [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
+- Classical Music and Ballet — Coautor · [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
+
+## Chao, Raúl Eduardo
+
+- Republican Cuba — Autor · [Chao, Raúl Eduardo](personas/WW-0046-raul-eduardo-chao.md)
+- Raíces Cubanas — Autor · [Chao, Raúl Eduardo](personas/WW-0046-raul-eduardo-chao.md)
+- Colonial Cuba — Autor · [Chao, Raúl Eduardo](personas/WW-0046-raul-eduardo-chao.md)
+- Exiled Cuba: A Chronicle of the Years of Exile from 1959 to the Present — Autor · [Chao, Raúl Eduardo](personas/WW-0046-raul-eduardo-chao.md)
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Chao, Raúl Eduardo](personas/WW-0046-raul-eduardo-chao.md)
+- The Cuban Nation — Autor del epílogo · [Chao, Raúl Eduardo](personas/WW-0046-raul-eduardo-chao.md)
+
+## Clark, Juan M.
+
+- Cuba, mito y realidad: testimonios de un pueblo — Autor · [Clark, Juan M.](personas/WW-0030-juan-m-clark.md)
+- The Exodus from Revolutionary Cuba (1959–1974): A Sociological Analysis — Autor · [Clark, Juan M.](personas/WW-0030-juan-m-clark.md)
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Clark, Juan M.](personas/WW-0030-juan-m-clark.md)
+- Executions and Political Prisoners — Autor · [Clark, Juan M.](personas/WW-0030-juan-m-clark.md)
+- The Defense of Human Rights by the Exiles — Autor · [Clark, Juan M.](personas/WW-0030-juan-m-clark.md)
+- Human Rights Violations in Cuba — Autor del apéndice · [Clark, Juan M.](personas/WW-0030-juan-m-clark.md)
 
 ## Collazo, Bobby
 
@@ -41,6 +71,8 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Palabras de mujer / Parables of Women — Autor · [Connor, Olga](personas/WW-0010-olga-connor.md)
 - El arte de la entrevista — Autora y entrevistadora · [Connor, Olga](personas/WW-0010-olga-connor.md)
 - Enciclopedia del español en Estados Unidos — Colaboradora · [Connor, Olga](personas/WW-0010-olga-connor.md)
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Connor, Olga](personas/WW-0010-olga-connor.md)
+- Cuba’s Wandering Literature — Autor · [Connor, Olga](personas/WW-0010-olga-connor.md)
 
 ## Cueto, Emilio
 
@@ -49,6 +81,11 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Delivering Cuba Through the Mail: Cuba’s Presence in Non-Cuban Postage Stamps and Envelopes — Autor · [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
 - Cuba on the Labels: A Selection of Cuba-Themed Cigar Labels Printed Outside of Cuba — Autor · [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
 - Cuba in Old Maps — Autor · [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
+
+## Curbelo, Carlos
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Curbelo, Carlos](personas/WW-0044-carlos-curbelo.md)
+- Exiles in U.S. Politics — Autor · [Curbelo, Carlos](personas/WW-0044-carlos-curbelo.md)
 
 ## D’Rivera, Paquito
 
@@ -70,9 +107,18 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 
 - Lágrimas negras — Responsabilidad relacionada; consultar edición · [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
 
+## Eduardo Zayas-Bazán Loret de Mola
+
+- Education — Responsabilidad relacionada; consultar edición · [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
+- Education — Responsabilidad relacionada; consultar edición · [Torre, Rogelio A. de la](personas/WW-0041-rogelio-a-de-la-torre.md)
+
 ## Eloy Cepero
 
 - Carlos Oliva y los Sobrinos del Juez: biografía — Responsabilidad relacionada; consultar edición · [Oliva, Carlos](personas/WW-0017-carlos-oliva.md)
+
+## Enrique Viciana
+
+- Accountants in Exile — Responsabilidad relacionada; consultar edición · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
 
 ## Farrés, Osvaldo
 
@@ -81,6 +127,11 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Tres palabras — Compositor · [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
 - Acércate más — Compositor · [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
 
+## Federico R. Justiniani
+
+- Education — Responsabilidad relacionada; consultar edición · [Torre, Rogelio A. de la](personas/WW-0041-rogelio-a-de-la-torre.md)
+- Education — Responsabilidad relacionada; consultar edición · [Zayas-Bazán Loret de Mola, Eduardo](personas/WW-0042-eduardo-zayas-bazan-loret-de-mola.md)
+
 ## Fernández Soneira, Teresa
 
 - Apuntes desde el destierro — Autor · [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md)
@@ -88,6 +139,24 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Con la Estrella y la Cruz — Autor · [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md)
 - Mujeres de la patria: contribución de la mujer a la independencia de Cuba — Autor · [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md)
 - La bella cubana: rostros de mujeres en la Cuba del siglo XIX — Autor · [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md)
+
+## Francisco Rodríguez
+
+- Balseros — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Cuban Exiles’ Impact in Banking — Responsabilidad relacionada; consultar edición · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Entrepreneurs: The Pioneers — Responsabilidad relacionada; consultar edición · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Entrepreneurs: The New Generation — Responsabilidad relacionada; consultar edición · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Leaders in Corporate America — Responsabilidad relacionada; consultar edición · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Balseros — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Cuban Exiles’ Impact in Banking — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Entrepreneurs: The Pioneers — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Entrepreneurs: The New Generation — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Leaders in Corporate America — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+
+## Garrigó, José Ramón
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Garrigó, José Ramón](personas/WW-0045-jose-ramon-garrigo.md)
+- Exile Civic and Social Organizations — Autor · [Garrigó, José Ramón](personas/WW-0045-jose-ramon-garrigo.md)
 
 ## González Esteva, Orlando
 
@@ -101,14 +170,43 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - ¿Qué edad cumple la luz esta mañana? — Autor · [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md)
 - La juventud del azar — Autor · [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md)
 
+## González, Armando I.
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [González, Armando I.](personas/WW-0036-armando-i-gonzalez.md)
+- Print Media — Autor · [González, Armando I.](personas/WW-0036-armando-i-gonzalez.md)
+
 ## Guillermo Martínez
 
+- Electronic Media — Responsabilidad relacionada; consultar edición · [Cancela, José](personas/WW-0038-jose-cancela.md)
+- Balseros — Responsabilidad relacionada; consultar edición · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Not My-Ami — Responsabilidad relacionada; consultar edición · [Unzueta, Silvia M.](personas/WW-0029-silvia-m-unzueta.md)
 - Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
 - Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom (2.ª edición) — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Cuba: Before the Revolution — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Batista Flees, Castro Takes Over — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- The First Exiles — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- The Missile Crisis — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Camarioca to the Diálogo — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Balseros — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Elián — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Electronic Media — Responsabilidad relacionada; consultar edición · [Vilar y Zayas, Alberto Armando](personas/WW-0037-alberto-armando-vilar-y-zayas.md)
+
+## José Cancela
+
+- Electronic Media — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Electronic Media — Responsabilidad relacionada; consultar edición · [Vilar y Zayas, Alberto Armando](personas/WW-0037-alberto-armando-vilar-y-zayas.md)
 
 ## Julio Larramendi
 
 - Inspired by Cuba: A Survey of Cuba-themed Ceramics — Responsabilidad relacionada; consultar edición · [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
+
+## Justiniani, Federico R.
+
+- Apuntes para la historia de los hospitales de La Habana — Autor · [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
+- Memories: An Illustrated Autobiography — Autor · [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
+- Historia de los cementerios de Cuba — Autor · [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
+- Education — Coautor · [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
 
 ## Lecuona, Ernesto
 
@@ -117,10 +215,41 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Always in My Heart — Compositor · [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 - Andalucía — Compositor · [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 
+## Leonardo Rodríguez
+
+- Cuban Exiles’ Impact in Banking — Responsabilidad relacionada; consultar edición · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Entrepreneurs: The Pioneers — Responsabilidad relacionada; consultar edición · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Entrepreneurs: The New Generation — Responsabilidad relacionada; consultar edición · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Leaders in Corporate America — Responsabilidad relacionada; consultar edición · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Cuba: Chronological History — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Cuban Exiles’ Impact in Banking — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Entrepreneurs: The Pioneers — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Entrepreneurs: The New Generation — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Leaders in Corporate America — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+
+## Levitan, Aida
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Levitan, Aida](personas/WW-0015-aida-levitan.md)
+- Advertising and Public Relations — Autor · [Levitan, Aida](personas/WW-0015-aida-levitan.md)
+
+## Martín, Roly
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Martín, Roly](personas/WW-0034-roly-martin.md)
+- Cuban Sports Before and After the Revolution — Autor · [Martín, Roly](personas/WW-0034-roly-martin.md)
+
 ## Martínez, Guillermo
 
 - Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Editor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
 - Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom (2.ª edición) — Editor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Cuba: Before the Revolution — Coautor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Batista Flees, Castro Takes Over — Coautor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- The First Exiles — Coautor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- The Missile Crisis — Coautor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Camarioca to the Diálogo — Coautor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Not My-Ami — Coautor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Balseros — Coautor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Elián — Coautor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Electronic Media — Coautor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
 
 ## Montaner, Carlos Alberto
 
@@ -132,6 +261,13 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Perromundo — Autor · [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md)
 - 1898: La trama — Autor · [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md)
 - Tiempo de canallas: El amor y la muerte en medio de la Guerra Fría — Autor · [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md)
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md)
+- Introduction — Autor de la introducción · [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md)
+
+## Murai, René V.
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Murai, René V.](personas/WW-0043-rene-v-murai.md)
+- Lawyers and Judges — Autor · [Murai, René V.](personas/WW-0043-rene-v-murai.md)
 
 ## Navarrete, William
 
@@ -139,6 +275,11 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Como el ave fénix II: 50 historias de Cuba en exilio — Entrevistador y autor · [Navarrete, William](personas/WW-0006-william-navarrete.md)
 - Edad de miedo al frío — Autor · [Navarrete, William](personas/WW-0006-william-navarrete.md)
 - Cuba Spleen — Autor · [Navarrete, William](personas/WW-0006-william-navarrete.md)
+
+## Nodarse, Olga Isabel
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Nodarse, Olga Isabel](personas/WW-0032-olga-isabel-nodarse.md)
+- Plastic Arts — Autor · [Nodarse, Olga Isabel](personas/WW-0032-olga-isabel-nodarse.md)
 
 ## Paquito D’Rivera
 
@@ -156,16 +297,87 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Bagatelles — Autor · [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
 - Diarios para Stefan Zweig — Autor · [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
 
+## Ramos, Marcos Antonio
+
+- Historia General de América Latina, volumen VII — Colaborador · [Ramos, Marcos Antonio](personas/WW-0035-marcos-antonio-ramos.md)
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Ramos, Marcos Antonio](personas/WW-0035-marcos-antonio-ramos.md)
+- Religion — Autor · [Ramos, Marcos Antonio](personas/WW-0035-marcos-antonio-ramos.md)
+
+## Ríos, Alejandro
+
+- La mirada indiscreta — Autor · [Ríos, Alejandro](personas/WW-0033-alejandro-rios.md)
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Ríos, Alejandro](personas/WW-0033-alejandro-rios.md)
+- Movies and Documentaries — Autor · [Ríos, Alejandro](personas/WW-0033-alejandro-rios.md)
+
+## Rodríguez, Francisco
+
+- Cuba: Chronological History — Autor del prefacio · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Preface — Autor del prefacio · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Balseros — Coautor · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Cuban Exiles’ Impact in Banking — Coautor · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Entrepreneurs: The Pioneers — Coautor · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Entrepreneurs: The New Generation — Coautor · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Leaders in Corporate America — Coautor · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Theater — Autor · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+
+## Rodríguez, Leonardo
+
+- The Contribution of the Cuban Diaspora in Business and Finance — Autor · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Cuba: Chronological History — Coautor · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- The Cuban Diaspora — Autor · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Cuban Exiles’ Impact in Banking — Coautor · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Entrepreneurs: The Pioneers — Coautor · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Entrepreneurs: The New Generation — Coautor · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Leaders in Corporate America — Coautor · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Accountants in Exile — Coautor · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Timeline of the History of Cuba: A Chronology of Key Events, 1940–2011 — Autor del apéndice · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Cuba 1958: By the Numbers — Autor del apéndice · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Cuban-American Community in the United States: By the Numbers — Autor del apéndice · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- The Cuban Diaspora: By the Numbers — Autor del apéndice · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+
+## Rodríguez, Raúl L.
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Rodríguez, Raúl L.](personas/WW-0039-raul-l-rodriguez.md)
+- Architecture — Autor · [Rodríguez, Raúl L.](personas/WW-0039-raul-l-rodriguez.md)
+
+## Rogelio A. de la Torre
+
+- Education — Responsabilidad relacionada; consultar edición · [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
+- Education — Responsabilidad relacionada; consultar edición · [Zayas-Bazán Loret de Mola, Eduardo](personas/WW-0042-eduardo-zayas-bazan-loret-de-mola.md)
+
 ## Sam Verdeja
 
 - Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
 - Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom (2.ª edición) — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Cuba: Before the Revolution — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Batista Flees, Castro Takes Over — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- The First Exiles — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- The Missile Crisis — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Camarioca to the Diálogo — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Balseros — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Elián — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+- Balseros — Responsabilidad relacionada; consultar edición · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Cuban Exiles’ Impact in Banking — Responsabilidad relacionada; consultar edición · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Entrepreneurs: The Pioneers — Responsabilidad relacionada; consultar edición · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Entrepreneurs: The New Generation — Responsabilidad relacionada; consultar edición · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Leaders in Corporate America — Responsabilidad relacionada; consultar edición · [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
+- Cuba: Chronological History — Responsabilidad relacionada; consultar edición · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Cuban Exiles’ Impact in Banking — Responsabilidad relacionada; consultar edición · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Entrepreneurs: The Pioneers — Responsabilidad relacionada; consultar edición · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Entrepreneurs: The New Generation — Responsabilidad relacionada; consultar edición · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- Leaders in Corporate America — Responsabilidad relacionada; consultar edición · [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
 
 ## Sandoval, Arturo
 
 - The Man Who Changed My Life — Autor · [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md)
 - Concerto for Trumpet & Orchestra — Compositor · [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md)
 - For Love or Country — Compositor de música · [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md)
+
+## Silvia M. Unzueta
+
+- Not My-Ami — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
 
 ## Solís, Meme
 
@@ -174,6 +386,11 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - La distancia — Compositor · [Solís, Meme](personas/WW-0021-meme-solis.md)
 - Traigo mi voz — Compositor · [Solís, Meme](personas/WW-0021-meme-solis.md)
 - Habanera: A Play with Songs — Arreglista musical · [Solís, Meme](personas/WW-0021-meme-solis.md)
+
+## Sonia Frías
+
+- Popular Music — Responsabilidad relacionada; consultar edición · [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
+- Classical Music and Ballet — Responsabilidad relacionada; consultar edición · [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 
 ## Suchlicki, Jaime
 
@@ -185,6 +402,11 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - The Cuban Military Under Castro — Autor · [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
 - The Cuban Revolution: A Documentary Bibliography, 1952–1968 — Autor · [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
 
+## Torre, Rogelio A. de la
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Torre, Rogelio A. de la](personas/WW-0041-rogelio-a-de-la-torre.md)
+- Education — Coautor · [Torre, Rogelio A. de la](personas/WW-0041-rogelio-a-de-la-torre.md)
+
 ## Torres, Juan Pablo
 
 - Cuban Masters: Los Originales — Director musical y productor · [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
@@ -193,6 +415,12 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 
 - El Rey del Montuno — Intérprete y productor · [Torres, Roberto](personas/WW-0018-roberto-torres.md)
 - SAR All Stars Recorded Live in Club Ochentas — Productor · [Torres, Roberto](personas/WW-0018-roberto-torres.md)
+
+## Unzueta, Silvia M.
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Unzueta, Silvia M.](personas/WW-0029-silvia-m-unzueta.md)
+- The Mariel Exodus — Autor · [Unzueta, Silvia M.](personas/WW-0029-silvia-m-unzueta.md)
+- Not My-Ami — Coautor · [Unzueta, Silvia M.](personas/WW-0029-silvia-m-unzueta.md)
 
 ## Valdés, Bebo
 
@@ -203,3 +431,25 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Editor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
 - Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom (2.ª edición) — Editor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
 - My Journey: From Matanzas, Cuba to Freedom and Opportunities — Autor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Cuba: Chronological History — Coautor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Cuba: Before the Revolution — Coautor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Batista Flees, Castro Takes Over — Coautor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- The First Exiles — Coautor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- The Missile Crisis — Coautor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Camarioca to the Diálogo — Coautor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Balseros — Coautor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Elián — Coautor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Cuban Exiles’ Impact in Banking — Coautor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Entrepreneurs: The Pioneers — Coautor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Entrepreneurs: The New Generation — Coautor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+- Leaders in Corporate America — Coautor · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+
+## Vilar y Zayas, Alberto Armando
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Vilar y Zayas, Alberto Armando](personas/WW-0037-alberto-armando-vilar-y-zayas.md)
+- Electronic Media — Coautor · [Vilar y Zayas, Alberto Armando](personas/WW-0037-alberto-armando-vilar-y-zayas.md)
+
+## Zayas-Bazán Loret de Mola, Eduardo
+
+- Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Zayas-Bazán Loret de Mola, Eduardo](personas/WW-0042-eduardo-zayas-bazan-loret-de-mola.md)
+- Education — Coautor · [Zayas-Bazán Loret de Mola, Eduardo](personas/WW-0042-eduardo-zayas-bazan-loret-de-mola.md)
