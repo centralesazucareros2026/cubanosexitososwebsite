@@ -1,72 +1,7 @@
----
-id: mujeres
-materia: Mujeres
-articulos_ids:
-- ti-19121207-004
-- ti-19121214-004
-- ti-19121214-007
-- ti-19121214-013
-- ti-19121221-005
-- ti-19121221-009
-- ti-19121228-007
-- ti-19121228-022
-- ti-19130105-009
-- ti-19130105-011
-- ti-19130111-007
-- ti-19130111-011
-- ti-19130118-003
-- ti-19130118-009
-- ti-19130118-011
-- ti-19130118-013
-- ti-19130130-007
-- ti-19130130-014
-- ti-19130210-007
-- ti-19130210-014
-- ti-19130222-009
-- ti-19130222-010
-- ti-19130312-005
-- ti-19130312-006
-- ti-19130312-012
-- ti-19130407-002
-- ti-19130407-017
-- ti-19130417-015
-- ti-19130426-004
-- ti-19130426-014
-- ti-19130430-005
-- ti-19130430-014
----
-
 # Mujeres
 
-- [La influencia de una madre](../articulos/ti-19121207-004-la-influencia-de-una-madre.md) — Tampa Ilustrado, 1912-12-07, PDF 6, 7 (artículo)
-- [Consejos a la mujer casada](../articulos/ti-19121214-004-consejos-a-la-mujer-casada.md) — Tampa Ilustrado, 1912-12-14, PDF 6 (artículo)
-- [Esperanza González.](../articulos/ti-19121214-007-esperanza-gonzalez.md) — Tampa Ilustrado, 1912-12-14, PDF 8 (perfil)
-- [La elegancia en el vestido femenino. I](../articulos/ti-19121214-013-la-elegancia-en-el-vestido-femenino-i.md) — Tampa Ilustrado, 1912-12-14, PDF 10 (artículo)
-- [La belleza de la romana.](../articulos/ti-19121221-005-la-belleza-de-la-romana.md) — Tampa Ilustrado, 1912-12-21, PDF 6, 7 (artículo)
-- [Luisa Rivero.](../articulos/ti-19121221-009-luisa-rivero.md) — Tampa Ilustrado, 1912-12-21, PDF 8 (perfil)
-- [Herminia González.](../articulos/ti-19121228-007-herminia-gonzalez.md) — Tampa Ilustrado, 1912-12-28, PDF 8 (perfil)
-- [La elegancia en el vestido femenino. II. Traje de calle.](../articulos/ti-19121228-022-la-elegancia-en-el-vestido-femenino-ii-traje-de-calle.md) — Tampa Ilustrado, 1912-12-28, PDF 13 (artículo)
-- [Cristina González.](../articulos/ti-19130105-009-cristina-gonzalez.md) — Tampa Ilustrado, 1913-01-05, PDF 8 (perfil)
-- [La elegancia en el vestido femenino. III. Tea-gowns.](../articulos/ti-19130105-011-la-elegancia-en-el-vestido-femenino-iii-tea-gowns.md) — Tampa Ilustrado, 1913-01-05, PDF 8 (artículo)
-- [Blanca Zaldívar.](../articulos/ti-19130111-007-blanca-zaldivar.md) — Tampa Ilustrado, 1913-01-11, PDF 8 (perfil)
-- [La elegancia en el vestido femenino. IV. Traje de ceremonia.](../articulos/ti-19130111-011-la-elegancia-en-el-vestido-femenino-iv-traje-de-ceremonia.md) — Tampa Ilustrado, 1913-01-11, PDF 11, 12 (artículo)
-- [Platicando. La seducción del detalle.](../articulos/ti-19130118-003-platicando-la-seduccion-del-detalle.md) — Tampa Ilustrado, 1913-01-18, PDF 6 (artículo)
-- [Carmen García.](../articulos/ti-19130118-009-carmen-garcia.md) — Tampa Ilustrado, 1913-01-18, PDF 10 (perfil)
-- [La mujer.](../articulos/ti-19130118-011-la-mujer.md) — Tampa Ilustrado, 1913-01-18, PDF 11 (poesía)
-- [La elegancia en el vestido femenino. V. Traje de noche.](../articulos/ti-19130118-013-la-elegancia-en-el-vestido-femenino-v-traje-de-noche.md) — Tampa Ilustrado, 1913-01-18, PDF 12, 13 (artículo)
-- [Carmen Bussetti.](../articulos/ti-19130130-007-carmen-bussetti.md) — Tampa Ilustrado, 1913-01-30, PDF 8 (perfil)
-- [La elegancia en el vestido femenino. VI. Traje para fiestas al aire libre.](../articulos/ti-19130130-014-la-elegancia-en-el-vestido-femenino-vi-traje-para-fiestas-al-aire-libre.md) — Tampa Ilustrado, 1913-01-30, PDF 11 (artículo)
-- [Cristina Martínez.](../articulos/ti-19130210-007-cristina-martinez.md) — Tampa Ilustrado, 1913-02-10, PDF 8 (perfil)
-- [La elegancia en el vestido femenino. VII. Trajes para fiestas de Carnaval.](../articulos/ti-19130210-014-la-elegancia-en-el-vestido-femenino-vii-trajes-para-fiestas-de-carnaval.md) — Tampa Ilustrado, 1913-02-10, PDF 10, 11 (artículo)
-- [Juanita Alichicherre.](../articulos/ti-19130222-009-juanita-alichicherre.md) — Tampa Ilustrado, 1913-02-22, PDF 8 (perfil)
-- [La elegancia en el vestido femenino. Trajes para fiestas de Carnaval; VIII. Trajes de Cuaresma.](../articulos/ti-19130222-010-la-elegancia-en-el-vestido-femenino-trajes-para-fiestas-de-carnaval-viii-trajes-de-cuaresma.md) — Tampa Ilustrado, 1913-02-22, PDF 8, 10 (artículo)
-- [El arte de fascinar.](../articulos/ti-19130312-005-el-arte-de-fascinar.md) — Tampa Ilustrado, 1913-03-12, PDF 7 (artículo)
-- [Juanita Muñiz.](../articulos/ti-19130312-006-juanita-muniz.md) — Tampa Ilustrado, 1913-03-12, PDF 8 (perfil)
-- [La elegancia en el vestido femenino. Traje de campo.](../articulos/ti-19130312-012-la-elegancia-en-el-vestido-femenino-traje-de-campo.md) — Tampa Ilustrado, 1913-03-12, PDF 11, 12 (artículo)
-- [Retoques.](../articulos/ti-19130407-002-retoques.md) — Tampa Ilustrado, 1913-04-07, PDF 5 (editorial)
-- [La elegancia en el vestido femenino. Traje de excursión.](../articulos/ti-19130407-017-la-elegancia-en-el-vestido-femenino-traje-de-excursion.md) — Tampa Ilustrado, 1913-04-07, PDF 11 (artículo)
-- [La elegancia en el vestido femenino. Traje para balnearios.](../articulos/ti-19130417-015-la-elegancia-en-el-vestido-femenino-traje-para-balnearios.md) — Tampa Ilustrado, 1913-04-17, PDF 13 (artículo)
-- [Cartas de un Médico. Una joven madre.](../articulos/ti-19130426-004-cartas-de-un-medico-una-joven-madre.md) — Tampa Ilustrado, 1913-04-26, PDF 6, 7 (artículo)
-- [La elegancia en el vestido femenino. Traje para la playa.](../articulos/ti-19130426-014-la-elegancia-en-el-vestido-femenino-traje-para-la-playa.md) — Tampa Ilustrado, 1913-04-26, PDF 11, 12 (artículo)
-- [Clase de belleza.](../articulos/ti-19130430-005-clase-de-belleza.md) — Tampa Ilustrado, 1913-04-30, PDF 7 (curiosidad)
-- [Gran Pic Nic.](../articulos/ti-19130430-014-gran-pic-nic.md) — Tampa Ilustrado, 1913-04-30, PDF 12 (noticia)
+1 referencias.
+
+## Documentos relacionados
+
+- [Educación del bello sexo](../articulos/rbc-183106-006-educacion-del-bello-sexo.md) — n.º 1

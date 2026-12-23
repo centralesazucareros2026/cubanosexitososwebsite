@@ -1,0 +1,8 @@
+# Concursos literarios
+
+2 referencias.
+
+## Documentos relacionados
+
+- [Programa de la Comisión permanente de Literatura de la Real Sociedad Patriótica de la Habana](../articulos/rbc-183204-008-programa-de-la-comision-permanente-de-literatura-de-la-real-sociedad-patriotica-de-la-habana.md) — n.º 6
+- [Real Sociedad Patriótica. Comisión permanente de Literatura. Certámen poético en honor de nuestro difunto Obispo](../articulos/rbc-18320630-012-real-sociedad-patriotica-comision-permanente-de-literatura-certamen-poetico-en-honor-de-nuestro-difunto-obispo.md) — n.º 7

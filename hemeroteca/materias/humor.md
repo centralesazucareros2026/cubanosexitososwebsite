@@ -1,3 +1,7 @@
 # Humor
 
-- [Estamos en crisis](../articulos/car-191907-n02-025-estamos-en-crisis.md) — PDF 23
+1 referencias.
+
+## Documentos relacionados
+
+- [Graciosa apología sobre el uso del tabaco](../articulos/rbc-183106-010-graciosa-apologia-sobre-el-uso-del-tabaco.md) — n.º 1

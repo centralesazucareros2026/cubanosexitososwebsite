@@ -1,4 +1,7 @@
 # Costumbres
 
-- [Estamos en crisis](../articulos/car-191907-n02-025-estamos-en-crisis.md) — PDF 23
-- [Concurso de bañistas en la playa de Venecia, California](../articulos/car-191907-n02-027-concurso-de-banistas-en-la-playa-de-venecia-california.md) — PDF 26
+1 referencias.
+
+## Documentos relacionados
+
+- [Graciosa apología sobre el uso del tabaco](../articulos/rbc-183106-010-graciosa-apologia-sobre-el-uso-del-tabaco.md) — n.º 1

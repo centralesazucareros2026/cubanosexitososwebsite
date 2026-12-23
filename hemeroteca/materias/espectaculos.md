@@ -1,3 +1,7 @@
 # Espectáculos
 
-- [Comentarios](../articulos/car-191907-n02-009-comentarios.md) — PDF 9
+1 referencias.
+
+## Documentos relacionados
+
+- [Nuevo Diorama](../articulos/rbc-183108-017-nuevo-diorama.md) — n.º 2

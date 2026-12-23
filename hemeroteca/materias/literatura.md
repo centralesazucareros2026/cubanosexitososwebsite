@@ -1,86 +1,24 @@
----
-id: literatura
-materia: Literatura
-articulos_ids:
-- ti-19121207-013
-- ti-19121207-019
-- ti-19121214-003
-- ti-19121214-006
-- ti-19121214-014
-- ti-19121221-008
-- ti-19121221-015
-- ti-19121228-006
-- ti-19130105-005
-- ti-19130111-003
-- ti-19130111-008
-- ti-19130118-003
-- ti-19130118-010
-- ti-19130118-011
-- ti-19130130-005
-- ti-19130130-012
-- ti-19130130-015
-- ti-19130210-003
-- ti-19130210-008
-- ti-19130222-002
-- ti-19130222-003
-- ti-19130222-020
-- ti-19130312-005
-- ti-19130312-007
-- ti-19130312-013
-- ti-19130312-014
-- ti-19130312-015
-- ti-19130407-005
-- ti-19130407-006
-- ti-19130407-009
-- ti-19130407-020
-- ti-19130417-013
-- ti-19130417-014
-- ti-19130417-016
-- ti-19130426-005
-- ti-19130426-012
-- ti-19130430-007
-- ti-19130430-011
-- ti-19130430-020
----
-
 # Literatura
 
-- [¡Pobre mujer!](../articulos/ti-19121207-013-pobre-mujer.md) — Tampa Ilustrado, 1912-12-07, PDF 11 (poesía)
-- [Esto, esto, y esto. Medicina natural.](../articulos/ti-19121207-019-esto-esto-y-esto-medicina-natural.md) — Tampa Ilustrado, 1912-12-07, PDF 12, 13 (folletín)
-- [Los niños tristes.](../articulos/ti-19121214-003-los-ninos-tristes.md) — Tampa Ilustrado, 1912-12-14, PDF 6 (artículo)
-- [La ola negra](../articulos/ti-19121214-006-la-ola-negra.md) — Tampa Ilustrado, 1912-12-14, PDF 7 (poesía)
-- [Esto, esto, y esto. Medicina natural.](../articulos/ti-19121214-014-esto-esto-y-esto-medicina-natural.md) — Tampa Ilustrado, 1912-12-14, PDF 10, 11, 12 (folletín)
-- [En pos de su sombra.](../articulos/ti-19121221-008-en-pos-de-su-sombra.md) — Tampa Ilustrado, 1912-12-21, PDF 7, 8 (cuento)
-- [Esto, esto, y esto. Medicina natural.](../articulos/ti-19121221-015-esto-esto-y-esto-medicina-natural.md) — Tampa Ilustrado, 1912-12-21, PDF 12 (folletín)
-- [Los niños tristes.](../articulos/ti-19121228-006-los-ninos-tristes.md) — Tampa Ilustrado, 1912-12-28, PDF 7, 8 (artículo)
-- [La última hoja.](../articulos/ti-19130105-005-la-ultima-hoja.md) — Tampa Ilustrado, 1913-01-05, PDF 6, 7 (cuento)
-- [Distinguido visitante.](../articulos/ti-19130111-003-distinguido-visitante.md) — Tampa Ilustrado, 1913-01-11, PDF 6 (perfil)
-- [Mamá la viejecita.](../articulos/ti-19130111-008-mama-la-viejecita.md) — Tampa Ilustrado, 1913-01-11, PDF 8, 10, 11 (cuento)
-- [Platicando. La seducción del detalle.](../articulos/ti-19130118-003-platicando-la-seduccion-del-detalle.md) — Tampa Ilustrado, 1913-01-18, PDF 6 (artículo)
-- [La abejita.](../articulos/ti-19130118-010-la-abejita.md) — Tampa Ilustrado, 1913-01-18, PDF 10 (cuento)
-- [La mujer.](../articulos/ti-19130118-011-la-mujer.md) — Tampa Ilustrado, 1913-01-18, PDF 11 (poesía)
-- [Para ella.](../articulos/ti-19130130-005-para-ella.md) — Tampa Ilustrado, 1913-01-30, PDF 7, 8 (artículo)
-- [Misterios del alma.](../articulos/ti-19130130-012-misterios-del-alma.md) — Tampa Ilustrado, 1913-01-30, PDF 10 (poesía)
-- [Alma rusa.](../articulos/ti-19130130-015-alma-rusa.md) — Tampa Ilustrado, 1913-01-30, PDF 11, 12 (folletín)
-- [Después del combate.](../articulos/ti-19130210-003-despues-del-combate.md) — Tampa Ilustrado, 1913-02-10, PDF 6, 7 (artículo)
-- [Óbito.](../articulos/ti-19130210-008-obito.md) — Tampa Ilustrado, 1913-02-10, PDF 8 (noticia)
-- [Tiempo perdido.](../articulos/ti-19130222-002-tiempo-perdido.md) — Tampa Ilustrado, 1913-02-22, PDF 5, 6 (artículo)
-- [Waltz.](../articulos/ti-19130222-003-waltz.md) — Tampa Ilustrado, 1913-02-22, PDF 6 (poesía)
-- [Alma rusa.](../articulos/ti-19130222-020-alma-rusa.md) — Tampa Ilustrado, 1913-02-22, PDF 12 (folletín)
-- [El arte de fascinar.](../articulos/ti-19130312-005-el-arte-de-fascinar.md) — Tampa Ilustrado, 1913-03-12, PDF 7 (artículo)
-- [¡Ave!](../articulos/ti-19130312-007-ave.md) — Tampa Ilustrado, 1913-03-12, PDF 8 (artículo)
-- [Alma rusa. Conclusión.](../articulos/ti-19130312-013-alma-rusa-conclusion.md) — Tampa Ilustrado, 1913-03-12, PDF 12 (folletín)
-- [Desolación.](../articulos/ti-19130312-014-desolacion.md) — Tampa Ilustrado, 1913-03-12, PDF 12 (poesía)
-- [Rapsodias andaluzas.](../articulos/ti-19130312-015-rapsodias-andaluzas.md) — Tampa Ilustrado, 1913-03-12, PDF 12 (poesía)
-- [¡Adiós!](../articulos/ti-19130407-005-adios.md) — Tampa Ilustrado, 1913-04-07, PDF 6 (poesía)
-- [Rapsodias Andaluzas.](../articulos/ti-19130407-006-rapsodias-andaluzas.md) — Tampa Ilustrado, 1913-04-07, PDF 6 (poesía)
-- [A la Excma. Sra. Alicia de Riaño](../articulos/ti-19130407-009-a-la-excma-sra-alicia-de-riano.md) — Tampa Ilustrado, 1913-04-07, PDF 8 (poesía)
-- [Silvia.](../articulos/ti-19130407-020-silvia.md) — Tampa Ilustrado, 1913-04-07, PDF 12, 13 (cuento)
-- [¡Falsa!](../articulos/ti-19130417-013-falsa.md) — Tampa Ilustrado, 1913-04-17, PDF 12 (poesía)
-- [Napoleón. Victor Hugo.](../articulos/ti-19130417-014-napoleon-victor-hugo.md) — Tampa Ilustrado, 1913-04-17, PDF 12 (poesía)
-- [La comedia de los celos.](../articulos/ti-19130417-016-la-comedia-de-los-celos.md) — Tampa Ilustrado, 1913-04-17, PDF 13 (folletín)
-- [A Pachita.](../articulos/ti-19130426-005-a-pachita.md) — Tampa Ilustrado, 1913-04-26, PDF 7 (poesía)
-- [Revoltillo criollo.](../articulos/ti-19130426-012-revoltillo-criollo.md) — Tampa Ilustrado, 1913-04-26, PDF 11 (poesía)
-- [Junto al mar.](../articulos/ti-19130430-007-junto-al-mar.md) — Tampa Ilustrado, 1913-04-30, PDF 8 (poesía)
-- [Mi madre.](../articulos/ti-19130430-011-mi-madre.md) — Tampa Ilustrado, 1913-04-30, PDF 10 (poesía)
-- [La novela de los celos.](../articulos/ti-19130430-020-la-novela-de-los-celos.md) — Tampa Ilustrado, 1913-04-30, PDF 13 (folletín)
+18 referencias.
+
+## Documentos relacionados
+
+- [D. Telesforo de Trueba y Cosío](../articulos/rbc-183108-007-d-telesforo-de-trueba-y-cosio.md) — n.º 2
+- [Memorias de Lord Byron](../articulos/rbc-183108-011-memorias-de-lord-byron.md) — n.º 2
+- [Literatura periódica alemana](../articulos/rbc-183108-021-literatura-periodica-alemana.md) — n.º 2
+- [Historia del Cid Campeador](../articulos/rbc-183108-024-historia-del-cid-campeador.md) — n.º 2
+- [Obras de Gualterio Scott](../articulos/rbc-183108-028-obras-de-gualterio-scott.md) — n.º 2
+- [Promoción del Sr. Gallego](../articulos/rbc-183108-029-promocion-del-sr-gallego.md) — n.º 2
+- [Comisión de Literatura](../articulos/rbc-183108-044-comision-de-literatura.md) — n.º 2
+- [Arte de hablar en prosa y verso](../articulos/rbc-183110-004-arte-de-hablar-en-prosa-y-verso.md) — n.º 3
+- [Noticias y variedades científicas y literarias](../articulos/rbc-183110-008-noticias-y-variedades-cientificas-y-literarias.md) — n.º 3
+- [Comedia inglesa de Trueba](../articulos/rbc-183110-009-comedia-inglesa-de-trueba.md) — n.º 3
+- [Obra nueva de W. Irving](../articulos/rbc-183110-010-obra-nueva-de-w-irving.md) — n.º 3
+- [Gualterio Scott](../articulos/rbc-183110-014-gualterio-scott.md) — n.º 3
+- [La Estafeta de S. Sebastián](../articulos/rbc-183110-020-la-estafeta-de-s-sebastian.md) — n.º 3
+- [Noticias y variedades científicas y literarias](../articulos/rbc-183202-006-noticias-y-variedades-cientificas-y-literarias.md) — n.º 5
+- [Poesías de Heredia](../articulos/rbc-183202-008-poesias-de-heredia.md) — n.º 5
+- [Noticias y variedades científicas y literarias](../articulos/rbc-183204-007-noticias-y-variedades-cientificas-y-literarias.md) — n.º 6
+- [Progresos literarios en África](../articulos/rbc-183204-012-progresos-literarios-en-africa.md) — n.º 6
+- [Noticias y variedades científicas y literarias](../articulos/rbc-18320630-006-noticias-y-variedades-cientificas-y-literarias.md) — n.º 7

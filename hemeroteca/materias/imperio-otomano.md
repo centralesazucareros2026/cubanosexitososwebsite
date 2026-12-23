@@ -1,10 +1,7 @@
----
-id: imperio-otomano
-materia: Imperio otomano
-articulos_ids:
-- ti-19130426-006
----
-
 # Imperio otomano
 
-- [Patriotismo de una joven.](../articulos/ti-19130426-006-patriotismo-de-una-joven.md) — Tampa Ilustrado, 1913-04-26, PDF 7, 8 (noticia)
+1 referencias.
+
+## Documentos relacionados
+
+- [Breve noticia de la Turquía segun los viages mas recientes publicados en ingles por Madden, Walsh, Franckland y otros](../articulos/rbc-18320630-005-breve-noticia-de-la-turquia-segun-los-viages-mas-recientes-publicados-en-ingles-por-madden-walsh-franckland-y-.md) — n.º 7
