@@ -9,6 +9,4 @@ articulos_ids:
 
 # A. Van Canenghem
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Silvia.](../articulos/ti-19130407-020-silvia.md) — 1913-04-07, PDF 12, 13 (cuento)
+- [Silvia.](../articulos/ti-19130407-020-silvia.md) — Tampa Ilustrado, 1913-04-07, PDF 12, 13 (cuento)

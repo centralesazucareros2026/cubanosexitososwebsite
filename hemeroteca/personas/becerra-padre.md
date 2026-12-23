@@ -9,6 +9,4 @@ articulos_ids:
 
 # Becerra (padre)
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Blanquita Becerra](../articulos/ti-19121207-008-blanquita-becerra.md) — 1912-12-07, PDF 8 (perfil)
+- [Blanquita Becerra](../articulos/ti-19121207-008-blanquita-becerra.md) — Tampa Ilustrado, 1912-12-07, PDF 8 (perfil)

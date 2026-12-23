@@ -9,6 +9,4 @@ articulos_ids:
 
 # Bey de Túnez
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Anécdota de Rachel.](../articulos/ti-19121207-005-anecdota-de-rachel.md) — 1912-12-07, PDF 7 (anécdota)
+- [Anécdota de Rachel.](../articulos/ti-19121207-005-anecdota-de-rachel.md) — Tampa Ilustrado, 1912-12-07, PDF 7 (anécdota)

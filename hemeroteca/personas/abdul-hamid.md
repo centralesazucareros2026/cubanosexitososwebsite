@@ -9,6 +9,4 @@ articulos_ids:
 
 # Abdul Hamid
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Patriotismo de una joven.](../articulos/ti-19130426-006-patriotismo-de-una-joven.md) — 1913-04-26, PDF 7, 8 (noticia)
+- [Patriotismo de una joven.](../articulos/ti-19130426-006-patriotismo-de-una-joven.md) — Tampa Ilustrado, 1913-04-26, PDF 7, 8 (noticia)

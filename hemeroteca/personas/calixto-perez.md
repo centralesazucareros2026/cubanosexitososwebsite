@@ -9,6 +9,4 @@ articulos_ids:
 
 # Calixto Pérez
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Niño Calixto Pérez](../articulos/ti-19130407-019-nino-calixto-perez.md) — 1913-04-07, PDF 11 (retrato)
+- [Niño Calixto Pérez](../articulos/ti-19130407-019-nino-calixto-perez.md) — Tampa Ilustrado, 1913-04-07, PDF 11 (retrato)
