@@ -1,17 +1,21 @@
-# Tampa Ilustrado — índice hemerográfico acumulado
+# Cubanos Exitosos — Hemeroteca
 
-Quince números de los 31 disponibles; 225 páginas PDF, incluidas quince hojas modernas del repositorio.
-**295 registros**: 280 piezas editoriales, retratos, ilustraciones y pasatiempos; 15 registros colectivos de publicidad. 368 formas de nombres y 106 materias preliminares.
+## Catálogo colectivo
 
-## Cómo usar
-- Abrir [Buscador](index.html), [Índice de artículos](INDICE.md), [Personas](PERSONAS.md) o [Materias](MATERIAS.md).
-- Cada ficha contiene YAML y enlaces cruzados. El buscador permite buscar en títulos, autores, resúmenes, nombres, materias, lugares, fechas y revistas.
-- Las formas de nombres no equivalen a autoridades verificadas: identidad, nacionalidad y efemérides pendientes. Las variantes deben cotejarse.
-- Los PDFs originales no se incluyen. Cada ficha contiene el enlace USF y las páginas PDF de base 1. Los folios impresos se registran solo donde se leen.
-- Primera pasada: no hay transcripción completa ni indización individual de cada anuncio y mención. Destinos editoriales pendientes.
-- Para publicar, extraer el contenido completo en el mismo directorio de la hemeroteca, incluyendo index.html y subcarpetas. Conservar las rutas relativas.
+| Publicación | Ejemplares / tomos | Fichas |
+|---|---:|---:|
+| Tampa Ilustrado (1912–1913) | 15 | 295 |
+| Revista General de la Economía Política (1835) | 3 | 296 |
+| **Total** | **18** | **591** |
 
-## Inventario
+- 555 fichas de nombres indizados y 201 fichas de materias.
+- El índice colectivo reúne ambas publicaciones sin duplicar registros.
+- Abrir [Buscador](index.html), [Índice cronológico](INDICE.md), [Personas](PERSONAS.md) o [Materias](MATERIAS.md).
+- Buscar por autor, título, revista, año, resumen, nombre, lugar o materia. Los nombres no equivalen a autoridades verificadas.
+- Los PDF originales no se incluyen; se mantienen enlaces, folios visibles y referencias a páginas digitales de base 1.
+- Indización inicial: pendientes de control exhaustivo de autoridades y revisión editorial.
+
+## Tampa Ilustrado: ejemplares
 - [1912-12-07 — n.º 15](numeros/ti-1912-12-07.md): 20 registros.
 - [1912-12-14 — n.º 16](numeros/ti-1912-12-14.md): 20 registros.
 - [1912-12-21 — n.º 17](numeros/ti-1912-12-21.md): 19 registros.
@@ -28,22 +32,12 @@ Quince números de los 31 disponibles; 225 páginas PDF, incluidas quince hojas 
 - [1913-04-26 — n.º 28](numeros/ti-1913-04-26.md): 21 registros.
 - [1913-04-30 — n.º 29](numeros/ti-1913-04-30.md): 20 registros.
 
-## Distribución
-- anécdota: 2
-- artículo: 51
-- crónica: 34
-- cuento: 5
-- curiosidad: 7
-- editorial: 17
-- folletín: 8
-- ilustración: 3
-- miscelánea: 6
-- noticia: 51
-- perfil: 26
-- poesía: 30
-- publicidad: 15
-- recreación: 9
-- retrato: 31
+## Revista General de la Economía Política: tomos
 
-## Siguiente paso
-Procesar los 16 números restantes y revisar nombres, temas y candidatos editoriales.
+- [Tomo I — agosto de 1835](numeros/rgep-1835-08-t01.md): 100 fichas.
+- [Tomo II — octubre de 1835](numeros/rgep-1835-10-t02.md): 108 fichas.
+- [Tomo III — diciembre de 1835](numeros/rgep-1835-12-t03.md): 88 fichas.
+
+## Publicación en GitHub
+
+Contenido listo para publicar. Extraer este ZIP y subir los archivos de su raíz y las cuatro carpetas a la carpeta `hemeroteca/` existente, conservando rutas relativas. Sustituir los archivos de índice con estas versiones unificadas. No es necesario ejecutar Python en GitHub. Conservar una copia de respaldo del catálogo previo.
