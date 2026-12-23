@@ -1,64 +1,13 @@
----
-id: poesia
-materia: Poesía
-articulos_ids:
-- ti-19121207-013
-- ti-19121214-006
-- ti-19121214-009
-- ti-19121221-011
-- ti-19121221-012
-- ti-19121228-008
-- ti-19121228-020
-- ti-19130105-013
-- ti-19130118-011
-- ti-19130118-012
-- ti-19130130-006
-- ti-19130130-010
-- ti-19130130-011
-- ti-19130130-012
-- ti-19130130-013
-- ti-19130210-009
-- ti-19130222-004
-- ti-19130222-005
-- ti-19130312-014
-- ti-19130312-015
-- ti-19130407-005
-- ti-19130407-006
-- ti-19130417-013
-- ti-19130417-014
-- ti-19130426-005
-- ti-19130426-012
-- ti-19130430-007
-- ti-19130430-011
----
-
 # Poesía
 
-- [¡Pobre mujer!](../articulos/ti-19121207-013-pobre-mujer.md) — Tampa Ilustrado, 1912-12-07, PDF 11 (poesía)
-- [La ola negra](../articulos/ti-19121214-006-la-ola-negra.md) — Tampa Ilustrado, 1912-12-14, PDF 7 (poesía)
-- [¡Toca!](../articulos/ti-19121214-009-toca.md) — Tampa Ilustrado, 1912-12-14, PDF 8 (poesía)
-- [¡Canas!](../articulos/ti-19121221-011-canas.md) — Tampa Ilustrado, 1912-12-21, PDF 10 (poesía)
-- [Noche buena](../articulos/ti-19121221-012-noche-buena.md) — Tampa Ilustrado, 1912-12-21, PDF 11 (poesía)
-- [Tu nombre.](../articulos/ti-19121228-008-tu-nombre.md) — Tampa Ilustrado, 1912-12-28, PDF 8 (poesía)
-- [A mi corazón.](../articulos/ti-19121228-020-a-mi-corazon.md) — Tampa Ilustrado, 1912-12-28, PDF 12 (poesía)
-- [Dos mujeres. El ángel. El demonio.](../articulos/ti-19130105-013-dos-mujeres-el-angel-el-demonio.md) — Tampa Ilustrado, 1913-01-05, PDF 10 (poesía)
-- [La mujer.](../articulos/ti-19130118-011-la-mujer.md) — Tampa Ilustrado, 1913-01-18, PDF 11 (poesía)
-- [A ti.](../articulos/ti-19130118-012-a-ti.md) — Tampa Ilustrado, 1913-01-18, PDF 12 (poesía)
-- [¿Por qué?](../articulos/ti-19130130-006-por-que.md) — Tampa Ilustrado, 1913-01-30, PDF 8 (poesía)
-- [Instantánea.](../articulos/ti-19130130-010-instantanea.md) — Tampa Ilustrado, 1913-01-30, PDF 10 (poesía)
-- [El beso del adiós.](../articulos/ti-19130130-011-el-beso-del-adios.md) — Tampa Ilustrado, 1913-01-30, PDF 10 (poesía)
-- [Misterios del alma.](../articulos/ti-19130130-012-misterios-del-alma.md) — Tampa Ilustrado, 1913-01-30, PDF 10 (poesía)
-- [A tus ojos, Cármen.](../articulos/ti-19130130-013-a-tus-ojos-carmen.md) — Tampa Ilustrado, 1913-01-30, PDF 11 (poesía)
-- [A las distinguidas y bellas Srtas. María Antonia y Carmelina Zaldívar.](../articulos/ti-19130210-009-a-las-distinguidas-y-bellas-srtas-maria-antonia-y-carmelina-zaldivar.md) — Tampa Ilustrado, 1913-02-10, PDF 8, 10 (poesía)
-- [Gregorio.](../articulos/ti-19130222-004-gregorio.md) — Tampa Ilustrado, 1913-02-22, PDF 6 (poesía)
-- [Ay……!](../articulos/ti-19130222-005-ay.md) — Tampa Ilustrado, 1913-02-22, PDF 6 (poesía)
-- [Desolación.](../articulos/ti-19130312-014-desolacion.md) — Tampa Ilustrado, 1913-03-12, PDF 12 (poesía)
-- [Rapsodias andaluzas.](../articulos/ti-19130312-015-rapsodias-andaluzas.md) — Tampa Ilustrado, 1913-03-12, PDF 12 (poesía)
-- [¡Adiós!](../articulos/ti-19130407-005-adios.md) — Tampa Ilustrado, 1913-04-07, PDF 6 (poesía)
-- [Rapsodias Andaluzas.](../articulos/ti-19130407-006-rapsodias-andaluzas.md) — Tampa Ilustrado, 1913-04-07, PDF 6 (poesía)
-- [¡Falsa!](../articulos/ti-19130417-013-falsa.md) — Tampa Ilustrado, 1913-04-17, PDF 12 (poesía)
-- [Napoleón. Victor Hugo.](../articulos/ti-19130417-014-napoleon-victor-hugo.md) — Tampa Ilustrado, 1913-04-17, PDF 12 (poesía)
-- [A Pachita.](../articulos/ti-19130426-005-a-pachita.md) — Tampa Ilustrado, 1913-04-26, PDF 7 (poesía)
-- [Revoltillo criollo.](../articulos/ti-19130426-012-revoltillo-criollo.md) — Tampa Ilustrado, 1913-04-26, PDF 11 (poesía)
-- [Junto al mar.](../articulos/ti-19130430-007-junto-al-mar.md) — Tampa Ilustrado, 1913-04-30, PDF 8 (poesía)
-- [Mi madre.](../articulos/ti-19130430-011-mi-madre.md) — Tampa Ilustrado, 1913-04-30, PDF 10 (poesía)
+7 referencias.
+
+## Documentos relacionados
+
+- [Primeras poesías líricas de España](../articulos/rbc-183106-003-primeras-poesias-liricas-de-espana.md) — n.º 1
+- [Espagne poetique](../articulos/rbc-183108-003-espagne-poetique.md) — n.º 2
+- [Poema de Samuel Rogers](../articulos/rbc-183108-008-poema-de-samuel-rogers.md) — n.º 2
+- [El poeta Moore](../articulos/rbc-183108-013-el-poeta-moore.md) — n.º 2
+- [Poesías del doctor Madrid](../articulos/rbc-183110-005-poesias-del-doctor-madrid.md) — n.º 3
+- [Poesía portuguesa](../articulos/rbc-183202-005-poesia-portuguesa.md) — n.º 5
+- [A las nobles artes](../articulos/rbc-18320630-007-a-las-nobles-artes.md) — n.º 7

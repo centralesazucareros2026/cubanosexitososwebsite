@@ -1,4 +1,7 @@
 # Música
 
-- [Comentarios](../articulos/car-191907-n02-009-comentarios.md) — PDF 9
-- [Diálogo de amor (vals)](../articulos/car-191907-n02-046-dialogo-de-amor-vals.md) — PDF 41, 43, 45
+1 referencias.
+
+## Documentos relacionados
+
+- [Triunfo de Paganini](../articulos/rbc-183110-016-triunfo-de-paganini.md) — n.º 3
