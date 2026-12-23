@@ -4,6 +4,191 @@
   "fecha_revision": "2026-12-23",
   "personas": [
     {
+      "id": "WW-0047",
+      "nombre": "Luis Enrique Aguilar León",
+      "entrada": "Aguilar León, Luis Enrique",
+      "resumen": "Historiador y ensayista cubano que desarrolló su carrera académica en Estados Unidos. Sus escritos examinan la trayectoria política de Cuba y los dilemas históricos del exilio; su labor docente lo vinculó especialmente con Georgetown.",
+      "profesiones": [
+        "Historiador",
+        "Profesor",
+        "Ensayista",
+        "Abogado"
+      ],
+      "materias": [
+        "Historia de Cuba",
+        "Historia política",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "Manzanillo, Cuba",
+        "Washington D. C., Estados Unidos",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Luis Enrique Aguilar León",
+          "entidad": "Proyecto Filosofía en español",
+          "url": "https://www.filosofia.org/ave/001/a289.htm",
+          "tipo": "Biografía y bibliografía",
+          "resumen": "Ofrece un repertorio de sus estudios, actividades académicas y producción escrita."
+        },
+        {
+          "id": "F02",
+          "titulo": "Personalidades del exilio recuerdan al académico Luis Aguilar León",
+          "entidad": "Cubaencuentro",
+          "url": "https://www.cubaencuentro.com/layout/set/print/cuba/noticias/personalidades-del-exilio-recuerdan-al-academico-luis-aguilar-leon-62259",
+          "tipo": "Obituario",
+          "resumen": "Recoge testimonios sobre su papel intelectual en la comunidad cubana y su fallecimiento en 2008."
+        },
+        {
+          "id": "F03",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cuba 1933: prologue to revolution",
+          "entidad": "Catálogo Colectivo de Bibliotecas de los Archivos Estatales, Ministerio de Cultura de España",
+          "url": "https://www.mcu.es/ccbae/en/consulta/registro.do?control=BAB20220031912",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Identifica la edición de Cornell University Press y permite localizar el ejemplar en el Archivo Histórico de la Nobleza.",
+          "signatura": "VP 01268"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "fallecimiento": "2008",
+      "lugar_nacimiento": "Manzanillo, Cuba",
+      "nombre_alternativo": [
+        "Lundi",
+        "Luis Aguilar León"
+      ],
+      "instituciones": [
+        "Georgetown University",
+        "Universidad de La Habana",
+        "American University",
+        "Universidad Complutense de Madrid"
+      ],
+      "nota": "Las fuentes difieren en el año de nacimiento; se omite hasta corroborarlo.",
+      "formacion": [
+        "Derecho, Universidad de La Habana (1949) y Universidad Complutense de Madrid (1950).",
+        "Doctorado en Relaciones Internacionales, American University."
+      ],
+      "obras": [
+        {
+          "titulo": "Cuba 1933: prologue to revolution",
+          "fuente": "F04",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1972",
+          "editorial": "Cornell University Press"
+        }
+      ]
+    },
+    {
+      "id": "WW-0048",
+      "nombre": "Álvaro Alba",
+      "entrada": "Alba, Álvaro",
+      "resumen": "Periodista e investigador de la política internacional especializado en Rusia y Europa oriental. Su formación en historia y su experiencia como corresponsal precedieron su actividad informativa en medios cubanos del exterior y en la Oficina de Transmisiones a Cuba.",
+      "profesiones": [
+        "Periodista",
+        "Historiador",
+        "Escritor"
+      ],
+      "materias": [
+        "Historia contemporánea",
+        "Relaciones internacionales",
+        "Rusia",
+        "Prensa cubana del exilio"
+      ],
+      "lugares": [
+        "Matanzas, Cuba",
+        "Odesa, Ucrania",
+        "Moscú, Rusia",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Álvaro Alba",
+          "entidad": "Martí Noticias",
+          "url": "https://www.martinoticias.com/author/alvaro-alba/ogp",
+          "tipo": "Perfil de autor",
+          "resumen": "Trayectoria periodística, formación y acceso a sus publicaciones en el medio."
+        },
+        {
+          "id": "F02",
+          "titulo": "Periodista Álvaro Alba a cargo de la Oficina de Transmisiones a Cuba",
+          "entidad": "Diario Las Américas",
+          "url": "https://www.diariolasamericas.com/eeuu/periodista-alvaro-alba-cargo-la-oficina-transmisiones-cuba-n4214887",
+          "tipo": "Noticia",
+          "resumen": "Documenta su designación interina al frente de la oficina y su experiencia profesional."
+        },
+        {
+          "id": "F03",
+          "titulo": "Álvaro Alba",
+          "entidad": "Memory of Nations",
+          "url": "https://www.memoryofnations.eu/es/alba-alvaro-1963?clipId=60340",
+          "tipo": "Testimonio oral",
+          "resumen": "Ficha testimonial que aporta datos personales y segmentos de su relato."
+        },
+        {
+          "id": "F04",
+          "titulo": "Álvaro Alba",
+          "entidad": "Patria de Martí",
+          "url": "https://www.patriademarti.com/articulos-y-ensayos/autores/379-alvaro-alba",
+          "tipo": "Perfil bibliográfico",
+          "resumen": "Identifica libros cuyo eje incluye el ámbito soviético y sus relaciones con Cuba."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1963-12-27",
+      "lugar_nacimiento": "Matanzas, Cuba",
+      "emigracion": "Estados Unidos, 1993.",
+      "formacion": [
+        "Estudios de historia en La Habana y Odesa; maestría en 1987."
+      ],
+      "instituciones": [
+        "Martí Noticias",
+        "Oficina de Transmisiones a Cuba",
+        "Radio Mambí"
+      ],
+      "obras": [
+        {
+          "titulo": "Castro y Stalin, almas gemelas",
+          "fuente": "F04",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "2002"
+        },
+        {
+          "titulo": "En la pupila del Kremlin",
+          "fuente": "F04",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "2011"
+        },
+        {
+          "titulo": "Rusia: la herencia del estalinismo",
+          "fuente": "F04",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "2012"
+        }
+      ]
+    },
+    {
       "id": "WW-0005",
       "nombre": "Uva de Aragón",
       "entrada": "Aragón, Uva de",
@@ -151,6 +336,189 @@
       ]
     },
     {
+      "id": "WW-0049",
+      "nombre": "José Azel",
+      "entrada": "Azel, José",
+      "resumen": "Investigador de asuntos cubanos y de las relaciones económicas internacionales, vinculado durante años a la Universidad de Miami. Llegó a Estados Unidos siendo menor de edad y dedicó parte de su producción a estudiar las posibilidades de transformación política y económica de Cuba.",
+      "profesiones": [
+        "Investigador",
+        "Profesor",
+        "Escritor"
+      ],
+      "materias": [
+        "Economía de Cuba",
+        "Exilio cubano",
+        "Transición política",
+        "Operación Pedro Pan"
+      ],
+      "lugares": [
+        "Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "José Azel — biographical statement",
+          "entidad": "Cámara de Representantes de Estados Unidos",
+          "url": "https://docs.house.gov/meetings/FA/FA07/20150226/103067/HHRG-114-FA07-Bio-AzelJ-20150226.pdf",
+          "tipo": "Documento institucional",
+          "resumen": "Nota curricular incorporada a documentación parlamentaria de 2015; relaciona su experiencia universitaria, emigración y publicaciones."
+        },
+        {
+          "id": "F02",
+          "titulo": "Biographies",
+          "entidad": "Wilson Center",
+          "url": "https://www.wilsoncenter.org/sites/default/files/media/documents/event/Bios20.pdf#page=1",
+          "tipo": "Programa académico",
+          "resumen": "Reseña curricular de participantes, útil para localizar su trayectoria en investigación sobre Cuba."
+        },
+        {
+          "id": "F03",
+          "titulo": "José Azel, Ph.D.",
+          "entidad": "Cuba Archive",
+          "url": "https://cubaarchive.org/en/team/jose-azel-ph-d/",
+          "tipo": "Perfil institucional",
+          "resumen": "Información profesional del investigador y su relación con la organización."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/prominent-cuban-americans/academia/jose-azel/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Entrada nominal de Academia; se utiliza exclusivamente para identificar a la personalidad y dirigir al recurso original."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "emigracion": "1961, Operación Pedro Pan.",
+      "instituciones": [
+        "University of Miami",
+        "Institute for Cuban and Cuban-American Studies",
+        "Cuba Archive"
+      ],
+      "obras": [
+        {
+          "titulo": "Mañana in Cuba: The Legacy of Castroism and Transitional Challenges for Cuba",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "2010"
+        },
+        {
+          "titulo": "Pedazos y vacíos",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro"
+        }
+      ]
+    },
+    {
+      "id": "WW-0050",
+      "nombre": "Lydia Cabrera",
+      "entrada": "Cabrera, Lydia",
+      "resumen": "Escritora e investigadora de las tradiciones afrocubanas. Reunió testimonios, vocabularios y relatos religiosos que estudió desde una perspectiva literaria y etnográfica. Sus manuscritos y materiales de trabajo conservados en Miami permiten seguir el proceso de elaboración de sus libros.",
+      "profesiones": [
+        "Escritora",
+        "Etnógrafa",
+        "Investigadora"
+      ],
+      "materias": [
+        "Cultura afrocubana",
+        "Folclore",
+        "Religiones afrocubanas",
+        "Literatura cubana",
+        "Historia oral"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Lydia Cabrera research guide",
+          "entidad": "University of Miami Libraries",
+          "url": "https://guides.library.miami.edu/lydiacabrera",
+          "tipo": "Guía de investigación",
+          "resumen": "Reúne recursos bibliográficos y archivísticos para estudiar a la autora y su obra."
+        },
+        {
+          "id": "F02",
+          "titulo": "Lydia Cabrera Papers",
+          "entidad": "Cuban Heritage Collection, University of Miami",
+          "url": "https://digitalcollections.library.miami.edu/digital/collection/chc0339",
+          "tipo": "Colección digital",
+          "resumen": "Manuscritos y otros documentos de investigación. El repositorio permite explorar los materiales digitalizados sin duplicar su inventario.",
+          "identificador": "CHC0339",
+          "acceso": "Colección digital"
+        },
+        {
+          "id": "F03",
+          "titulo": "Lydia Cabrera",
+          "entidad": "Florida Department of State",
+          "url": "https://dos.fl.gov/cultural/programs/florida-folklife-program/folk-heritage-awards/list-of-past-recipients/lydia-cabrera/",
+          "tipo": "Perfil institucional",
+          "resumen": "Contextualiza su contribución al conocimiento del folclore y la cultura afrocubana."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cuentos negros de Cuba",
+          "entidad": "Cuban Heritage Collection, University of Miami",
+          "url": "https://digitalcollections.library.miami.edu/digital/collection/chc0339/id/6653/",
+          "tipo": "Registro digital",
+          "resumen": "Localización de material manuscrito asociado a la obra."
+        },
+        {
+          "id": "F05",
+          "titulo": "Selección literaria Lydia Cabrera",
+          "entidad": "Real Academia Norteamericana de la Lengua Española",
+          "url": "https://www.ranle.us/site/assets/files/2078/numero14_seleccion_literaria_lydia_cabrera_rev.pdf#page=21",
+          "tipo": "Publicación académica",
+          "resumen": "Permite identificar y situar bibliográficamente varias de sus publicaciones."
+        },
+        {
+          "id": "F06",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/prominent-cuban-americans/academia/lydia-cabrera/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Entrada nominal de Academia; se utiliza exclusivamente para identificar a la personalidad y dirigir al recurso original."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1899-05-20",
+      "fallecimiento": "1991",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "emigracion": "1960.",
+      "instituciones": [
+        "Cuban Heritage Collection",
+        "University of Miami Libraries"
+      ],
+      "reconocimientos": [
+        "Florida Folk Heritage Award, 1992 (póstumo)."
+      ],
+      "obras": [
+        {
+          "titulo": "Cuentos negros de Cuba",
+          "fuente": "F04",
+          "responsabilidad": "Autor",
+          "tipo": "Libro"
+        },
+        {
+          "titulo": "El monte",
+          "fuente": "F05",
+          "responsabilidad": "Autor",
+          "tipo": "Libro"
+        },
+        {
+          "titulo": "Anagó: vocabulario lucumí",
+          "fuente": "F05",
+          "responsabilidad": "Autor",
+          "tipo": "Libro"
+        }
+      ]
+    },
+    {
       "id": "WW-0038",
       "nombre": "José Cancela",
       "entrada": "Cancela, José",
@@ -264,6 +632,194 @@
             "Guillermo Martínez"
           ]
         }
+      ]
+    },
+    {
+      "id": "WW-0051",
+      "nombre": "Jorge Castellanos Taquechel",
+      "entrada": "Castellanos Taquechel, Jorge",
+      "resumen": "Historiador y profesor que investigó la esclavitud, las relaciones raciales y la formación cultural de Cuba. En el exterior continuó su docencia y elaboró con Isabel Castellanos un estudio de varios volúmenes sobre cultura afrocubana.",
+      "profesiones": [
+        "Historiador",
+        "Profesor",
+        "Investigador",
+        "Escritor"
+      ],
+      "materias": [
+        "Cultura afrocubana",
+        "Esclavitud",
+        "Historia de Cuba",
+        "Etnografía"
+      ],
+      "lugares": [
+        "Guantánamo, Cuba",
+        "Santiago de Cuba, Cuba",
+        "Detroit, Estados Unidos",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Jorge Castellanos Taquechel",
+          "entidad": "Proyecto Filosofía en español",
+          "url": "https://filosofia.org/ave/001/a252.htm",
+          "tipo": "Biografía y bibliografía",
+          "resumen": "Cronología docente y bibliografía del historiador, incluidas las publicaciones con Isabel Castellanos."
+        },
+        {
+          "id": "F02",
+          "titulo": "Cultura afrocubana",
+          "entidad": "Jorge Castellanos e Isabel Castellanos / Archivo Hispano-Cubano",
+          "url": "https://www.hispanocubano.org/cas/cul1c5.pdf#page=39",
+          "tipo": "Texto digital",
+          "resumen": "Documento de la obra que aporta información sobre el autor y sus estudios históricos."
+        },
+        {
+          "id": "F03",
+          "titulo": "Pioneros de la etnografía afrocubana",
+          "entidad": "In-cubadora",
+          "url": "https://www.in-cubadora.com/wp-content/uploads/2024/04/Jorge-Castellanos.-Pioneros-de-la-etnografia-afrocubana.-Fernando-Ortiz-Romulo-Lachatanere-Lydia-Cabrera.-Miami-Ediciones-Universal-2003.pdf#page=242",
+          "tipo": "Texto digital / bibliografía",
+          "resumen": "Identificación de sus trabajos sobre los investigadores de las raíces africanas de Cuba."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1915",
+      "fallecimiento": "2011",
+      "lugar_nacimiento": "Guantánamo, Cuba",
+      "formacion": [
+        "Doctorado en Filosofía y Letras, Universidad de La Habana, 1940."
+      ],
+      "instituciones": [
+        "Universidad de Oriente",
+        "Universidad de La Habana",
+        "Marygrove College"
+      ],
+      "relacionados": [
+        "WW-0050"
+      ],
+      "obras": [
+        {
+          "titulo": "Cultura afrocubana",
+          "fuente": "F01",
+          "responsabilidad": "Coautor",
+          "tipo": "Libro",
+          "otros_responsables": [
+            "Castellanos, Isabel"
+          ],
+          "resumen": "Cuatro volúmenes publicados entre 1988 y 1994."
+        },
+        {
+          "titulo": "Tierra y nación",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1955"
+        },
+        {
+          "titulo": "La abolición de la esclavitud en Popayán",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1980"
+        },
+        {
+          "titulo": "Plácido, poeta social y político",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1984"
+        },
+        {
+          "titulo": "Pioneros de la etnografía afrocubana",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "2003",
+          "editorial": "Ediciones Universal"
+        }
+      ]
+    },
+    {
+      "id": "WW-0052",
+      "nombre": "Ana Mari Cauce",
+      "entrada": "Cauce, Ana Mari",
+      "resumen": "Psicóloga y dirigente universitaria criada en Miami tras la salida de su familia de Cuba. Su carrera de investigación y enseñanza en la Universidad de Washington desembocó en la presidencia de esa institución, donde impulsó el acceso a la educación superior.",
+      "profesiones": [
+        "Psicóloga",
+        "Profesora",
+        "Investigadora",
+        "Administradora universitaria"
+      ],
+      "materias": [
+        "Psicología",
+        "Educación superior",
+        "Emigración cubana",
+        "Acceso a la educación"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Miami, Estados Unidos",
+        "Seattle, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Ana Mari Cauce, 33rd president of the UW",
+          "entidad": "University of Washington",
+          "url": "https://www.washington.edu/anamaricauce/",
+          "tipo": "Perfil y cronología institucional",
+          "resumen": "Presentación de su vida, carrera universitaria y legado en la presidencia."
+        },
+        {
+          "id": "F02",
+          "titulo": "Biography",
+          "entidad": "University of Washington",
+          "url": "https://www.washington.edu/33rd-president/biography/",
+          "tipo": "Biografía institucional",
+          "resumen": "Información sobre sus estudios, investigación y carrera administrativa."
+        },
+        {
+          "id": "F03",
+          "titulo": "Ana Mari Cauce selected as UW president",
+          "entidad": "University of Washington",
+          "url": "https://www.washington.edu/33rd-president/2015/10/13/ana-mari-cauce-selected-as-uw-president/",
+          "tipo": "Noticia institucional",
+          "resumen": "Anuncio oficial del nombramiento en octubre de 2015."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1956",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "emigracion": "Llegó a Miami durante su infancia.",
+      "formacion": [
+        "Estudios de inglés y psicología, University of Miami.",
+        "Doctorado en psicología, Yale University."
+      ],
+      "instituciones": [
+        "University of Washington",
+        "University of Miami",
+        "Yale University"
+      ],
+      "trayectoria": [
+        "Docencia en University of Washington desde 1986.",
+        "Designada presidenta en 2015."
       ]
     },
     {
@@ -1774,6 +2330,201 @@
       ]
     },
     {
+      "id": "WW-0053",
+      "nombre": "Jorge I. Domínguez",
+      "entrada": "Domínguez, Jorge I.",
+      "resumen": "Politólogo dedicado al estudio de Cuba, México y otras sociedades latinoamericanas. Desarrolló su carrera en Harvard e investigó las instituciones políticas, las relaciones entre Estados Unidos y América Latina y la política exterior cubana.",
+      "profesiones": [
+        "Politólogo",
+        "Profesor",
+        "Investigador",
+        "Escritor"
+      ],
+      "materias": [
+        "Ciencia política",
+        "Relaciones internacionales",
+        "Historia política de Cuba",
+        "América Latina"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Cambridge, Massachusetts, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Past directors",
+          "entidad": "Weatherhead Center for International Affairs, Harvard University",
+          "url": "https://www.wcfia.harvard.edu/about/past-directors",
+          "tipo": "Perfil institucional",
+          "resumen": "Información retrospectiva sobre su dirección del centro, áreas académicas y publicaciones."
+        },
+        {
+          "id": "F02",
+          "titulo": "Jorge I. Domínguez",
+          "entidad": "Sitio personal del autor",
+          "url": "https://www.jorge-i-dominguez.com/",
+          "tipo": "Sitio web / bibliografía",
+          "resumen": "Reúne información curricular y obras de investigación."
+        },
+        {
+          "id": "F03",
+          "titulo": "Jorge I. Domínguez — curriculum vitae",
+          "entidad": "Carnegie Mellon University Libraries",
+          "url": "https://iiif.library.cmu.edu/file/Simon_box00044_fld03455_bdl0021_doc0003/Simon_box00044_fld03455_bdl0021_doc0003.pdf#page=2",
+          "tipo": "Documento de archivo",
+          "resumen": "Currículo histórico que permite corroborar datos de identificación y formación."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/prominent-cuban-americans/academia/jorge-i-dominguez/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Entrada nominal de Academia; se utiliza exclusivamente para identificar a la personalidad y dirigir al recurso original."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1945-06-02",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "emigracion": "1960.",
+      "formacion": [
+        "Estudios en Yale University.",
+        "Doctorado en Harvard University."
+      ],
+      "instituciones": [
+        "Harvard University",
+        "Weatherhead Center for International Affairs"
+      ],
+      "sitio_web": "https://www.jorge-i-dominguez.com/",
+      "obras": [
+        {
+          "titulo": "Debating U.S.-Cuban Relations: How Should We Now Play Ball?",
+          "fuente": "F01",
+          "responsabilidad": "Coeditor",
+          "tipo": "Libro"
+        }
+      ],
+      "trayectoria": [
+        "Director del Weatherhead Center for International Affairs, 1996–2006.",
+        "Vicerrector de asuntos internacionales, Harvard University, 2006–2015."
+      ]
+    },
+    {
+      "id": "WW-0054",
+      "nombre": "Carlos Eire",
+      "entrada": "Eire, Carlos",
+      "resumen": "Historiador de las religiones y escritor, formado en Estados Unidos tras llegar desde Cuba durante su niñez. Junto con sus investigaciones sobre la Europa de la Reforma, publicó memorias que abordan la separación familiar y la experiencia del exilio.",
+      "profesiones": [
+        "Historiador",
+        "Profesor",
+        "Escritor"
+      ],
+      "materias": [
+        "Historia de las religiones",
+        "Reforma protestante",
+        "Memorias",
+        "Exilio cubano",
+        "Operación Pedro Pan"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "New Haven, Estados Unidos",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Carlos Eire",
+          "entidad": "Yale University, Department of Religious Studies",
+          "url": "https://religiousstudies.yale.edu/profile/carlos-eire",
+          "tipo": "Perfil académico / bibliografía",
+          "resumen": "Relaciona sus principales estudios históricos, formación y especialidades."
+        },
+        {
+          "id": "F02",
+          "titulo": "Carlos Eire",
+          "entidad": "National Book Foundation",
+          "url": "https://www.nationalbook.org/people/carlos-eire/",
+          "tipo": "Perfil literario",
+          "resumen": "Documenta el premio nacional y el contexto autobiográfico del escritor."
+        },
+        {
+          "id": "F03",
+          "titulo": "Carlos Eire",
+          "entidad": "Simon & Schuster",
+          "url": "https://www.simonandschuster.com/authors/Carlos-Eire/16291430",
+          "tipo": "Perfil editorial",
+          "resumen": "Presentación del autor y acceso a los registros de sus libros."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1950",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "emigracion": "1962, Operación Pedro Pan.",
+      "formacion": [
+        "Doctorado, Yale University, 1979."
+      ],
+      "instituciones": [
+        "Yale University"
+      ],
+      "reconocimientos": [
+        "National Book Award de no ficción por Waiting for Snow in Havana (2003)."
+      ],
+      "obras": [
+        {
+          "titulo": "War Against the Idols",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1986"
+        },
+        {
+          "titulo": "From Madrid to Purgatory",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1995"
+        },
+        {
+          "titulo": "Waiting for Snow in Havana",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "2003"
+        },
+        {
+          "titulo": "A Very Brief History of Eternity",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "2010"
+        },
+        {
+          "titulo": "Reformations",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "2016"
+        },
+        {
+          "titulo": "They Flew",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "2023"
+        }
+      ]
+    },
+    {
       "id": "WW-0022",
       "nombre": "Osvaldo Farrés",
       "entrada": "Farrés, Osvaldo",
@@ -2477,6 +3228,276 @@
       ]
     },
     {
+      "id": "WW-0055",
+      "nombre": "Orlando Gutiérrez-Boronat",
+      "entrada": "Gutiérrez-Boronat, Orlando",
+      "resumen": "Escritor y activista cubanoamericano dedicado al estudio y promoción de la democracia en Cuba. Su trayectoria combina actividades de organizaciones cívicas, investigación política y publicaciones sobre el sistema político cubano.",
+      "profesiones": [
+        "Escritor",
+        "Activista cívico",
+        "Investigador"
+      ],
+      "materias": [
+        "Democracia",
+        "Exilio cubano",
+        "Relaciones internacionales",
+        "Organizaciones cívicas"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Cuban exile and award-winning author emphasizes value of freedom to Polk State students",
+          "entidad": "Polk State College",
+          "url": "https://www.polk.edu/news/cuban-exile-and-award-winning-author-emphasizes-value-of-freedom-to-polk-state-students/",
+          "tipo": "Noticia institucional",
+          "resumen": "Recoge su presentación académica y datos de emigración y actividad cívica."
+        },
+        {
+          "id": "F02",
+          "titulo": "Dr. Orlando Gutiérrez-Boronat",
+          "entidad": "Miami Strategic Intelligence Institute",
+          "url": "https://miastrategicintel.com/senior-fellows/dr-orlando-gutierrez-boronat/",
+          "tipo": "Perfil académico",
+          "resumen": "Identifica su formación y campos de investigación."
+        },
+        {
+          "id": "F03",
+          "titulo": "Books",
+          "entidad": "Sitio web de Orlando Gutiérrez-Boronat",
+          "url": "https://gutierrezboronat.com/books",
+          "tipo": "Bibliografía del autor",
+          "resumen": "Página de libros del autor, con descripciones y recursos para localizarlos."
+        },
+        {
+          "id": "F04",
+          "titulo": "Orlando Gutiérrez-Boronat",
+          "entidad": "Cuba Próxima",
+          "url": "https://cubaproxima.org/author/orlandogautorcp/",
+          "tipo": "Índice de autor",
+          "resumen": "Remite a sus artículos en la publicación."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1965",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "emigracion": "Estados Unidos, 1971.",
+      "formacion": [
+        "Estudios de comunicación y ciencias políticas en Florida International University.",
+        "Doctorado en relaciones internacionales, University of Miami."
+      ],
+      "instituciones": [
+        "Directorio Democrático Cubano",
+        "Florida International University",
+        "University of Miami"
+      ],
+      "trayectoria": [
+        "Cofundador del Directorio Democrático Cubano."
+      ],
+      "sitio_web": "https://gutierrezboronat.com/books",
+      "obras": [
+        {
+          "titulo": "Cuba: The Doctrine of the Lie",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "tipo": "Libro"
+        }
+      ]
+    },
+    {
+      "id": "WW-0056",
+      "nombre": "Oscar Hijuelos",
+      "entrada": "Hijuelos, Oscar",
+      "resumen": "Novelista estadounidense de ascendencia cubana cuya narrativa explora la vida de los inmigrantes y sus descendientes en Nueva York. Su novela sobre dos músicos cubanos alcanzó el reconocimiento del Pulitzer; sus papeles de trabajo se conservan en la Biblioteca del Congreso.",
+      "profesiones": [
+        "Novelista",
+        "Escritor",
+        "Profesor"
+      ],
+      "materias": [
+        "Literatura cubanoamericana",
+        "Emigración cubana",
+        "Música cubana",
+        "Identidad cultural"
+      ],
+      "lugares": [
+        "Nueva York, Estados Unidos",
+        "Durham, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Oscar Hijuelos Papers Collection Opens to Research",
+          "entidad": "Library of Congress",
+          "url": "https://blogs.loc.gov/manuscripts/2024/09/oscar-hijuelos-papers-collection-opens-to-research-in-the-manuscript-division/",
+          "tipo": "Noticia de archivo / colección",
+          "resumen": "Anuncia la apertura de sus papeles a la investigación y explica su alcance documental."
+        },
+        {
+          "id": "F02",
+          "titulo": "Oscar Hijuelos",
+          "entidad": "American National Biography, Oxford University Press",
+          "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570417444",
+          "tipo": "Registro biográfico",
+          "resumen": "Identifica al escritor, fechas y antecedentes familiares."
+        },
+        {
+          "id": "F03",
+          "titulo": "Pulitzer Prize-winning novelist Oscar Hijuelos dies",
+          "entidad": "Duke University",
+          "url": "https://www.today.duke.edu/2013/10/hijuelos",
+          "tipo": "Obituario institucional",
+          "resumen": "Documenta su actividad docente y literaria en Duke."
+        },
+        {
+          "id": "F04",
+          "titulo": "Episode 22: Oscar Hijuelos",
+          "entidad": "American Writers Museum",
+          "url": "https://americanwritersmuseum.org/podcast/episode-22-oscar-hijuelos/",
+          "tipo": "Podcast / perfil literario",
+          "resumen": "Recurso de divulgación para conocer su narrativa y contexto cultural."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1951-08-24",
+      "fallecimiento": "2013-10-12",
+      "lugar_nacimiento": "Nueva York, Estados Unidos",
+      "instituciones": [
+        "Duke University",
+        "Library of Congress"
+      ],
+      "reconocimientos": [
+        "Premio Pulitzer de ficción, 1990."
+      ],
+      "nota": "Nació en Estados Unidos de padres cubanos; se incluye como parte de la diáspora, no como emigrante nacido en Cuba.",
+      "obras": [
+        {
+          "titulo": "The Mambo Kings Play Songs of Love",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1989"
+        },
+        {
+          "titulo": "Our House in the Last World",
+          "fuente": "F04",
+          "responsabilidad": "Autor",
+          "tipo": "Libro"
+        },
+        {
+          "titulo": "Mr. Ives’ Christmas",
+          "fuente": "F04",
+          "responsabilidad": "Autor",
+          "tipo": "Libro"
+        }
+      ]
+    },
+    {
+      "id": "WW-0057",
+      "nombre": "Antonio Jorge",
+      "entrada": "Jorge, Antonio",
+      "resumen": "Economista y profesor cubano cuya vida académica continuó en Estados Unidos desde comienzos de los años sesenta. Investigó el desarrollo económico de Cuba y América Latina, el comercio y las inversiones; ocupó responsabilidades universitarias en Florida.",
+      "profesiones": [
+        "Economista",
+        "Profesor",
+        "Investigador",
+        "Autor"
+      ],
+      "materias": [
+        "Economía de Cuba",
+        "Desarrollo económico",
+        "Comercio internacional",
+        "América Latina"
+      ],
+      "lugares": [
+        "Cuba",
+        "Miami, Estados Unidos",
+        "Pensilvania, Estados Unidos",
+        "Massachusetts, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Resolution R-196-12",
+          "entidad": "Miami-Dade County",
+          "url": "https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2012/120351min.pdf#page=3",
+          "tipo": "Documento gubernamental",
+          "resumen": "Resolución honorífica de 2012 que relaciona sus cargos cubanos, carrera universitaria y contribuciones académicas."
+        },
+        {
+          "id": "F02",
+          "titulo": "The Beacon, 10 de febrero de 2012",
+          "entidad": "Florida International University Digital Commons",
+          "url": "https://digitalcommons.fiu.edu/record/25897/files/Beacon_02_10_12.pdf#page=2",
+          "tipo": "Hemeroteca universitaria",
+          "resumen": "Noticia universitaria contemporánea a su fallecimiento."
+        },
+        {
+          "id": "F03",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        },
+        {
+          "id": "F04",
+          "titulo": "The U.S. Embargo and the Failure of the Cuban Economy",
+          "entidad": "University of Miami Research Profiles",
+          "url": "https://scholarship.miami.edu/esploro/outputs/journalArticle/The-US-Embargo-and-the-Failure/991031448080102976",
+          "tipo": "Artículo / acceso abierto",
+          "resumen": "Registro y descarga del trabajo publicado en la serie de documentos del ICCAS en febrero de 2000.",
+          "identificador": "991031448080102976"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "fallecimiento": "2012",
+      "emigracion": "Principios de la década de 1960.",
+      "instituciones": [
+        "Universidad de La Habana",
+        "Villanova University",
+        "Merrimack College",
+        "University of Miami",
+        "Florida International University",
+        "Institute for Cuban and Cuban-American Studies"
+      ],
+      "trayectoria": [
+        "Viceministro de Finanzas de Cuba, 1960–1961.",
+        "Docencia y administración académica en universidades de Estados Unidos."
+      ],
+      "reconocimientos": [
+        "Designación honorífica Dr. Antonio Jorge Way, Miami-Dade, 2012."
+      ],
+      "obras": [
+        {
+          "titulo": "The U.S. Embargo and the Failure of the Cuban Economy",
+          "fuente": "F04",
+          "responsabilidad": "Autor",
+          "tipo": "Artículo",
+          "anio": "2000"
+        }
+      ]
+    },
+    {
       "id": "WW-0040",
       "nombre": "Federico R. Justiniani",
       "entrada": "Justiniani, Federico R.",
@@ -2990,6 +4011,316 @@
       ]
     },
     {
+      "id": "WW-0058",
+      "nombre": "Robert F. Lima",
+      "entrada": "Lima, Robert F.",
+      "resumen": "Poeta y especialista en literatura hispánica y teatro, nacido en La Habana y establecido en Estados Unidos. Investigó la producción dramática española y combinó su docencia en Pennsylvania State University con trabajos de crítica, bibliografía y creación literaria.",
+      "profesiones": [
+        "Poeta",
+        "Profesor",
+        "Crítico literario",
+        "Investigador"
+      ],
+      "materias": [
+        "Literatura hispánica",
+        "Teatro español",
+        "Poesía",
+        "Bibliografía",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Pensilvania, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Robert Lima",
+          "entidad": "Pennsylvania Center for the Book, Penn State Libraries",
+          "url": "https://pabook.libraries.psu.edu/literary-cultural-heritage-map-pa/bios/lima__robert",
+          "tipo": "Perfil biobibliográfico",
+          "resumen": "Cronología y repertorio selectivo de trabajos literarios y académicos."
+        },
+        {
+          "id": "F02",
+          "titulo": "Robert F. Lima",
+          "entidad": "Penn State, School of International Languages and Literatures",
+          "url": "https://sip.la.psu.edu/people/rxl2/",
+          "tipo": "Perfil universitario",
+          "resumen": "Identifica su especialidad y publicaciones relacionadas con teatro y literatura española."
+        },
+        {
+          "id": "F03",
+          "titulo": "Robert F. Lima Jr.",
+          "entidad": "CINTAS Foundation",
+          "url": "https://www.cintasfoundation.org/?catid=11&id=242%3Arobert-f-lima-jr&view=article",
+          "tipo": "Perfil de becario",
+          "resumen": "Documenta su trabajo literario y su relación con la fundación."
+        },
+        {
+          "id": "F04",
+          "titulo": "Robert F. Lima",
+          "entidad": "Tribute Archive",
+          "url": "https://www.tributearchive.com/obituaries/23974729/robert-f-lima/",
+          "tipo": "Obituario",
+          "resumen": "Datos de identificación y fallecimiento."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1935-11-07",
+      "fallecimiento": "2022-02-08",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "nombre_alternativo": [
+        "Roberto Alfredo Lima Millares",
+        "Robert F. Lima Jr.",
+        "Robert Francis Lima"
+      ],
+      "instituciones": [
+        "Pennsylvania State University",
+        "CINTAS Foundation"
+      ],
+      "obras": [
+        {
+          "titulo": "The Theatre of García Lorca",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1963"
+        },
+        {
+          "titulo": "Ramón del Valle-Inclán",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1972"
+        },
+        {
+          "titulo": "Valle-Inclán: The Theatre of His Life",
+          "fuente": "F02",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1988"
+        },
+        {
+          "titulo": "Dark Prisms",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "tipo": "Libro"
+        },
+        {
+          "titulo": "Poems of Exile and Alienation",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "tipo": "Libro"
+        }
+      ],
+      "formacion": [
+        "Estudios en Villanova University y New York University."
+      ],
+      "reconocimientos": [
+        "Distinguished Alumnus, Villanova University.",
+        "Encomienda de la Orden de Isabel la Católica."
+      ]
+    },
+    {
+      "id": "WW-0059",
+      "nombre": "Modesto A. Maidique",
+      "entrada": "Maidique, Modesto A.",
+      "resumen": "Ingeniero, empresario y dirigente académico nacido en Cuba. Dirigió Florida International University durante una etapa de expansión institucional y después participó en actividades universitarias de investigación y formación en liderazgo.",
+      "profesiones": [
+        "Ingeniero",
+        "Empresario",
+        "Profesor",
+        "Administrador universitario"
+      ],
+      "materias": [
+        "Educación superior",
+        "Ingeniería",
+        "Liderazgo",
+        "Empresarios cubanos"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Modesto A. Maidique",
+          "entidad": "FIU Honors College",
+          "url": "https://honors.fiu.edu/about/directory/profiles/modesto-maidique.html",
+          "tipo": "Perfil institucional",
+          "resumen": "Trayectoria académica y empresarial y vínculos con FIU."
+        },
+        {
+          "id": "F02",
+          "titulo": "A living legend: President Emeritus Modesto A. Maidique retires from the faculty",
+          "entidad": "Florida International University",
+          "url": "https://news.fiu.edu/2025/a-living-legend-president-emeritus-modesto-a-maidique-retires-from-the-faculty",
+          "tipo": "Noticia institucional",
+          "resumen": "Balance de su presidencia y actividad académica hasta el retiro de la docencia en 2025."
+        },
+        {
+          "id": "F03",
+          "titulo": "Past presidents",
+          "entidad": "Florida International University",
+          "url": "https://president.fiu.edu/about/past-presidents/",
+          "tipo": "Historia institucional",
+          "resumen": "Cronología oficial de los presidentes de la universidad."
+        },
+        {
+          "id": "F04",
+          "titulo": "Mitch Maidique",
+          "entidad": "FIU Center for Leadership",
+          "url": "https://lead.fiu.edu/events/archived-events/mitch-maidique/",
+          "tipo": "Programa académico",
+          "resumen": "Actividad de divulgación sobre liderazgo."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1940",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "nombre_alternativo": [
+        "Mitch Maidique"
+      ],
+      "instituciones": [
+        "Florida International University",
+        "FIU Center for Leadership",
+        "Massachusetts Institute of Technology",
+        "Harvard University",
+        "Stanford University"
+      ],
+      "trayectoria": [
+        "Presidente de FIU, 1986–2009.",
+        "Retiro de la docencia en 2025."
+      ],
+      "nota": "El directorio presenta la grafía Madique; la forma preferida Maidique se basa en las fuentes de FIU.",
+      "obras": [
+        {
+          "titulo": "Listening to Lead",
+          "fuente": "F04",
+          "responsabilidad": "Conferenciante",
+          "tipo": "Conferencia"
+        }
+      ],
+      "formacion": [
+        "Doctorado, Massachusetts Institute of Technology.",
+        "Programa de desarrollo de liderazgo, Harvard Business School."
+      ]
+    },
+    {
+      "id": "WW-0060",
+      "nombre": "Leví Marrero",
+      "entrada": "Marrero, Leví",
+      "resumen": "Historiador y geógrafo cubano que estudió la economía, la población y la evolución social de la isla. Su extensa investigación histórica produjo una obra multivolumen sobre Cuba; FIU conserva documentación de su trabajo.",
+      "profesiones": [
+        "Historiador",
+        "Geógrafo",
+        "Profesor",
+        "Escritor"
+      ],
+      "materias": [
+        "Geografía de Cuba",
+        "Historia económica",
+        "Historia social",
+        "Historia de Cuba"
+      ],
+      "lugares": [
+        "Santa Clara, Cuba",
+        "Puerto Rico",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Marrero, Leví (1911–1995)",
+          "entidad": "Portal de Archivos Españoles, Ministerio de Cultura",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/248823",
+          "tipo": "Registro de autoridad",
+          "resumen": "Datos de identificación y actividad intelectual del historiador."
+        },
+        {
+          "id": "F02",
+          "titulo": "Levi Marrero Collection",
+          "entidad": "Florida International University Special Collections",
+          "url": "https://specialcollections.fiu.edu/collections/explore-collections/levi-marrero.html",
+          "tipo": "Descripción de colección",
+          "resumen": "Localización de documentos y materiales de investigación del historiador conservados por FIU."
+        },
+        {
+          "id": "F03",
+          "titulo": "Convivencia, n.º 60",
+          "entidad": "Centro de Estudios Convivencia",
+          "url": "https://centroconvivencia.org/wp-content/uploads/2022/11/Convivencia-60.pdf#page=21",
+          "tipo": "Revista / bibliografía",
+          "resumen": "Semblanza y referencias de obras del historiador y geógrafo."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1911",
+      "fallecimiento": "1995",
+      "lugar_nacimiento": "Santa Clara, Cuba",
+      "lugar_fallecimiento": "Puerto Rico",
+      "instituciones": [
+        "Universidad de La Habana",
+        "Florida International University Special Collections"
+      ],
+      "obras": [
+        {
+          "titulo": "Cuba: economía y sociedad, 1492–1868",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "resumen": "Quince volúmenes publicados entre 1972 y 1992."
+        },
+        {
+          "titulo": "Geografía de Cuba",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1950"
+        },
+        {
+          "titulo": "Cuba: la forja de un pueblo",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1971"
+        },
+        {
+          "titulo": "El derrotero de Martí",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1973"
+        }
+      ]
+    },
+    {
       "id": "WW-0034",
       "nombre": "Roly Martín",
       "entrada": "Martín, Roly",
@@ -3320,6 +4651,97 @@
       ]
     },
     {
+      "id": "WW-0061",
+      "nombre": "Carmelo Mesa-Lago",
+      "entrada": "Mesa-Lago, Carmelo",
+      "resumen": "Economista especializado en los sistemas de pensiones y la protección social de América Latina, así como en el desempeño económico cubano. Su extensa carrera de docencia e investigación en la Universidad de Pittsburgh dio lugar a estudios comparativos sobre políticas públicas.",
+      "profesiones": [
+        "Economista",
+        "Profesor",
+        "Investigador",
+        "Escritor"
+      ],
+      "materias": [
+        "Seguridad social",
+        "Economía de Cuba",
+        "Pensiones",
+        "América Latina",
+        "Política social"
+      ],
+      "lugares": [
+        "Cuba",
+        "Miami, Estados Unidos",
+        "Pittsburgh, Estados Unidos",
+        "Madrid, España"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Carmelo Mesa-Lago",
+          "entidad": "University of Pittsburgh, Department of Economics",
+          "url": "https://www.econ.pitt.edu/people/carmelo-mesa-lago",
+          "tipo": "Perfil académico",
+          "resumen": "Especialidades, formación y referencias de su producción científica."
+        },
+        {
+          "id": "F02",
+          "titulo": "Carmelo Mesa-Lago",
+          "entidad": "University of Pittsburgh, University Center for International Studies",
+          "url": "https://www.global.pitt.edu/people/carmelo-mesa-lago",
+          "tipo": "Perfil institucional",
+          "resumen": "Relación con la universidad y sus estudios internacionales."
+        },
+        {
+          "id": "F03",
+          "titulo": "Biography",
+          "entidad": "Sitio web de Carmelo Mesa-Lago",
+          "url": "https://www.mesa-lago.com/biography.html",
+          "tipo": "Sitio oficial / biografía",
+          "resumen": "Cronología de estudios y carrera profesional."
+        },
+        {
+          "id": "F04",
+          "titulo": "Carmelo Mesa-Lago",
+          "entidad": "Biblioteca Digital de Seguridad Social, CIESS",
+          "url": "https://bidiss.ciess.org/semblanzas-biograficas/carmelo-mesa-lago/",
+          "tipo": "Semblanza institucional",
+          "resumen": "Información biográfica y aportes a la investigación sobre seguridad social."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1934-08-11",
+      "lugar_nacimiento": "Cuba",
+      "formacion": [
+        "Derecho, Universidad de La Habana, 1956.",
+        "Maestría en economía, University of Miami, 1965.",
+        "Doctorado, Cornell University, 1968."
+      ],
+      "instituciones": [
+        "University of Pittsburgh",
+        "University of Miami",
+        "Cornell University",
+        "Centro Interamericano de Estudios de Seguridad Social"
+      ],
+      "sitio_web": "https://www.mesa-lago.com/biography.html",
+      "obras": [
+        {
+          "titulo": "Social Security in Latin America: Pressure Groups, Stratification, and Inequality",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1978"
+        }
+      ]
+    },
+    {
       "id": "WW-0012",
       "nombre": "Carlos Alberto Montaner",
       "entrada": "Montaner, Carlos Alberto",
@@ -3424,6 +4846,14 @@
           "tipo": "Catálogo colectivo",
           "resumen": "Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.",
           "identificador": "OCLC 773664513"
+        },
+        {
+          "id": "F10",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
         }
       ],
       "fecha_revision": "2026-12-23",
@@ -3615,6 +5045,80 @@
           "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 37, página inicial 636. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
+    },
+    {
+      "id": "WW-0062",
+      "nombre": "Elsa A. Murano",
+      "entrada": "Murano, Elsa A.",
+      "resumen": "Microbióloga e investigadora cubanoamericana especializada en seguridad alimentaria. Su trayectoria comprende la docencia, la dirección de actividades científicas y la administración pública federal, además de la presidencia de Texas A&M University.",
+      "profesiones": [
+        "Microbióloga",
+        "Investigadora",
+        "Profesora",
+        "Administradora universitaria"
+      ],
+      "materias": [
+        "Seguridad alimentaria",
+        "Microbiología",
+        "Investigación científica",
+        "Educación superior"
+      ],
+      "lugares": [
+        "Cuba",
+        "Miami, Estados Unidos",
+        "College Station, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Elsa A. Murano",
+          "entidad": "U.S. Citizenship and Immigration Services",
+          "url": "https://www.uscis.gov/citizenship-resource-center/civic-integration/outstanding-americans-by-choice/elsa-a-murano-president-texas-am-university-college-station-tx",
+          "tipo": "Perfil gubernamental",
+          "resumen": "Reseña de su inmigración, carrera científica y contribuciones al servicio público."
+        },
+        {
+          "id": "F02",
+          "titulo": "Elsa Murano",
+          "entidad": "Borlaug Institute, Texas A&M University",
+          "url": "https://borlaug.tamu.edu/people/murano-elsa/",
+          "tipo": "Perfil académico",
+          "resumen": "Formación, responsabilidades científicas y gestión de programas agrícolas."
+        },
+        {
+          "id": "F03",
+          "titulo": "Intervención de Elsa Murano, 2002",
+          "entidad": "U.S. Government Publishing Office",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-LPS110692/pdf/GOVPUB-A110-PURL-LPS110692.pdf#page=4",
+          "tipo": "Documento gubernamental",
+          "resumen": "Intervención pública vinculada a sus funciones federales de seguridad alimentaria."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "emigracion": "Salió de Cuba a los dos años; tras vivir en otros países de América Latina, se estableció en Miami a los catorce.",
+      "formacion": [
+        "Estudios de ciencias biológicas, Florida International University.",
+        "Maestría y doctorado, Virginia Tech."
+      ],
+      "instituciones": [
+        "Texas A&M University",
+        "Borlaug Institute",
+        "U.S. Department of Agriculture",
+        "Florida International University"
+      ],
+      "trayectoria": [
+        "Subsecretaria de Seguridad Alimentaria del Departamento de Agricultura de Estados Unidos.",
+        "Presidenta de Texas A&M University."
+      ],
+      "lugar_nacimiento": "La Habana, Cuba"
     },
     {
       "id": "WW-0006",
@@ -3954,6 +5458,328 @@
             "Eloy Cepero"
           ],
           "resumen": "Referencia de una biografía del músico y su agrupación."
+        }
+      ]
+    },
+    {
+      "id": "WW-0063",
+      "nombre": "Eduardo J. Padrón",
+      "entrada": "Padrón, Eduardo J.",
+      "resumen": "Educador cubanoamericano y administrador universitario vinculado al crecimiento de Miami Dade College y a la ampliación de oportunidades educativas en el sur de Florida. Durante su presidencia, el centro consolidó también iniciativas culturales de alcance comunitario.",
+      "profesiones": [
+        "Educador",
+        "Administrador universitario",
+        "Profesor"
+      ],
+      "materias": [
+        "Educación superior",
+        "Desarrollo cultural",
+        "Exilio cubano",
+        "Acceso a la educación"
+      ],
+      "lugares": [
+        "Santiago de Cuba, Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Dr. Eduardo J. Padrón",
+          "entidad": "Miami-Dade County Department of Cultural Affairs",
+          "url": "https://www.miamidadearts.org/dr-eduardo-j-padr%C3%B3n",
+          "tipo": "Perfil institucional",
+          "resumen": "Presenta su trayectoria en Miami Dade College, distinciones y vínculos con instituciones culturales."
+        },
+        {
+          "id": "F02",
+          "titulo": "Investiture",
+          "entidad": "Miami Dade College",
+          "url": "https://www.mdc.edu/investiture/",
+          "tipo": "Historia institucional",
+          "resumen": "Información retrospectiva sobre la sucesión presidencial del centro."
+        },
+        {
+          "id": "F03",
+          "titulo": "History",
+          "entidad": "Miami Dade College",
+          "url": "https://mdc.edu/about/history.aspx",
+          "tipo": "Historia institucional",
+          "resumen": "Contextualiza el crecimiento y misión educativa del college."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/prominent-cuban-americans/academia/eduardo-padron/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Entrada nominal de Academia; se utiliza exclusivamente para identificar a la personalidad y dirigir al recurso original."
+        },
+        {
+          "id": "F05",
+          "titulo": "Achieving the American Dream",
+          "entidad": "Warrington College of Business / Miami Dade College",
+          "url": "https://www.mdc.edu/about/pdf/achieving-the-american-dream-warrington-wire.pdf#page=3",
+          "tipo": "Entrevista",
+          "resumen": "Entrevista de 2016 con datos de procedencia, estudios y perspectivas educativas."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "instituciones": [
+        "Miami Dade College",
+        "Miami Book Fair",
+        "Miami Film Festival",
+        "Lynn and Louis Wolfson II Florida Moving Image Archive",
+        "Museum of Art and Design",
+        "University of Florida"
+      ],
+      "trayectoria": [
+        "Presidente de Miami Dade College desde 1995, durante aproximadamente 25 años."
+      ],
+      "reconocimientos": [
+        "Presidential Medal of Freedom, 2016.",
+        "Miembro de American Academy of Arts & Sciences."
+      ],
+      "lugar_nacimiento": "Santiago de Cuba, Cuba",
+      "formacion": [
+        "Doctorado, University of Florida."
+      ]
+    },
+    {
+      "id": "WW-0064",
+      "nombre": "Gustavo Pérez Firmat",
+      "entrada": "Pérez Firmat, Gustavo",
+      "resumen": "Ensayista, poeta, narrador y profesor que estudia el bilingüismo, la identidad cubanoamericana y la literatura del exilio. Su producción combina investigación académica y reflexión autobiográfica sobre la pertenencia a dos culturas.",
+      "profesiones": [
+        "Escritor",
+        "Poeta",
+        "Ensayista",
+        "Profesor"
+      ],
+      "materias": [
+        "Literatura cubanoamericana",
+        "Bilingüismo",
+        "Identidad cultural",
+        "Exilio cubano",
+        "Memorias"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Miami, Estados Unidos",
+        "Nueva York, Estados Unidos",
+        "Durham, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Gustavo Pérez Firmat",
+          "entidad": "Columbia University, Latin American and Iberian Cultures",
+          "url": "https://laic.columbia.edu/content/gustavo-perez-firmat",
+          "tipo": "Perfil académico / bibliografía",
+          "resumen": "Identifica áreas de estudio y publicaciones literarias y críticas."
+        },
+        {
+          "id": "F02",
+          "titulo": "About",
+          "entidad": "Sitio web del autor",
+          "url": "https://www.gustavoperezfirmat.com/gpf_about.php",
+          "tipo": "Sitio oficial / perfil",
+          "resumen": "Presenta su trayectoria y reconocimientos y permite acceder a su producción."
+        },
+        {
+          "id": "F03",
+          "titulo": "Curriculum vitae",
+          "entidad": "Sitio web del autor",
+          "url": "https://www.gustavoperezfirmat.com/pdf/GPF-JUNE-2022-VITA.pdf#page=1",
+          "tipo": "Currículo",
+          "resumen": "Registro de títulos académicos, docencia y bibliografía fechado en 2022."
+        },
+        {
+          "id": "F04",
+          "titulo": "Entrevista de Del Río a Gustavo Pérez Firmat",
+          "entidad": "Sitio web del autor",
+          "url": "https://www.gustavoperezfirmat.com/interview/DelRioInterview.pdf#page=1",
+          "tipo": "Entrevista",
+          "resumen": "Testimonio sobre su emigración y formación intelectual."
+        },
+        {
+          "id": "F05",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1949",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "emigracion": "1960.",
+      "instituciones": [
+        "Columbia University",
+        "Duke University"
+      ],
+      "sitio_web": "https://www.gustavoperezfirmat.com/gpf_about.php",
+      "obras": [
+        {
+          "titulo": "The Cuban Condition",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1989"
+        },
+        {
+          "titulo": "Life on the Hyphen",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1994"
+        },
+        {
+          "titulo": "Bilingual Blues",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1995"
+        },
+        {
+          "titulo": "Next Year in Cuba",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1995"
+        },
+        {
+          "titulo": "Cincuenta lecciones de exilio y desexilio",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "2000"
+        },
+        {
+          "titulo": "The Havana Habit",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "2010"
+        },
+        {
+          "titulo": "Saber de ausencia",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "2022"
+        }
+      ],
+      "reconocimientos": [
+        "Eugene M. Kayden University Press National Book Award por Life on the Hyphen."
+      ]
+    },
+    {
+      "id": "WW-0065",
+      "nombre": "Herminio Portell Vilá",
+      "entrada": "Portell Vilá, Herminio",
+      "resumen": "Historiador cubano especializado en las relaciones internacionales de Cuba y la historia de las Américas. Ejerció la docencia en Cuba y Estados Unidos; su testimonio oral está conservado en la Cuban Heritage Collection.",
+      "profesiones": [
+        "Historiador",
+        "Profesor",
+        "Escritor",
+        "Investigador"
+      ],
+      "materias": [
+        "Historia de Cuba",
+        "Historia diplomática",
+        "Relaciones Cuba-Estados Unidos",
+        "Relaciones Cuba-España"
+      ],
+      "lugares": [
+        "Cárdenas, Cuba",
+        "La Habana, Cuba",
+        "Gainesville, Estados Unidos",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Graciella Cruz-Taura Collection",
+          "entidad": "Cuban Heritage Collection, University of Miami",
+          "url": "https://atom.library.miami.edu/chc0261",
+          "tipo": "Inventario de archivo",
+          "resumen": "Colección que incluye grabaciones de entrevistas con Portell Vilá y otras figuras culturales; se remite al inventario externo.",
+          "identificador": "CHC0261"
+        },
+        {
+          "id": "F02",
+          "titulo": "Herminio Portell Vilá",
+          "entidad": "Dialnet, Universidad de La Rioja",
+          "url": "https://dialnet.unirioja.es/servlet/autor?codigo=1001324",
+          "tipo": "Bibliografía",
+          "resumen": "Punto de acceso a publicaciones atribuidas al historiador."
+        },
+        {
+          "id": "F03",
+          "titulo": "Biographical sketch of Herminio Portell-Vila",
+          "entidad": "Gerald R. Ford Presidential Library",
+          "url": "https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0014/1075850.pdf#page=47",
+          "tipo": "Documento de archivo",
+          "resumen": "Currículo histórico con datos de educación y cargos docentes en Cuba y Estados Unidos."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        },
+        {
+          "id": "F05",
+          "titulo": "Herminio Portell Vilá Papers (CHC5269)",
+          "entidad": "Cuban Heritage Collection, University of Miami",
+          "url": "https://atom.library.miami.edu/postcards",
+          "tipo": "Inventario de archivo",
+          "resumen": "El índice de materias del archivo identifica los papeles de Portell Vilá; contiene notas, escritos y recortes de su etapa en el exilio.",
+          "identificador": "CHC5269",
+          "acceso": "Índice de colecciones; buscar CHC5269."
+        },
+        {
+          "id": "F06",
+          "titulo": "Historia de Cuba en sus relaciones con los Estados Unidos y España",
+          "entidad": "Biblioteca del Poder Legislativo de Uruguay",
+          "url": "https://pmb.parlamento.gub.uy/pmb/opac_css/index.php?id=5632&lvl=notice_display",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Registro de la edición de Montero en La Habana, con materias de historia y relaciones exteriores.",
+          "signatura": "972.91 P843h"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "lugar_nacimiento": "Cárdenas, Cuba",
+      "nacimiento": "1901",
+      "fallecimiento": "1992",
+      "nombre_alternativo": [
+        "Herminio Portell-Vila"
+      ],
+      "formacion": [
+        "Doctor en Derecho, Universidad de La Habana, 1927.",
+        "Doctor en Filosofía, Universidad de La Habana, 1934."
+      ],
+      "instituciones": [
+        "Universidad de La Habana",
+        "University of Florida",
+        "Black Mountain College",
+        "Cuban Heritage Collection"
+      ],
+      "trayectoria": [
+        "Profesor de historia de las Américas, 1939–1960, Universidad de La Habana.",
+        "Profesor visitante en University of Florida desde 1960."
+      ],
+      "obras": [
+        {
+          "titulo": "Historia de Cuba en sus relaciones con los Estados Unidos y España",
+          "fuente": "F06",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": "1938",
+          "editorial": "Montero"
         }
       ]
     },
@@ -4835,6 +6661,94 @@
       ]
     },
     {
+      "id": "WW-0066",
+      "nombre": "Pedro V. Roig",
+      "entrada": "Roig, Pedro V.",
+      "resumen": "Abogado, investigador y escritor del exilio cubano. Desarrolló funciones en entidades de comunicación e investigación sobre Cuba y publicó obras sobre la independencia y la historia política de la isla.",
+      "profesiones": [
+        "Abogado",
+        "Escritor",
+        "Investigador",
+        "Historiador"
+      ],
+      "materias": [
+        "Historia de Cuba",
+        "Independencia de Cuba",
+        "Exilio cubano",
+        "Medios de comunicación"
+      ],
+      "lugares": [
+        "Santiago de Cuba, Cuba",
+        "Miami, Estados Unidos"
+      ],
+      "fuentes": [
+        {
+          "id": "F01",
+          "titulo": "Pedro Roig",
+          "entidad": "HDD Law Firm",
+          "url": "https://hddlawfirm.com/pedroroig",
+          "tipo": "Perfil profesional / bibliografía",
+          "resumen": "Identifica su carrera jurídica, sus funciones públicas y varios libros."
+        },
+        {
+          "id": "F02",
+          "titulo": "On the passing of Pedro Victor Roig Hardouin",
+          "entidad": "Center for a Free Cuba",
+          "url": "https://cubacenter.org/news/2026/05/15/on-the-passing-of-pedro-victor-roig-hardouin-esq-1940-2026/",
+          "tipo": "Obituario institucional",
+          "resumen": "Nombre completo, fechas y formación universitaria."
+        },
+        {
+          "id": "F03",
+          "titulo": "Muere en Miami Pedro Roig",
+          "entidad": "Swissinfo / EFE",
+          "url": "https://www.swissinfo.ch/spa/muere-en-miami-pedro-roig%2C-l%C3%ADder-del-exilio-cubano-que-particip%C3%B3-en-bah%C3%ADa-de-cochinos/91411975",
+          "tipo": "Obituario periodístico",
+          "resumen": "Datos de nacimiento, fallecimiento y trayectoria pública."
+        },
+        {
+          "id": "F04",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1940-07-24",
+      "fallecimiento": "2026-05-13",
+      "lugar_nacimiento": "Santiago de Cuba, Cuba",
+      "lugar_fallecimiento": "Miami, Estados Unidos",
+      "nombre_alternativo": [
+        "Pedro Víctor Roig Hardouin",
+        "Pedro Roig"
+      ],
+      "formacion": [
+        "Estudios de grado y maestría, University of Miami.",
+        "Doctorado en Derecho, St. Thomas University."
+      ],
+      "instituciones": [
+        "Office of Cuba Broadcasting",
+        "Institute for Cuban and Cuban-American Studies",
+        "University of Miami"
+      ],
+      "obras": [
+        {
+          "titulo": "Death of a Dream: History of Cuba’s Elusive Quest for Freedom",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro"
+        },
+        {
+          "titulo": "The Cuban War of Independence 1895–1898",
+          "fuente": "F01",
+          "responsabilidad": "Autor",
+          "tipo": "Libro"
+        }
+      ]
+    },
+    {
       "id": "WW-0020",
       "nombre": "Arturo Sandoval",
       "entrada": "Sandoval, Arturo",
@@ -5159,6 +7073,14 @@
           "url": "https://guides.library.yale.edu/c.php?g=711233&p=5060453",
           "tipo": "Guía bibliográfica",
           "resumen": "Incluye el diccionario histórico de Suchlicki entre los recursos de referencia sobre Cuba."
+        },
+        {
+          "id": "F08",
+          "titulo": "Cubans in America — Academia",
+          "entidad": "Cuban Studies Institute",
+          "url": "https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/",
+          "tipo": "Directorio / identificación",
+          "resumen": "Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica."
         }
       ],
       "fecha_revision": "2026-12-22",

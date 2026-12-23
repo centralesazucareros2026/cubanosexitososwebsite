@@ -4,14 +4,30 @@
 
 ## Abogado
 
+- [Aguilar León, Luis Enrique](personas/WW-0047-luis-enrique-aguilar-leon.md)
 - [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
 - [Díaz-Ayala, Cristóbal](personas/WW-0001-cristobal-diaz-ayala.md)
 - [Murai, René V.](personas/WW-0043-rene-v-murai.md)
+- [Roig, Pedro V.](personas/WW-0066-pedro-v-roig.md)
 - [Zayas-Bazán Loret de Mola, Eduardo](personas/WW-0042-eduardo-zayas-bazan-loret-de-mola.md)
+
+## Activista cívico
+
+- [Gutiérrez-Boronat, Orlando](personas/WW-0055-orlando-gutierrez-boronat.md)
 
 ## Actriz
 
 - [Güell, Luisa María](personas/WW-0016-luisa-maria-guell.md)
+
+## Administrador universitario
+
+- [Maidique, Modesto A.](personas/WW-0059-modesto-a-maidique.md)
+- [Padrón, Eduardo J.](personas/WW-0063-eduardo-j-padron.md)
+
+## Administradora universitaria
+
+- [Cauce, Ana Mari](personas/WW-0052-ana-mari-cauce.md)
+- [Murano, Elsa A.](personas/WW-0062-elsa-a-murano.md)
 
 ## Arquitecto
 
@@ -32,6 +48,7 @@
 - [Curbelo, Carlos](personas/WW-0044-carlos-curbelo.md)
 - [Garrigó, José Ramón](personas/WW-0045-jose-ramon-garrigo.md)
 - [González, Armando I.](personas/WW-0036-armando-i-gonzalez.md)
+- [Jorge, Antonio](personas/WW-0057-antonio-jorge.md)
 - [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
 - [Martín, Roly](personas/WW-0034-roly-martin.md)
 - [Murai, René V.](personas/WW-0043-rene-v-murai.md)
@@ -127,6 +144,7 @@
 
 ## Crítico literario
 
+- [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
 - [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
 
 ## Curador
@@ -156,6 +174,11 @@
 
 - [Díaz-Ayala, Cristóbal](personas/WW-0001-cristobal-diaz-ayala.md)
 
+## Economista
+
+- [Jorge, Antonio](personas/WW-0057-antonio-jorge.md)
+- [Mesa-Lago, Carmelo](personas/WW-0061-carmelo-mesa-lago.md)
+
 ## Editor
 
 - [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
@@ -165,6 +188,7 @@
 
 ## Educador
 
+- [Padrón, Eduardo J.](personas/WW-0063-eduardo-j-padron.md)
 - [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md)
 - [Torre, Rogelio A. de la](personas/WW-0041-rogelio-a-de-la-torre.md)
 
@@ -181,11 +205,17 @@
 
 - [Levitan, Aida](personas/WW-0015-aida-levitan.md)
 
+## Empresario
+
+- [Maidique, Modesto A.](personas/WW-0059-modesto-a-maidique.md)
+
 ## Ensayista
 
+- [Aguilar León, Luis Enrique](personas/WW-0047-luis-enrique-aguilar-leon.md)
 - [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md)
 - [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md)
 - [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md)
+- [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
 - [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
 - [Ramos, Marcos Antonio](personas/WW-0035-marcos-antonio-ramos.md)
 
@@ -200,30 +230,58 @@
 
 ## Escritor
 
+- [Alba, Álvaro](personas/WW-0048-alvaro-alba.md)
+- [Azel, José](personas/WW-0049-jose-azel.md)
+- [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
 - [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 - [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
 - [D’Rivera, Paquito](personas/WW-0019-paquito-d-rivera.md)
+- [Domínguez, Jorge I.](personas/WW-0053-jorge-i-dominguez.md)
+- [Eire, Carlos](personas/WW-0054-carlos-eire.md)
 - [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md)
+- [Gutiérrez-Boronat, Orlando](personas/WW-0055-orlando-gutierrez-boronat.md)
+- [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md)
+- [Marrero, Leví](personas/WW-0060-levi-marrero.md)
+- [Mesa-Lago, Carmelo](personas/WW-0061-carmelo-mesa-lago.md)
 - [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md)
 - [Navarrete, William](personas/WW-0006-william-navarrete.md)
+- [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
+- [Portell Vilá, Herminio](personas/WW-0065-herminio-portell-vila.md)
 - [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
+- [Roig, Pedro V.](personas/WW-0066-pedro-v-roig.md)
 - [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md)
 
 ## Escritora
 
 - [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md)
+- [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md)
 - [Connor, Olga](personas/WW-0010-olga-connor.md)
 - [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md)
+
+## Etnógrafa
+
+- [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md)
 
 ## Funcionaria pública
 
 - [Unzueta, Silvia M.](personas/WW-0029-silvia-m-unzueta.md)
 
+## Geógrafo
+
+- [Marrero, Leví](personas/WW-0060-levi-marrero.md)
+
 ## Historiador
 
+- [Aguilar León, Luis Enrique](personas/WW-0047-luis-enrique-aguilar-leon.md)
+- [Alba, Álvaro](personas/WW-0048-alvaro-alba.md)
+- [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
 - [Chao, Raúl Eduardo](personas/WW-0046-raul-eduardo-chao.md)
+- [Eire, Carlos](personas/WW-0054-carlos-eire.md)
 - [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
+- [Marrero, Leví](personas/WW-0060-levi-marrero.md)
+- [Portell Vilá, Herminio](personas/WW-0065-herminio-portell-vila.md)
 - [Ramos, Marcos Antonio](personas/WW-0035-marcos-antonio-ramos.md)
+- [Roig, Pedro V.](personas/WW-0066-pedro-v-roig.md)
 - [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
 
 ## Historiadora
@@ -233,6 +291,7 @@
 ## Ingeniero
 
 - [González, Armando I.](personas/WW-0036-armando-i-gonzalez.md)
+- [Maidique, Modesto A.](personas/WW-0059-modesto-a-maidique.md)
 
 ## Ingeniero metalúrgico
 
@@ -248,15 +307,27 @@
 
 ## Investigador
 
+- [Azel, José](personas/WW-0049-jose-azel.md)
+- [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
 - [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 - [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
 - [Díaz-Ayala, Cristóbal](personas/WW-0001-cristobal-diaz-ayala.md)
+- [Domínguez, Jorge I.](personas/WW-0053-jorge-i-dominguez.md)
+- [Gutiérrez-Boronat, Orlando](personas/WW-0055-orlando-gutierrez-boronat.md)
+- [Jorge, Antonio](personas/WW-0057-antonio-jorge.md)
+- [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
+- [Mesa-Lago, Carmelo](personas/WW-0061-carmelo-mesa-lago.md)
+- [Portell Vilá, Herminio](personas/WW-0065-herminio-portell-vila.md)
 - [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
+- [Roig, Pedro V.](personas/WW-0066-pedro-v-roig.md)
 - [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
 
 ## Investigadora
 
+- [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md)
+- [Cauce, Ana Mari](personas/WW-0052-ana-mari-cauce.md)
 - [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md)
+- [Murano, Elsa A.](personas/WW-0062-elsa-a-murano.md)
 
 ## Locutor
 
@@ -271,6 +342,10 @@
 
 - [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
 
+## Microbióloga
+
+- [Murano, Elsa A.](personas/WW-0062-elsa-a-murano.md)
+
 ## Músico
 
 - [Oliva, Carlos](personas/WW-0017-carlos-oliva.md)
@@ -278,6 +353,10 @@
 ## Musicógrafo
 
 - [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
+
+## Novelista
+
+- [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md)
 
 ## Pedagogo
 
@@ -290,6 +369,7 @@
 
 ## Periodista
 
+- [Alba, Álvaro](personas/WW-0048-alvaro-alba.md)
 - [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md)
 - [Connor, Olga](personas/WW-0010-olga-connor.md)
 - [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
@@ -309,10 +389,16 @@
 ## Poeta
 
 - [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md)
+- [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
+- [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
 
 ## Político
 
 - [Curbelo, Carlos](personas/WW-0044-carlos-curbelo.md)
+
+## Politólogo
+
+- [Domínguez, Jorge I.](personas/WW-0053-jorge-i-dominguez.md)
 
 ## Productor
 
@@ -326,9 +412,23 @@
 
 ## Profesor
 
+- [Aguilar León, Luis Enrique](personas/WW-0047-luis-enrique-aguilar-leon.md)
+- [Azel, José](personas/WW-0049-jose-azel.md)
+- [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
 - [Chao, Raúl Eduardo](personas/WW-0046-raul-eduardo-chao.md)
 - [Clark, Juan M.](personas/WW-0030-juan-m-clark.md)
+- [Domínguez, Jorge I.](personas/WW-0053-jorge-i-dominguez.md)
+- [Eire, Carlos](personas/WW-0054-carlos-eire.md)
+- [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md)
+- [Jorge, Antonio](personas/WW-0057-antonio-jorge.md)
 - [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
+- [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
+- [Maidique, Modesto A.](personas/WW-0059-modesto-a-maidique.md)
+- [Marrero, Leví](personas/WW-0060-levi-marrero.md)
+- [Mesa-Lago, Carmelo](personas/WW-0061-carmelo-mesa-lago.md)
+- [Padrón, Eduardo J.](personas/WW-0063-eduardo-j-padron.md)
+- [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
+- [Portell Vilá, Herminio](personas/WW-0065-herminio-portell-vila.md)
 - [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
 - [Ramos, Marcos Antonio](personas/WW-0035-marcos-antonio-ramos.md)
 - [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md)
@@ -339,7 +439,9 @@
 ## Profesora
 
 - [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md)
+- [Cauce, Ana Mari](personas/WW-0052-ana-mari-cauce.md)
 - [Connor, Olga](personas/WW-0010-olga-connor.md)
+- [Murano, Elsa A.](personas/WW-0062-elsa-a-murano.md)
 
 ## Promotor comunitario
 
@@ -352,6 +454,10 @@
 ## Promotora cultural
 
 - [Levitan, Aida](personas/WW-0015-aida-levitan.md)
+
+## Psicóloga
+
+- [Cauce, Ana Mari](personas/WW-0052-ana-mari-cauce.md)
 
 ## Publicista
 

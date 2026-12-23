@@ -16,6 +16,10 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md) — Autor · [Consultar referencia](https://www.bushcenter.org/freedom-collection/carlos-alberto-montaner-economic-ties)
 
+## A Very Brief History of Eternity
+
+- [Eire, Carlos](personas/WW-0054-carlos-eire.md) — Autor · [Consultar referencia](https://religiousstudies.yale.edu/profile/carlos-eire)
+
 ## Accountants in Exile
 
 - [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md) — Coautor · [Consultar referencia](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
@@ -39,6 +43,10 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 ## Amalia Batista
 
 - [Laserie, Rolando](personas/WW-0026-rolando-laserie.md) — Intérprete · [Consultar referencia](https://atom.library.miami.edu/chc5123)
+
+## Anagó: vocabulario lucumí
+
+- [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md) — Autor · [Consultar referencia](https://www.ranle.us/site/assets/files/2078/numero14_seleccion_literaria_lydia_cabrera_rev.pdf#page=21)
 
 ## Andalucía
 
@@ -83,6 +91,10 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Valdés, Bebo](personas/WW-0024-bebo-valdes.md) — Intérprete y compositor · [Consultar referencia](https://latinpop.fiu.edu/discography/Bebo_Vald%C3%A9s_Biography_sp.cfm)
 
+## Bilingual Blues
+
+- [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md) — Autor · [Consultar referencia](https://laic.columbia.edu/content/gustavo-perez-firmat)
+
 ## Breve Historia de Cuba
 
 - [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md) — Autor · [Consultar referencia](https://cubaninstitute.org/about/)
@@ -104,9 +116,17 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md) — Autor · [Consultar referencia](https://miamibookfair.com/es/event/homenaje-a-jose-marti-con-la-presentacion-de-la-juventud-del-azar-de-orlando-gonzalez-esteva/)
 
+## Castro y Stalin, almas gemelas
+
+- [Alba, Álvaro](personas/WW-0048-alvaro-alba.md) — Autor · [Consultar referencia](https://www.patriademarti.com/articulos-y-ensayos/autores/379-alvaro-alba)
+
 ## Celia Cruz: 100 años inolvidables
 
 - [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md) — Autor · [Consultar referencia](https://bookwire.bowker.com/books/all/cepero?pn=1&ps=20)
+
+## Cincuenta lecciones de exilio y desexilio
+
+- [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md) — Autor · [Consultar referencia](https://laic.columbia.edu/content/gustavo-perez-firmat)
 
 ## Classical Music and Ballet
 
@@ -152,6 +172,10 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md) — Autor · [Consultar referencia](https://library.fiu.edu/PedroPan/books)
 
+## Cuba 1933: prologue to revolution
+
+- [Aguilar León, Luis Enrique](personas/WW-0047-luis-enrique-aguilar-leon.md) — Autor · [Consultar referencia](https://www.mcu.es/ccbae/en/consulta/registro.do?control=BAB20220031912)
+
 ## Cuba 1958: By the Numbers
 
 - [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md) — Autor del apéndice · [Consultar referencia](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
@@ -191,6 +215,10 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 - [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md) — Coautor · [Consultar referencia](https://facecuba.org/marketplace/cuba-chronological-history)
 - [Verdeja, Sam](personas/WW-0008-sam-verdeja.md) — Coautor · [Consultar referencia](https://facecuba.org/marketplace/cuba-chronological-history)
 
+## Cuba: economía y sociedad, 1492–1868
+
+- [Marrero, Leví](personas/WW-0060-levi-marrero.md) — Autor · [Consultar referencia](https://centroconvivencia.org/wp-content/uploads/2022/11/Convivencia-60.pdf#page=21)
+
 ## Cuba: From Columbus to Castro & Beyond
 
 - [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md) — Autor · [Consultar referencia](https://cubaninstitute.org/about/)
@@ -198,6 +226,14 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 ## Cuba: Historia de la educación católica 1582–1961
 
 - [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md) — Autor · [Consultar referencia](https://www.elcamaguey.org/autores/teresa-e-fernandez-soneira)
+
+## Cuba: la forja de un pueblo
+
+- [Marrero, Leví](personas/WW-0060-levi-marrero.md) — Autor · [Consultar referencia](https://centroconvivencia.org/wp-content/uploads/2022/11/Convivencia-60.pdf#page=21)
+
+## Cuba: The Doctrine of the Lie
+
+- [Gutiérrez-Boronat, Orlando](personas/WW-0055-orlando-gutierrez-boronat.md) — Autor · [Consultar referencia](https://gutierrezboronat.com/books)
 
 ## Cuban Exiles’ Impact in Banking
 
@@ -250,13 +286,33 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 - [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md) — Editor · [Consultar referencia](https://events.miami.edu/event/Cubans_An_Epic_Journey)
 - [Verdeja, Sam](personas/WW-0008-sam-verdeja.md) — Editor · [Consultar referencia](https://books.google.com/books/about/Cubans.html?id=sRjQzwEACAAJ)
 
+## Cuentos negros de Cuba
+
+- [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md) — Autor · [Consultar referencia](https://digitalcollections.library.miami.edu/digital/collection/chc0339/id/6653/)
+
 ## Cuerpos en bandeja / Frutas y erotismo en Cuba
 
 - [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md) — Autor · [Consultar referencia](https://repositorio.unam.mx/contenidos/ficha/en-voz-de-orlando-gonzalez-esteva-5059397?as=0&c=nrrWqbD&d=false&i=1&q=%2A%3A%2A&t=search_0&v=1)
 
+## Cultura afrocubana
+
+- [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md) — Coautor · [Consultar referencia](https://filosofia.org/ave/001/a252.htm)
+
+## Dark Prisms
+
+- [Lima, Robert F.](personas/WW-0058-robert-f-lima.md) — Autor · [Consultar referencia](https://www.cintasfoundation.org/?catid=11&id=242%3Arobert-f-lima-jr&view=article)
+
 ## De amores y guerras. Cuba y España
 
 - [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md) — Autor · [Consultar referencia](https://www.anle.us/nuestra-academia/miembros/academicos-correspondientes/uva-de-aragon/)
+
+## Death of a Dream: History of Cuba’s Elusive Quest for Freedom
+
+- [Roig, Pedro V.](personas/WW-0066-pedro-v-roig.md) — Autor · [Consultar referencia](https://hddlawfirm.com/pedroroig)
+
+## Debating U.S.-Cuban Relations: How Should We Now Play Ball?
+
+- [Domínguez, Jorge I.](personas/WW-0053-jorge-i-dominguez.md) — Coeditor · [Consultar referencia](https://www.wcfia.harvard.edu/about/past-directors)
 
 ## Delivering Cuba Through the Mail: Cuba’s Presence in Non-Cuban Postage Stamps and Envelopes
 
@@ -296,9 +352,17 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Torres, Roberto](personas/WW-0018-roberto-torres.md) — Intérprete · [Consultar referencia](https://www.rtve.es/play/audios/buena-vista-social-club/buena-vista-social-club-roberto-torres-13-09-16/3718995/)
 
+## El derrotero de Martí
+
+- [Marrero, Leví](personas/WW-0060-levi-marrero.md) — Autor · [Consultar referencia](https://centroconvivencia.org/wp-content/uploads/2022/11/Convivencia-60.pdf#page=21)
+
 ## El milagro de San Lázaro / The Miracle of Saint Lazarus
 
 - [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md) — Autor · [Consultar referencia](https://www.vmi.edu/vmi-welcomes-guest-lecturer/)
+
+## El monte
+
+- [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md) — Autor · [Consultar referencia](https://www.ranle.us/site/assets/files/2078/numero14_seleccion_literaria_lydia_cabrera_rev.pdf#page=21)
 
 ## El reino de la infancia: memorias de mi vida en Cuba
 
@@ -322,6 +386,10 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 ## Elogio del garabato
 
 - [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md) — Autor · [Consultar referencia](https://repositorio.unam.mx/contenidos/ficha/en-voz-de-orlando-gonzalez-esteva-5059397?as=0&c=nrrWqbD&d=false&i=1&q=%2A%3A%2A&t=search_0&v=1)
+
+## En la pupila del Kremlin
+
+- [Alba, Álvaro](personas/WW-0048-alvaro-alba.md) — Autor · [Consultar referencia](https://www.patriademarti.com/articulos-y-ensayos/autores/379-alvaro-alba)
 
 ## Enciclopedia del español en Estados Unidos
 
@@ -387,9 +455,21 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md) — Compositor de música · [Consultar referencia](https://houstonsymphony.org/musicians/arturo-sandoval/)
 
+## From Madrid to Purgatory
+
+- [Eire, Carlos](personas/WW-0054-carlos-eire.md) — Autor · [Consultar referencia](https://religiousstudies.yale.edu/profile/carlos-eire)
+
+## Geografía de Cuba
+
+- [Marrero, Leví](personas/WW-0060-levi-marrero.md) — Autor · [Consultar referencia](https://centroconvivencia.org/wp-content/uploads/2022/11/Convivencia-60.pdf#page=21)
+
 ## Habanera: A Play with Songs
 
 - [Solís, Meme](personas/WW-0021-meme-solis.md) — Arreglista musical · [Consultar referencia](https://ctda.miami.edu/creator/3276)
+
+## Historia de Cuba en sus relaciones con los Estados Unidos y España
+
+- [Portell Vilá, Herminio](personas/WW-0065-herminio-portell-vila.md) — Autor · [Consultar referencia](https://pmb.parlamento.gub.uy/pmb/opac_css/index.php?id=5632&lvl=notice_display)
 
 ## Historia de los cementerios de Cuba
 
@@ -422,6 +502,10 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 ## Juntos de nuevo
 
 - [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md) — Intérprete · [Consultar referencia](https://elpais.com/diario/2005/04/26/agenda/1114466407_850215.html)
+
+## La abolición de la esclavitud en Popayán
+
+- [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md) — Autor · [Consultar referencia](https://www.hispanocubano.org/cas/cul1c5.pdf#page=39)
 
 ## La bella cubana: rostros de mujeres en la Cuba del siglo XIX
 
@@ -485,6 +569,14 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md) — Autor · [Consultar referencia](https://digitalcommons.usf.edu/surcosur/vol8/iss11/9/)
 
+## Life on the Hyphen
+
+- [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md) — Autor · [Consultar referencia](https://laic.columbia.edu/content/gustavo-perez-firmat)
+
+## Listening to Lead
+
+- [Maidique, Modesto A.](personas/WW-0059-modesto-a-maidique.md) — Conferenciante · [Consultar referencia](https://lead.fiu.edu/events/archived-events/mitch-maidique/)
+
 ## Los nombres del amor
 
 - [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md) — Autor · [Consultar referencia](https://www.anle.us/nuestra-academia/miembros/academicos-correspondientes/uva-de-aragon/)
@@ -492,6 +584,10 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 ## Malagueña
 
 - [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md) — Compositor · [Consultar referencia](https://www.songhall.org/profiles/ernesto-lecuona)
+
+## Mañana in Cuba: The Legacy of Castroism and Transitional Challenges for Cuba
+
+- [Azel, José](personas/WW-0049-jose-azel.md) — Autor · [Consultar referencia](https://docs.house.gov/meetings/FA/FA07/20150226/103067/HHRG-114-FA07-Bio-AzelJ-20150226.pdf)
 
 ## Mañas de la poesía
 
@@ -529,6 +625,10 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Ríos, Alejandro](personas/WW-0033-alejandro-rios.md) — Autor · [Consultar referencia](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
 
+## Mr. Ives’ Christmas
+
+- [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md) — Autor · [Consultar referencia](https://americanwritersmuseum.org/podcast/episode-22-oscar-hijuelos/)
+
 ## Mujeres de la patria: contribución de la mujer a la independencia de Cuba
 
 - [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md) — Autor · [Consultar referencia](https://bookshop.org/p/books/mujeres-de-la-patria-teresa-fernandez-soneira/bfa65be7bf08529b)
@@ -544,6 +644,10 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 ## My Sax Life
 
 - [D’Rivera, Paquito](personas/WW-0019-paquito-d-rivera.md) — Autor · [Consultar referencia](https://nupress.northwestern.edu/9780810125247/my-sax-life/)
+
+## Next Year in Cuba
+
+- [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md) — Autor · [Consultar referencia](https://laic.columbia.edu/content/gustavo-perez-firmat)
 
 ## No leas poesía
 
@@ -570,17 +674,37 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Solís, Meme](personas/WW-0021-meme-solis.md) — Compositor · [Consultar referencia](https://latinpop.fiu.edu/SECCION06S.pdf#page=133)
 
+## Our House in the Last World
+
+- [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md) — Autor · [Consultar referencia](https://americanwritersmuseum.org/podcast/episode-22-oscar-hijuelos/)
+
 ## Palabras de mujer / Parables of Women
 
 - [Connor, Olga](personas/WW-0010-olga-connor.md) — Autor · [Consultar referencia](https://miamibookfair.com/es/mbf-author/olga-connor/)
+
+## Pedazos y vacíos
+
+- [Azel, José](personas/WW-0049-jose-azel.md) — Autor · [Consultar referencia](https://docs.house.gov/meetings/FA/FA07/20150226/103067/HHRG-114-FA07-Bio-AzelJ-20150226.pdf)
 
 ## Perromundo
 
 - [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md) — Autor · [Consultar referencia](https://www.cubanet.org/author/carlos-alberto-montaner/)
 
+## Pioneros de la etnografía afrocubana
+
+- [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md) — Autor · [Consultar referencia](https://www.in-cubadora.com/wp-content/uploads/2024/04/Jorge-Castellanos.-Pioneros-de-la-etnografia-afrocubana.-Fernando-Ortiz-Romulo-Lachatanere-Lydia-Cabrera.-Miami-Ediciones-Universal-2003.pdf#page=242)
+
+## Plácido, poeta social y político
+
+- [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md) — Autor · [Consultar referencia](https://www.hispanocubano.org/cas/cul1c5.pdf#page=39)
+
 ## Plastic Arts
 
 - [Nodarse, Olga Isabel](personas/WW-0032-olga-isabel-nodarse.md) — Autor · [Consultar referencia](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
+
+## Poems of Exile and Alienation
+
+- [Lima, Robert F.](personas/WW-0058-robert-f-lima.md) — Autor · [Consultar referencia](https://www.cintasfoundation.org/?catid=11&id=242%3Arobert-f-lima-jr&view=article)
 
 ## Popular Music
 
@@ -602,6 +726,14 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Chao, Raúl Eduardo](personas/WW-0046-raul-eduardo-chao.md) — Autor · [Consultar referencia](https://www.allbookstores.com/RA%C3%8DCES-CUBANAS-Spanish-Edition-RAUL/9781593882730)
 
+## Ramón del Valle-Inclán
+
+- [Lima, Robert F.](personas/WW-0058-robert-f-lima.md) — Autor · [Consultar referencia](https://sip.la.psu.edu/people/rxl2/)
+
+## Reformations
+
+- [Eire, Carlos](personas/WW-0054-carlos-eire.md) — Autor · [Consultar referencia](https://religiousstudies.yale.edu/profile/carlos-eire)
+
 ## Relato de una familia cubana desde Bahia Honda hasta Islandia (1881 al Presente): Memorias de un Pedro Pan
 
 - [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md) — Autor · [Consultar referencia](https://www.goodreads.com/author/list/16197654.Eloy_Cepero)
@@ -617,6 +749,14 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 ## Rumba Matumba
 
 - [Collazo, Bobby](personas/WW-0027-bobby-collazo.md) — Compositor · [Consultar referencia](https://www.worldradiohistory.com/Archive-All-Music/ASCAP/ASCAP-Biographical-Dictionary-1966.pdf#page=140)
+
+## Rusia: la herencia del estalinismo
+
+- [Alba, Álvaro](personas/WW-0048-alvaro-alba.md) — Autor · [Consultar referencia](https://www.patriademarti.com/articulos-y-ensayos/autores/379-alvaro-alba)
+
+## Saber de ausencia
+
+- [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md) — Autor · [Consultar referencia](https://laic.columbia.edu/content/gustavo-perez-firmat)
 
 ## Sabor a mí
 
@@ -634,9 +774,17 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md) — Compositor · [Consultar referencia](https://www.songhall.org/profiles/ernesto-lecuona)
 
+## Social Security in Latin America: Pressure Groups, Stratification, and Inequality
+
+- [Mesa-Lago, Carmelo](personas/WW-0061-carmelo-mesa-lago.md) — Autor · [Consultar referencia](https://www.econ.pitt.edu/people/carmelo-mesa-lago)
+
 ## The Contribution of the Cuban Diaspora in Business and Finance
 
 - [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md) — Autor · [Consultar referencia](https://ascecubadatabase.org/asce_proceedings/the-contribution-of-the-cuban-diaspora-in-business-and-finance/)
+
+## The Cuban Condition
+
+- [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md) — Autor · [Consultar referencia](https://laic.columbia.edu/content/gustavo-perez-firmat)
 
 ## The Cuban Diaspora
 
@@ -658,6 +806,10 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md) — Autor · [Consultar referencia](https://cubaninstitute.org/about/)
 
+## The Cuban War of Independence 1895–1898
+
+- [Roig, Pedro V.](personas/WW-0066-pedro-v-roig.md) — Autor · [Consultar referencia](https://hddlawfirm.com/pedroroig)
+
 ## The Defense of Human Rights by the Exiles
 
 - [Clark, Juan M.](personas/WW-0030-juan-m-clark.md) — Autor · [Consultar referencia](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
@@ -670,6 +822,14 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md) — Coautor · [Consultar referencia](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
 - [Verdeja, Sam](personas/WW-0008-sam-verdeja.md) — Coautor · [Consultar referencia](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
+
+## The Havana Habit
+
+- [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md) — Autor · [Consultar referencia](https://laic.columbia.edu/content/gustavo-perez-firmat)
+
+## The Mambo Kings Play Songs of Love
+
+- [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md) — Autor · [Consultar referencia](https://blogs.loc.gov/manuscripts/2024/09/oscar-hijuelos-papers-collection-opens-to-research-in-the-manuscript-division/)
 
 ## The Man Who Changed My Life
 
@@ -684,13 +844,29 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 - [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md) — Coautor · [Consultar referencia](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
 - [Verdeja, Sam](personas/WW-0008-sam-verdeja.md) — Coautor · [Consultar referencia](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
 
+## The Theatre of García Lorca
+
+- [Lima, Robert F.](personas/WW-0058-robert-f-lima.md) — Autor · [Consultar referencia](https://sip.la.psu.edu/people/rxl2/)
+
+## The U.S. Embargo and the Failure of the Cuban Economy
+
+- [Jorge, Antonio](personas/WW-0057-antonio-jorge.md) — Autor · [Consultar referencia](https://scholarship.miami.edu/esploro/outputs/journalArticle/The-US-Embargo-and-the-Failure/991031448080102976)
+
 ## Theater
 
 - [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md) — Autor · [Consultar referencia](https://books.google.com/books/about/Cubans_an_Epic_Journey.html?id=k186e30BHmgC)
 
+## They Flew
+
+- [Eire, Carlos](personas/WW-0054-carlos-eire.md) — Autor · [Consultar referencia](https://religiousstudies.yale.edu/profile/carlos-eire)
+
 ## Tiempo de canallas: El amor y la muerte en medio de la Guerra Fría
 
 - [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md) — Autor · [Consultar referencia](https://catalogobibliotecas.buenosaires.gob.ar/pergamo/opac.php?a=bsqAutor&n=Montaner%2C+Carlos+Alberto)
+
+## Tierra y nación
+
+- [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md) — Autor · [Consultar referencia](https://www.hispanocubano.org/cas/cul1c5.pdf#page=39)
 
 ## Timeline of the History of Cuba: A Chronology of Key Events, 1940–2011
 
@@ -724,9 +900,21 @@ Incluye publicaciones, obras sonoras y materiales audiovisuales individualizados
 
 - [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md) — Autor · [Consultar referencia](https://cubaninstitute.org/about/)
 
+## Valle-Inclán: The Theatre of His Life
+
+- [Lima, Robert F.](personas/WW-0058-robert-f-lima.md) — Autor · [Consultar referencia](https://sip.la.psu.edu/people/rxl2/)
+
 ## Viaje al corazón de Cuba
 
 - [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md) — Autor · [Consultar referencia](https://www.cubanet.org/author/carlos-alberto-montaner/)
+
+## Waiting for Snow in Havana
+
+- [Eire, Carlos](personas/WW-0054-carlos-eire.md) — Autor · [Consultar referencia](https://www.nationalbook.org/people/carlos-eire/)
+
+## War Against the Idols
+
+- [Eire, Carlos](personas/WW-0054-carlos-eire.md) — Autor · [Consultar referencia](https://religiousstudies.yale.edu/profile/carlos-eire)
 
 ## Yo me enamoro de ti
 

@@ -28,6 +28,22 @@ Actividad dedicada al estudio de Paradiso y a José Lezama Lima.
 
 Fichas: [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
 
+## [A living legend: President Emeritus Modesto A. Maidique retires from the faculty](https://news.fiu.edu/2025/a-living-legend-president-emeritus-modesto-a-maidique-retires-from-the-faculty)
+
+Florida International University · Noticia institucional
+
+Balance de su presidencia y actividad académica hasta el retiro de la docencia en 2025.
+
+Fichas: [Maidique, Modesto A.](personas/WW-0059-modesto-a-maidique.md)
+
+## [About](https://www.gustavoperezfirmat.com/gpf_about.php)
+
+Sitio web del autor · Sitio oficial / perfil
+
+Presenta su trayectoria y reconocimientos y permite acceder a su producción.
+
+Fichas: [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
+
 ## [About FACE](https://facecuba.org/about)
 
 FACE · Perfil institucional
@@ -43,6 +59,14 @@ Cuban Studies Institute · Perfil institucional
 Información sobre el fundador, trayectoria académica, objetivos del instituto y títulos de sus libros.
 
 Fichas: [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
+
+## [Achieving the American Dream](https://www.mdc.edu/about/pdf/achieving-the-american-dream-warrington-wire.pdf#page=3)
+
+Warrington College of Business / Miami Dade College · Entrevista
+
+Entrevista de 2016 con datos de procedencia, estudios y perspectivas educativas.
+
+Fichas: [Padrón, Eduardo J.](personas/WW-0063-eduardo-j-padron.md)
 
 ## [Aida Levitan, Ph.D., APR](https://investors.uscenturybank.com/board-member/aida-levitan-phd-apr)
 
@@ -75,6 +99,46 @@ Editorial Hypermedia · Perfil editorial
 Semblanza que aporta datos de nacimiento, exilio y actividad profesional en Miami Dade College.
 
 Fichas: [Ríos, Alejandro](personas/WW-0033-alejandro-rios.md)
+
+## [Álvaro Alba](https://www.martinoticias.com/author/alvaro-alba/ogp)
+
+Martí Noticias · Perfil de autor
+
+Trayectoria periodística, formación y acceso a sus publicaciones en el medio.
+
+Fichas: [Alba, Álvaro](personas/WW-0048-alvaro-alba.md)
+
+## [Álvaro Alba](https://www.memoryofnations.eu/es/alba-alvaro-1963?clipId=60340)
+
+Memory of Nations · Testimonio oral
+
+Ficha testimonial que aporta datos personales y segmentos de su relato.
+
+Fichas: [Alba, Álvaro](personas/WW-0048-alvaro-alba.md)
+
+## [Álvaro Alba](https://www.patriademarti.com/articulos-y-ensayos/autores/379-alvaro-alba)
+
+Patria de Martí · Perfil bibliográfico
+
+Identifica libros cuyo eje incluye el ámbito soviético y sus relaciones con Cuba.
+
+Fichas: [Alba, Álvaro](personas/WW-0048-alvaro-alba.md)
+
+## [Ana Mari Cauce selected as UW president](https://www.washington.edu/33rd-president/2015/10/13/ana-mari-cauce-selected-as-uw-president/)
+
+University of Washington · Noticia institucional
+
+Anuncio oficial del nombramiento en octubre de 2015.
+
+Fichas: [Cauce, Ana Mari](personas/WW-0052-ana-mari-cauce.md)
+
+## [Ana Mari Cauce, 33rd president of the UW](https://www.washington.edu/anamaricauce/)
+
+University of Washington · Perfil y cronología institucional
+
+Presentación de su vida, carrera universitaria y legado en la presidencia.
+
+Fichas: [Cauce, Ana Mari](personas/WW-0052-ana-mari-cauce.md)
 
 ## [Apuntes para la historia de los hospitales de La Habana](https://www.cubanculturalcenter.org/events/2021/04/apuntes-para-la-historia-de-los-hospitales-de-la-habana/)
 
@@ -196,6 +260,30 @@ Historia artística desde Sancti Spíritus, colaboraciones con Julio Gutiérrez 
 
 Fichas: [Oliva, Carlos](personas/WW-0017-carlos-oliva.md)
 
+## [Biographical sketch of Herminio Portell-Vila](https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0014/1075850.pdf#page=47)
+
+Gerald R. Ford Presidential Library · Documento de archivo
+
+Currículo histórico con datos de educación y cargos docentes en Cuba y Estados Unidos.
+
+Fichas: [Portell Vilá, Herminio](personas/WW-0065-herminio-portell-vila.md)
+
+## [Biographies](https://www.wilsoncenter.org/sites/default/files/media/documents/event/Bios20.pdf#page=1)
+
+Wilson Center · Programa académico
+
+Reseña curricular de participantes, útil para localizar su trayectoria en investigación sobre Cuba.
+
+Fichas: [Azel, José](personas/WW-0049-jose-azel.md)
+
+## [Biography](https://www.washington.edu/33rd-president/biography/)
+
+University of Washington · Biografía institucional
+
+Información sobre sus estudios, investigación y carrera administrativa.
+
+Fichas: [Cauce, Ana Mari](personas/WW-0052-ana-mari-cauce.md)
+
 ## [Biography](https://enriquechia.com/pages/biography)
 
 Begui Records · Biografía oficial
@@ -212,6 +300,14 @@ Biografía, trayectoria jazzística y clásica, reconocimientos, obras musicales
 
 Fichas: [D’Rivera, Paquito](personas/WW-0019-paquito-d-rivera.md)
 
+## [Biography](https://www.mesa-lago.com/biography.html)
+
+Sitio web de Carmelo Mesa-Lago · Sitio oficial / biografía
+
+Cronología de estudios y carrera profesional.
+
+Fichas: [Mesa-Lago, Carmelo](personas/WW-0061-carmelo-mesa-lago.md)
+
 ## [BMI Mourns the Loss of Bebo Valdés](https://www.bmi.com/news/bmi_mourns_the_loss_of_bebo_valdes)
 
 BMI · Obituario profesional
@@ -219,6 +315,14 @@ BMI · Obituario profesional
 Describe estudios, trabajo en Cuba y colaboraciones posteriores, incluida la grabación con Diego El Cigala.
 
 Fichas: [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
+
+## [Books](https://gutierrezboronat.com/books)
+
+Sitio web de Orlando Gutiérrez-Boronat · Bibliografía del autor
+
+Página de libros del autor, con descripciones y recursos para localizarlos.
+
+Fichas: [Gutiérrez-Boronat, Orlando](personas/WW-0055-orlando-gutierrez-boronat.md)
 
 ## [Books – Cuban Genealogy Club of Miami](https://www.cubangenclub.org/books-home/books/)
 
@@ -308,6 +412,54 @@ Currículo público para una comparecencia congresual; acredita su participació
 
 Fichas: [Curbelo, Carlos](personas/WW-0044-carlos-curbelo.md)
 
+## [Carlos Eire](https://religiousstudies.yale.edu/profile/carlos-eire)
+
+Yale University, Department of Religious Studies · Perfil académico / bibliografía
+
+Relaciona sus principales estudios históricos, formación y especialidades.
+
+Fichas: [Eire, Carlos](personas/WW-0054-carlos-eire.md)
+
+## [Carlos Eire](https://www.nationalbook.org/people/carlos-eire/)
+
+National Book Foundation · Perfil literario
+
+Documenta el premio nacional y el contexto autobiográfico del escritor.
+
+Fichas: [Eire, Carlos](personas/WW-0054-carlos-eire.md)
+
+## [Carlos Eire](https://www.simonandschuster.com/authors/Carlos-Eire/16291430)
+
+Simon & Schuster · Perfil editorial
+
+Presentación del autor y acceso a los registros de sus libros.
+
+Fichas: [Eire, Carlos](personas/WW-0054-carlos-eire.md)
+
+## [Carmelo Mesa-Lago](https://www.econ.pitt.edu/people/carmelo-mesa-lago)
+
+University of Pittsburgh, Department of Economics · Perfil académico
+
+Especialidades, formación y referencias de su producción científica.
+
+Fichas: [Mesa-Lago, Carmelo](personas/WW-0061-carmelo-mesa-lago.md)
+
+## [Carmelo Mesa-Lago](https://www.global.pitt.edu/people/carmelo-mesa-lago)
+
+University of Pittsburgh, University Center for International Studies · Perfil institucional
+
+Relación con la universidad y sus estudios internacionales.
+
+Fichas: [Mesa-Lago, Carmelo](personas/WW-0061-carmelo-mesa-lago.md)
+
+## [Carmelo Mesa-Lago](https://bidiss.ciess.org/semblanzas-biograficas/carmelo-mesa-lago/)
+
+Biblioteca Digital de Seguridad Social, CIESS · Semblanza institucional
+
+Información biográfica y aportes a la investigación sobre seguridad social.
+
+Fichas: [Mesa-Lago, Carmelo](personas/WW-0061-carmelo-mesa-lago.md)
+
 ## [Catálogo de Miami-Dade Public Library System](https://catalog.mdpls.org/search/searchresults.aspx?by=KW&ctx=1.1033.0.0.9&limit=TOM%3D%2A&page=0&query=&searchid=2&sort=RELEVANCE&term=eloy+cepero&type=Keyword)
 
 Miami-Dade Public Library System · Búsqueda bibliotecaria
@@ -364,6 +516,14 @@ Conversación sobre promoción artística, vida profesional y participación com
 
 Fichas: [Levitan, Aida](personas/WW-0015-aida-levitan.md), [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md)
 
+## [Convivencia, n.º 60](https://centroconvivencia.org/wp-content/uploads/2022/11/Convivencia-60.pdf#page=21)
+
+Centro de Estudios Convivencia · Revista / bibliografía
+
+Semblanza y referencias de obras del historiador y geógrafo.
+
+Fichas: [Marrero, Leví](personas/WW-0060-levi-marrero.md)
+
 ## [Cuba 1898–1915](https://www.ebay.com/itm/336948366416)
 
 eBay · Compra de segunda mano
@@ -379,6 +539,14 @@ AbeBooks · Compra
 Registro comercial de la edición de 2002, ISBN 9780941010559. Permite localizar ejemplares usados, sujetos a disponibilidad.
 
 Fichas: [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
+
+## [Cuba 1933: prologue to revolution](https://www.mcu.es/ccbae/en/consulta/registro.do?control=BAB20220031912)
+
+Catálogo Colectivo de Bibliotecas de los Archivos Estatales, Ministerio de Cultura de España · Registro bibliográfico
+
+Identifica la edición de Cornell University Press y permite localizar el ejemplar en el Archivo Histórico de la Nobleza.
+
+Fichas: [Aguilar León, Luis Enrique](personas/WW-0047-luis-enrique-aguilar-leon.md)
 
 ## [Cuba canta y baila: Discografía de la música cubana](https://latinpop.fiu.edu/inicio.html)
 
@@ -412,6 +580,14 @@ Incluye el diccionario histórico de Suchlicki entre los recursos de referencia 
 
 Fichas: [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
 
+## [Cuban exile and award-winning author emphasizes value of freedom to Polk State students](https://www.polk.edu/news/cuban-exile-and-award-winning-author-emphasizes-value-of-freedom-to-polk-state-students/)
+
+Polk State College · Noticia institucional
+
+Recoge su presentación académica y datos de emigración y actividad cívica.
+
+Fichas: [Gutiérrez-Boronat, Orlando](personas/WW-0055-orlando-gutierrez-boronat.md)
+
 ## [Cuban Refugee Center Records](https://atom.library.miami.edu/downloads/chc0218.pdf)
 
 Cuban Heritage Collection, University of Miami · Inventario archivístico
@@ -427,6 +603,46 @@ Cuban Studies Institute · Repertorio biográfico
 Índice digital de cubanos destacados y organizaciones en Estados Unidos. Remisión al repertorio original en lugar de transcribirlo.
 
 Fichas: [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
+
+## [Cubans in America — Academia](https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/)
+
+Cuban Studies Institute · Directorio / identificación
+
+Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica.
+
+Fichas: [Aguilar León, Luis Enrique](personas/WW-0047-luis-enrique-aguilar-leon.md), [Alba, Álvaro](personas/WW-0048-alvaro-alba.md), [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md), [Cauce, Ana Mari](personas/WW-0052-ana-mari-cauce.md), [Eire, Carlos](personas/WW-0054-carlos-eire.md), [Gutiérrez-Boronat, Orlando](personas/WW-0055-orlando-gutierrez-boronat.md), [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md), [Jorge, Antonio](personas/WW-0057-antonio-jorge.md), [Lima, Robert F.](personas/WW-0058-robert-f-lima.md), [Maidique, Modesto A.](personas/WW-0059-modesto-a-maidique.md), [Marrero, Leví](personas/WW-0060-levi-marrero.md), [Mesa-Lago, Carmelo](personas/WW-0061-carmelo-mesa-lago.md), [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md), [Murano, Elsa A.](personas/WW-0062-elsa-a-murano.md), [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md), [Portell Vilá, Herminio](personas/WW-0065-herminio-portell-vila.md), [Roig, Pedro V.](personas/WW-0066-pedro-v-roig.md), [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
+
+## [Cubans in America — Academia](https://cubansinamerica.cubaninstitute.org/prominent-cuban-americans/academia/jose-azel/)
+
+Cuban Studies Institute · Directorio / identificación
+
+Entrada nominal de Academia; se utiliza exclusivamente para identificar a la personalidad y dirigir al recurso original.
+
+Fichas: [Azel, José](personas/WW-0049-jose-azel.md)
+
+## [Cubans in America — Academia](https://cubansinamerica.cubaninstitute.org/prominent-cuban-americans/academia/lydia-cabrera/)
+
+Cuban Studies Institute · Directorio / identificación
+
+Entrada nominal de Academia; se utiliza exclusivamente para identificar a la personalidad y dirigir al recurso original.
+
+Fichas: [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md)
+
+## [Cubans in America — Academia](https://cubansinamerica.cubaninstitute.org/prominent-cuban-americans/academia/jorge-i-dominguez/)
+
+Cuban Studies Institute · Directorio / identificación
+
+Entrada nominal de Academia; se utiliza exclusivamente para identificar a la personalidad y dirigir al recurso original.
+
+Fichas: [Domínguez, Jorge I.](personas/WW-0053-jorge-i-dominguez.md)
+
+## [Cubans in America — Academia](https://cubansinamerica.cubaninstitute.org/prominent-cuban-americans/academia/eduardo-padron/)
+
+Cuban Studies Institute · Directorio / identificación
+
+Entrada nominal de Academia; se utiliza exclusivamente para identificar a la personalidad y dirigir al recurso original.
+
+Fichas: [Padrón, Eduardo J.](personas/WW-0063-eduardo-j-padron.md)
 
 ## [Cubans: An Epic Journey (2022)](https://books.google.com/books/about/Cubans.html?id=sRjQzwEACAAJ)
 
@@ -476,6 +692,14 @@ Registro de la edición impresa de 2011; permite consultar bibliotecas participa
 
 Fichas: [Cancela, José](personas/WW-0038-jose-cancela.md), [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md), [Chao, Raúl Eduardo](personas/WW-0046-raul-eduardo-chao.md), [Clark, Juan M.](personas/WW-0030-juan-m-clark.md), [Connor, Olga](personas/WW-0010-olga-connor.md), [Curbelo, Carlos](personas/WW-0044-carlos-curbelo.md), [Garrigó, José Ramón](personas/WW-0045-jose-ramon-garrigo.md), [González, Armando I.](personas/WW-0036-armando-i-gonzalez.md), [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md), [Levitan, Aida](personas/WW-0015-aida-levitan.md), [Martín, Roly](personas/WW-0034-roly-martin.md), [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md), [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md), [Murai, René V.](personas/WW-0043-rene-v-murai.md), [Nodarse, Olga Isabel](personas/WW-0032-olga-isabel-nodarse.md), [Ramos, Marcos Antonio](personas/WW-0035-marcos-antonio-ramos.md), [Ríos, Alejandro](personas/WW-0033-alejandro-rios.md), [Rodríguez, Francisco](personas/WW-0028-francisco-rodriguez.md), [Rodríguez, Leonardo](personas/WW-0031-leonardo-rodriguez.md), [Rodríguez, Raúl L.](personas/WW-0039-raul-l-rodriguez.md), [Torre, Rogelio A. de la](personas/WW-0041-rogelio-a-de-la-torre.md), [Unzueta, Silvia M.](personas/WW-0029-silvia-m-unzueta.md), [Verdeja, Sam](personas/WW-0008-sam-verdeja.md), [Vilar y Zayas, Alberto Armando](personas/WW-0037-alberto-armando-vilar-y-zayas.md), [Zayas-Bazán Loret de Mola, Eduardo](personas/WW-0042-eduardo-zayas-bazan-loret-de-mola.md)
 
+## [Cuentos negros de Cuba](https://digitalcollections.library.miami.edu/digital/collection/chc0339/id/6653/)
+
+Cuban Heritage Collection, University of Miami · Registro digital
+
+Localización de material manuscrito asociado a la obra.
+
+Fichas: [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md)
+
 ## [Cueto and Celebrating Cuba!](https://communications.uflib.ufl.edu/library-events/cueto-and-celebrating-cuba/)
 
 University of Florida (UF) Libraries · Perfil / bibliografía
@@ -484,6 +708,14 @@ Presenta su formación jurídica, su coleccionismo y libros dedicados a la prese
 
 Fichas: [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
 
+## [Cultura afrocubana](https://www.hispanocubano.org/cas/cul1c5.pdf#page=39)
+
+Jorge Castellanos e Isabel Castellanos / Archivo Hispano-Cubano · Texto digital
+
+Documento de la obra que aporta información sobre el autor y sus estudios históricos.
+
+Fichas: [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
+
 ## [Curbelo, Carlos](https://history.house.gov/People/Detail/15032409531)
 
 U.S. House of Representatives, History, Art & Archives · Registro biográfico institucional
@@ -491,6 +723,14 @@ U.S. House of Representatives, History, Art & Archives · Registro biográfico i
 Ficha histórica del exrepresentante federal con origen, formación y trayectoria pública.
 
 Fichas: [Curbelo, Carlos](personas/WW-0044-carlos-curbelo.md)
+
+## [Curriculum vitae](https://www.gustavoperezfirmat.com/pdf/GPF-JUNE-2022-VITA.pdf#page=1)
+
+Sitio web del autor · Currículo
+
+Registro de títulos académicos, docencia y bibliografía fechado en 2022.
+
+Fichas: [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
 
 ## [Dedicatoria de la discografía](https://latinpop.fiu.edu/dedicatoria.html)
 
@@ -524,6 +764,22 @@ Resume emigración por Pedro Pan, formación universitaria, empresas, fundación
 
 Fichas: [Levitan, Aida](personas/WW-0015-aida-levitan.md)
 
+## [Dr. Eduardo J. Padrón](https://www.miamidadearts.org/dr-eduardo-j-padr%C3%B3n)
+
+Miami-Dade County Department of Cultural Affairs · Perfil institucional
+
+Presenta su trayectoria en Miami Dade College, distinciones y vínculos con instituciones culturales.
+
+Fichas: [Padrón, Eduardo J.](personas/WW-0063-eduardo-j-padron.md)
+
+## [Dr. Orlando Gutiérrez-Boronat](https://miastrategicintel.com/senior-fellows/dr-orlando-gutierrez-boronat/)
+
+Miami Strategic Intelligence Institute · Perfil académico
+
+Identifica su formación y campos de investigación.
+
+Fichas: [Gutiérrez-Boronat, Orlando](personas/WW-0055-orlando-gutierrez-boronat.md)
+
 ## [Eduardo Zayas Bazán Loret de Mola (1935)](https://www.pametnaroda.cz/en/zayas-bazan-loret-de-mola-eduardo-1935?clipId=203383)
 
 Memory of Nations / Paměť národa · Historia oral
@@ -531,6 +787,22 @@ Memory of Nations / Paměť národa · Historia oral
 Testimonio biográfico con su fecha de nacimiento y etapas de formación y vida en el exilio.
 
 Fichas: [Zayas-Bazán Loret de Mola, Eduardo](personas/WW-0042-eduardo-zayas-bazan-loret-de-mola.md)
+
+## [Elsa A. Murano](https://www.uscis.gov/citizenship-resource-center/civic-integration/outstanding-americans-by-choice/elsa-a-murano-president-texas-am-university-college-station-tx)
+
+U.S. Citizenship and Immigration Services · Perfil gubernamental
+
+Reseña de su inmigración, carrera científica y contribuciones al servicio público.
+
+Fichas: [Murano, Elsa A.](personas/WW-0062-elsa-a-murano.md)
+
+## [Elsa Murano](https://borlaug.tamu.edu/people/murano-elsa/)
+
+Borlaug Institute, Texas A&M University · Perfil académico
+
+Formación, responsabilidades científicas y gestión de programas agrícolas.
+
+Fichas: [Murano, Elsa A.](personas/WW-0062-elsa-a-murano.md)
 
 ## [Emilio Cueto](https://ctda.library.miami.edu/creator/1603)
 
@@ -628,6 +900,22 @@ Conversación de 2018 que proporciona un testimonio profesional de su trabajo y 
 
 Fichas: [Connor, Olga](personas/WW-0010-olga-connor.md)
 
+## [Entrevista de Del Río a Gustavo Pérez Firmat](https://www.gustavoperezfirmat.com/interview/DelRioInterview.pdf#page=1)
+
+Sitio web del autor · Entrevista
+
+Testimonio sobre su emigración y formación intelectual.
+
+Fichas: [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
+
+## [Episode 22: Oscar Hijuelos](https://americanwritersmuseum.org/podcast/episode-22-oscar-hijuelos/)
+
+American Writers Museum · Podcast / perfil literario
+
+Recurso de divulgación para conocer su narrativa y contexto cultural.
+
+Fichas: [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md)
+
 ## [Ernesto Lecuona](https://www.songhall.org/profiles/ernesto-lecuona)
 
 Songwriters Hall of Fame · Perfil institucional
@@ -708,6 +996,14 @@ Documento familiar con fechas vitales, formación médica, emigración y carrera
 
 Fichas: [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
 
+## [Graciella Cruz-Taura Collection](https://atom.library.miami.edu/chc0261)
+
+Cuban Heritage Collection, University of Miami · Inventario de archivo
+
+Colección que incluye grabaciones de entrevistas con Portell Vilá y otras figuras culturales; se remite al inventario externo.
+
+Fichas: [Portell Vilá, Herminio](personas/WW-0065-herminio-portell-vila.md)
+
 ## [GRAMMY Winner Bebo Valdés Dies](https://www.grammy.com/news/grammy-winner-bebo-vald-s-dies/)
 
 Recording Academy · Obituario / reconocimiento
@@ -732,6 +1028,14 @@ Entrevistas realizadas por Cepero a músicos cubanos en el marco de ICCAS. La de
 
 Fichas: [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 
+## [Gustavo Pérez Firmat](https://laic.columbia.edu/content/gustavo-perez-firmat)
+
+Columbia University, Latin American and Iberian Cultures · Perfil académico / bibliografía
+
+Identifica áreas de estudio y publicaciones literarias y críticas.
+
+Fichas: [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
+
 ## [Herencia, vol. 27, n.º 2](https://herenciaculturalcubana.org/wp-content/uploads/2021/10/Herencia-27.2.pdf#page=80)
 
 Herencia Cultural Cubana · Revista
@@ -739,6 +1043,30 @@ Herencia Cultural Cubana · Revista
 Nota de reconocimiento a Chao y Olga Nodarse por su trabajo de preservación y difusión patrimonial.
 
 Fichas: [Chao, Raúl Eduardo](personas/WW-0046-raul-eduardo-chao.md), [Nodarse, Olga Isabel](personas/WW-0032-olga-isabel-nodarse.md)
+
+## [Herminio Portell Vilá](https://dialnet.unirioja.es/servlet/autor?codigo=1001324)
+
+Dialnet, Universidad de La Rioja · Bibliografía
+
+Punto de acceso a publicaciones atribuidas al historiador.
+
+Fichas: [Portell Vilá, Herminio](personas/WW-0065-herminio-portell-vila.md)
+
+## [Herminio Portell Vilá Papers (CHC5269)](https://atom.library.miami.edu/postcards)
+
+Cuban Heritage Collection, University of Miami · Inventario de archivo
+
+El índice de materias del archivo identifica los papeles de Portell Vilá; contiene notas, escritos y recortes de su etapa en el exilio.
+
+Fichas: [Portell Vilá, Herminio](personas/WW-0065-herminio-portell-vila.md)
+
+## [Historia de Cuba en sus relaciones con los Estados Unidos y España](https://pmb.parlamento.gub.uy/pmb/opac_css/index.php?id=5632&lvl=notice_display)
+
+Biblioteca del Poder Legislativo de Uruguay · Registro bibliográfico
+
+Registro de la edición de Montero en La Habana, con materias de historia y relaciones exteriores.
+
+Fichas: [Portell Vilá, Herminio](personas/WW-0065-herminio-portell-vila.md)
 
 ## [Historia de los cementerios de Cuba](https://www.youtube.com/watch?v=WylHqZJT6Aw)
 
@@ -755,6 +1083,14 @@ Open Library · Catálogo bibliotecario
 Registro de la edición de 2001 con identificadores de biblioteca; remisión al ejemplar digital según condiciones.
 
 Fichas: [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
+
+## [History](https://mdc.edu/about/history.aspx)
+
+Miami Dade College · Historia institucional
+
+Contextualiza el crecimiento y misión educativa del college.
+
+Fichas: [Padrón, Eduardo J.](personas/WW-0063-eduardo-j-padron.md)
 
 ## [Hombres de empresa rinden tributo a The Voice](https://repository.stu.edu/ulma/va/3005/1970/09-11-1970.pdf#page=24)
 
@@ -788,6 +1124,14 @@ Programa que reconoce su participación como antigua superintendente de parques 
 
 Fichas: [Unzueta, Silvia M.](personas/WW-0029-silvia-m-unzueta.md)
 
+## [Intervención de Elsa Murano, 2002](https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-LPS110692/pdf/GOVPUB-A110-PURL-LPS110692.pdf#page=4)
+
+U.S. Government Publishing Office · Documento gubernamental
+
+Intervención pública vinculada a sus funciones federales de seguridad alimentaria.
+
+Fichas: [Murano, Elsa A.](personas/WW-0062-elsa-a-murano.md)
+
 ## [Interview with Juan M. Clark](https://digitalcollections.library.miami.edu/digital/collection/chc5212/id/595/)
 
 Cuban Heritage Collection, University of Miami · Entrevista / inventario
@@ -812,6 +1156,14 @@ Sitúa la entrevista de Chía del 29 de agosto de 2011 en el expediente id370125
 
 Fichas: [Chía, Enrique](personas/WW-0003-enrique-chia.md)
 
+## [Investiture](https://www.mdc.edu/investiture/)
+
+Miami Dade College · Historia institucional
+
+Información retrospectiva sobre la sucesión presidencial del centro.
+
+Fichas: [Padrón, Eduardo J.](personas/WW-0063-eduardo-j-padron.md)
+
 ## [Jaime Suchlicki](https://blogs.univmiami.net/experts/expert/jaime-suchlicki/)
 
 University of Miami (UM) · Perfil académico histórico
@@ -819,6 +1171,46 @@ University of Miami (UM) · Perfil académico histórico
 Descripción de sus especialidades y funciones en ICCAS durante su etapa en la universidad; no implica cargo vigente.
 
 Fichas: [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
+
+## [Jorge Castellanos Taquechel](https://filosofia.org/ave/001/a252.htm)
+
+Proyecto Filosofía en español · Biografía y bibliografía
+
+Cronología docente y bibliografía del historiador, incluidas las publicaciones con Isabel Castellanos.
+
+Fichas: [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
+
+## [Jorge I. Domínguez](https://www.jorge-i-dominguez.com/)
+
+Sitio personal del autor · Sitio web / bibliografía
+
+Reúne información curricular y obras de investigación.
+
+Fichas: [Domínguez, Jorge I.](personas/WW-0053-jorge-i-dominguez.md)
+
+## [Jorge I. Domínguez — curriculum vitae](https://iiif.library.cmu.edu/file/Simon_box00044_fld03455_bdl0021_doc0003/Simon_box00044_fld03455_bdl0021_doc0003.pdf#page=2)
+
+Carnegie Mellon University Libraries · Documento de archivo
+
+Currículo histórico que permite corroborar datos de identificación y formación.
+
+Fichas: [Domínguez, Jorge I.](personas/WW-0053-jorge-i-dominguez.md)
+
+## [José Azel — biographical statement](https://docs.house.gov/meetings/FA/FA07/20150226/103067/HHRG-114-FA07-Bio-AzelJ-20150226.pdf)
+
+Cámara de Representantes de Estados Unidos · Documento institucional
+
+Nota curricular incorporada a documentación parlamentaria de 2015; relaciona su experiencia universitaria, emigración y publicaciones.
+
+Fichas: [Azel, José](personas/WW-0049-jose-azel.md)
+
+## [José Azel, Ph.D.](https://cubaarchive.org/en/team/jose-azel-ph-d/)
+
+Cuba Archive · Perfil institucional
+
+Información profesional del investigador y su relación con la organización.
+
+Fichas: [Azel, José](personas/WW-0049-jose-azel.md)
 
 ## [Jose Cancela](https://univisionhistory.wordpress.com/2015/03/14/jose-cancela/)
 
@@ -996,6 +1388,14 @@ Identifica su formación y actividad profesional y permite localizar material en
 
 Fichas: [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 
+## [Levi Marrero Collection](https://specialcollections.fiu.edu/collections/explore-collections/levi-marrero.html)
+
+Florida International University Special Collections · Descripción de colección
+
+Localización de documentos y materiales de investigación del historiador conservados por FIU.
+
+Fichas: [Marrero, Leví](personas/WW-0060-levi-marrero.md)
+
 ## [Levitan, Aida T.](https://atom.library.miami.edu/aida-t-levitan)
 
 University of Miami (UM) – Archival Collections · Registro de autoridad archivístico
@@ -1003,6 +1403,14 @@ University of Miami (UM) – Archival Collections · Registro de autoridad archi
 Describe su trayectoria y enlaza a la colección archivística correspondiente; consultar su inventario original.
 
 Fichas: [Levitan, Aida](personas/WW-0015-aida-levitan.md)
+
+## [Luis Enrique Aguilar León](https://www.filosofia.org/ave/001/a289.htm)
+
+Proyecto Filosofía en español · Biografía y bibliografía
+
+Ofrece un repertorio de sus estudios, actividades académicas y producción escrita.
+
+Fichas: [Aguilar León, Luis Enrique](personas/WW-0047-luis-enrique-aguilar-leon.md)
 
 ## [Luisa María Güell, Record World Latin American](https://www.worldradiohistory.com/Archive-All-Music/Record-World/70s/73/RW-1973-01-03.pdf#page=50)
 
@@ -1036,6 +1444,30 @@ William Navarrete conversa con la cantante sobre familia, carrera, arte y vida e
 
 Fichas: [Güell, Luisa María](personas/WW-0016-luisa-maria-guell.md)
 
+## [Lydia Cabrera](https://dos.fl.gov/cultural/programs/florida-folklife-program/folk-heritage-awards/list-of-past-recipients/lydia-cabrera/)
+
+Florida Department of State · Perfil institucional
+
+Contextualiza su contribución al conocimiento del folclore y la cultura afrocubana.
+
+Fichas: [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md)
+
+## [Lydia Cabrera Papers](https://digitalcollections.library.miami.edu/digital/collection/chc0339)
+
+Cuban Heritage Collection, University of Miami · Colección digital
+
+Manuscritos y otros documentos de investigación. El repositorio permite explorar los materiales digitalizados sin duplicar su inventario.
+
+Fichas: [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md)
+
+## [Lydia Cabrera research guide](https://guides.library.miami.edu/lydiacabrera)
+
+University of Miami Libraries · Guía de investigación
+
+Reúne recursos bibliográficos y archivísticos para estudiar a la autora y su obra.
+
+Fichas: [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md)
+
 ## [Mambises en Jamaica. Entre la guerra y el exilio](https://centroconvivencia.org/mambises-en-jamaica-entre-la-guerra-y-el-exilio-teresa-fernandez-soneira/)
 
 Centro de Estudios Convivencia · Artículo
@@ -1067,6 +1499,14 @@ Cuba Encuentro · Reseña literaria
 Analiza la versión ampliada de la novela, cuyo marco recorre el final de la República y décadas posteriores.
 
 Fichas: [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
+
+## [Marrero, Leví (1911–1995)](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/248823)
+
+Portal de Archivos Españoles, Ministerio de Cultura · Registro de autoridad
+
+Datos de identificación y actividad intelectual del historiador.
+
+Fichas: [Marrero, Leví](personas/WW-0060-levi-marrero.md)
 
 ## [Meme Solís](https://ctda.miami.edu/creator/3276)
 
@@ -1100,6 +1540,22 @@ Anuncio del equipo de transmisiones de la temporada 2020; identifica a Martín c
 
 Fichas: [Martín, Roly](personas/WW-0034-roly-martin.md)
 
+## [Mitch Maidique](https://lead.fiu.edu/events/archived-events/mitch-maidique/)
+
+FIU Center for Leadership · Programa académico
+
+Actividad de divulgación sobre liderazgo.
+
+Fichas: [Maidique, Modesto A.](personas/WW-0059-modesto-a-maidique.md)
+
+## [Modesto A. Maidique](https://honors.fiu.edu/about/directory/profiles/modesto-maidique.html)
+
+FIU Honors College · Perfil institucional
+
+Trayectoria académica y empresarial y vínculos con FIU.
+
+Fichas: [Maidique, Modesto A.](personas/WW-0059-modesto-a-maidique.md)
+
 ## [Morir de exilio: Lejos de Cuba](https://baquiana.com/xxvii-137-138-enero-junio-2026-noticia-2/)
 
 Baquiana · Reseña bibliográfica
@@ -1115,6 +1571,14 @@ Lawyers.com · Directorio profesional
 Registro que proporciona lugar y fecha de nacimiento, formación jurídica y asociación profesional.
 
 Fichas: [Murai, René V.](personas/WW-0043-rene-v-murai.md)
+
+## [Muere en Miami Pedro Roig](https://www.swissinfo.ch/spa/muere-en-miami-pedro-roig%2C-l%C3%ADder-del-exilio-cubano-que-particip%C3%B3-en-bah%C3%ADa-de-cochinos/91411975)
+
+Swissinfo / EFE · Obituario periodístico
+
+Datos de nacimiento, fallecimiento y trayectoria pública.
+
+Fichas: [Roig, Pedro V.](personas/WW-0066-pedro-v-roig.md)
 
 ## [Muere Rolando Laserie, El Guapo de la Canción](https://latinamericanstudies.org/exile/laserie.htm)
 
@@ -1204,6 +1668,14 @@ Recoge sus estudios, docencia, dirección de secciones culturales y obras. Descr
 
 Fichas: [Connor, Olga](personas/WW-0010-olga-connor.md)
 
+## [On the passing of Pedro Victor Roig Hardouin](https://cubacenter.org/news/2026/05/15/on-the-passing-of-pedro-victor-roig-hardouin-esq-1940-2026/)
+
+Center for a Free Cuba · Obituario institucional
+
+Nombre completo, fechas y formación universitaria.
+
+Fichas: [Roig, Pedro V.](personas/WW-0066-pedro-v-roig.md)
+
 ## [Operation Pedro Pan: Books & E-Books](https://library.fiu.edu/PedroPan/books)
 
 FIU Libraries · Guía bibliográfica
@@ -1211,6 +1683,30 @@ FIU Libraries · Guía bibliográfica
 Registra el libro de postales de 2002 con una signatura física precisa.
 
 Fichas: [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
+
+## [Orlando Gutiérrez-Boronat](https://cubaproxima.org/author/orlandogautorcp/)
+
+Cuba Próxima · Índice de autor
+
+Remite a sus artículos en la publicación.
+
+Fichas: [Gutiérrez-Boronat, Orlando](personas/WW-0055-orlando-gutierrez-boronat.md)
+
+## [Oscar Hijuelos](https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570417444)
+
+American National Biography, Oxford University Press · Registro biográfico
+
+Identifica al escritor, fechas y antecedentes familiares.
+
+Fichas: [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md)
+
+## [Oscar Hijuelos Papers Collection Opens to Research](https://blogs.loc.gov/manuscripts/2024/09/oscar-hijuelos-papers-collection-opens-to-research-in-the-manuscript-division/)
+
+Library of Congress · Noticia de archivo / colección
+
+Anuncia la apertura de sus papeles a la investigación y explica su alcance documental.
+
+Fichas: [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md)
 
 ## [Osvaldo Farrés](https://directoriomusicacubana.com/?artista=osvaldo-farres)
 
@@ -1252,6 +1748,30 @@ Reconocimiento de jazz y conversación sobre sus memorias y novela ambientada en
 
 Fichas: [D’Rivera, Paquito](personas/WW-0019-paquito-d-rivera.md)
 
+## [Past directors](https://www.wcfia.harvard.edu/about/past-directors)
+
+Weatherhead Center for International Affairs, Harvard University · Perfil institucional
+
+Información retrospectiva sobre su dirección del centro, áreas académicas y publicaciones.
+
+Fichas: [Domínguez, Jorge I.](personas/WW-0053-jorge-i-dominguez.md)
+
+## [Past presidents](https://president.fiu.edu/about/past-presidents/)
+
+Florida International University · Historia institucional
+
+Cronología oficial de los presidentes de la universidad.
+
+Fichas: [Maidique, Modesto A.](personas/WW-0059-modesto-a-maidique.md)
+
+## [Pedro Roig](https://hddlawfirm.com/pedroroig)
+
+HDD Law Firm · Perfil profesional / bibliografía
+
+Identifica su carrera jurídica, sus funciones públicas y varios libros.
+
+Fichas: [Roig, Pedro V.](personas/WW-0066-pedro-v-roig.md)
+
 ## [Perfil y artículos de Teresa Fernández Soneira](https://www.elcamaguey.org/autores/teresa-e-fernandez-soneira)
 
 El Camagüey · Bibliografía / artículos
@@ -1259,6 +1779,30 @@ El Camagüey · Bibliografía / artículos
 Ofrece datos de asociación cultural, obras y artículos de investigación.
 
 Fichas: [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md)
+
+## [Periodista Álvaro Alba a cargo de la Oficina de Transmisiones a Cuba](https://www.diariolasamericas.com/eeuu/periodista-alvaro-alba-cargo-la-oficina-transmisiones-cuba-n4214887)
+
+Diario Las Américas · Noticia
+
+Documenta su designación interina al frente de la oficina y su experiencia profesional.
+
+Fichas: [Alba, Álvaro](personas/WW-0048-alvaro-alba.md)
+
+## [Personalidades del exilio recuerdan al académico Luis Aguilar León](https://www.cubaencuentro.com/layout/set/print/cuba/noticias/personalidades-del-exilio-recuerdan-al-academico-luis-aguilar-leon-62259)
+
+Cubaencuentro · Obituario
+
+Recoge testimonios sobre su papel intelectual en la comunidad cubana y su fallecimiento en 2008.
+
+Fichas: [Aguilar León, Luis Enrique](personas/WW-0047-luis-enrique-aguilar-leon.md)
+
+## [Pioneros de la etnografía afrocubana](https://www.in-cubadora.com/wp-content/uploads/2024/04/Jorge-Castellanos.-Pioneros-de-la-etnografia-afrocubana.-Fernando-Ortiz-Romulo-Lachatanere-Lydia-Cabrera.-Miami-Ediciones-Universal-2003.pdf#page=242)
+
+In-cubadora · Texto digital / bibliografía
+
+Identificación de sus trabajos sobre los investigadores de las raíces africanas de Cuba.
+
+Fichas: [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
 
 ## [Presentación de Cuba: Chronological History](https://www.linkedin.com/posts/yendiism_thank-you-to-all-who-attended-last-night-activity-7174777398624710656-LXCR)
 
@@ -1275,6 +1819,14 @@ Herencia Cultural Cubana · Noticia cultural
 Documenta la presentación de uno de sus libros en Casa Bacardí con académicos del exilio.
 
 Fichas: [Chao, Raúl Eduardo](personas/WW-0046-raul-eduardo-chao.md)
+
+## [Pulitzer Prize-winning novelist Oscar Hijuelos dies](https://www.today.duke.edu/2013/10/hijuelos)
+
+Duke University · Obituario institucional
+
+Documenta su actividad docente y literaria en Duke.
+
+Fichas: [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md)
 
 ## [Que yo soy de La Habana](https://espaciolaical.net/que-yo-soy-de-la-habana/)
 
@@ -1364,6 +1916,14 @@ Resolución que reconoce la trayectoria de Carlos Oliva, su emigración en 1961,
 
 Fichas: [Oliva, Carlos](personas/WW-0017-carlos-oliva.md)
 
+## [Resolution R-196-12](https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2012/120351min.pdf#page=3)
+
+Miami-Dade County · Documento gubernamental
+
+Resolución honorífica de 2012 que relaciona sus cargos cubanos, carrera universitaria y contribuciones académicas.
+
+Fichas: [Jorge, Antonio](personas/WW-0057-antonio-jorge.md)
+
 ## [Resume](https://www.eloycepero.com/Resume)
 
 Eloy G. Cepero · Currículum
@@ -1379,6 +1939,38 @@ Billboard / World Radio History · Hemeroteca digital
 Noticia sobre su editorial musical y difusión de sus composiciones en Estados Unidos en 1949.
 
 Fichas: [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+
+## [Robert F. Lima](https://sip.la.psu.edu/people/rxl2/)
+
+Penn State, School of International Languages and Literatures · Perfil universitario
+
+Identifica su especialidad y publicaciones relacionadas con teatro y literatura española.
+
+Fichas: [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
+
+## [Robert F. Lima](https://www.tributearchive.com/obituaries/23974729/robert-f-lima/)
+
+Tribute Archive · Obituario
+
+Datos de identificación y fallecimiento.
+
+Fichas: [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
+
+## [Robert F. Lima Jr.](https://www.cintasfoundation.org/?catid=11&id=242%3Arobert-f-lima-jr&view=article)
+
+CINTAS Foundation · Perfil de becario
+
+Documenta su trabajo literario y su relación con la fundación.
+
+Fichas: [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
+
+## [Robert Lima](https://pabook.libraries.psu.edu/literary-cultural-heritage-map-pa/bios/lima__robert)
+
+Pennsylvania Center for the Book, Penn State Libraries · Perfil biobibliográfico
+
+Cronología y repertorio selectivo de trabajos literarios y académicos.
+
+Fichas: [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
 
 ## [Roberto Torres, compositor, cantante y productor cubano](https://libreonline.com/roberto-torres-compositor-cantante-y-productor-cubano/)
 
@@ -1420,6 +2012,14 @@ Identifica a Rodríguez y su firma como responsables del diseño de este edifici
 
 Fichas: [Rodríguez, Raúl L.](personas/WW-0039-raul-l-rodriguez.md)
 
+## [Selección literaria Lydia Cabrera](https://www.ranle.us/site/assets/files/2078/numero14_seleccion_literaria_lydia_cabrera_rev.pdf#page=21)
+
+Real Academia Norteamericana de la Lengua Española · Publicación académica
+
+Permite identificar y situar bibliográficamente varias de sus publicaciones.
+
+Fichas: [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md)
+
 ## [Silvia Maria Unzueta](https://prabook.com/web/silvia_maria.unzueta/245282)
 
 Prabook · Perfil biográfico
@@ -1460,6 +2060,14 @@ Identifica a Roberto Collazo Peña y documenta su nacimiento, afiliación a ASCA
 
 Fichas: [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
 
+## [The Beacon, 10 de febrero de 2012](https://digitalcommons.fiu.edu/record/25897/files/Beacon_02_10_12.pdf#page=2)
+
+Florida International University Digital Commons · Hemeroteca universitaria
+
+Noticia universitaria contemporánea a su fallecimiento.
+
+Fichas: [Jorge, Antonio](personas/WW-0057-antonio-jorge.md)
+
 ## [The Contribution of the Cuban Diaspora in Business and Finance](https://ascecubadatabase.org/asce_proceedings/the-contribution-of-the-cuban-diaspora-in-business-and-finance/)
 
 Association for the Study of the Cuban Economy · Ponencia
@@ -1491,6 +2099,14 @@ FIU News · Noticia institucional
 Obituario de mayo de 2026 que explica la donación de 2001 y la ampliación posterior de los fondos.
 
 Fichas: [Díaz-Ayala, Cristóbal](personas/WW-0001-cristobal-diaz-ayala.md)
+
+## [The U.S. Embargo and the Failure of the Cuban Economy](https://scholarship.miami.edu/esploro/outputs/journalArticle/The-US-Embargo-and-the-Failure/991031448080102976)
+
+University of Miami Research Profiles · Artículo / acceso abierto
+
+Registro y descarga del trabajo publicado en la serie de documentos del ICCAS en febrero de 2000.
+
+Fichas: [Jorge, Antonio](personas/WW-0057-antonio-jorge.md)
 
 ## [The Voice, 9 de agosto de 1963](https://repository.stu.edu/ulma/va/3005/1963/08-09-1963.pdf#page=24)
 

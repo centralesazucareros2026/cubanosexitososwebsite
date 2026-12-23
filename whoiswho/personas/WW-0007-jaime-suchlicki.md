@@ -69,6 +69,12 @@ fuentes:
   url: https://guides.library.yale.edu/c.php?g=711233&p=5060453
   tipo: Guía bibliográfica
   resumen: Incluye el diccionario histórico de Suchlicki entre los recursos de referencia sobre Cuba.
+- id: F08
+  titulo: Cubans in America — Academia
+  entidad: Cuban Studies Institute
+  url: https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/
+  tipo: Directorio / identificación
+  resumen: Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica.
 fecha_revision: '2026-12-22'
 trayectoria:
 - Fundador y antiguo director de ICCAS (University of Miami).
@@ -179,6 +185,13 @@ Registro de la edición de 2001 con identificadores de biblioteca; remisión al 
 **Entidad:** Yale University Library · **Tipo:** Guía bibliográfica
 
 Incluye el diccionario histórico de Suchlicki entre los recursos de referencia sobre Cuba.
+
+
+### F08 — [Cubans in America — Academia](https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/)
+
+**Entidad:** Cuban Studies Institute · **Tipo:** Directorio / identificación
+
+Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica.
 
 
 ## Personalidades relacionadas

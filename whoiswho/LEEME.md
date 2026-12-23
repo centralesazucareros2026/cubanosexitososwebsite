@@ -17,8 +17,10 @@
 - `generar.py`: regeneración de los índices, cuerpo de fichas, JSON y página de consulta (Python 3 + PyYAML). Editar primero YAML; conservar ID y nomenclatura de fichas. Ejecutar desde la carpeta: `python3 generar.py`.
 
 ## Estado de esta entrega
-Tercera entrega acumulativa de 46 personas; IDs 001–027 conservados. Bibliografías selectivas, no exhaustivas. Se enlazan registros de biblioteca, perfiles, editoriales, entrevistas e inventarios ya localizados. Algunas plataformas impidieron comprobar el contenido directo; las limitaciones quedan anotadas en las fichas. No se certifican existencias en biblioteca o disponibilidad comercial. No se han añadido fotos ni transcrito masivamente los índices externos.
+Cuarta entrega acumulativa de 66 personas; IDs WW-0001 a WW-0046 conservados. Bibliografías selectivas, no exhaustivas. Se enlazan registros de biblioteca, perfiles, editoriales, entrevistas e inventarios ya localizados. Algunas plataformas impidieron comprobar el contenido directo; las limitaciones quedan anotadas en las fichas. No se certifican existencias en biblioteca o disponibilidad comercial. No se han añadido fotos ni transcrito masivamente los índices externos.
 
 - `CONTROL_VIDEOS.md`: control interno de los doce episodios de la playlist recibidos desde YouTube Studio. No publicar el control interno. Los enlaces individuales todavía no fueron facilitados.
 
 - `CONTROL_CUBANS_EPIC_JOURNEY.md`: control bibliográfico interno de 31 colaboradores del libro, con referencias a páginas iniciales, fichas existentes y pendientes. Se distingue autoría de pertenencia al exilio. No publicar los controles editoriales.
+
+- `CONTROL_CUBANS_IN_AMERICA.md`: control de Academia (20 nuevas fichas, 2 existentes y 6 nombres visibles pendientes); no publicar.

@@ -82,6 +82,12 @@ fuentes:
   tipo: Catálogo colectivo
   resumen: Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.
   identificador: OCLC 773664513
+- id: F10
+  titulo: Cubans in America — Academia
+  entidad: Cuban Studies Institute
+  url: https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/
+  tipo: Directorio / identificación
+  resumen: Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica.
 fecha_revision: '2026-12-23'
 nacimiento: '1943-04-03'
 lugar_nacimiento: La Habana, Cuba
@@ -238,6 +244,13 @@ Identifica a los editores, edición y extensión; permite localizar el libro y l
 Registro de la edición impresa de 2011; permite consultar bibliotecas participantes y opciones de localización.
 
 - **Identificador:** OCLC 773664513
+
+### F10 — [Cubans in America — Academia](https://cubansinamerica.cubaninstitute.org/category/prominent-cuban-americans/academia/)
+
+**Entidad:** Cuban Studies Institute · **Tipo:** Directorio / identificación
+
+Referencia onomástica de la categoría Academia. No se reproduce ni se utiliza su semblanza como fuente biográfica.
+
 
 
 *Fecha de revisión bibliográfica: 2026-12-23.*

@@ -4,6 +4,16 @@
 
 Las funciones se distinguen; un autor externo no implica una ficha personal propia.
 
+## Aguilar León, Luis Enrique
+
+- Cuba 1933: prologue to revolution — Autor · [Aguilar León, Luis Enrique](personas/WW-0047-luis-enrique-aguilar-leon.md)
+
+## Alba, Álvaro
+
+- Castro y Stalin, almas gemelas — Autor · [Alba, Álvaro](personas/WW-0048-alvaro-alba.md)
+- En la pupila del Kremlin — Autor · [Alba, Álvaro](personas/WW-0048-alvaro-alba.md)
+- Rusia: la herencia del estalinismo — Autor · [Alba, Álvaro](personas/WW-0048-alvaro-alba.md)
+
 ## Alberto Armando Vilar y Zayas
 
 - Electronic Media — Responsabilidad relacionada; consultar edición · [Cancela, José](personas/WW-0038-jose-cancela.md)
@@ -22,10 +32,33 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Entresemáforos. Poemas escritos en ruta — Autor · [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md)
 - Los nombres del amor — Autor · [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md)
 
+## Azel, José
+
+- Mañana in Cuba: The Legacy of Castroism and Transitional Challenges for Cuba — Autor · [Azel, José](personas/WW-0049-jose-azel.md)
+- Pedazos y vacíos — Autor · [Azel, José](personas/WW-0049-jose-azel.md)
+
+## Cabrera, Lydia
+
+- Cuentos negros de Cuba — Autor · [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md)
+- El monte — Autor · [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md)
+- Anagó: vocabulario lucumí — Autor · [Cabrera, Lydia](personas/WW-0050-lydia-cabrera.md)
+
 ## Cancela, José
 
 - Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Cancela, José](personas/WW-0038-jose-cancela.md)
 - Electronic Media — Coautor · [Cancela, José](personas/WW-0038-jose-cancela.md)
+
+## Castellanos Taquechel, Jorge
+
+- Cultura afrocubana — Coautor · [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
+- Tierra y nación — Autor · [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
+- La abolición de la esclavitud en Popayán — Autor · [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
+- Plácido, poeta social y político — Autor · [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
+- Pioneros de la etnografía afrocubana — Autor · [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
+
+## Castellanos, Isabel
+
+- Cultura afrocubana — Responsabilidad relacionada; consultar edición · [Castellanos Taquechel, Jorge](personas/WW-0051-jorge-castellanos-taquechel.md)
 
 ## Cepero, Eloy G.
 
@@ -107,10 +140,23 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 
 - Lágrimas negras — Responsabilidad relacionada; consultar edición · [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
 
+## Domínguez, Jorge I.
+
+- Debating U.S.-Cuban Relations: How Should We Now Play Ball? — Coeditor · [Domínguez, Jorge I.](personas/WW-0053-jorge-i-dominguez.md)
+
 ## Eduardo Zayas-Bazán Loret de Mola
 
 - Education — Responsabilidad relacionada; consultar edición · [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
 - Education — Responsabilidad relacionada; consultar edición · [Torre, Rogelio A. de la](personas/WW-0041-rogelio-a-de-la-torre.md)
+
+## Eire, Carlos
+
+- War Against the Idols — Autor · [Eire, Carlos](personas/WW-0054-carlos-eire.md)
+- From Madrid to Purgatory — Autor · [Eire, Carlos](personas/WW-0054-carlos-eire.md)
+- Waiting for Snow in Havana — Autor · [Eire, Carlos](personas/WW-0054-carlos-eire.md)
+- A Very Brief History of Eternity — Autor · [Eire, Carlos](personas/WW-0054-carlos-eire.md)
+- Reformations — Autor · [Eire, Carlos](personas/WW-0054-carlos-eire.md)
+- They Flew — Autor · [Eire, Carlos](personas/WW-0054-carlos-eire.md)
 
 ## Eloy Cepero
 
@@ -191,6 +237,20 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Elián — Responsabilidad relacionada; consultar edición · [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
 - Electronic Media — Responsabilidad relacionada; consultar edición · [Vilar y Zayas, Alberto Armando](personas/WW-0037-alberto-armando-vilar-y-zayas.md)
 
+## Gutiérrez-Boronat, Orlando
+
+- Cuba: The Doctrine of the Lie — Autor · [Gutiérrez-Boronat, Orlando](personas/WW-0055-orlando-gutierrez-boronat.md)
+
+## Hijuelos, Oscar
+
+- The Mambo Kings Play Songs of Love — Autor · [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md)
+- Our House in the Last World — Autor · [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md)
+- Mr. Ives’ Christmas — Autor · [Hijuelos, Oscar](personas/WW-0056-oscar-hijuelos.md)
+
+## Jorge, Antonio
+
+- The U.S. Embargo and the Failure of the Cuban Economy — Autor · [Jorge, Antonio](personas/WW-0057-antonio-jorge.md)
+
 ## José Cancela
 
 - Electronic Media — Responsabilidad relacionada; consultar edición · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
@@ -232,6 +292,25 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Levitan, Aida](personas/WW-0015-aida-levitan.md)
 - Advertising and Public Relations — Autor · [Levitan, Aida](personas/WW-0015-aida-levitan.md)
 
+## Lima, Robert F.
+
+- The Theatre of García Lorca — Autor · [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
+- Ramón del Valle-Inclán — Autor · [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
+- Valle-Inclán: The Theatre of His Life — Autor · [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
+- Dark Prisms — Autor · [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
+- Poems of Exile and Alienation — Autor · [Lima, Robert F.](personas/WW-0058-robert-f-lima.md)
+
+## Maidique, Modesto A.
+
+- Listening to Lead — Conferenciante · [Maidique, Modesto A.](personas/WW-0059-modesto-a-maidique.md)
+
+## Marrero, Leví
+
+- Cuba: economía y sociedad, 1492–1868 — Autor · [Marrero, Leví](personas/WW-0060-levi-marrero.md)
+- Geografía de Cuba — Autor · [Marrero, Leví](personas/WW-0060-levi-marrero.md)
+- Cuba: la forja de un pueblo — Autor · [Marrero, Leví](personas/WW-0060-levi-marrero.md)
+- El derrotero de Martí — Autor · [Marrero, Leví](personas/WW-0060-levi-marrero.md)
+
 ## Martín, Roly
 
 - Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Colaborador · [Martín, Roly](personas/WW-0034-roly-martin.md)
@@ -250,6 +329,10 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Balseros — Coautor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
 - Elián — Coautor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
 - Electronic Media — Coautor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
+
+## Mesa-Lago, Carmelo
+
+- Social Security in Latin America: Pressure Groups, Stratification, and Inequality — Autor · [Mesa-Lago, Carmelo](personas/WW-0061-carmelo-mesa-lago.md)
 
 ## Montaner, Carlos Alberto
 
@@ -284,6 +367,20 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 ## Paquito D’Rivera
 
 - Trombone Man — Responsabilidad relacionada; consultar edición · [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
+
+## Pérez Firmat, Gustavo
+
+- The Cuban Condition — Autor · [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
+- Life on the Hyphen — Autor · [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
+- Bilingual Blues — Autor · [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
+- Next Year in Cuba — Autor · [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
+- Cincuenta lecciones de exilio y desexilio — Autor · [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
+- The Havana Habit — Autor · [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
+- Saber de ausencia — Autor · [Pérez Firmat, Gustavo](personas/WW-0064-gustavo-perez-firmat.md)
+
+## Portell Vilá, Herminio
+
+- Historia de Cuba en sus relaciones con los Estados Unidos y España — Autor · [Portell Vilá, Herminio](personas/WW-0065-herminio-portell-vila.md)
 
 ## Prats Sariol, José
 
@@ -346,6 +443,11 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 
 - Education — Responsabilidad relacionada; consultar edición · [Justiniani, Federico R.](personas/WW-0040-federico-r-justiniani.md)
 - Education — Responsabilidad relacionada; consultar edición · [Zayas-Bazán Loret de Mola, Eduardo](personas/WW-0042-eduardo-zayas-bazan-loret-de-mola.md)
+
+## Roig, Pedro V.
+
+- Death of a Dream: History of Cuba’s Elusive Quest for Freedom — Autor · [Roig, Pedro V.](personas/WW-0066-pedro-v-roig.md)
+- The Cuban War of Independence 1895–1898 — Autor · [Roig, Pedro V.](personas/WW-0066-pedro-v-roig.md)
 
 ## Sam Verdeja
 
