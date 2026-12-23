@@ -16,4 +16,6 @@
 - `generar.py`: regeneración de los índices, cuerpo de fichas, JSON y página de consulta (Python 3 + PyYAML). Editar primero YAML; conservar ID y nomenclatura de fichas. Ejecutar desde la carpeta: `python3 generar.py`.
 
 ## Estado de esta entrega
-Fase piloto inicial de veinte personas. Bibliografías selectivas, no exhaustivas. Se enlazan registros de biblioteca, perfiles, editoriales, entrevistas e inventarios ya localizados. Algunas plataformas impidieron comprobar el contenido directo; las limitaciones quedan anotadas en las fichas. No se certifican existencias en biblioteca o disponibilidad comercial. No se han añadido fotos ni transcrito masivamente los índices externos.
+Segunda entrega acumulativa de 27 personas; IDs 001–020 conservados. Bibliografías selectivas, no exhaustivas. Se enlazan registros de biblioteca, perfiles, editoriales, entrevistas e inventarios ya localizados. Algunas plataformas impidieron comprobar el contenido directo; las limitaciones quedan anotadas en las fichas. No se certifican existencias en biblioteca o disponibilidad comercial. No se han añadido fotos ni transcrito masivamente los índices externos.
+
+- `CONTROL_VIDEOS.md`: control interno de los doce episodios de la playlist recibidos desde YouTube Studio. No publicar el control interno. Los enlaces individuales todavía no fueron facilitados.

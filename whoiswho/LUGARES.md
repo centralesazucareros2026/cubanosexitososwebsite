@@ -2,6 +2,10 @@
 
 [Índice general](INDICE.md)
 
+## Argentina
+
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
+
 ## Artemisa, Cuba
 
 - [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md)
@@ -19,6 +23,10 @@
 
 - [Navarrete, William](personas/WW-0006-william-navarrete.md)
 
+## Benalmádena, España
+
+- [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
+
 ## Carrollton, Estados Unidos
 
 - [Chía, Enrique](personas/WW-0003-enrique-chia.md)
@@ -27,8 +35,13 @@
 
 - [Chía, Enrique](personas/WW-0003-enrique-chia.md)
 
+## Ciudad de México, México
+
+- [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+
 ## Coral Gables, Estados Unidos
 
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
 - [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
 
 ## Cuba
@@ -39,13 +52,20 @@
 
 ## España
 
+- [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
 - [Güell, Luisa María](personas/WW-0016-luisa-maria-guell.md)
+- [Solís, Meme](personas/WW-0021-meme-solis.md)
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
 
 ## Estados Unidos
 
 - [D’Rivera, Paquito](personas/WW-0019-paquito-d-rivera.md)
 - [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md)
 - [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+
+## Estocolmo, Suecia
+
+- [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
 
 ## Filadelfia, Estados Unidos
 
@@ -54,6 +74,10 @@
 ## Francia
 
 - [Güell, Luisa María](personas/WW-0016-luisa-maria-guell.md)
+
+## Guanabacoa, Cuba
+
+- [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 
 ## Güines, Cuba
 
@@ -67,16 +91,23 @@
 ## La Habana, Cuba
 
 - [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md)
+- [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
 - [Connor, Olga](personas/WW-0010-olga-connor.md)
 - [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
 - [D’Rivera, Paquito](personas/WW-0019-paquito-d-rivera.md)
 - [Díaz-Ayala, Cristóbal](personas/WW-0001-cristobal-diaz-ayala.md)
+- [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
 - [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md)
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
+- [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 - [Levitan, Aida](personas/WW-0015-aida-levitan.md)
 - [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
 - [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md)
 - [Navarrete, William](personas/WW-0006-william-navarrete.md)
 - [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
+- [Solís, Meme](personas/WW-0021-meme-solis.md)
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
+- [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
 
 ## Madrid, España
 
@@ -91,9 +122,14 @@
 
 - [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
 
+## Mayajigua, Cuba
+
+- [Solís, Meme](personas/WW-0021-meme-solis.md)
+
 ## México
 
 - [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md)
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
 
 ## Miami, Estados Unidos
 
@@ -104,24 +140,33 @@
 - [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md)
 - [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md)
 - [Güell, Luisa María](personas/WW-0016-luisa-maria-guell.md)
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
 - [Levitan, Aida](personas/WW-0015-aida-levitan.md)
 - [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
 - [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md)
 - [Oliva, Carlos](personas/WW-0017-carlos-oliva.md)
 - [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
 - [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md)
+- [Solís, Meme](personas/WW-0021-meme-solis.md)
 - [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
 - [Torres, Roberto](personas/WW-0018-roberto-torres.md)
 - [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
 
 ## Nueva Jersey, Estados Unidos
 
 - [D’Rivera, Paquito](personas/WW-0019-paquito-d-rivera.md)
+- [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
 
 ## Nueva York, Estados Unidos
 
+- [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
 - [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
+- [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
+- [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 - [Oliva, Carlos](personas/WW-0017-carlos-oliva.md)
+- [Solís, Meme](personas/WW-0021-meme-solis.md)
 - [Torres, Roberto](personas/WW-0018-roberto-torres.md)
 
 ## París, Francia
@@ -132,9 +177,22 @@
 
 - [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
 
+## Puerto Padre, Cuba
+
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
+
 ## Puerto Rico
 
+- [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
 - [Güell, Luisa María](personas/WW-0016-luisa-maria-guell.md)
+
+## Quemado de Güines, Cuba
+
+- [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+
+## Quivicán, Cuba
+
+- [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
 
 ## San Juan, Puerto Rico
 
@@ -143,6 +201,23 @@
 ## Sancti Spíritus, Cuba
 
 - [Oliva, Carlos](personas/WW-0017-carlos-oliva.md)
+
+## Santa Clara, Cuba
+
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
+- [Solís, Meme](personas/WW-0021-meme-solis.md)
+
+## Santa Cruz de Tenerife, España
+
+- [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
+
+## Tampa, Estados Unidos
+
+- [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
+
+## Venezuela
+
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
 
 ## Washington D. C., Estados Unidos
 

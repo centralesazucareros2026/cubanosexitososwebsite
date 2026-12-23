@@ -56,7 +56,7 @@ fuentes:
   tipo: Perfil institucional relacionado
   resumen: Describe la trayectoria del grupo Irakere, en el que participaron Sandoval y Paquito D’Rivera.
   id: F05
-fecha_revision: '2026-12-22'
+fecha_revision: '2026-12-23'
 nacimiento: '1949-11-06'
 lugar_nacimiento: Artemisa, Cuba
 formacion:
@@ -85,6 +85,7 @@ obras:
   responsabilidad: Compositor de música
   tipo: Producción audiovisual
   resumen: Banda sonora de la película sobre su trayectoria; obtuvo un Emmy.
+nota: 'Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Cubanas: Arturo Sandoval» — estreno programado para 2027-01-05. Enlace directo pendiente.'
 ---
 
 # Arturo Sandoval
@@ -151,6 +152,10 @@ Describe la trayectoria del grupo Irakere, en el que participaron Sandoval y Paq
 
 - [Paquito D’Rivera](WW-0019-paquito-d-rivera.md)
 
-*Fecha de revisión bibliográfica: 2026-12-22.*
+## Nota de control bibliográfico
+
+Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Cubanas: Arturo Sandoval» — estreno programado para 2027-01-05. Enlace directo pendiente.
+
+*Fecha de revisión bibliográfica: 2026-12-23.*
 
 [Volver al índice](../INDICE.md)

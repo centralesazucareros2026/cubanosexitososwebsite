@@ -1,7 +1,7 @@
 {
   "proyecto": "Who's Who in the Cuban Exile",
   "version_esquema": "1.0",
-  "fecha_revision": "2026-12-22",
+  "fecha_revision": "2026-12-23",
   "personas": [
     {
       "id": "WW-0005",
@@ -519,6 +519,129 @@
       "nota": "El obituario familiar indica fallecimiento el 16 de diciembre de 2026. Una noticia periodística lo sitúa en la noche del día 15; se adopta la fecha de la familia."
     },
     {
+      "id": "WW-0027",
+      "nombre": "Bobby Collazo",
+      "entrada": "Collazo, Bobby",
+      "resumen": "Compositor, pianista y escritor cubano cuyos boleros fueron interpretados internacionalmente. Su actividad profesional se extendió a México, el Caribe y Estados Unidos; se radicó en Nueva York de manera definitiva durante los años sesenta. Su libro de memorias es una fuente para estudiar la historia del espectáculo cubano.",
+      "profesiones": [
+        "Compositor",
+        "Pianista",
+        "Escritor",
+        "Director musical"
+      ],
+      "materias": [
+        "Música cubana",
+        "Bolero",
+        "Radio cubana",
+        "Farándula",
+        "Memorias",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "La Habana, Cuba",
+        "Ciudad de México, México",
+        "Nueva York, Estados Unidos",
+        "Puerto Rico",
+        "España"
+      ],
+      "instituciones": [
+        "ASCAP",
+        "CMQ Radio",
+        "RHC Cadena Azul"
+      ],
+      "fuentes": [
+        {
+          "titulo": "The ASCAP Biographical Dictionary of Composers (1966), p. 132",
+          "entidad": "ASCAP / World Radio History",
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/ASCAP/ASCAP-Biographical-Dictionary-1966.pdf#page=140",
+          "tipo": "Registro biográfico contemporáneo",
+          "resumen": "Identifica a Roberto Collazo Peña y documenta su nacimiento, afiliación a ASCAP en 1952 y canciones.",
+          "acceso": "PDF, página 140 del visor.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Enciclopedia discográfica de la música cubana: Bobby Collazo",
+          "entidad": "FIU / Cristóbal Díaz-Ayala",
+          "url": "https://latinpop.fiu.edu/SECCION01Cpt2.pdf#page=36",
+          "tipo": "Discografía",
+          "resumen": "Reseña de su carrera musical, establecimiento en Nueva York y trabajo de recuperación de la memoria artística cubana.",
+          "id": "F02"
+        },
+        {
+          "titulo": "La última noche que pasé contigo",
+          "entidad": "Biblioteca Nacional Pedro Henríquez Ureña",
+          "url": "https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-detail.pl?biblionumber=863",
+          "tipo": "Catálogo bibliotecario",
+          "resumen": "Registra la obra de memorias de 1987, editada por Cubanacán en Puerto Rico; incluye 468 páginas y retratos.",
+          "signatura": "780.97291 C697u",
+          "acceso": "Consulta en sala en República Dominicana",
+          "id": "F03"
+        },
+        {
+          "titulo": "La última noche que pasé contigo",
+          "entidad": "Google Books",
+          "url": "https://books.google.com/books/about/La_%C3%BAltima_noche_que_pas%C3%A9_contigo.html?id=cWRaAAAAMAAJ",
+          "tipo": "Registro bibliográfico",
+          "resumen": "Entrada bibliográfica con términos y nombres del libro que ayudan a localizar información sobre radio, cabarés, músicos y teatro de Cuba.",
+          "id": "F04"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nombre_alternativo": [
+        "Roberto Collazo Peña"
+      ],
+      "nacimiento": "1916-11-22",
+      "lugar_nacimiento": "La Habana, Cuba",
+      "fallecimiento": "1989-11-09",
+      "lugar_fallecimiento": "Nueva York, Estados Unidos",
+      "emigracion": "Residió en Nueva York desde 1952; radicación definitiva desde 1964.",
+      "trayectoria": [
+        "Trabajó en radio y escenarios de América y Estados Unidos.",
+        "Miembro de ASCAP desde 1952.",
+        "Autor de una crónica de la farándula cubana."
+      ],
+      "nota": "El diccionario de ASCAP publicado durante la vida del compositor registra 1916. La discografía de Díaz-Ayala indica 1919; se conserva la discrepancia.",
+      "relacionados": [
+        "WW-0001",
+        "WW-0025"
+      ],
+      "obras": [
+        {
+          "titulo": "La última noche que pasé contigo: 40 años de farándula cubana",
+          "fuente": "F03",
+          "responsabilidad": "Autor",
+          "tipo": "Libro",
+          "anio": 1987,
+          "editorial": "Cubanacán",
+          "resumen": "Memorias y crónica de cuatro décadas de espectáculos, radio y música en Cuba."
+        },
+        {
+          "titulo": "La última noche",
+          "fuente": "F01",
+          "responsabilidad": "Compositor",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "Rumba Matumba",
+          "fuente": "F01",
+          "responsabilidad": "Compositor",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "Serenata mulata",
+          "fuente": "F01",
+          "responsabilidad": "Compositor",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "Nostalgia habanera",
+          "fuente": "F01",
+          "responsabilidad": "Compositor",
+          "tipo": "Canción"
+        }
+      ]
+    },
+    {
       "id": "WW-0010",
       "nombre": "Olga Connor",
       "entrada": "Connor, Olga",
@@ -807,7 +930,7 @@
           "resumen": "Reconocimiento de jazz y conversación sobre sus memorias y novela ambientada en La Habana."
         }
       ],
-      "fecha_revision": "2026-12-22",
+      "fecha_revision": "2026-12-23",
       "nacimiento": "1948-06-04",
       "lugar_nacimiento": "Marianao, La Habana, Cuba",
       "formacion": [
@@ -843,7 +966,8 @@
           "resumen": "Obra narrativa de evocación de La Habana."
         }
       ],
-      "emigracion": "1981; posteriormente Estados Unidos"
+      "emigracion": "1981; posteriormente Estados Unidos",
+      "nota": "Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Cubanas: Paquito de Rivera» — estreno programado para 2027-01-14. Enlace directo pendiente."
     },
     {
       "id": "WW-0001",
@@ -1002,6 +1126,117 @@
           "titulo": "Un viejo amor: Enciclopedia discográfica USA-Cuba: intercambios musicales",
           "fuente": "F04",
           "responsabilidad": "Autor"
+        }
+      ]
+    },
+    {
+      "id": "WW-0022",
+      "nombre": "Osvaldo Farrés",
+      "entrada": "Farrés, Osvaldo",
+      "resumen": "Compositor cubano de canciones populares y boleros que alcanzaron circulación internacional mediante grabaciones, traducciones y adaptaciones teatrales y cinematográficas. Su archivo en la Universidad de Miami conserva materiales de trabajo y documentación profesional.",
+      "profesiones": [
+        "Compositor",
+        "Publicista",
+        "Autor de canciones"
+      ],
+      "materias": [
+        "Música cubana",
+        "Bolero",
+        "Canción romántica",
+        "Partituras",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "Quemado de Güines, Cuba",
+        "La Habana, Cuba",
+        "Nueva York, Estados Unidos",
+        "Nueva Jersey, Estados Unidos"
+      ],
+      "instituciones": [
+        "University of Miami (UM)",
+        "Cuban Heritage Collection",
+        "Osvaldo Farrés Music Corporation"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Osvaldo Farrés Papers (CHC5186)",
+          "entidad": "University of Miami – Cuban Heritage Collection",
+          "url": "https://atom.library.miami.edu/chc5186",
+          "tipo": "Inventario archivístico",
+          "resumen": "Fondo de dos cajas con partituras, fotografías, recortes, distinciones y otros documentos de su actividad profesional (1940–1986).",
+          "signatura": "CHC5186",
+          "ubicacion": "Cuban Heritage Collection, Coral Gables",
+          "acceso": "Inventario digital; colección abierta a investigación; reproducción sujeta a autorización.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Osvaldo Farrés",
+          "entidad": "Directorio Música Cubana",
+          "url": "https://directoriomusicacubana.com/?artista=osvaldo-farres",
+          "tipo": "Perfil biográfico",
+          "resumen": "Recorre su vida profesional y las canciones que alcanzaron difusión internacional.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Southern-Peer Staff Fetes Farres",
+          "entidad": "The Cash Box / World Radio History",
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/50s/1953/CB-1953-01-17.pdf#page=10",
+          "tipo": "Hemeroteca digital",
+          "resumen": "Noticia contemporánea sobre su actividad como compositor y acuerdos profesionales en Nueva York en 1953.",
+          "acceso": "PDF, página 10 del visor.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Rhumbalero Sets Subsid for La Cleffer Farres",
+          "entidad": "Billboard / World Radio History",
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/40s/1949/Billboard%201949-10-08.pdf#page=17",
+          "tipo": "Hemeroteca digital",
+          "resumen": "Noticia sobre su editorial musical y difusión de sus composiciones en Estados Unidos en 1949.",
+          "id": "F04"
+        },
+        {
+          "titulo": "Farres, Osvaldo (1902–1985)",
+          "entidad": "Musica International",
+          "url": "https://www.musicanet.org/bdd/en/composer/29383/",
+          "tipo": "Registro de autor",
+          "resumen": "Identifica su fecha de fallecimiento y localidad de origen.",
+          "id": "F05"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1902",
+      "lugar_nacimiento": "Quemado de Güines, Cuba",
+      "fallecimiento": "1985-12-22",
+      "lugar_fallecimiento": "Nueva Jersey, Estados Unidos",
+      "trayectoria": [
+        "Publicó y difundió su obra en Estados Unidos desde la etapa republicana; noticias de prensa documentan su actividad editorial en 1949.",
+        "Sus obras se tradujeron y grabaron por intérpretes de distintos países."
+      ],
+      "nota": "La guía de la Cuban Heritage Collection establece el año de nacimiento en 1902; otras fuentes señalan 1903. Se adopta el año institucional, sin resolver la discrepancia. Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Cubanas: Osvaldo Farres» — estreno programado para 2027-01-07. Enlace directo pendiente. Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Olvidadas: Osvaldo Farres» — publicado el 2026-11-10 (1:37). Enlace directo pendiente.",
+      "obras": [
+        {
+          "titulo": "Quizás, quizás, quizás",
+          "fuente": "F01",
+          "responsabilidad": "Compositor",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "Toda una vida",
+          "fuente": "F01",
+          "responsabilidad": "Compositor",
+          "tipo": "Bolero"
+        },
+        {
+          "titulo": "Tres palabras",
+          "fuente": "F03",
+          "responsabilidad": "Compositor",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "Acércate más",
+          "fuente": "F03",
+          "responsabilidad": "Compositor",
+          "tipo": "Bolero"
         }
       ]
     },
@@ -1378,6 +1613,228 @@
           "fuente": "F01",
           "responsabilidad": "Intérprete",
           "tipo": "Canción"
+        }
+      ]
+    },
+    {
+      "id": "WW-0026",
+      "nombre": "Rolando Laserie",
+      "entrada": "Laserie, Rolando",
+      "resumen": "Cantante y percusionista cubano conocido por su manera de interpretar boleros, guarachas y otros géneros. Tras su salida de Cuba en 1960 desarrolló su carrera en varios países de América, hasta establecerse en Miami. Su documentación personal se conserva en la Universidad de Miami.",
+      "profesiones": [
+        "Cantante",
+        "Percusionista"
+      ],
+      "materias": [
+        "Música cubana",
+        "Bolero",
+        "Guaracha",
+        "Son",
+        "Exilio cubano",
+        "Fotografía histórica"
+      ],
+      "lugares": [
+        "Santa Clara, Cuba",
+        "La Habana, Cuba",
+        "Argentina",
+        "México",
+        "Venezuela",
+        "Nueva York, Estados Unidos",
+        "Miami, Estados Unidos",
+        "Coral Gables, Estados Unidos"
+      ],
+      "instituciones": [
+        "Banda Gigante de Benny Moré",
+        "University of Miami (UM)",
+        "Cuban Heritage Collection"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Rolando Laserie Papers (CHC5123)",
+          "entidad": "University of Miami – Cuban Heritage Collection",
+          "url": "https://atom.library.miami.edu/chc5123",
+          "tipo": "Inventario archivístico",
+          "resumen": "Fondo de cuatro cajas con fotografías, correspondencia, programas y recortes. Ofrece descripción de su trayectoria y enlaces al inventario y a materiales digitalizados.",
+          "signatura": "CHC5123",
+          "ubicacion": "Cuban Heritage Collection, Coral Gables",
+          "acceso": "Abierta a investigación; reproducción sujeta a permisos.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Rolando Laserie Papers: materiales digitalizados",
+          "entidad": "University of Miami Libraries",
+          "url": "https://digitalcollections.library.miami.edu/digital/collection/chc5123",
+          "tipo": "Colección digital",
+          "resumen": "Acceso a una selección digitalizada de los documentos de Laserie, desde el inventario institucional.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Buena Vista Social Club: Rolando Laserie",
+          "entidad": "RTVE",
+          "url": "https://www.rtve.es/play/audios/buena-vista-social-club/buena-vista-social-club-rolando-laserie/6084467/",
+          "tipo": "Audio / biografía",
+          "resumen": "Programa radiofónico de 2021 sobre sus inicios como músico, repertorio y trayectoria en el exilio.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Muere Rolando Laserie, El Guapo de la Canción",
+          "entidad": "El Nuevo Herald (reproducción en Latin American Studies)",
+          "url": "https://latinamericanstudies.org/exile/laserie.htm",
+          "tipo": "Obituario",
+          "resumen": "Artículo de Fernando Almanzar del 23 de noviembre de 1998 sobre la importancia de su música y su fallecimiento.",
+          "id": "F04"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nombre_alternativo": [
+        "Rolando Laserie Rodríguez",
+        "El Guapachoso",
+        "El Guapo de la Canción"
+      ],
+      "nacimiento": "1923-08-27",
+      "lugar_nacimiento": "Matas, Santa Clara, Cuba",
+      "fallecimiento": "1998-11-22",
+      "lugar_fallecimiento": "Coral Gables, Estados Unidos",
+      "emigracion": "1960; diversos países de América; Miami desde la década de 1970",
+      "trayectoria": [
+        "Percusionista en agrupaciones de Santa Clara y La Habana, incluida la Banda Gigante de Benny Moré.",
+        "Carrera solista y giras por América."
+      ],
+      "relacionados": [
+        "WW-0024"
+      ],
+      "obras": [
+        {
+          "titulo": "Sabor a mí",
+          "fuente": "F01",
+          "responsabilidad": "Intérprete",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "Amalia Batista",
+          "fuente": "F01",
+          "responsabilidad": "Intérprete",
+          "tipo": "Canción"
+        }
+      ],
+      "nota": "Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Olvidadas: Rolando Laserie» — publicado el 2026-11-12 (1:51). Enlace directo pendiente."
+    },
+    {
+      "id": "WW-0025",
+      "nombre": "Ernesto Lecuona",
+      "entrada": "Lecuona, Ernesto",
+      "resumen": "Compositor, pianista y director musical cubano cuya obra recorre la canción, la zarzuela, el piano de concierto y el cine. Su trayectoria profesional internacional se inició antes de 1959 y se estableció en Florida en 1960. Sus partituras se encuentran en numerosas colecciones bibliotecarias.",
+      "profesiones": [
+        "Compositor",
+        "Pianista",
+        "Director musical"
+      ],
+      "materias": [
+        "Música cubana",
+        "Zarzuela",
+        "Música clásica",
+        "Piano",
+        "Canción",
+        "Partituras",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "Guanabacoa, Cuba",
+        "La Habana, Cuba",
+        "Tampa, Estados Unidos",
+        "Nueva York, Estados Unidos",
+        "Santa Cruz de Tenerife, España"
+      ],
+      "instituciones": [
+        "Conservatorio Nacional de La Habana",
+        "Lecuona Cuban Boys",
+        "Songwriters Hall of Fame"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Ernesto Lecuona",
+          "entidad": "Songwriters Hall of Fame",
+          "url": "https://www.songhall.org/profiles/ernesto-lecuona",
+          "tipo": "Perfil institucional",
+          "resumen": "Recorre sus estudios, obras para cine, piano, escena y orquestas, su establecimiento en Tampa y el reconocimiento internacional.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Lecuona, Ernesto, 1896–1963",
+          "entidad": "BYU Library – Special Collections",
+          "url": "https://archives.lib.byu.edu/agents/people/15472",
+          "tipo": "Registro de autoridad",
+          "resumen": "Identifica su formación y actividad profesional y permite localizar material en el archivo.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Lecuona, Ernesto",
+          "entidad": "Western Michigan University Libraries",
+          "url": "https://archon.library.wmich.edu/agents/people/1932",
+          "tipo": "Registro archivístico",
+          "resumen": "Relaciona su carrera con fondos de partituras vocales y su emigración a Estados Unidos.",
+          "id": "F03"
+        },
+        {
+          "titulo": "CHC Music Guide",
+          "entidad": "University of Miami Libraries",
+          "url": "https://guides.library.miami.edu/chcmusic",
+          "tipo": "Guía archivística",
+          "resumen": "Identifica partituras de Lecuona presentes en varios fondos de la Cuban Heritage Collection (Aróstegui Bolognini, Erundina Rocha y otros); enlaza a sus inventarios.",
+          "id": "F04"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nombre_alternativo": [
+        "Ernesto Lecuona Casado"
+      ],
+      "nacimiento": "1895",
+      "lugar_nacimiento": "Guanabacoa, Cuba",
+      "fallecimiento": "1963",
+      "lugar_fallecimiento": "Santa Cruz de Tenerife, España",
+      "emigracion": "1960, Tampa, Florida",
+      "formacion": [
+        "Conservatorio Peyrellade",
+        "Conservatorio Nacional de La Habana"
+      ],
+      "trayectoria": [
+        "Debutó en Nueva York en 1916 y compuso obras para escenarios y cine.",
+        "Cofundó proyectos orquestales cubanos y realizó giras internacionales."
+      ],
+      "reconocimientos": [
+        "Songwriters Hall of Fame",
+        "Nominación al Óscar por Always in My Heart"
+      ],
+      "nota": "Songwriters Hall of Fame registra el nacimiento el 6 de agosto de 1895, señalando que el propio músico celebraba el 7 de agosto de 1896; el encabezamiento de BYU emplea 1896. Se adopta 1895 como fecha de registro y se conserva la discrepancia. Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Olvidadas: Ernesto Lecuona» — publicado el 2026-11-13 (1:39). Enlace directo pendiente.",
+      "relacionados": [
+        "WW-0003",
+        "WW-0024"
+      ],
+      "obras": [
+        {
+          "titulo": "Malagueña",
+          "fuente": "F01",
+          "responsabilidad": "Compositor",
+          "tipo": "Pieza para piano"
+        },
+        {
+          "titulo": "Siboney",
+          "fuente": "F01",
+          "responsabilidad": "Compositor",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "Always in My Heart",
+          "fuente": "F01",
+          "responsabilidad": "Compositor",
+          "tipo": "Canción / cine",
+          "anio": 1942
+        },
+        {
+          "titulo": "Andalucía",
+          "fuente": "F01",
+          "responsabilidad": "Compositor",
+          "tipo": "Pieza musical"
         }
       ]
     },
@@ -2206,7 +2663,7 @@
           "id": "F05"
         }
       ],
-      "fecha_revision": "2026-12-22",
+      "fecha_revision": "2026-12-23",
       "nacimiento": "1949-11-06",
       "lugar_nacimiento": "Artemisa, Cuba",
       "formacion": [
@@ -2244,6 +2701,129 @@
           "responsabilidad": "Compositor de música",
           "tipo": "Producción audiovisual",
           "resumen": "Banda sonora de la película sobre su trayectoria; obtuvo un Emmy."
+        }
+      ],
+      "nota": "Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Cubanas: Arturo Sandoval» — estreno programado para 2027-01-05. Enlace directo pendiente."
+    },
+    {
+      "id": "WW-0021",
+      "nombre": "Meme Solís",
+      "entrada": "Solís, Meme",
+      "resumen": "Cantante, pianista, compositor y arreglista que renovó la canción cubana con el trabajo vocal del Cuarteto Los Meme. Su trayectoria abarca la radio, los escenarios y el teatro musical; tras emigrar en 1987 reanudó su actividad en España y Estados Unidos.",
+      "profesiones": [
+        "Cantante",
+        "Pianista",
+        "Compositor",
+        "Arreglista"
+      ],
+      "materias": [
+        "Música cubana",
+        "Canción romántica",
+        "Cuartetos vocales",
+        "Exilio cubano",
+        "Historia oral"
+      ],
+      "lugares": [
+        "Mayajigua, Cuba",
+        "Santa Clara, Cuba",
+        "La Habana, Cuba",
+        "España",
+        "Miami, Estados Unidos",
+        "Nueva York, Estados Unidos"
+      ],
+      "instituciones": [
+        "Cuarteto Los Meme",
+        "Cuban Theater Digital Archive (UM)"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Meme Solís",
+          "entidad": "University of Miami – Cuban Theater Digital Archive",
+          "url": "https://ctda.miami.edu/creator/3276",
+          "tipo": "Registro de autoridad / perfil",
+          "resumen": "Identifica obras teatrales, formación musical y carrera artística en Cuba, España y Estados Unidos.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Meme Solís: No tenían fe en mí",
+          "entidad": "Hypermedia Magazine",
+          "url": "https://hypermediamagazine.com/arte/musica/meme-solis-entrevista/",
+          "tipo": "Entrevista",
+          "resumen": "Testimonio directo sobre su infancia en Mayajigua y la historia de sus conjuntos vocales y la vida nocturna habanera.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Enciclopedia discográfica de la música cubana: Solís, Meme",
+          "entidad": "FIU / Cristóbal Díaz-Ayala",
+          "url": "https://latinpop.fiu.edu/SECCION06S.pdf#page=133",
+          "tipo": "Discografía",
+          "resumen": "Trayectoria musical, fundación del cuarteto en 1960, emigración y referencias de sus grabaciones.",
+          "acceso": "PDF, página 133 del visor.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Entrevista a Meme Solís",
+          "entidad": "Grandes Leyendas Musicales",
+          "url": "https://www.youtube.com/watch?v=PQDsd6f7Gow",
+          "tipo": "Entrevista audiovisual",
+          "resumen": "Conversación realizada por Eloy Cepero, publicada en 2021; no es el nuevo episodio del podcast de enero de 2027.",
+          "id": "F04"
+        },
+        {
+          "titulo": "Meme Solís, Premio Latino a la Trayectoria",
+          "entidad": "Premios Latino",
+          "url": "https://premioslatino.es/meme-solis-premio-a-la-trayectoria/",
+          "tipo": "Perfil / reconocimiento",
+          "resumen": "Anuncio de reconocimiento a su trayectoria y referencia a su producción musical.",
+          "id": "F05"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nombre_alternativo": [
+        "José Manuel Solís"
+      ],
+      "nacimiento": "1939-09-23",
+      "lugar_nacimiento": "Mayajigua, Cuba",
+      "emigracion": "1987, España; después Estados Unidos",
+      "trayectoria": [
+        "Acompañó al piano a Olga Guillot y Elena Burke.",
+        "Fundó el Cuarteto Los Meme en 1960; reinició su actividad en el exilio.",
+        "Debutó en Miami en julio de 1988 y desarrolló actividad musical y teatral."
+      ],
+      "nota": "El lugar de nacimiento se establece según el propio artista en su entrevista de Hypermedia; el archivo teatral de UM registra Santa Clara, donde se formó. Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Cubanas: Meme Solis» — estreno programado para 2027-01-06. Enlace directo pendiente.",
+      "relacionados": [
+        "WW-0002"
+      ],
+      "obras": [
+        {
+          "titulo": "Cuarteto Meme Solís con Moraima",
+          "fuente": "F03",
+          "responsabilidad": "Intérprete y director",
+          "tipo": "Álbum"
+        },
+        {
+          "titulo": "Otro amanecer",
+          "fuente": "F03",
+          "responsabilidad": "Compositor",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "La distancia",
+          "fuente": "F03",
+          "responsabilidad": "Compositor",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "Traigo mi voz",
+          "fuente": "F03",
+          "responsabilidad": "Compositor",
+          "tipo": "Canción"
+        },
+        {
+          "titulo": "Habanera: A Play with Songs",
+          "fuente": "F01",
+          "responsabilidad": "Arreglista musical",
+          "tipo": "Teatro"
         }
       ]
     },
@@ -2390,6 +2970,125 @@
       ]
     },
     {
+      "id": "WW-0023",
+      "nombre": "Juan Pablo Torres",
+      "entrada": "Torres, Juan Pablo",
+      "resumen": "Trombonista, arreglista y productor nacido en Puerto Padre, creador del grupo Algo Nuevo y director de Estrellas de Areíto. Desde 1992 prosiguió su carrera fuera de Cuba y reunió a músicos de varias generaciones en proyectos de jazz y música popular.",
+      "profesiones": [
+        "Trombonista",
+        "Compositor",
+        "Arreglista",
+        "Productor",
+        "Director de orquesta"
+      ],
+      "materias": [
+        "Jazz latino",
+        "Música cubana",
+        "Descarga",
+        "Trombón",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "Puerto Padre, Cuba",
+        "La Habana, Cuba",
+        "España",
+        "Miami, Estados Unidos"
+      ],
+      "instituciones": [
+        "Orquesta Cubana de Música Moderna",
+        "Algo Nuevo",
+        "Estrellas de Areíto",
+        "Cuban Masters"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Juan Pablo Torres, trombonista y compositor cubano",
+          "entidad": "El País",
+          "url": "https://elpais.com/diario/2005/04/26/agenda/1114466407_850215.html",
+          "tipo": "Obituario / bibliografía",
+          "resumen": "Balance de su carrera desde la banda municipal de Puerto Padre, el trabajo en Cuba, exilio de 1992 y producción discográfica posterior.",
+          "id": "F01"
+        },
+        {
+          "titulo": "Juan Pablo Torres",
+          "entidad": "Apolo y Baco",
+          "url": "https://apoloybaco.com/jazz/juan-pablo-torres/",
+          "tipo": "Perfil y discografía",
+          "resumen": "Describe la trayectoria, los proyectos de descarga y las colaboraciones con músicos de jazz latino.",
+          "id": "F02"
+        },
+        {
+          "titulo": "Renowned Cuban Trombonist Juan Pablo Torres Dies in Miami",
+          "entidad": "World Music Central",
+          "url": "https://worldmusiccentral.org/renowned-cuban-trombonist-juan-pablo-torres-dies-in-miami/",
+          "tipo": "Obituario",
+          "resumen": "Noticia del fallecimiento y síntesis de su carrera y principales proyectos musicales.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Juan Pablo Torres",
+          "entidad": "OCLC WorldCat Entities",
+          "url": "https://entities.oclc.org/worldcat/entity/E39PBJf49bkP6x44BwpGPFBF8C.html",
+          "tipo": "Registro de autoridad",
+          "resumen": "Identifica al músico y enlaza entidades relacionadas con su producción.",
+          "id": "F04"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nacimiento": "1946-08-17",
+      "lugar_nacimiento": "Puerto Padre, Cuba",
+      "fallecimiento": "2005-04-17",
+      "lugar_fallecimiento": "Área de Miami, Estados Unidos",
+      "emigracion": "1992, España; posteriormente Florida",
+      "formacion": [
+        "Escuela Nacional de Arte, Cuba"
+      ],
+      "trayectoria": [
+        "Integró la Orquesta Cubana de Música Moderna desde 1967.",
+        "Fundó Algo Nuevo en 1976 y dirigió Estrellas de Areíto en 1979.",
+        "Colaboró con Bebo Valdés, Paquito D’Rivera y Arturo Sandoval."
+      ],
+      "nota": "La fecha de fallecimiento del 17 de abril está documentada por el obituario de El País; el registro OCLC consigna el 18. Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Cubanas: Juan Pablo Torres» — estreno programado para 2027-01-12. Enlace directo pendiente.",
+      "relacionados": [
+        "WW-0019",
+        "WW-0020",
+        "WW-0024"
+      ],
+      "obras": [
+        {
+          "titulo": "Trombone Man",
+          "fuente": "F01",
+          "responsabilidad": "Intérprete",
+          "tipo": "Álbum",
+          "anio": 1995,
+          "otros_responsables": [
+            "Paquito D’Rivera"
+          ]
+        },
+        {
+          "titulo": "Descarga afrocubana",
+          "fuente": "F02",
+          "responsabilidad": "Intérprete",
+          "tipo": "Álbum",
+          "anio": 1998
+        },
+        {
+          "titulo": "Cuban Masters: Los Originales",
+          "fuente": "F01",
+          "responsabilidad": "Director musical y productor",
+          "tipo": "Proyecto musical",
+          "anio": 2001
+        },
+        {
+          "titulo": "Juntos de nuevo",
+          "fuente": "F01",
+          "responsabilidad": "Intérprete",
+          "tipo": "Álbum",
+          "anio": 2000
+        }
+      ]
+    },
+    {
       "id": "WW-0018",
       "nombre": "Roberto Torres",
       "entrada": "Torres, Roberto",
@@ -2498,6 +3197,141 @@
           "tipo": "Álbum"
         }
       ]
+    },
+    {
+      "id": "WW-0024",
+      "nombre": "Bebo Valdés",
+      "entrada": "Valdés, Bebo",
+      "resumen": "Pianista, compositor y arreglista cubano que desarrolló el jazz afrocubano y la música bailable en La Habana. Emigró en 1960, se estableció en Suecia y retomó la grabación internacional décadas después mediante proyectos que unieron músicos cubanos y artistas de otras tradiciones.",
+      "profesiones": [
+        "Pianista",
+        "Compositor",
+        "Arreglista",
+        "Director de orquesta"
+      ],
+      "materias": [
+        "Jazz afrocubano",
+        "Música cubana",
+        "Mambo",
+        "Batanga",
+        "Bolero",
+        "Exilio cubano"
+      ],
+      "lugares": [
+        "Quivicán, Cuba",
+        "La Habana, Cuba",
+        "Estocolmo, Suecia",
+        "Benalmádena, España"
+      ],
+      "instituciones": [
+        "Cabaret Tropicana",
+        "Lecuona Cuban Boys",
+        "Conservatorio Municipal de La Habana"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Bebo Valdés: biografía",
+          "entidad": "FIU / Cristóbal Díaz-Ayala",
+          "url": "https://latinpop.fiu.edu/discography/Bebo_Vald%C3%A9s_Biography_sp.cfm",
+          "tipo": "Perfil discográfico",
+          "resumen": "Describe su actividad orquestal y fonográfica y la recuperación de su carrera en la década de 1990.",
+          "id": "F01"
+        },
+        {
+          "titulo": "GRAMMY Winner Bebo Valdés Dies",
+          "entidad": "Recording Academy",
+          "url": "https://www.grammy.com/news/grammy-winner-bebo-vald-s-dies/",
+          "tipo": "Obituario / reconocimiento",
+          "resumen": "Recuerda su trabajo en Tropicana, su familia musical y sus distinciones Grammy.",
+          "id": "F02"
+        },
+        {
+          "titulo": "BMI Mourns the Loss of Bebo Valdés",
+          "entidad": "BMI",
+          "url": "https://www.bmi.com/news/bmi_mourns_the_loss_of_bebo_valdes",
+          "tipo": "Obituario profesional",
+          "resumen": "Describe estudios, trabajo en Cuba y colaboraciones posteriores, incluida la grabación con Diego El Cigala.",
+          "id": "F03"
+        },
+        {
+          "titulo": "Bebo Valdés",
+          "entidad": "Nationalencyklopedin",
+          "url": "https://www.ne.se/uppslagsverk/encyklopedi/l%C3%A5ng/bebo-valdes",
+          "tipo": "Enciclopedia",
+          "resumen": "Documenta su trayectoria en Cuba, la salida tras la revolución y establecimiento en Suecia en 1963.",
+          "id": "F04"
+        },
+        {
+          "titulo": "Bebo Valdés: Biography",
+          "entidad": "AllMusic",
+          "url": "https://www.allmusic.com/artist/bebo-vald%C3%A9s-mn0000161173/biography",
+          "tipo": "Biografía / discografía",
+          "resumen": "Repertorio de su producción discográfica y carrera internacional.",
+          "id": "F05"
+        },
+        {
+          "titulo": "Lágrimas negras",
+          "entidad": "Apple Music",
+          "url": "https://music.apple.com/us/album/l%C3%A1grimas-negras/1613993021",
+          "tipo": "Álbum / escucha",
+          "resumen": "Registro comercial del álbum de Bebo Valdés y Diego El Cigala; acceso según condiciones de la plataforma.",
+          "id": "F06"
+        }
+      ],
+      "fecha_revision": "2026-12-23",
+      "nombre_alternativo": [
+        "Ramón Emilio Valdés Amaro"
+      ],
+      "nacimiento": "1918",
+      "lugar_nacimiento": "Quivicán, Cuba",
+      "fallecimiento": "2013-03-22",
+      "lugar_fallecimiento": "Suecia",
+      "emigracion": "1960; residió en Suecia desde 1963",
+      "formacion": [
+        "Conservatorio Municipal, La Habana"
+      ],
+      "trayectoria": [
+        "Director musical en Tropicana; grabó discos con su orquesta durante los años cincuenta.",
+        "Retomó la grabación con el impulso de Paquito D’Rivera."
+      ],
+      "reconocimientos": [
+        "Premios Grammy y Latin Grammy"
+      ],
+      "relacionados": [
+        "WW-0001",
+        "WW-0019",
+        "WW-0023"
+      ],
+      "obras": [
+        {
+          "titulo": "Bebo Rides Again",
+          "fuente": "F01",
+          "responsabilidad": "Intérprete y compositor",
+          "tipo": "Álbum"
+        },
+        {
+          "titulo": "El arte del sabor",
+          "fuente": "F02",
+          "responsabilidad": "Intérprete",
+          "tipo": "Álbum"
+        },
+        {
+          "titulo": "Lágrimas negras",
+          "fuente": "F06",
+          "responsabilidad": "Intérprete",
+          "tipo": "Álbum",
+          "otros_responsables": [
+            "Diego El Cigala"
+          ]
+        },
+        {
+          "titulo": "Bebo de Cuba",
+          "fuente": "F05",
+          "responsabilidad": "Intérprete",
+          "tipo": "Álbum"
+        }
+      ],
+      "nota": "Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Olvidadas: Bebo Valdes» — publicado el 2026-11-14 (2:06). Enlace directo pendiente."
     },
     {
       "id": "WW-0008",

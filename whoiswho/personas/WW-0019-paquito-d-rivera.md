@@ -64,7 +64,7 @@ fuentes:
   url: https://www.arts.gov/honors/jazz/paquito-drivera
   tipo: Perfil / entrevista
   resumen: Reconocimiento de jazz y conversación sobre sus memorias y novela ambientada en La Habana.
-fecha_revision: '2026-12-22'
+fecha_revision: '2026-12-23'
 nacimiento: '1948-06-04'
 lugar_nacimiento: Marianao, La Habana, Cuba
 formacion:
@@ -92,6 +92,7 @@ obras:
   responsabilidad: Autor
   resumen: Obra narrativa de evocación de La Habana.
 emigracion: 1981; posteriormente Estados Unidos
+nota: 'Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Cubanas: Paquito de Rivera» — estreno programado para 2027-01-14. Enlace directo pendiente.'
 ---
 
 # Paquito D’Rivera
@@ -166,6 +167,10 @@ Reconocimiento de jazz y conversación sobre sus memorias y novela ambientada en
 
 - [Arturo Sandoval](WW-0020-arturo-sandoval.md)
 
-*Fecha de revisión bibliográfica: 2026-12-22.*
+## Nota de control bibliográfico
+
+Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Cubanas: Paquito de Rivera» — estreno programado para 2027-01-14. Enlace directo pendiente.
+
+*Fecha de revisión bibliográfica: 2026-12-23.*
 
 [Volver al índice](../INDICE.md)

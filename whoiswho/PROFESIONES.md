@@ -11,11 +11,21 @@
 
 - [Güell, Luisa María](personas/WW-0016-luisa-maria-guell.md)
 
+## Arreglista
+
+- [Solís, Meme](personas/WW-0021-meme-solis.md)
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
+- [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
+
 ## Autor
 
 - [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
 - [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
 - [Verdeja, Sam](personas/WW-0008-sam-verdeja.md)
+
+## Autor de canciones
+
+- [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
 
 ## Banquero
 
@@ -24,7 +34,9 @@
 ## Cantante
 
 - [Güell, Luisa María](personas/WW-0016-luisa-maria-guell.md)
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
 - [Oliva, Carlos](personas/WW-0017-carlos-oliva.md)
+- [Solís, Meme](personas/WW-0021-meme-solis.md)
 - [Torres, Roberto](personas/WW-0018-roberto-torres.md)
 
 ## Clarinetista
@@ -44,9 +56,15 @@
 
 ## Compositor
 
+- [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
 - [D’Rivera, Paquito](personas/WW-0019-paquito-d-rivera.md)
+- [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+- [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 - [Oliva, Carlos](personas/WW-0017-carlos-oliva.md)
 - [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md)
+- [Solís, Meme](personas/WW-0021-meme-solis.md)
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
+- [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
 
 ## Compositora
 
@@ -63,10 +81,17 @@
 ## Director de orquesta
 
 - [Oliva, Carlos](personas/WW-0017-carlos-oliva.md)
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
+- [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
 
 ## Director de sello
 
 - [Torres, Roberto](personas/WW-0018-roberto-torres.md)
+
+## Director musical
+
+- [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+- [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 
 ## Discógrafo
 
@@ -114,6 +139,7 @@
 ## Escritor
 
 - [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
+- [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
 - [D’Rivera, Paquito](personas/WW-0019-paquito-d-rivera.md)
 - [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md)
 - [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md)
@@ -172,6 +198,7 @@
 
 ## Percusionista
 
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
 - [Torres, Roberto](personas/WW-0018-roberto-torres.md)
 
 ## Periodista
@@ -185,7 +212,11 @@
 ## Pianista
 
 - [Chía, Enrique](personas/WW-0003-enrique-chia.md)
+- [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+- [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 - [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md)
+- [Solís, Meme](personas/WW-0021-meme-solis.md)
+- [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
 
 ## Poeta
 
@@ -194,6 +225,7 @@
 ## Productor
 
 - [Oliva, Carlos](personas/WW-0017-carlos-oliva.md)
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
 - [Torres, Roberto](personas/WW-0018-roberto-torres.md)
 
 ## Profesor
@@ -220,6 +252,7 @@
 
 ## Publicista
 
+- [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
 - [Levitan, Aida](personas/WW-0015-aida-levitan.md)
 
 ## Saxofonista
@@ -229,6 +262,10 @@
 ## Traductor
 
 - [Navarrete, William](personas/WW-0006-william-navarrete.md)
+
+## Trombonista
+
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
 
 ## Trompetista
 

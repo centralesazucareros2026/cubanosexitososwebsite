@@ -28,6 +28,14 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - 100 años inolvidables de la Sonora Matancera: Homenaje — Coautor · [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 - Cubans: An Epic Journey — Colaborador · [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 
+## Collazo, Bobby
+
+- La última noche que pasé contigo: 40 años de farándula cubana — Autor · [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+- La última noche — Compositor · [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+- Rumba Matumba — Compositor · [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+- Serenata mulata — Compositor · [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+- Nostalgia habanera — Compositor · [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+
 ## Connor, Olga
 
 - Palabras de mujer / Parables of Women — Autor · [Connor, Olga](personas/WW-0010-olga-connor.md)
@@ -58,9 +66,20 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Enciclopedia discográfica de la música cubana, vol. II, 1925–1960 — Autor · [Díaz-Ayala, Cristóbal](personas/WW-0001-cristobal-diaz-ayala.md)
 - Un viejo amor: Enciclopedia discográfica USA-Cuba: intercambios musicales — Autor · [Díaz-Ayala, Cristóbal](personas/WW-0001-cristobal-diaz-ayala.md)
 
+## Diego El Cigala
+
+- Lágrimas negras — Responsabilidad relacionada; consultar edición · [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
+
 ## Eloy Cepero
 
 - Carlos Oliva y los Sobrinos del Juez: biografía — Responsabilidad relacionada; consultar edición · [Oliva, Carlos](personas/WW-0017-carlos-oliva.md)
+
+## Farrés, Osvaldo
+
+- Quizás, quizás, quizás — Compositor · [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+- Toda una vida — Compositor · [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+- Tres palabras — Compositor · [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+- Acércate más — Compositor · [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
 
 ## Fernández Soneira, Teresa
 
@@ -91,6 +110,13 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 
 - Inspired by Cuba: A Survey of Cuba-themed Ceramics — Responsabilidad relacionada; consultar edición · [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
 
+## Lecuona, Ernesto
+
+- Malagueña — Compositor · [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
+- Siboney — Compositor · [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
+- Always in My Heart — Compositor · [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
+- Andalucía — Compositor · [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
+
 ## Martínez, Guillermo
 
 - Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom — Editor · [Martínez, Guillermo](personas/WW-0009-guillermo-martinez.md)
@@ -113,6 +139,10 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Como el ave fénix II: 50 historias de Cuba en exilio — Entrevistador y autor · [Navarrete, William](personas/WW-0006-william-navarrete.md)
 - Edad de miedo al frío — Autor · [Navarrete, William](personas/WW-0006-william-navarrete.md)
 - Cuba Spleen — Autor · [Navarrete, William](personas/WW-0006-william-navarrete.md)
+
+## Paquito D’Rivera
+
+- Trombone Man — Responsabilidad relacionada; consultar edición · [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
 
 ## Prats Sariol, José
 
@@ -137,6 +167,14 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - Concerto for Trumpet & Orchestra — Compositor · [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md)
 - For Love or Country — Compositor de música · [Sandoval, Arturo](personas/WW-0020-arturo-sandoval.md)
 
+## Solís, Meme
+
+- Cuarteto Meme Solís con Moraima — Intérprete y director · [Solís, Meme](personas/WW-0021-meme-solis.md)
+- Otro amanecer — Compositor · [Solís, Meme](personas/WW-0021-meme-solis.md)
+- La distancia — Compositor · [Solís, Meme](personas/WW-0021-meme-solis.md)
+- Traigo mi voz — Compositor · [Solís, Meme](personas/WW-0021-meme-solis.md)
+- Habanera: A Play with Songs — Arreglista musical · [Solís, Meme](personas/WW-0021-meme-solis.md)
+
 ## Suchlicki, Jaime
 
 - Cuba: From Columbus to Castro & Beyond — Autor · [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
@@ -147,10 +185,18 @@ Las funciones se distinguen; un autor externo no implica una ficha personal prop
 - The Cuban Military Under Castro — Autor · [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
 - The Cuban Revolution: A Documentary Bibliography, 1952–1968 — Autor · [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
 
+## Torres, Juan Pablo
+
+- Cuban Masters: Los Originales — Director musical y productor · [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
+
 ## Torres, Roberto
 
 - El Rey del Montuno — Intérprete y productor · [Torres, Roberto](personas/WW-0018-roberto-torres.md)
 - SAR All Stars Recorded Live in Club Ochentas — Productor · [Torres, Roberto](personas/WW-0018-roberto-torres.md)
+
+## Valdés, Bebo
+
+- Bebo Rides Again — Intérprete y compositor · [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
 
 ## Verdeja, Sam
 

@@ -18,6 +18,10 @@
 
 - [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 
+## Algo Nuevo
+
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
+
 ## American Fine Wire Company
 
 - [Chía, Enrique](personas/WW-0003-enrique-chia.md)
@@ -26,9 +30,17 @@
 
 - [Levitan, Aida](personas/WW-0015-aida-levitan.md)
 
+## ASCAP
+
+- [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+
 ## Banco Interamericano de Desarrollo
 
 - [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
+
+## Banda Gigante de Benny Moré
+
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
 
 ## Barry University
 
@@ -37,6 +49,10 @@
 ## Begui Records
 
 - [Chía, Enrique](personas/WW-0003-enrique-chia.md)
+
+## Cabaret Tropicana
+
+- [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
 
 ## Casa Bacardí
 
@@ -50,13 +66,29 @@
 
 - [Torres, Roberto](personas/WW-0018-roberto-torres.md)
 
+## CMQ Radio
+
+- [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+
 ## Conservatorio de La Habana
 
 - [D’Rivera, Paquito](personas/WW-0019-paquito-d-rivera.md)
 
+## Conservatorio Municipal de La Habana
+
+- [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
+
+## Conservatorio Nacional de La Habana
+
+- [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
+
 ## Council on Foreign Relations
 
 - [Levitan, Aida](personas/WW-0015-aida-levitan.md)
+
+## Cuarteto Los Meme
+
+- [Solís, Meme](personas/WW-0021-meme-solis.md)
 
 ## Cuban American National Foundation
 
@@ -64,8 +96,14 @@
 
 ## Cuban Heritage Collection
 
+- [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
 - [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md)
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
 - [Levitan, Aida](personas/WW-0015-aida-levitan.md)
+
+## Cuban Masters
+
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
 
 ## Cuban Studies Institute
 
@@ -75,6 +113,7 @@
 ## Cuban Theater Digital Archive (UM)
 
 - [Cueto, Emilio](personas/WW-0011-emilio-cueto.md)
+- [Solís, Meme](personas/WW-0021-meme-solis.md)
 
 ## CubaNet
 
@@ -109,6 +148,10 @@
 ## Escuela Nacional de Arte
 
 - [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
+
+## Estrellas de Areíto
+
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
 
 ## FACE
 
@@ -209,6 +252,11 @@
 
 - [Güell, Luisa María](personas/WW-0016-luisa-maria-guell.md)
 
+## Lecuona Cuban Boys
+
+- [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
+- [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
+
 ## Liberal International
 
 - [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md)
@@ -244,10 +292,15 @@
 ## Orquesta Cubana de Música Moderna
 
 - [D’Rivera, Paquito](personas/WW-0019-paquito-d-rivera.md)
+- [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
 
 ## Orquesta de José Fajardo
 
 - [Torres, Roberto](personas/WW-0018-roberto-torres.md)
+
+## Osvaldo Farrés Music Corporation
+
+- [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
 
 ## Peninsula Mortgage Bankers Corporation
 
@@ -256,6 +309,10 @@
 ## Pérez Art Museum Miami
 
 - [Levitan, Aida](personas/WW-0015-aida-levitan.md)
+
+## RHC Cadena Azul
+
+- [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
 
 ## Rialta Ediciones
 
@@ -272,6 +329,10 @@
 ## Société des Gens de Lettres
 
 - [Navarrete, William](personas/WW-0006-william-navarrete.md)
+
+## Songwriters Hall of Fame
+
+- [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 
 ## Sonora Matancera
 
@@ -340,6 +401,8 @@
 - [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md)
 - [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 - [Connor, Olga](personas/WW-0010-olga-connor.md)
+- [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+- [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
 - [Levitan, Aida](personas/WW-0015-aida-levitan.md)
 - [Suchlicki, Jaime](personas/WW-0007-jaime-suchlicki.md)
 

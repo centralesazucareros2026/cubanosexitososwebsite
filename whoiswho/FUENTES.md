@@ -68,6 +68,30 @@ Entrada de autor que facilita identificar sus obras publicadas por el sello.
 
 Fichas: [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md)
 
+## [Bebo Valdés](https://www.ne.se/uppslagsverk/encyklopedi/l%C3%A5ng/bebo-valdes)
+
+Nationalencyklopedin · Enciclopedia
+
+Documenta su trayectoria en Cuba, la salida tras la revolución y establecimiento en Suecia en 1963.
+
+Fichas: [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
+
+## [Bebo Valdés: biografía](https://latinpop.fiu.edu/discography/Bebo_Vald%C3%A9s_Biography_sp.cfm)
+
+FIU / Cristóbal Díaz-Ayala · Perfil discográfico
+
+Describe su actividad orquestal y fonográfica y la recuperación de su carrera en la década de 1990.
+
+Fichas: [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
+
+## [Bebo Valdés: Biography](https://www.allmusic.com/artist/bebo-vald%C3%A9s-mn0000161173/biography)
+
+AllMusic · Biografía / discografía
+
+Repertorio de su producción discográfica y carrera internacional.
+
+Fichas: [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
+
 ## [Begui Records: catálogo oficial](https://enriquechia.com/)
 
 Enrique Chía · Discografía / compra
@@ -132,6 +156,14 @@ Biografía, trayectoria jazzística y clásica, reconocimientos, obras musicales
 
 Fichas: [D’Rivera, Paquito](personas/WW-0019-paquito-d-rivera.md)
 
+## [BMI Mourns the Loss of Bebo Valdés](https://www.bmi.com/news/bmi_mourns_the_loss_of_bebo_valdes)
+
+BMI · Obituario profesional
+
+Describe estudios, trabajo en Cuba y colaboraciones posteriores, incluida la grabación con Diego El Cigala.
+
+Fichas: [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
+
 ## [Books – Cuban Genealogy Club of Miami](https://www.cubangenclub.org/books-home/books/)
 
 Cuban Genealogy Club of Miami · Catálogo de asociación
@@ -147,6 +179,14 @@ RTVE · Audio / biografía
 Programa de radio de 2016 que aborda su inicio musical, actividad en la Sonora Matancera y producción de éxitos como El caminante y Caballo viejo.
 
 Fichas: [Torres, Roberto](personas/WW-0018-roberto-torres.md)
+
+## [Buena Vista Social Club: Rolando Laserie](https://www.rtve.es/play/audios/buena-vista-social-club/buena-vista-social-club-rolando-laserie/6084467/)
+
+RTVE · Audio / biografía
+
+Programa radiofónico de 2021 sobre sus inicios como músico, repertorio y trayectoria en el exilio.
+
+Fichas: [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
 
 ## [Buscador de la colección Díaz-Ayala](https://latinpop.fiu.edu/search.cfm)
 
@@ -195,6 +235,14 @@ Miami-Dade Public Library System · Búsqueda bibliotecaria
 Enlace a búsqueda por nombre publicado por el autor. No se confirma ningún ejemplar concreto sin consultar el resultado.
 
 Fichas: [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
+
+## [CHC Music Guide](https://guides.library.miami.edu/chcmusic)
+
+University of Miami Libraries · Guía archivística
+
+Identifica partituras de Lecuona presentes en varios fondos de la Cuban Heritage Collection (Aróstegui Bolognini, Erundina Rocha y otros); enlaza a sus inventarios.
+
+Fichas: [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 
 ## [Como el ave fénix II](https://miamibookfair.com/es/event/william-navarrete-presenta-como-el-ave-fenix-ii-50-historias-de-cuba-en-exilio/)
 
@@ -380,6 +428,22 @@ Registro de selección de poemas leídos por el escritor, con referencias a su p
 
 Fichas: [González Esteva, Orlando](personas/WW-0013-orlando-gonzalez-esteva.md)
 
+## [Enciclopedia discográfica de la música cubana: Bobby Collazo](https://latinpop.fiu.edu/SECCION01Cpt2.pdf#page=36)
+
+FIU / Cristóbal Díaz-Ayala · Discografía
+
+Reseña de su carrera musical, establecimiento en Nueva York y trabajo de recuperación de la memoria artística cubana.
+
+Fichas: [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+
+## [Enciclopedia discográfica de la música cubana: Solís, Meme](https://latinpop.fiu.edu/SECCION06S.pdf#page=133)
+
+FIU / Cristóbal Díaz-Ayala · Discografía
+
+Trayectoria musical, fundación del cuarteto en 1960, emigración y referencias de sus grabaciones.
+
+Fichas: [Solís, Meme](personas/WW-0021-meme-solis.md)
+
 ## [Enrique Henry Chia (1940–2026)](https://www.dignitymemorial.com/obituaries/atlanta-ga/enrique-chia-13180173)
 
 Dignity Memorial · Obituario familiar
@@ -412,6 +476,14 @@ Grabación de la conversación del 25 de junio de 2009 en ICCAS; describe su for
 
 Fichas: [Güell, Luisa María](personas/WW-0016-luisa-maria-guell.md)
 
+## [Entrevista a Meme Solís](https://www.youtube.com/watch?v=PQDsd6f7Gow)
+
+Grandes Leyendas Musicales · Entrevista audiovisual
+
+Conversación realizada por Eloy Cepero, publicada en 2021; no es el nuevo episodio del podcast de enero de 2027.
+
+Fichas: [Solís, Meme](personas/WW-0021-meme-solis.md)
+
 ## [Entrevista con la periodista cubanoamericana Olga Connor](https://baquiana.com/xix-107-108-julio-diciembre-2018-entrevista/)
 
 Baquiana · Entrevista
@@ -419,6 +491,14 @@ Baquiana · Entrevista
 Conversación de 2018 que proporciona un testimonio profesional de su trabajo y su formación.
 
 Fichas: [Connor, Olga](personas/WW-0010-olga-connor.md)
+
+## [Ernesto Lecuona](https://www.songhall.org/profiles/ernesto-lecuona)
+
+Songwriters Hall of Fame · Perfil institucional
+
+Recorre sus estudios, obras para cine, piano, escena y orquestas, su establecimiento en Tampa y el reconocimiento internacional.
+
+Fichas: [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 
 ## [Fallece el destacado pianista cubano Enrique Chía](https://www.diariolasamericas.com/cultura/fallece-el-destacado-pianista-cubano-enrique-chia-n5406983)
 
@@ -451,6 +531,22 @@ Federación de Periodistas del Perú · Obituario
 Informa datos de nacimiento y fallecimiento, según comunicado familiar.
 
 Fichas: [Montaner, Carlos Alberto](personas/WW-0012-carlos-alberto-montaner.md)
+
+## [Farres, Osvaldo (1902–1985)](https://www.musicanet.org/bdd/en/composer/29383/)
+
+Musica International · Registro de autor
+
+Identifica su fecha de fallecimiento y localidad de origen.
+
+Fichas: [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+
+## [GRAMMY Winner Bebo Valdés Dies](https://www.grammy.com/news/grammy-winner-bebo-vald-s-dies/)
+
+Recording Academy · Obituario / reconocimiento
+
+Recuerda su trabajo en Tropicana, su familia musical y sus distinciones Grammy.
+
+Fichas: [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
 
 ## [Grandes Leyendas Musicales](https://www.youtube.com/c/GrandesLeyendasMusicales)
 
@@ -524,6 +620,30 @@ Ofrece ensayos del autor y referencias a obras narrativas recientes.
 
 Fichas: [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
 
+## [Juan Pablo Torres](https://apoloybaco.com/jazz/juan-pablo-torres/)
+
+Apolo y Baco · Perfil y discografía
+
+Describe la trayectoria, los proyectos de descarga y las colaboraciones con músicos de jazz latino.
+
+Fichas: [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
+
+## [Juan Pablo Torres](https://entities.oclc.org/worldcat/entity/E39PBJf49bkP6x44BwpGPFBF8C.html)
+
+OCLC WorldCat Entities · Registro de autoridad
+
+Identifica al músico y enlaza entidades relacionadas con su producción.
+
+Fichas: [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
+
+## [Juan Pablo Torres, trombonista y compositor cubano](https://elpais.com/diario/2005/04/26/agenda/1114466407_850215.html)
+
+El País · Obituario / bibliografía
+
+Balance de su carrera desde la banda municipal de Puerto Padre, el trabajo en Cuba, exilio de 1992 y producción discográfica posterior.
+
+Fichas: [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
+
 ## [La bella cubana en la fotografía y la literatura del siglo XIX](https://events.miami.edu/event/la_bella_cubana_en_la_fotografia_y_la_literatura_del_siglo_xix)
 
 University of Miami (UM) · Presentación institucional
@@ -547,6 +667,46 @@ University of South Florida (USF) – Surco Sur · Artículo / repositorio
 Texto y biografía del autor con referencias a novelas, ensayos, revistas y su docencia en México.
 
 Fichas: [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
+
+## [La última noche que pasé contigo](https://catalogo.bnphu.gob.do/cgi-bin/koha/opac-detail.pl?biblionumber=863)
+
+Biblioteca Nacional Pedro Henríquez Ureña · Catálogo bibliotecario
+
+Registra la obra de memorias de 1987, editada por Cubanacán en Puerto Rico; incluye 468 páginas y retratos.
+
+Fichas: [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+
+## [La última noche que pasé contigo](https://books.google.com/books/about/La_%C3%BAltima_noche_que_pas%C3%A9_contigo.html?id=cWRaAAAAMAAJ)
+
+Google Books · Registro bibliográfico
+
+Entrada bibliográfica con términos y nombres del libro que ayudan a localizar información sobre radio, cabarés, músicos y teatro de Cuba.
+
+Fichas: [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
+
+## [Lágrimas negras](https://music.apple.com/us/album/l%C3%A1grimas-negras/1613993021)
+
+Apple Music · Álbum / escucha
+
+Registro comercial del álbum de Bebo Valdés y Diego El Cigala; acceso según condiciones de la plataforma.
+
+Fichas: [Valdés, Bebo](personas/WW-0024-bebo-valdes.md)
+
+## [Lecuona, Ernesto](https://archon.library.wmich.edu/agents/people/1932)
+
+Western Michigan University Libraries · Registro archivístico
+
+Relaciona su carrera con fondos de partituras vocales y su emigración a Estados Unidos.
+
+Fichas: [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
+
+## [Lecuona, Ernesto, 1896–1963](https://archives.lib.byu.edu/agents/people/15472)
+
+BYU Library – Special Collections · Registro de autoridad
+
+Identifica su formación y actividad profesional y permite localizar material en el archivo.
+
+Fichas: [Lecuona, Ernesto](personas/WW-0025-ernesto-lecuona.md)
 
 ## [Levitan, Aida T.](https://atom.library.miami.edu/aida-t-levitan)
 
@@ -604,6 +764,30 @@ Analiza la versión ampliada de la novela, cuyo marco recorre el final de la Rep
 
 Fichas: [Prats Sariol, José](personas/WW-0014-jose-prats-sariol.md)
 
+## [Meme Solís](https://ctda.miami.edu/creator/3276)
+
+University of Miami – Cuban Theater Digital Archive · Registro de autoridad / perfil
+
+Identifica obras teatrales, formación musical y carrera artística en Cuba, España y Estados Unidos.
+
+Fichas: [Solís, Meme](personas/WW-0021-meme-solis.md)
+
+## [Meme Solís, Premio Latino a la Trayectoria](https://premioslatino.es/meme-solis-premio-a-la-trayectoria/)
+
+Premios Latino · Perfil / reconocimiento
+
+Anuncio de reconocimiento a su trayectoria y referencia a su producción musical.
+
+Fichas: [Solís, Meme](personas/WW-0021-meme-solis.md)
+
+## [Meme Solís: No tenían fe en mí](https://hypermediamagazine.com/arte/musica/meme-solis-entrevista/)
+
+Hypermedia Magazine · Entrevista
+
+Testimonio directo sobre su infancia en Mayajigua y la historia de sus conjuntos vocales y la vida nocturna habanera.
+
+Fichas: [Solís, Meme](personas/WW-0021-meme-solis.md)
+
 ## [Morir de exilio: Lejos de Cuba](https://baquiana.com/xxvii-137-138-enero-junio-2026-noticia-2/)
 
 Baquiana · Reseña bibliográfica
@@ -611,6 +795,14 @@ Baquiana · Reseña bibliográfica
 Explica el proyecto de semblanzas biográficas y fotografías de cubanos fallecidos en el exilio; distingue la edición original de 2006.
 
 Fichas: [Aragón, Uva de](personas/WW-0005-uva-de-aragon.md)
+
+## [Muere Rolando Laserie, El Guapo de la Canción](https://latinamericanstudies.org/exile/laserie.htm)
+
+El Nuevo Herald (reproducción en Latin American Studies) · Obituario
+
+Artículo de Fernando Almanzar del 23 de noviembre de 1998 sobre la importancia de su música y su fallecimiento.
+
+Fichas: [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
 
 ## [Mujeres de la patria](https://bookshop.org/p/books/mujeres-de-la-patria-teresa-fernandez-soneira/bfa65be7bf08529b)
 
@@ -700,6 +892,22 @@ Registra el libro de postales de 2002 con una signatura física precisa.
 
 Fichas: [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 
+## [Osvaldo Farrés](https://directoriomusicacubana.com/?artista=osvaldo-farres)
+
+Directorio Música Cubana · Perfil biográfico
+
+Recorre su vida profesional y las canciones que alcanzaron difusión internacional.
+
+Fichas: [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+
+## [Osvaldo Farrés Papers (CHC5186)](https://atom.library.miami.edu/chc5186)
+
+University of Miami – Cuban Heritage Collection · Inventario archivístico
+
+Fondo de dos cajas con partituras, fotografías, recortes, distinciones y otros documentos de su actividad profesional (1940–1986).
+
+Fichas: [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+
 ## [Paquito D’Rivera Oral History Transcript](https://www.si.edu/media/NMAH/NMAH-AC0808_D_Rivera_Paquito_Transcript.pdf)
 
 Smithsonian Institution · Historia oral / texto
@@ -756,6 +964,14 @@ Permite identificar títulos y ediciones por ISBN; la búsqueda incluye también
 
 Fichas: [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 
+## [Renowned Cuban Trombonist Juan Pablo Torres Dies in Miami](https://worldmusiccentral.org/renowned-cuban-trombonist-juan-pablo-torres-dies-in-miami/)
+
+World Music Central · Obituario
+
+Noticia del fallecimiento y síntesis de su carrera y principales proyectos musicales.
+
+Fichas: [Torres, Juan Pablo](personas/WW-0023-juan-pablo-torres.md)
+
 ## [Resolution No. 2019-01](https://www.hialeahfl.gov/ArchiveCenter/ViewFile/Item/284#page=1)
 
 City of Hialeah · Documento oficial
@@ -772,6 +988,14 @@ Detalla puestos profesionales, servicio naval, asociaciones y proyectos musicale
 
 Fichas: [Cepero, Eloy G.](personas/WW-0002-eloy-g-cepero.md)
 
+## [Rhumbalero Sets Subsid for La Cleffer Farres](https://www.worldradiohistory.com/Archive-All-Music/Billboard/40s/1949/Billboard%201949-10-08.pdf#page=17)
+
+Billboard / World Radio History · Hemeroteca digital
+
+Noticia sobre su editorial musical y difusión de sus composiciones en Estados Unidos en 1949.
+
+Fichas: [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+
 ## [Roberto Torres, compositor, cantante y productor cubano](https://libreonline.com/roberto-torres-compositor-cantante-y-productor-cubano/)
 
 Libre Online · Perfil biográfico
@@ -780,6 +1004,30 @@ Testimonios sobre su formación musical y actividad inicial en la isla.
 
 Fichas: [Torres, Roberto](personas/WW-0018-roberto-torres.md)
 
+## [Rolando Laserie Papers (CHC5123)](https://atom.library.miami.edu/chc5123)
+
+University of Miami – Cuban Heritage Collection · Inventario archivístico
+
+Fondo de cuatro cajas con fotografías, correspondencia, programas y recortes. Ofrece descripción de su trayectoria y enlaces al inventario y a materiales digitalizados.
+
+Fichas: [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
+
+## [Rolando Laserie Papers: materiales digitalizados](https://digitalcollections.library.miami.edu/digital/collection/chc5123)
+
+University of Miami Libraries · Colección digital
+
+Acceso a una selección digitalizada de los documentos de Laserie, desde el inventario institucional.
+
+Fichas: [Laserie, Rolando](personas/WW-0026-rolando-laserie.md)
+
+## [Southern-Peer Staff Fetes Farres](https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/50s/1953/CB-1953-01-17.pdf#page=10)
+
+The Cash Box / World Radio History · Hemeroteca digital
+
+Noticia contemporánea sobre su actividad como compositor y acuerdos profesionales en Nueva York en 1953.
+
+Fichas: [Farrés, Osvaldo](personas/WW-0022-osvaldo-farres.md)
+
 ## [Teresa Fernández Soneira](https://www.miamibookfaironline.com/organizer/teresa-fernandez-soneira/)
 
 Miami Book Fair Online · Perfil institucional
@@ -787,6 +1035,14 @@ Miami Book Fair Online · Perfil institucional
 Recoge su trayectoria historiográfica, formación, publicaciones periódicas y participación en eventos culturales.
 
 Fichas: [Fernández Soneira, Teresa](personas/WW-0004-teresa-fernandez-soneira.md)
+
+## [The ASCAP Biographical Dictionary of Composers (1966), p. 132](https://www.worldradiohistory.com/Archive-All-Music/ASCAP/ASCAP-Biographical-Dictionary-1966.pdf#page=140)
+
+ASCAP / World Radio History · Registro biográfico contemporáneo
+
+Identifica a Roberto Collazo Peña y documenta su nacimiento, afiliación a ASCAP en 1952 y canciones.
+
+Fichas: [Collazo, Bobby](personas/WW-0027-bobby-collazo.md)
 
 ## [The Díaz-Ayala Cuban and Latin American Popular Music Collection](https://latinpop.fiu.edu/)
 
