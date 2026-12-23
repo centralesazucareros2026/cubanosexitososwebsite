@@ -9,6 +9,4 @@ articulos_ids:
 
 # Eloy Genaro Merino y Brito
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Luis Enrique, Alberto y Eloy Genaro Merino y Brito](../articulos/ti-19130426-010-luis-enrique-alberto-y-eloy-genaro-merino-y-brito.md) — 1913-04-26, PDF 10 (retrato)
+- [Luis Enrique, Alberto y Eloy Genaro Merino y Brito](../articulos/ti-19130426-010-luis-enrique-alberto-y-eloy-genaro-merino-y-brito.md) — Tampa Ilustrado, 1913-04-26, PDF 10 (retrato)

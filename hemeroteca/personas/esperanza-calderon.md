@@ -9,6 +9,4 @@ articulos_ids:
 
 # Esperanza Calderón
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [La simpática niña Esperanza Calderón](../articulos/ti-19130417-012-la-simpatica-nina-esperanza-calderon.md) — 1913-04-17, PDF 11 (retrato)
+- [La simpática niña Esperanza Calderón](../articulos/ti-19130417-012-la-simpatica-nina-esperanza-calderon.md) — Tampa Ilustrado, 1913-04-17, PDF 11 (retrato)

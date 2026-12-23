@@ -1,0 +1,12 @@
+---
+id: carmen-gonzalez
+nombre: Carmen González
+tipo: nombre indizado
+estado: identidad, nacionalidad y fechas por verificar
+articulos_ids:
+- ti-19130118-018
+---
+
+# Carmen González
+
+- [Crónica. Otro más.](../articulos/ti-19130118-018-cronica-otro-mas.md) — Tampa Ilustrado, 1913-01-18, PDF 13 (noticia)

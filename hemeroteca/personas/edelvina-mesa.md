@@ -9,6 +9,4 @@ articulos_ids:
 
 # Edelvina Mesa
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Niña Edelvina Mesa](../articulos/ti-19130407-018-nina-edelvina-mesa.md) — 1913-04-07, PDF 11 (retrato)
+- [Niña Edelvina Mesa](../articulos/ti-19130407-018-nina-edelvina-mesa.md) — Tampa Ilustrado, 1913-04-07, PDF 11 (retrato)

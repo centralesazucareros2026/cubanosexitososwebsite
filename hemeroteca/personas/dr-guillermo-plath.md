@@ -9,6 +9,4 @@ articulos_ids:
 
 # Dr. Guillermo Plath
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Cartas de un Médico. Una joven madre.](../articulos/ti-19130426-004-cartas-de-un-medico-una-joven-madre.md) — 1913-04-26, PDF 6, 7 (artículo)
+- [Cartas de un Médico. Una joven madre.](../articulos/ti-19130426-004-cartas-de-un-medico-una-joven-madre.md) — Tampa Ilustrado, 1913-04-26, PDF 6, 7 (artículo)

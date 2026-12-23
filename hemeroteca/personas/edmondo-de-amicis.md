@@ -9,6 +9,4 @@ articulos_ids:
 
 # Edmondo de Amicis
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Lolita Fuente.](../articulos/ti-19130430-009-lolita-fuente.md) — 1913-04-30, PDF 8 (perfil)
+- [Lolita Fuente.](../articulos/ti-19130430-009-lolita-fuente.md) — Tampa Ilustrado, 1913-04-30, PDF 8 (perfil)
