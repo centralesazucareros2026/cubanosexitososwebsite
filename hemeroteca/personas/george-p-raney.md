@@ -9,6 +9,4 @@ articulos_ids:
 
 # George P. Raney
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Centro Español.](../articulos/ti-19130407-008-centro-espanol.md) — 1913-04-07, PDF 7, 8 (crónica)
+- [Centro Español.](../articulos/ti-19130407-008-centro-espanol.md) — Tampa Ilustrado, 1913-04-07, PDF 7, 8 (crónica)

@@ -9,6 +9,4 @@ articulos_ids:
 
 # J. A. López
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [La fiesta del Centro Asturiano.](../articulos/ti-19130426-008-la-fiesta-del-centro-asturiano.md) — 1913-04-26, PDF 8 (crónica)
+- [La fiesta del Centro Asturiano.](../articulos/ti-19130426-008-la-fiesta-del-centro-asturiano.md) — Tampa Ilustrado, 1913-04-26, PDF 8 (crónica)

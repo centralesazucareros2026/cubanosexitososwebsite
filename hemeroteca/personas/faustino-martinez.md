@@ -9,6 +9,4 @@ articulos_ids:
 
 # Faustino Martínez
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Mi madre.](../articulos/ti-19130430-011-mi-madre.md) — 1913-04-30, PDF 10 (poesía)
+- [Mi madre.](../articulos/ti-19130430-011-mi-madre.md) — Tampa Ilustrado, 1913-04-30, PDF 10 (poesía)

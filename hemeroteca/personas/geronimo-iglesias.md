@@ -9,6 +9,4 @@ articulos_ids:
 
 # Gerónimo Iglesias
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Ecos de New York.](../articulos/ti-19130407-003-ecos-de-new-york.md) — 1913-04-07, PDF 5, 6 (crónica)
+- [Ecos de New York.](../articulos/ti-19130407-003-ecos-de-new-york.md) — Tampa Ilustrado, 1913-04-07, PDF 5, 6 (crónica)

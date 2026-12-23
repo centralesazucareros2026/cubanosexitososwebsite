@@ -9,6 +9,4 @@ articulos_ids:
 
 # Joaquín Abati
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Sans Souci: El drama y la comedia](../articulos/ti-19121207-015-sans-souci-el-drama-y-la-comedia.md) — 1912-12-07, PDF 11, 12 (crónica)
+- [Sans Souci: El drama y la comedia](../articulos/ti-19121207-015-sans-souci-el-drama-y-la-comedia.md) — Tampa Ilustrado, 1912-12-07, PDF 11, 12 (crónica)

@@ -1,0 +1,90 @@
+---
+id: jean-baptiste-say
+nombre: Jean-Baptiste Say
+tipo: nombre indizado
+estado: identidad, nacionalidad y fechas por verificar
+articulos_ids:
+- rgep-1835-12-t03-003
+- rgep-1835-12-t03-004
+- rgep-1835-12-t03-005
+- rgep-1835-12-t03-012
+- rgep-1835-12-t03-013
+- rgep-1835-12-t03-014
+- rgep-1835-12-t03-016
+- rgep-1835-12-t03-023
+- rgep-1835-12-t03-033
+- rgep-1835-12-t03-040
+- rgep-1835-12-t03-049
+- rgep-1835-12-t03-051
+- rgep-1835-12-t03-078
+- rgep-1835-12-t03-080
+- rgep-1835-10-t02-024
+- rgep-1835-10-t02-028
+- rgep-1835-10-t02-030
+- rgep-1835-10-t02-031
+- rgep-1835-10-t02-049
+- rgep-1835-10-t02-055
+- rgep-1835-10-t02-056
+- rgep-1835-10-t02-061
+- rgep-1835-10-t02-095
+- rgep-1835-10-t02-101
+- rgep-1835-10-t02-105
+- rgep-1835-08-t01-003
+- rgep-1835-08-t01-005
+- rgep-1835-08-t01-011
+- rgep-1835-08-t01-021
+- rgep-1835-08-t01-042
+- rgep-1835-08-t01-062
+- rgep-1835-08-t01-070
+- rgep-1835-08-t01-073
+- rgep-1835-08-t01-074
+- rgep-1835-08-t01-079
+- rgep-1835-08-t01-085
+- rgep-1835-08-t01-086
+- rgep-1835-08-t01-089
+- rgep-1835-08-t01-092
+- rgep-1835-08-t01-095
+---
+
+# Jean-Baptiste Say
+
+- [Índole del consumo](../articulos/rgep-1835-12-t03-003-indole-del-consumo.md) — Revista General de la Economía Política, 1835-12, PDF 9, 10 (capítulo)
+- [Objetos económicos sujetos a consumo](../articulos/rgep-1835-12-t03-004-objetos-economicos-sujetos-a-consumo.md) — Revista General de la Economía Política, 1835-12, PDF 10, 11, 12, 13, 14 (capítulo)
+- [Duración y extensión de los consumos](../articulos/rgep-1835-12-t03-005-duracion-y-extension-de-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 14, 15, 16, 17 (capítulo)
+- [Opiniones diversas sobre los consumos comprendidos bajo la denominación de lujo](../articulos/rgep-1835-12-t03-012-opiniones-diversas-sobre-los-consumos-comprendidos-bajo-la-denominacion-de-lujo.md) — Revista General de la Economía Política, 1835-12, PDF 37, 38, 39, 40 (capítulo)
+- [Puntos de comparación del consumo con la sociedad](../articulos/rgep-1835-12-t03-013-puntos-de-comparacion-del-consumo-con-la-sociedad.md) — Revista General de la Economía Política, 1835-12, PDF 41, 42, 43, 44 (capítulo)
+- [Objeciones contra los consumos](../articulos/rgep-1835-12-t03-014-objeciones-contra-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 45, 46 (capítulo)
+- [Objeciones de Say contra los consumos](../articulos/rgep-1835-12-t03-016-objeciones-de-say-contra-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 50, 51, 52, 53, 54, 55 (capítulo)
+- [Objeciones de varios economistas](../articulos/rgep-1835-12-t03-023-objeciones-de-varios-economistas.md) — Revista General de la Economía Política, 1835-12, PDF 68, 69, 70, 71 (capítulo)
+- [Objeciones contra la acción gubernativa sobre los consumos](../articulos/rgep-1835-12-t03-033-objeciones-contra-la-accion-gubernativa-sobre-los-consumos.md) — Revista General de la Economía Política, 1835-12, PDF 95, 96, 97, 98, 99, 100, 101 (capítulo)
+- [Siguen las objeciones contra el lujo](../articulos/rgep-1835-12-t03-040-siguen-las-objeciones-contra-el-lujo.md) — Revista General de la Economía Política, 1835-12, PDF 115, 116, 117, 118, 119 (capítulo)
+- [Definición de los consumos públicos](../articulos/rgep-1835-12-t03-049-definicion-de-los-consumos-publicos.md) — Revista General de la Economía Política, 1835-12, PDF 148, 149 (capítulo)
+- [Cualidades de las contribuciones y sus divisiones](../articulos/rgep-1835-12-t03-051-cualidades-de-las-contribuciones-y-sus-divisiones.md) — Revista General de la Economía Política, 1835-12, PDF 151, 152 (capítulo)
+- [Continuación de la discusión sobre aduanas](../articulos/rgep-1835-12-t03-078-continuacion-de-la-discusion-sobre-aduanas.md) — Revista General de la Economía Política, 1835-12, PDF 239, 240, 241, 242, 243 (capítulo)
+- [Continuación de los ramos que constituyen las contribuciones indirectas](../articulos/rgep-1835-12-t03-080-continuacion-de-los-ramos-que-constituyen-las-contribuciones-indirectas.md) — Revista General de la Economía Política, 1835-12, PDF 249, 250, 251, 252, 253, 254, 255, 256, 257, 258 (capítulo)
+- [Influencia de las mercaderías en los precios](../articulos/rgep-1835-10-t02-024-influencia-de-las-mercaderias-en-los-precios.md) — Revista General de la Economía Política, 1835-10, PDF 70, 71, 72 (capítulo)
+- [Causas que favorecen los precios](../articulos/rgep-1835-10-t02-028-causas-que-favorecen-los-precios.md) — Revista General de la Economía Política, 1835-10, PDF 81, 82, 83 (capítulo)
+- [Alteraciones relativas y nominales de los precios](../articulos/rgep-1835-10-t02-030-alteraciones-relativas-y-nominales-de-los-precios.md) — Revista General de la Economía Política, 1835-10, PDF 86, 87, 88 (capítulo)
+- [Medida de los precios](../articulos/rgep-1835-10-t02-031-medida-de-los-precios.md) — Revista General de la Economía Política, 1835-10, PDF 89, 90, 91, 92 (capítulo)
+- [Interés de los capitales](../articulos/rgep-1835-10-t02-049-interes-de-los-capitales.md) — Revista General de la Economía Política, 1835-10, PDF 135, 136, 137 (capítulo)
+- [Inoportunas declamaciones contra el préstamo a interés](../articulos/rgep-1835-10-t02-055-inoportunas-declamaciones-contra-el-prestamo-a-interes.md) — Revista General de la Economía Política, 1835-10, PDF 145, 146 (capítulo)
+- [Indicación de los modos de ejecutar los trabajos](../articulos/rgep-1835-10-t02-056-indicacion-de-los-modos-de-ejecutar-los-trabajos.md) — Revista General de la Economía Política, 1835-10, PDF 147, 148, 149, 150 (capítulo)
+- [Ejecución de los trabajos](../articulos/rgep-1835-10-t02-061-ejecucion-de-los-trabajos.md) — Revista General de la Economía Política, 1835-10, PDF 159, 160, 161, 162 (capítulo)
+- [Libertad de importación](../articulos/rgep-1835-10-t02-095-libertad-de-importacion.md) — Revista General de la Economía Política, 1835-10, PDF 232, 233, 234 (capítulo)
+- [Discusión sobre el sistema de impuestos](../articulos/rgep-1835-10-t02-101-discusion-sobre-el-sistema-de-impuestos.md) — Revista General de la Economía Política, 1835-10, PDF 249, 250, 251, 252 (capítulo)
+- [De la gratificación en otras mercaderías](../articulos/rgep-1835-10-t02-105-de-la-gratificacion-en-otras-mercaderias.md) — Revista General de la Economía Política, 1835-10, PDF 261, 262 (capítulo)
+- [Prólogo](../articulos/rgep-1835-08-t01-003-prologo.md) — Revista General de la Economía Política, 1835-08, PDF 10, 11, 12, 13, 14, 15 (prólogo)
+- [Definición y división de la riqueza](../articulos/rgep-1835-08-t01-005-definicion-y-division-de-la-riqueza.md) — Revista General de la Economía Política, 1835-08, PDF 56, 57 (capítulo)
+- [Formación de capitales](../articulos/rgep-1835-08-t01-011-formacion-de-capitales.md) — Revista General de la Economía Política, 1835-08, PDF 69, 70, 71, 72, 73 (capítulo)
+- [Objeciones [lección 4, capítulo 4]](../articulos/rgep-1835-08-t01-021-objeciones-leccion-4-capitulo-4.md) — Revista General de la Economía Política, 1835-08, PDF 87, 88, 89 (capítulo)
+- [Cuestiones sobre la moneda](../articulos/rgep-1835-08-t01-042-cuestiones-sobre-la-moneda.md) — Revista General de la Economía Política, 1835-08, PDF 134, 135, 136, 137, 138, 139 (capítulo)
+- [Derecho de propiedad](../articulos/rgep-1835-08-t01-062-derecho-de-propiedad.md) — Revista General de la Economía Política, 1835-08, PDF 185, 186, 187, 188 (capítulo)
+- [Los trabajos del militar son productivos](../articulos/rgep-1835-08-t01-070-los-trabajos-del-militar-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 200, 201 (capítulo)
+- [Los trabajos de los profesores de moral, ciencias y artes, son productivos](../articulos/rgep-1835-08-t01-073-los-trabajos-de-los-profesores-de-moral-ciencias-y-artes-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 203, 204 (capítulo)
+- [Los trabajos de los funcionarios y empleados públicos son productivos](../articulos/rgep-1835-08-t01-074-los-trabajos-de-los-funcionarios-y-empleados-publicos-son-productivos.md) — Revista General de la Economía Política, 1835-08, PDF 204, 205 (capítulo)
+- [Obstáculos en que tropieza el hombre por falta de voluntad](../articulos/rgep-1835-08-t01-079-obstaculos-en-que-tropieza-el-hombre-por-falta-de-voluntad.md) — Revista General de la Economía Política, 1835-08, PDF 213, 214, 215, 216, 217 (capítulo)
+- [Modo de corregir los inconvenientes que se ofrecen a la proteccion del gobierno](../articulos/rgep-1835-08-t01-085-modo-de-corregir-los-inconvenientes-que-se-ofrecen-a-la-proteccion-del-gobierno.md) — Revista General de la Economía Política, 1835-08, PDF 240, 241, 242 (capítulo)
+- [De los privilegios](../articulos/rgep-1835-08-t01-086-de-los-privilegios.md) — Revista General de la Economía Política, 1835-08, PDF 243, 244, 245 (capítulo)
+- [Inconvenientes de dichas compañías](../articulos/rgep-1835-08-t01-089-inconvenientes-de-dichas-companias.md) — Revista General de la Economía Política, 1835-08, PDF 249, 250 (capítulo)
+- [De los límites que deben ponerse a la libertad del comercio](../articulos/rgep-1835-08-t01-092-de-los-limites-que-deben-ponerse-a-la-libertad-del-comercio.md) — Revista General de la Economía Política, 1835-08, PDF 255, 256, 257, 258, 259 (capítulo)
+- [De los gremios](../articulos/rgep-1835-08-t01-095-de-los-gremios.md) — Revista General de la Economía Política, 1835-08, PDF 269, 270 (capítulo)
