@@ -48,3 +48,7 @@ Personalidades, títulos, autores/responsables, materias, instituciones y lugare
 5. Enriquecer y corregir posteriormente sin modificar los identificadores asignados. No replicar los artículos originales ni utilizar imágenes sin derechos comprobados.
 
 El índice público y el JSON comparten un único conjunto de fichas. No constituyen un catálogo de existencias en tiempo real.
+
+## Ficha nominal provisional
+
+Durante la captura de nombres puede crearse una ficha con `id`, `nombre`, `entrada` y `estado: pendiente`. No completar campos biográficos, materias, profesiones ni fuentes hasta investigar. Es una excepción temporal a los campos exigidos para una ficha documentada. El buscador permite localizarla por nombre o apellido y muestra que está pendiente. Al investigar se conserva el ID y se aplica el estándar completo.

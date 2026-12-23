@@ -89,6 +89,18 @@
       ]
     },
     {
+      "id": "WW-0067",
+      "nombre": "Eduardo Aguirre",
+      "entrada": "Aguirre, Eduardo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0068",
+      "nombre": "Raul Sr. Alarcon",
+      "entrada": "Alarcon, Raul Sr.",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0048",
       "nombre": "Álvaro Alba",
       "entrada": "Alba, Álvaro",
@@ -187,6 +199,132 @@
           "anio": "2012"
         }
       ]
+    },
+    {
+      "id": "WW-0069",
+      "nombre": "Fernando Albuerne",
+      "entrada": "Albuerne, Fernando",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0070",
+      "nombre": "Xiomara Alfaro",
+      "entrada": "Alfaro, Xiomara",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0071",
+      "nombre": "Eduardo C. Alfonso",
+      "entrada": "Alfonso, Eduardo C.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0072",
+      "nombre": "Aric Almirola",
+      "entrada": "Almirola, Aric",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0073",
+      "nombre": "Alfredo Alonso",
+      "entrada": "Alonso, Alfredo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0074",
+      "nombre": "Kiko Alonso",
+      "entrada": "Alonso, Kiko",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0075",
+      "nombre": "María Alonso",
+      "entrada": "Alonso, María",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0076",
+      "nombre": "María Conchita Alonso",
+      "entrada": "Alonso, María Conchita",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0077",
+      "nombre": "Cecilia Altonaga",
+      "entrada": "Altonaga, Cecilia",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0078",
+      "nombre": "Guillermo Alvarez Guedes",
+      "entrada": "Alvarez Guedes, Guillermo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0079",
+      "nombre": "Cesar L. Alvarez",
+      "entrada": "Alvarez, Cesar L.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0080",
+      "nombre": "Luis Walter Alvarez",
+      "entrada": "Alvarez, Luis Walter",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0081",
+      "nombre": "Maximo Alvarez",
+      "entrada": "Alvarez, Maximo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0082",
+      "nombre": "Ralph Alvarez",
+      "entrada": "Alvarez, Ralph",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0128",
+      "nombre": "Tony Alvarez",
+      "entrada": "Alvarez, Tony",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0083",
+      "nombre": "Manuel Alzugaray",
+      "entrada": "Alzugaray, Manuel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0084",
+      "nombre": "Blanquita Amaro",
+      "entrada": "Amaro, Blanquita",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0085",
+      "nombre": "Eillen Andrade",
+      "entrada": "Andrade, Eillen",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0086",
+      "nombre": "Francisco Angones",
+      "entrada": "Angones, Francisco",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0087",
+      "nombre": "Martin Añorga",
+      "entrada": "Añorga, Martin",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0088",
+      "nombre": "Manuel III Anton",
+      "entrada": "Anton, Manuel III",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0005",
@@ -336,6 +474,42 @@
       ]
     },
     {
+      "id": "WW-0089",
+      "nombre": "Carlos Arboleya",
+      "entrada": "Arboleya, Carlos",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0090",
+      "nombre": "Reinaldo Arenas",
+      "entrada": "Arenas, Reinaldo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0091",
+      "nombre": "Jonathan Paul “JP” Arencibia",
+      "entrada": "Arencibia, Jonathan Paul “JP”",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0092",
+      "nombre": "Tony Argiz",
+      "entrada": "Argiz, Tony",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0093",
+      "nombre": "Desi Arnaz",
+      "entrada": "Arnaz, Desi",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0094",
+      "nombre": "Bryan Avila",
+      "entrada": "Avila, Bryan",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0049",
       "nombre": "José Azel",
       "entrada": "Azel, José",
@@ -411,6 +585,90 @@
           "tipo": "Libro"
         }
       ]
+    },
+    {
+      "id": "WW-0095",
+      "nombre": "Facundo L. Bacardi",
+      "entrada": "Bacardi, Facundo L.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0096",
+      "nombre": "Liz Balmaseda",
+      "entrada": "Balmaseda, Liz",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0097",
+      "nombre": "Bruno Barreiro",
+      "entrada": "Barreiro, Bruno",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0098",
+      "nombre": "Suzy Batlle",
+      "entrada": "Batlle, Suzy",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0099",
+      "nombre": "Steven Bauer",
+      "entrada": "Bauer, Steven",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0100",
+      "nombre": "Mario Bauzá",
+      "entrada": "Bauzá, Mario",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0101",
+      "nombre": "Virgilio Beato",
+      "entrada": "Beato, Virgilio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0102",
+      "nombre": "Fred Berens",
+      "entrada": "Berens, Fred",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0103",
+      "nombre": "Cundo Bermudez",
+      "entrada": "Bermudez, Cundo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0104",
+      "nombre": "Esteban L. Jr. Bobo",
+      "entrada": "Bobo, Esteban L. Jr.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0105",
+      "nombre": "Jorge Bolet",
+      "entrada": "Bolet, Jorge",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0106",
+      "nombre": "Luis Botifoll",
+      "entrada": "Botifoll, Luis",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0107",
+      "nombre": "Eduardo Boza Masvidal",
+      "entrada": "Boza Masvidal, Eduardo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0108",
+      "nombre": "Fernando Bujones",
+      "entrada": "Bujones, Fernando",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0050",
@@ -517,6 +775,18 @@
           "tipo": "Libro"
         }
       ]
+    },
+    {
+      "id": "WW-0109",
+      "nombre": "Diana Campoamor",
+      "entrada": "Campoamor, Diana",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0110",
+      "nombre": "Maria Pilar Canals Barrera",
+      "entrada": "Canals Barrera, Maria Pilar",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0038",
@@ -635,6 +905,66 @@
       ]
     },
     {
+      "id": "WW-0111",
+      "nombre": "Jason Canela",
+      "entrada": "Canela, Jason",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0112",
+      "nombre": "Jencarlos Canela",
+      "entrada": "Canela, Jencarlos",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0113",
+      "nombre": "Jose Canseco",
+      "entrada": "Canseco, Jose",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0114",
+      "nombre": "Raoul G. III Cantero",
+      "entrada": "Cantero, Raoul G. III",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0115",
+      "nombre": "José Raúl Capablanca",
+      "entrada": "Capablanca, José Raúl",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0116",
+      "nombre": "Manuel Carbonell",
+      "entrada": "Carbonell, Manuel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0117",
+      "nombre": "Néstor T. Carbonell",
+      "entrada": "Carbonell, Néstor T.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0118",
+      "nombre": "Alberto Cardenas",
+      "entrada": "Cardenas, Alberto",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0119",
+      "nombre": "Joe Cardona",
+      "entrada": "Cardona, Joe",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0120",
+      "nombre": "Michael Carricarte",
+      "entrada": "Carricarte, Michael",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0051",
       "nombre": "Jorge Castellanos Taquechel",
       "entrada": "Castellanos Taquechel, Jorge",
@@ -749,6 +1079,18 @@
       ]
     },
     {
+      "id": "WW-0121",
+      "nombre": "Agustin Castellanos",
+      "entrada": "Castellanos, Agustin",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0122",
+      "nombre": "Susie V. Castillo",
+      "entrada": "Castillo, Susie V.",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0052",
       "nombre": "Ana Mari Cauce",
       "entrada": "Cauce, Ana Mari",
@@ -821,6 +1163,12 @@
         "Docencia en University of Washington desde 1986.",
         "Designada presidenta en 2015."
       ]
+    },
+    {
+      "id": "WW-0123",
+      "nombre": "Paul L. Cejas",
+      "entrada": "Cejas, Paul L.",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0002",
@@ -1282,6 +1630,12 @@
       ]
     },
     {
+      "id": "WW-0124",
+      "nombre": "Daína Chaviano",
+      "entrada": "Chaviano, Daína",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0003",
       "nombre": "Enrique Chía",
       "entrada": "Chía, Enrique",
@@ -1408,6 +1762,24 @@
         }
       ],
       "nota": "El obituario familiar indica fallecimiento el 16 de diciembre de 2026. Una noticia periodística lo sitúa en la noche del día 15; se adopta la fecha de la familia."
+    },
+    {
+      "id": "WW-0125",
+      "nombre": "Angie Chirino",
+      "entrada": "Chirino, Angie",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0126",
+      "nombre": "Willy Chirino",
+      "entrada": "Chirino, Willy",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0127",
+      "nombre": "Olga Chorens",
+      "entrada": "Chorens, Olga",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0030",
@@ -1567,6 +1939,18 @@
           "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Apéndice IV, página inicial 734. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
+    },
+    {
+      "id": "WW-0129",
+      "nombre": "Mauricio Claver Carone",
+      "entrada": "Claver Carone, Mauricio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0130",
+      "nombre": "Armando Codina",
+      "entrada": "Codina, Armando",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0027",
@@ -1818,6 +2202,42 @@
       ]
     },
     {
+      "id": "WW-0131",
+      "nombre": "Celia Cruz",
+      "entrada": "Cruz, Celia",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0132",
+      "nombre": "Emilio Cruz",
+      "entrada": "Cruz, Emilio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0133",
+      "nombre": "Nilo Cruz",
+      "entrada": "Cruz, Nilo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0134",
+      "nombre": "Ted Cruz",
+      "entrada": "Cruz, Ted",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0135",
+      "nombre": "Angel Cuadra",
+      "entrada": "Cuadra, Angel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0136",
+      "nombre": "Mike Cuellar",
+      "entrada": "Cuellar, Mike",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0011",
       "nombre": "Emilio Cueto",
       "entrada": "Cueto, Emilio",
@@ -1943,6 +2363,12 @@
       ]
     },
     {
+      "id": "WW-0137",
+      "nombre": "Xavier Cugat",
+      "entrada": "Cugat, Xavier",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0044",
       "nombre": "Carlos Curbelo",
       "entrada": "Curbelo, Carlos",
@@ -2046,6 +2472,18 @@
           "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 38, página inicial 656. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
+    },
+    {
+      "id": "WW-0138",
+      "nombre": "Albert Cutié",
+      "entrada": "Cutié, Albert",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0139",
+      "nombre": "Manuel Jorge Cutillas",
+      "entrada": "Cutillas, Manuel Jorge",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0019",
@@ -2168,6 +2606,144 @@
       ],
       "emigracion": "1981; posteriormente Estados Unidos",
       "nota": "Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Cubanas: Paquito de Rivera» — estreno programado para 2027-01-14. Enlace directo pendiente."
+    },
+    {
+      "id": "WW-0140",
+      "nombre": "Sammy Jr. Davis",
+      "entrada": "Davis, Sammy Jr.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0141",
+      "nombre": "Carlos De La Cruz",
+      "entrada": "De La Cruz, Carlos",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0142",
+      "nombre": "Aurelio de la Vega",
+      "entrada": "de la Vega, Aurelio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0143",
+      "nombre": "Ralph De La Vega",
+      "entrada": "De La Vega, Ralph",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0144",
+      "nombre": "Alvaro De Molina",
+      "entrada": "De Molina, Alvaro",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0145",
+      "nombre": "Raul De Molina",
+      "entrada": "De Molina, Raul",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0146",
+      "nombre": "Lorenzo Ignacio De Toro",
+      "entrada": "De Toro, Lorenzo Ignacio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0147",
+      "nombre": "Alfred Maurice De Zayas",
+      "entrada": "De Zayas, Alfred Maurice",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0148",
+      "nombre": "Juan Angel Del Regato",
+      "entrada": "Del Regato, Juan Angel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0149",
+      "nombre": "Frank J. Del Rio",
+      "entrada": "Del Rio, Frank J.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0150",
+      "nombre": "José Manuel Delgado",
+      "entrada": "Delgado, José Manuel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0151",
+      "nombre": "Orestes Destrade",
+      "entrada": "Destrade, Orestes",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0152",
+      "nombre": "Miguel Diaz de la Portilla",
+      "entrada": "Diaz de la Portilla, Miguel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0153",
+      "nombre": "Daniel Diaz Leyva",
+      "entrada": "Diaz Leyva, Daniel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0154",
+      "nombre": "Remedios Díaz Oliver",
+      "entrada": "Díaz Oliver, Remedios",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0155",
+      "nombre": "Carlos E. Díaz Rosillo",
+      "entrada": "Díaz Rosillo, Carlos E.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0158",
+      "nombre": "Cameron Diaz",
+      "entrada": "Diaz, Cameron",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0159",
+      "nombre": "Jose Felix Diaz",
+      "entrada": "Diaz, Jose Felix",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0160",
+      "nombre": "Jose Pepe Diaz",
+      "entrada": "Diaz, Jose Pepe",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0162",
+      "nombre": "Manny A. Diaz",
+      "entrada": "Diaz, Manny A.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0161",
+      "nombre": "Manny Jr. Diaz",
+      "entrada": "Diaz, Manny Jr.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0163",
+      "nombre": "Miguel H. Diaz",
+      "entrada": "Diaz, Miguel H.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0164",
+      "nombre": "Nils J. Diaz",
+      "entrada": "Diaz, Nils J.",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0001",
@@ -2330,6 +2906,18 @@
       ]
     },
     {
+      "id": "WW-0156",
+      "nombre": "Lincoln Díaz-Balart",
+      "entrada": "Díaz-Balart, Lincoln",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0157",
+      "nombre": "Mario Diaz-Balart",
+      "entrada": "Diaz-Balart, Mario",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0053",
       "nombre": "Jorge I. Domínguez",
       "entrada": "Domínguez, Jorge I.",
@@ -2409,6 +2997,12 @@
         "Director del Weatherhead Center for International Affairs, 1996–2006.",
         "Vicerrector de asuntos internacionales, Harvard University, 2006–2015."
       ]
+    },
+    {
+      "id": "WW-0165",
+      "nombre": "Nicholas X. Duran",
+      "entrada": "Duran, Nicholas X.",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0054",
@@ -2525,6 +3119,66 @@
       ]
     },
     {
+      "id": "WW-0167",
+      "nombre": "Enrique Encinosa",
+      "entrada": "Encinosa, Enrique",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0168",
+      "nombre": "Raul Esparza",
+      "entrada": "Esparza, Raul",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0169",
+      "nombre": "Emilio Estefan",
+      "entrada": "Estefan, Emilio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0170",
+      "nombre": "Gloria Estefan",
+      "entrada": "Estefan, Gloria",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0171",
+      "nombre": "Lili Estefan",
+      "entrada": "Estefan, Lili",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0172",
+      "nombre": "Felipe de Jesus Estevez",
+      "entrada": "Estevez, Felipe de Jesus",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0173",
+      "nombre": "Nicolás Estrella",
+      "entrada": "Estrella, Nicolás",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0174",
+      "nombre": "Enrique C. Falla",
+      "entrada": "Falla, Enrique C.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0175",
+      "nombre": "Alfonso Fanjul",
+      "entrada": "Fanjul, Alfonso",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0176",
+      "nombre": "Jose Fanjul",
+      "entrada": "Fanjul, Jose",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0022",
       "nombre": "Osvaldo Farrés",
       "entrada": "Farrés, Osvaldo",
@@ -2634,6 +3288,24 @@
           "tipo": "Bolero"
         }
       ]
+    },
+    {
+      "id": "WW-0177",
+      "nombre": "George Feldenkreis",
+      "entrada": "Feldenkreis, George",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0178",
+      "nombre": "Marcell Felipe",
+      "entrada": "Felipe, Marcell",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0179",
+      "nombre": "Katherine Fernandez Rundle",
+      "entrada": "Fernandez Rundle, Katherine",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0004",
@@ -2773,6 +3445,90 @@
       ]
     },
     {
+      "id": "WW-0180",
+      "nombre": "Jose Fernandez",
+      "entrada": "Fernandez, Jose",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0181",
+      "nombre": "Mike Fernandez",
+      "entrada": "Fernandez, Mike",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0182",
+      "nombre": "Alex Ferrer",
+      "entrada": "Ferrer, Alex",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0183",
+      "nombre": "Mel Ferrer",
+      "entrada": "Ferrer, Mel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0184",
+      "nombre": "Carlos Juan Finlay",
+      "entrada": "Finlay, Carlos Juan",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0185",
+      "nombre": "Anitere Flores",
+      "entrada": "Flores, Anitere",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0186",
+      "nombre": "Martha Flores",
+      "entrada": "Flores, Martha",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0187",
+      "nombre": "Tony Fossas",
+      "entrada": "Fossas, Tony",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0188",
+      "nombre": "Leo Frade",
+      "entrada": "Frade, Leo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0189",
+      "nombre": "Daisy Fuentes",
+      "entrada": "Fuentes, Daisy",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0190",
+      "nombre": "Tomás García Fusté",
+      "entrada": "García Fusté, Tomás",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0191",
+      "nombre": "Andy Garcia",
+      "entrada": "Garcia, Andy",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0192",
+      "nombre": "JoAnna Garcia",
+      "entrada": "Garcia, JoAnna",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0193",
+      "nombre": "Pedro J. Garcia",
+      "entrada": "Garcia, Pedro J.",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0045",
       "nombre": "José Ramón Garrigó",
       "entrada": "Garrigó, José Ramón",
@@ -2884,6 +3640,36 @@
           "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 39, página inicial 671. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
+    },
+    {
+      "id": "WW-0194",
+      "nombre": "Carlos Gimenez",
+      "entrada": "Gimenez, Carlos",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0195",
+      "nombre": "Mario P. Goderich",
+      "entrada": "Goderich, Mario P.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0196",
+      "nombre": "Roberto C. Goizueta Cantera",
+      "entrada": "Goizueta Cantera, Roberto C.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0197",
+      "nombre": "Pedro Gomez",
+      "entrada": "Gomez, Pedro",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0198",
+      "nombre": "Ambrosio José Gonzales",
+      "entrada": "Gonzales, Ambrosio José",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0013",
@@ -3012,6 +3798,12 @@
       ]
     },
     {
+      "id": "WW-0199",
+      "nombre": "Anthony Gonzalez",
+      "entrada": "Gonzalez, Anthony",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0036",
       "nombre": "Armando I. González",
       "entrada": "González, Armando I.",
@@ -3113,6 +3905,30 @@
           "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 29, página inicial 486. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
+    },
+    {
+      "id": "WW-0166",
+      "nombre": "Elian Gonzalez",
+      "entrada": "Gonzalez, Elian",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0200",
+      "nombre": "Emilio Tomas Gonzalez",
+      "entrada": "Gonzalez, Emilio Tomas",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0201",
+      "nombre": "Willy Gort",
+      "entrada": "Gort, Willy",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0202",
+      "nombre": "Pedro Greer",
+      "entrada": "Greer, Pedro",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0016",
@@ -3228,6 +4044,30 @@
       ]
     },
     {
+      "id": "WW-0203",
+      "nombre": "Olga Guillot",
+      "entrada": "Guillot, Olga",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0204",
+      "nombre": "Amaury Gutierrez",
+      "entrada": "Gutierrez, Amaury",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0205",
+      "nombre": "Carlos M. Gutierrez",
+      "entrada": "Gutierrez, Carlos M.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0206",
+      "nombre": "Lino Gutierrez",
+      "entrada": "Gutierrez, Lino",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0055",
       "nombre": "Orlando Gutiérrez-Boronat",
       "entrada": "Gutiérrez-Boronat, Orlando",
@@ -3314,6 +4154,48 @@
           "tipo": "Libro"
         }
       ]
+    },
+    {
+      "id": "WW-0207",
+      "nombre": "Adolfo Henriques",
+      "entrada": "Henriques, Adolfo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0208",
+      "nombre": "Ambrosio Hernandez",
+      "entrada": "Hernandez, Ambrosio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0209",
+      "nombre": "Horacio Hernandez",
+      "entrada": "Hernandez, Horacio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0210",
+      "nombre": "Ivette Hernandez",
+      "entrada": "Hernandez, Ivette",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0211",
+      "nombre": "Livan Hernandez",
+      "entrada": "Hernandez, Livan",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0212",
+      "nombre": "Orlando “El Duque” Hernández",
+      "entrada": "Hernández, Orlando “El Duque”",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0213",
+      "nombre": "Roberto C. Heros",
+      "entrada": "Heros, Roberto C.",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0056",
@@ -3410,6 +4292,42 @@
           "tipo": "Libro"
         }
       ]
+    },
+    {
+      "id": "WW-0214",
+      "nombre": "Abel Holtz",
+      "entrada": "Holtz, Abel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0215",
+      "nombre": "Enrique Huertas",
+      "entrada": "Huertas, Enrique",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0216",
+      "nombre": "Leon Ichaso",
+      "entrada": "Ichaso, Leon",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0217",
+      "nombre": "Fernando Isern",
+      "entrada": "Isern, Fernando",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0218",
+      "nombre": "Blake Jenner",
+      "entrada": "Jenner, Blake",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0219",
+      "nombre": "Adalberto Jordan",
+      "entrada": "Jordan, Adalberto",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0057",
@@ -3633,6 +4551,30 @@
       ]
     },
     {
+      "id": "WW-0220",
+      "nombre": "Rosario Kennedy",
+      "entrada": "Kennedy, Rosario",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0221",
+      "nombre": "Rafael Kravec",
+      "entrada": "Kravec, Rafael",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0222",
+      "nombre": "Jorge Labarga",
+      "entrada": "Labarga, Jorge",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0223",
+      "nombre": "Barbara Lagoa",
+      "entrada": "Lagoa, Barbara",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0026",
       "nombre": "Rolando Laserie",
       "entrada": "Laserie, Rolando",
@@ -3734,6 +4676,12 @@
         }
       ],
       "nota": "Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Olvidadas: Rolando Laserie» — publicado el 2026-11-12 (1:51). Enlace directo pendiente."
+    },
+    {
+      "id": "WW-0224",
+      "nombre": "Dan Le Batard",
+      "entrada": "Le Batard, Dan",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0025",
@@ -3853,6 +4801,18 @@
           "tipo": "Pieza musical"
         }
       ]
+    },
+    {
+      "id": "WW-0225",
+      "nombre": "Roberto Ledesma",
+      "entrada": "Ledesma, Roberto",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0226",
+      "nombre": "Benjamin Jr. Leon",
+      "entrada": "Leon, Benjamin Jr.",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0015",
@@ -4011,6 +4971,18 @@
       ]
     },
     {
+      "id": "WW-0227",
+      "nombre": "William Levy",
+      "entrada": "Levy, William",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0228",
+      "nombre": "Danell Leyva",
+      "entrada": "Leyva, Danell",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0058",
       "nombre": "Robert F. Lima",
       "entrada": "Lima, Robert F.",
@@ -4131,6 +5103,42 @@
       ]
     },
     {
+      "id": "WW-0229",
+      "nombre": "Julio Lobo",
+      "entrada": "Lobo, Julio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0230",
+      "nombre": "Ryan Lochte",
+      "entrada": "Lochte, Ryan",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0231",
+      "nombre": "Josie Loren Lopez",
+      "entrada": "Lopez, Josie Loren",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0232",
+      "nombre": "Liliam M. Lopez",
+      "entrada": "Lopez, Liliam M.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0233",
+      "nombre": "Gus Machado",
+      "entrada": "Machado, Gus",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0234",
+      "nombre": "Bobby Maduro",
+      "entrada": "Maduro, Bobby",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0059",
       "nombre": "Modesto A. Maidique",
       "entrada": "Maidique, Modesto A.",
@@ -4223,6 +5231,30 @@
         "Doctorado, Massachusetts Institute of Technology.",
         "Programa de desarrollo de liderazgo, Harvard Business School."
       ]
+    },
+    {
+      "id": "WW-0235",
+      "nombre": "Nicole Malliotakis",
+      "entrada": "Malliotakis, Nicole",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0236",
+      "nombre": "Zenaida Manfugas",
+      "entrada": "Manfugas, Zenaida",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0237",
+      "nombre": "Carlos Marquez Sterling",
+      "entrada": "Marquez Sterling, Carlos",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0238",
+      "nombre": "Myriam Marquez",
+      "entrada": "Marquez, Myriam",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0060",
@@ -4415,6 +5447,24 @@
           "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 27, página inicial 443. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
+    },
+    {
+      "id": "WW-0239",
+      "nombre": "Ana Margarita Martínez Casado",
+      "entrada": "Martínez Casado, Ana Margarita",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0240",
+      "nombre": "Alberto Martinez Piedra",
+      "entrada": "Martinez Piedra, Alberto",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0241",
+      "nombre": "Bob Martinez",
+      "entrada": "Martinez, Bob",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0009",
@@ -4651,6 +5701,90 @@
       ]
     },
     {
+      "id": "WW-0242",
+      "nombre": "Joe A. Martinez",
+      "entrada": "Martinez, Joe A.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0243",
+      "nombre": "Mel Martinez",
+      "entrada": "Martinez, Mel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0244",
+      "nombre": "Natalie Martinez",
+      "entrada": "Martinez, Natalie",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0245",
+      "nombre": "Raul Martinez",
+      "entrada": "Martinez, Raul",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0246",
+      "nombre": "Jorge Mas Canosa",
+      "entrada": "Mas Canosa, Jorge",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0247",
+      "nombre": "Jorge Mas",
+      "entrada": "Mas, Jorge",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0248",
+      "nombre": "Alina Mayo Azze",
+      "entrada": "Mayo Azze, Alina",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0249",
+      "nombre": "Alejandro Mayorkas",
+      "entrada": "Mayorkas, Alejandro",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0250",
+      "nombre": "Manuel Medina",
+      "entrada": "Medina, Manuel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0251",
+      "nombre": "Humberto Medrano",
+      "entrada": "Medrano, Humberto",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0252",
+      "nombre": "Mignon Medrano",
+      "entrada": "Medrano, Mignon",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0253",
+      "nombre": "Eva Mendes",
+      "entrada": "Mendes, Eva",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0254",
+      "nombre": "Bob Menendez",
+      "entrada": "Menendez, Bob",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0255",
+      "nombre": "José Luis Menendez",
+      "entrada": "Menendez, José Luis",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0061",
       "nombre": "Carmelo Mesa-Lago",
       "entrada": "Mesa-Lago, Carmelo",
@@ -4740,6 +5874,18 @@
           "anio": "1978"
         }
       ]
+    },
+    {
+      "id": "WW-0256",
+      "nombre": "José Maria Mijares",
+      "entrada": "Mijares, José Maria",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0257",
+      "nombre": "Marilyn Milian",
+      "entrada": "Milian, Marilyn",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0012",
@@ -4937,6 +6083,30 @@
           "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Introducción, página inicial xiii. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
+    },
+    {
+      "id": "WW-0258",
+      "nombre": "Alvaro Montoya",
+      "entrada": "Montoya, Alvaro",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0259",
+      "nombre": "Alex Mooney",
+      "entrada": "Mooney, Alex",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0260",
+      "nombre": "Pedro Pablo Jr. Morales",
+      "entrada": "Morales, Pedro Pablo Jr.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0261",
+      "nombre": "Domingo R. Moreira",
+      "entrada": "Moreira, Domingo R.",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0043",
@@ -5273,6 +6443,36 @@
       ]
     },
     {
+      "id": "WW-0262",
+      "nombre": "Antonio Luis Navarro",
+      "entrada": "Navarro, Antonio Luis",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0263",
+      "nombre": "Lubby Navarro",
+      "entrada": "Navarro, Lubby",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0264",
+      "nombre": "Belkys Nerey",
+      "entrada": "Nerey, Belkys",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0265",
+      "nombre": "Jackie Nespral",
+      "entrada": "Nespral, Jackie",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0266",
+      "nombre": "Giovanni Damien Niubo",
+      "entrada": "Niubo, Giovanni Damien",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0032",
       "nombre": "Olga Isabel Nodarse",
       "entrada": "Nodarse, Olga Isabel",
@@ -5371,6 +6571,18 @@
       ]
     },
     {
+      "id": "WW-0267",
+      "nombre": "Jeanette M. Nuñez",
+      "entrada": "Nuñez, Jeanette M.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0268",
+      "nombre": "Mirta Ojito",
+      "entrada": "Ojito, Mirta",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0017",
       "nombre": "Carlos Oliva",
       "entrada": "Oliva, Carlos",
@@ -5462,6 +6674,36 @@
       ]
     },
     {
+      "id": "WW-0269",
+      "nombre": "Erneido Oliva",
+      "entrada": "Oliva, Erneido",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0270",
+      "nombre": "Jose Oliva",
+      "entrada": "Oliva, Jose",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0271",
+      "nombre": "Sergio Oliva",
+      "entrada": "Oliva, Sergio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0272",
+      "nombre": "Tony Pedro Oliva",
+      "entrada": "Oliva, Tony Pedro",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0273",
+      "nombre": "Luis Oquendo Valhuerdi",
+      "entrada": "Oquendo Valhuerdi, Luis",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0063",
       "nombre": "Eduardo J. Padrón",
       "entrada": "Padrón, Eduardo J.",
@@ -5543,6 +6785,60 @@
       "formacion": [
         "Doctorado, University of Florida."
       ]
+    },
+    {
+      "id": "WW-0274",
+      "nombre": "Rafael Palmeiro",
+      "entrada": "Palmeiro, Rafael",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0275",
+      "nombre": "Lesli V. Pantin",
+      "entrada": "Pantin, Lesli V.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0276",
+      "nombre": "Bernadette Pardo",
+      "entrada": "Pardo, Bernadette",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0277",
+      "nombre": "Camilo Alberto Pascual",
+      "entrada": "Pascual, Camilo Alberto",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0278",
+      "nombre": "Carlos Pascual",
+      "entrada": "Pascual, Carlos",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0279",
+      "nombre": "Paulina Pedroso",
+      "entrada": "Pedroso, Paulina",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0280",
+      "nombre": "Manny Peñalver",
+      "entrada": "Peñalver, Manny",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0281",
+      "nombre": "Michael Peraza",
+      "entrada": "Peraza, Michael",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0282",
+      "nombre": "Ninoska Perez Castellon",
+      "entrada": "Perez Castellon, Ninoska",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0064",
@@ -5675,6 +6971,90 @@
       ]
     },
     {
+      "id": "WW-0283",
+      "nombre": "Israel “Cachao” Perez Lopez",
+      "entrada": "Perez Lopez, Israel “Cachao”",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0284",
+      "nombre": "Atanacio “Tony” Pérez Rigal",
+      "entrada": "Pérez Rigal, Atanacio “Tony”",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0285",
+      "nombre": "Armando Perez Roura",
+      "entrada": "Perez Roura, Armando",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0287",
+      "nombre": "Armando Christian “Pitbull” Perez",
+      "entrada": "Perez, Armando Christian “Pitbull”",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0288",
+      "nombre": "Daniel Perez",
+      "entrada": "Perez, Daniel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0289",
+      "nombre": "Jorge M. Perez",
+      "entrada": "Perez, Jorge M.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0290",
+      "nombre": "Marta Perez",
+      "entrada": "Perez, Marta",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0286",
+      "nombre": "Eliseo Perez-Stable",
+      "entrada": "Perez-Stable, Eliseo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0291",
+      "nombre": "Danny Pino",
+      "entrada": "Pino, Danny",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0292",
+      "nombre": "Sergio Pino",
+      "entrada": "Pino, Sergio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0293",
+      "nombre": "Jorge Plasencia",
+      "entrada": "Plasencia, Jorge",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0294",
+      "nombre": "Ana Maria Polo",
+      "entrada": "Polo, Ana Maria",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0295",
+      "nombre": "Anolan Ponce",
+      "entrada": "Ponce, Anolan",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0296",
+      "nombre": "Carlos Ponce",
+      "entrada": "Ponce, Carlos",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0065",
       "nombre": "Herminio Portell Vilá",
       "entrada": "Portell Vilá, Herminio",
@@ -5782,6 +7162,18 @@
           "editorial": "Montero"
         }
       ]
+    },
+    {
+      "id": "WW-0297",
+      "nombre": "Annia Portuondo Hatch",
+      "entrada": "Portuondo Hatch, Annia",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0298",
+      "nombre": "Chano Pozo",
+      "entrada": "Pozo, Chano",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0014",
@@ -5933,6 +7325,36 @@
       ]
     },
     {
+      "id": "WW-0299",
+      "nombre": "Antonio Prohías",
+      "entrada": "Prohías, Antonio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0300",
+      "nombre": "Yasiel Puig",
+      "entrada": "Puig, Yasiel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0301",
+      "nombre": "Joe Quesada",
+      "entrada": "Quesada, Joe",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0302",
+      "nombre": "Guillermo II Quirch",
+      "entrada": "Quirch, Guillermo II",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0303",
+      "nombre": "Felo Ramirez",
+      "entrada": "Ramirez, Felo",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0035",
       "nombre": "Marcos Antonio Ramos",
       "entrada": "Ramos, Marcos Antonio",
@@ -6041,6 +7463,30 @@
           "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 28, página inicial 467. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
+    },
+    {
+      "id": "WW-0304",
+      "nombre": "Ramon E. Rasco",
+      "entrada": "Rasco, Ramon E.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0305",
+      "nombre": "Tomas Regalado",
+      "entrada": "Regalado, Tomas",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0306",
+      "nombre": "Otto Reich",
+      "entrada": "Reich, Otto",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0307",
+      "nombre": "Manolo Reyes",
+      "entrada": "Reyes, Manolo",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0033",
@@ -6154,6 +7600,36 @@
           "resumen": "En Cubans: An Epic Journey: The Struggle of Exiles for Truth and Freedom. Capítulo 24, página inicial 398. Referencia recuperada del sumario; el texto del aporte no fue consultado."
         }
       ]
+    },
+    {
+      "id": "WW-0308",
+      "nombre": "Albita Rodriguez",
+      "entrada": "Rodriguez, Albita",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0309",
+      "nombre": "Alejandro “Alex” Rodriguez",
+      "entrada": "Rodriguez, Alejandro “Alex”",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0310",
+      "nombre": "Arsenio Rodríguez",
+      "entrada": "Rodríguez, Arsenio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0311",
+      "nombre": "Eliott Rodriguez",
+      "entrada": "Rodriguez, Eliott",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0312",
+      "nombre": "Félix Rodriguez",
+      "entrada": "Rodriguez, Félix",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0028",
@@ -6329,6 +7805,24 @@
         "WW-0031",
         "WW-0009"
       ]
+    },
+    {
+      "id": "WW-0313",
+      "nombre": "Genesis Rodriguez",
+      "entrada": "Rodriguez, Genesis",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0314",
+      "nombre": "Jennifer Rodriguez",
+      "entrada": "Rodriguez, Jennifer",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0315",
+      "nombre": "Jose Javier Rodriguez",
+      "entrada": "Rodriguez, Jose Javier",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0031",
@@ -6559,6 +8053,12 @@
       ]
     },
     {
+      "id": "WW-0316",
+      "nombre": "Rafael Rodriguez",
+      "entrada": "Rodriguez, Rafael",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0039",
       "nombre": "Raúl L. Rodríguez",
       "entrada": "Rodríguez, Raúl L.",
@@ -6661,6 +8161,18 @@
       ]
     },
     {
+      "id": "WW-0317",
+      "nombre": "Ray Rodriguez",
+      "entrada": "Rodriguez, Ray",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0318",
+      "nombre": "Sean Rodriguez",
+      "entrada": "Rodriguez, Sean",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0066",
       "nombre": "Pedro V. Roig",
       "entrada": "Roig, Pedro V.",
@@ -6747,6 +8259,120 @@
           "tipo": "Libro"
         }
       ]
+    },
+    {
+      "id": "WW-0319",
+      "nombre": "Cookie Rojas",
+      "entrada": "Rojas, Cookie",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0320",
+      "nombre": "Maria Teresa Rojas",
+      "entrada": "Rojas, Maria Teresa",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0321",
+      "nombre": "Eneida O. Roldan",
+      "entrada": "Roldan, Eneida O.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0322",
+      "nombre": "Agustin Roman",
+      "entrada": "Roman, Agustin",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0323",
+      "nombre": "Jorge Luis Romeu",
+      "entrada": "Romeu, Jorge Luis",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0324",
+      "nombre": "Ileana Ros Lehtinen",
+      "entrada": "Ros Lehtinen, Ileana",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0325",
+      "nombre": "Enrique Ros",
+      "entrada": "Ros, Enrique",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0326",
+      "nombre": "Rosendo Rosell",
+      "entrada": "Rosell, Rosendo",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0327",
+      "nombre": "Marco Rubio",
+      "entrada": "Rubio, Marco",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0328",
+      "nombre": "Rudy Ruiz",
+      "entrada": "Ruiz, Rudy",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0329",
+      "nombre": "Felix Sabates",
+      "entrada": "Sabates, Felix",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0330",
+      "nombre": "Carlos Saladrigas",
+      "entrada": "Saladrigas, Carlos",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0331",
+      "nombre": "Jorge Salazar Carrillo",
+      "entrada": "Salazar Carrillo, Jorge",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0332",
+      "nombre": "Maria Elvira Salazar",
+      "entrada": "Salazar, Maria Elvira",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0333",
+      "nombre": "Baruj Salinas",
+      "entrada": "Salinas, Baruj",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0334",
+      "nombre": "Carlos Salman",
+      "entrada": "Salman, Carlos",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0335",
+      "nombre": "Juan Manuel Salvat",
+      "entrada": "Salvat, Juan Manuel",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0336",
+      "nombre": "José Sánchez Boudy",
+      "entrada": "Sánchez Boudy, José",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0337",
+      "nombre": "Ralph Sanchez",
+      "entrada": "Sanchez, Ralph",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0020",
@@ -6862,6 +8488,66 @@
         }
       ],
       "nota": "Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Cubanas: Arturo Sandoval» — estreno programado para 2027-01-05. Enlace directo pendiente."
+    },
+    {
+      "id": "WW-0338",
+      "nombre": "Mercedes Sandoval",
+      "entrada": "Sandoval, Mercedes",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0339",
+      "nombre": "Ramón “Mongo” Santamaría",
+      "entrada": "Santamaría, Ramón “Mongo”",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0340",
+      "nombre": "Tessie Marie Santiago",
+      "entrada": "Santiago, Tessie Marie",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0341",
+      "nombre": "Cristina Saralegui",
+      "entrada": "Saralegui, Cristina",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0342",
+      "nombre": "Eduardo M. Sardiña",
+      "entrada": "Sardiña, Eduardo M.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0343",
+      "nombre": "Jon Secada",
+      "entrada": "Secada, Jon",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0344",
+      "nombre": "Ysrael Abraham Seinuk",
+      "entrada": "Seinuk, Ysrael Abraham",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0345",
+      "nombre": "Albio Sires",
+      "entrada": "Sires, Albio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0346",
+      "nombre": "Mauricio Solaún",
+      "entrada": "Solaún, Mauricio",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0347",
+      "nombre": "Mercedes Soler",
+      "entrada": "Soler, Mercedes",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0021",
@@ -6984,6 +8670,42 @@
           "tipo": "Teatro"
         }
       ]
+    },
+    {
+      "id": "WW-0348",
+      "nombre": "Rafael Soriano",
+      "entrada": "Soriano, Rafael",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0349",
+      "nombre": "Jose S. Sorzano",
+      "entrada": "Sorzano, Jose S.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0350",
+      "nombre": "Rebeca Sosa",
+      "entrada": "Sosa, Rebeca",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0351",
+      "nombre": "Javier Souto",
+      "entrada": "Souto, Javier",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0352",
+      "nombre": "Francis X. Suarez",
+      "entrada": "Suarez, Francis X.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0353",
+      "nombre": "Xavier L. Suarez",
+      "entrada": "Suarez, Xavier L.",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0007",
@@ -7136,6 +8858,24 @@
       ]
     },
     {
+      "id": "WW-0354",
+      "nombre": "Perla Tabares Hantman",
+      "entrada": "Tabares Hantman, Perla",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0355",
+      "nombre": "Salomón Terner",
+      "entrada": "Terner, Salomón",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0356",
+      "nombre": "Luis Clemente Tiant",
+      "entrada": "Tiant, Luis Clemente",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0041",
       "nombre": "Rogelio A. de la Torre",
       "entrada": "Torre, Rogelio A. de la",
@@ -7252,6 +8992,12 @@
           ]
         }
       ]
+    },
+    {
+      "id": "WW-0357",
+      "nombre": "Dara Torres",
+      "entrada": "Torres, Dara",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0023",
@@ -7481,6 +9227,18 @@
           "tipo": "Álbum"
         }
       ]
+    },
+    {
+      "id": "WW-0358",
+      "nombre": "René Touzet",
+      "entrada": "Touzet, René",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0359",
+      "nombre": "Eduardo Ulibarri",
+      "entrada": "Ulibarri, Eduardo",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0029",
@@ -7734,6 +9492,30 @@
         }
       ],
       "nota": "Podcast propio de Cubanos Exitosos: «Grandes Leyendas Musicales Olvidadas: Bebo Valdes» — publicado el 2026-11-14 (2:06). Enlace directo pendiente."
+    },
+    {
+      "id": "WW-0360",
+      "nombre": "Danny Valencia",
+      "entrada": "Valencia, Danny",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0361",
+      "nombre": "Felipe A. Valls",
+      "entrada": "Valls, Felipe A.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0362",
+      "nombre": "Félix Varela",
+      "entrada": "Varela, Félix",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0363",
+      "nombre": "Carlos Vasquez",
+      "entrada": "Vasquez, Carlos",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0008",
@@ -8039,6 +9821,30 @@
       ]
     },
     {
+      "id": "WW-0364",
+      "nombre": "Marisela Verena",
+      "entrada": "Verena, Marisela",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0365",
+      "nombre": "Manuel Jr. Viamonte",
+      "entrada": "Viamonte, Manuel Jr.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0366",
+      "nombre": "Bill Vidal",
+      "entrada": "Vidal, Bill",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0367",
+      "nombre": "Robert Joseph Vila",
+      "entrada": "Vila, Robert Joseph",
+      "estado": "pendiente"
+    },
+    {
       "id": "WW-0037",
       "nombre": "Alberto Armando Vilar y Zayas",
       "entrada": "Vilar y Zayas, Alberto Armando",
@@ -8140,6 +9946,18 @@
           ]
         }
       ]
+    },
+    {
+      "id": "WW-0368",
+      "nombre": "Alex Villalobos",
+      "entrada": "Villalobos, Alex",
+      "estado": "pendiente"
+    },
+    {
+      "id": "WW-0369",
+      "nombre": "Tony Villamil",
+      "entrada": "Villamil, Tony",
+      "estado": "pendiente"
     },
     {
       "id": "WW-0042",
@@ -8267,6 +10085,12 @@
           ]
         }
       ]
+    },
+    {
+      "id": "WW-0370",
+      "nombre": "Teresa A. Zubizarreta",
+      "entrada": "Zubizarreta, Teresa A.",
+      "estado": "pendiente"
     }
   ]
 }

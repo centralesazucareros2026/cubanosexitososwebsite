@@ -1,0 +1,358 @@
+# Control de incorporación nominal — Cubans in America
+
+Fuente de identificación: listado de 434 entradas facilitado por el editor el 23 de diciembre de 2026. No se consultaron ni copiaron biografías, cargos, datos personales, imágenes ni referencias bibliográficas. El listado general no permite asignar categorías individuales. La inclusión provisional no acredita origen cubano ni condición de exiliado.
+
+- 304 fichas nominales nuevas.
+- 33 coincidencias con fichas existentes; sin modificación.
+- 98 entradas no personales, excluidas.
+- 1 encabezamiento pendiente de cotejo para evitar duplicidad.
+- Dos encabezamientos colectivos separados en cuatro personas.
+
+## Coincidencias (ID preexistente)
+
+- Aguilar Leon, Luis → WW-0047
+- Alvaro, Alba → WW-0048
+- Azel, Jose → WW-0049
+- Cabrera, Lydia → WW-0050
+- Castellanos, Jorge → WW-0051
+- Cauce, Ana Maria → WW-0052
+- Chia, Enrique → WW-0003
+- Curbelo, Carlos → WW-0044
+- D’Rivera, Paquito → WW-0019
+- Diaz de Ayala, Cristobal → WW-0001
+- Dominguez, Jorge I. → WW-0053
+- Eire, Carlos M.N. → WW-0054
+- Güell, Luisa María → WW-0016
+- Gutierrez Boronat, Orlando → WW-0055
+- Hijuelos, Oscar → WW-0056
+- Jorge, Antonio → WW-0057
+- Laserie, Rolando → WW-0026
+- Levitan, Aida → WW-0015
+- Lima, Robert → WW-0058
+- Madique, Modesto → WW-0059
+- Marrero, Levi → WW-0060
+- Mesa Lago, Carmelo → WW-0061
+- Montaner, Carlos Alberto → WW-0012
+- Murano, Elsa → WW-0062
+- Padron, Eduardo → WW-0063
+- Pérez Firmat, Gustavo → WW-0064
+- Portell Vila, Herminio → WW-0065
+- Ramos, Dr. Marcos Antonio → WW-0035
+- Roig, Pedro → WW-0066
+- Sandoval, Arturo → WW-0020
+- Solis, Manuel Jose → WW-0021
+- Suchlicki, Jaime → WW-0007
+- Zayas-Bazán, Eduardo → WW-0042
+
+## Identidad pendiente de cotejo
+
+- Sorzano, José — Posible variante de «Sorzano, Ambassador Jose S.»; pendiente de cotejo nominal.
+
+## Nuevos registros nominales
+
+- WW-0067 — Aguirre, Eduardo
+- WW-0068 — Alarcon, Raul Sr.
+- WW-0069 — Albuerne, Fernando
+- WW-0070 — Alfaro, Xiomara
+- WW-0071 — Alfonso, Eduardo C.
+- WW-0072 — Almirola, Aric
+- WW-0073 — Alonso, Alfredo
+- WW-0074 — Alonso, Kiko
+- WW-0075 — Alonso, María
+- WW-0076 — Alonso, María Conchita
+- WW-0077 — Altonaga, Cecilia
+- WW-0078 — Alvarez Guedes, Guillermo
+- WW-0079 — Alvarez, Cesar L.
+- WW-0080 — Alvarez, Luis Walter
+- WW-0081 — Alvarez, Maximo
+- WW-0082 — Alvarez, Ralph
+- WW-0083 — Alzugaray, Manuel
+- WW-0084 — Amaro, Blanquita
+- WW-0085 — Andrade, Eillen
+- WW-0086 — Angones, Francisco
+- WW-0087 — Añorga, Martin
+- WW-0088 — Anton, Manuel III
+- WW-0089 — Arboleya, Carlos
+- WW-0090 — Arenas, Reinaldo
+- WW-0091 — Arencibia, Jonathan Paul “JP”
+- WW-0092 — Argiz, Tony
+- WW-0093 — Arnaz, Desi
+- WW-0094 — Avila, Bryan
+- WW-0095 — Bacardi, Facundo L.
+- WW-0096 — Balmaseda, Liz
+- WW-0097 — Barreiro, Bruno
+- WW-0098 — Batlle, Suzy
+- WW-0099 — Bauer, Steven
+- WW-0100 — Bauzá, Mario
+- WW-0101 — Beato, Virgilio
+- WW-0102 — Berens, Fred
+- WW-0103 — Bermudez, Cundo
+- WW-0104 — Bobo, Esteban L. Jr.
+- WW-0105 — Bolet, Jorge
+- WW-0106 — Botifoll, Luis
+- WW-0107 — Boza Masvidal, Eduardo
+- WW-0108 — Bujones, Fernando
+- WW-0109 — Campoamor, Diana
+- WW-0110 — Canals Barrera, Maria Pilar
+- WW-0111 — Canela, Jason
+- WW-0112 — Canela, Jencarlos
+- WW-0113 — Canseco, Jose
+- WW-0114 — Cantero, Raoul G. III
+- WW-0115 — Capablanca, José Raúl
+- WW-0116 — Carbonell, Manuel
+- WW-0117 — Carbonell, Néstor T.
+- WW-0118 — Cardenas, Alberto
+- WW-0119 — Cardona, Joe
+- WW-0120 — Carricarte, Michael
+- WW-0121 — Castellanos, Agustin
+- WW-0122 — Castillo, Susie V.
+- WW-0123 — Cejas, Paul L.
+- WW-0124 — Chaviano, Daína
+- WW-0125 — Chirino, Angie
+- WW-0126 — Chirino, Willy
+- WW-0127 — Chorens, Olga
+- WW-0128 — Alvarez, Tony
+- WW-0129 — Claver Carone, Mauricio
+- WW-0130 — Codina, Armando
+- WW-0131 — Cruz, Celia
+- WW-0132 — Cruz, Emilio
+- WW-0133 — Cruz, Nilo
+- WW-0134 — Cruz, Ted
+- WW-0135 — Cuadra, Angel
+- WW-0136 — Cuellar, Mike
+- WW-0137 — Cugat, Xavier
+- WW-0138 — Cutié, Albert
+- WW-0139 — Cutillas, Manuel Jorge
+- WW-0140 — Davis, Sammy Jr.
+- WW-0141 — De La Cruz, Carlos
+- WW-0142 — de la Vega, Aurelio
+- WW-0143 — De La Vega, Ralph
+- WW-0144 — De Molina, Alvaro
+- WW-0145 — De Molina, Raul
+- WW-0146 — De Toro, Lorenzo Ignacio
+- WW-0147 — De Zayas, Alfred Maurice
+- WW-0148 — Del Regato, Juan Angel
+- WW-0149 — Del Rio, Frank J.
+- WW-0150 — Delgado, José Manuel
+- WW-0151 — Destrade, Orestes
+- WW-0152 — Diaz de la Portilla, Miguel
+- WW-0153 — Diaz Leyva, Daniel
+- WW-0154 — Díaz Oliver, Remedios
+- WW-0155 — Díaz Rosillo, Carlos E.
+- WW-0156 — Díaz-Balart, Lincoln
+- WW-0157 — Diaz-Balart, Mario
+- WW-0158 — Diaz, Cameron
+- WW-0159 — Diaz, Jose Felix
+- WW-0160 — Diaz, Jose Pepe
+- WW-0161 — Diaz, Manny Jr.
+- WW-0162 — Diaz, Manny A.
+- WW-0163 — Diaz, Miguel H.
+- WW-0164 — Diaz, Nils J.
+- WW-0165 — Duran, Nicholas X.
+- WW-0166 — Gonzalez, Elian
+- WW-0167 — Encinosa, Enrique
+- WW-0168 — Esparza, Raul
+- WW-0169 — Estefan, Emilio
+- WW-0170 — Estefan, Gloria
+- WW-0171 — Estefan, Lili
+- WW-0172 — Estevez, Felipe de Jesus
+- WW-0173 — Estrella, Nicolás
+- WW-0174 — Falla, Enrique C.
+- WW-0175 — Fanjul, Alfonso
+- WW-0176 — Fanjul, Jose
+- WW-0177 — Feldenkreis, George
+- WW-0178 — Felipe, Marcell
+- WW-0179 — Fernandez Rundle, Katherine
+- WW-0180 — Fernandez, Jose
+- WW-0181 — Fernandez, Mike
+- WW-0182 — Ferrer, Alex
+- WW-0183 — Ferrer, Mel
+- WW-0184 — Finlay, Carlos Juan
+- WW-0185 — Flores, Anitere
+- WW-0186 — Flores, Martha
+- WW-0187 — Fossas, Tony
+- WW-0188 — Frade, Leo
+- WW-0189 — Fuentes, Daisy
+- WW-0190 — García Fusté, Tomás
+- WW-0191 — Garcia, Andy
+- WW-0192 — Garcia, JoAnna
+- WW-0193 — Garcia, Pedro J.
+- WW-0194 — Gimenez, Carlos
+- WW-0195 — Goderich, Mario P.
+- WW-0196 — Goizueta Cantera, Roberto C.
+- WW-0197 — Gomez, Pedro
+- WW-0198 — Gonzales, Ambrosio José
+- WW-0199 — Gonzalez, Anthony
+- WW-0200 — Gonzalez, Emilio Tomas
+- WW-0201 — Gort, Willy
+- WW-0202 — Greer, Pedro
+- WW-0203 — Guillot, Olga
+- WW-0204 — Gutierrez, Amaury
+- WW-0205 — Gutierrez, Carlos M.
+- WW-0206 — Gutierrez, Lino
+- WW-0207 — Henriques, Adolfo
+- WW-0208 — Hernandez, Ambrosio
+- WW-0209 — Hernandez, Horacio
+- WW-0210 — Hernandez, Ivette
+- WW-0211 — Hernandez, Livan
+- WW-0212 — Hernández, Orlando “El Duque”
+- WW-0213 — Heros, Roberto C.
+- WW-0214 — Holtz, Abel
+- WW-0215 — Huertas, Enrique
+- WW-0216 — Ichaso, Leon
+- WW-0217 — Isern, Fernando
+- WW-0218 — Jenner, Blake
+- WW-0219 — Jordan, Adalberto
+- WW-0220 — Kennedy, Rosario
+- WW-0221 — Kravec, Rafael
+- WW-0222 — Labarga, Jorge
+- WW-0223 — Lagoa, Barbara
+- WW-0224 — Le Batard, Dan
+- WW-0225 — Ledesma, Roberto
+- WW-0226 — Leon, Benjamin Jr.
+- WW-0227 — Levy, William
+- WW-0228 — Leyva, Danell
+- WW-0229 — Lobo, Julio
+- WW-0230 — Lochte, Ryan
+- WW-0231 — Lopez, Josie Loren
+- WW-0232 — Lopez, Liliam M.
+- WW-0233 — Machado, Gus
+- WW-0234 — Maduro, Bobby
+- WW-0235 — Malliotakis, Nicole
+- WW-0236 — Manfugas, Zenaida
+- WW-0237 — Marquez Sterling, Carlos
+- WW-0238 — Marquez, Myriam
+- WW-0239 — Martínez Casado, Ana Margarita
+- WW-0240 — Martinez Piedra, Alberto
+- WW-0241 — Martinez, Bob
+- WW-0242 — Martinez, Joe A.
+- WW-0243 — Martinez, Mel
+- WW-0244 — Martinez, Natalie
+- WW-0245 — Martinez, Raul
+- WW-0246 — Mas Canosa, Jorge
+- WW-0247 — Mas, Jorge
+- WW-0248 — Mayo Azze, Alina
+- WW-0249 — Mayorkas, Alejandro
+- WW-0250 — Medina, Manuel
+- WW-0251 — Medrano, Humberto
+- WW-0252 — Medrano, Mignon
+- WW-0253 — Mendes, Eva
+- WW-0254 — Menendez, Bob
+- WW-0255 — Menendez, José Luis
+- WW-0256 — Mijares, José Maria
+- WW-0257 — Milian, Marilyn
+- WW-0258 — Montoya, Alvaro
+- WW-0259 — Mooney, Alex
+- WW-0260 — Morales, Pedro Pablo Jr.
+- WW-0261 — Moreira, Domingo R.
+- WW-0262 — Navarro, Antonio Luis
+- WW-0263 — Navarro, Lubby
+- WW-0264 — Nerey, Belkys
+- WW-0265 — Nespral, Jackie
+- WW-0266 — Niubo, Giovanni Damien
+- WW-0267 — Nuñez, Jeanette M.
+- WW-0268 — Ojito, Mirta
+- WW-0269 — Oliva, Erneido
+- WW-0270 — Oliva, Jose
+- WW-0271 — Oliva, Sergio
+- WW-0272 — Oliva, Tony Pedro
+- WW-0273 — Oquendo Valhuerdi, Luis
+- WW-0274 — Palmeiro, Rafael
+- WW-0275 — Pantin, Lesli V.
+- WW-0276 — Pardo, Bernadette
+- WW-0277 — Pascual, Camilo Alberto
+- WW-0278 — Pascual, Carlos
+- WW-0279 — Pedroso, Paulina
+- WW-0280 — Peñalver, Manny
+- WW-0281 — Peraza, Michael
+- WW-0282 — Perez Castellon, Ninoska
+- WW-0283 — Perez Lopez, Israel “Cachao”
+- WW-0284 — Pérez Rigal, Atanacio “Tony”
+- WW-0285 — Perez Roura, Armando
+- WW-0286 — Perez-Stable, Eliseo
+- WW-0287 — Perez, Armando Christian “Pitbull”
+- WW-0288 — Perez, Daniel
+- WW-0289 — Perez, Jorge M.
+- WW-0290 — Perez, Marta
+- WW-0291 — Pino, Danny
+- WW-0292 — Pino, Sergio
+- WW-0293 — Plasencia, Jorge
+- WW-0294 — Polo, Ana Maria
+- WW-0295 — Ponce, Anolan
+- WW-0296 — Ponce, Carlos
+- WW-0297 — Portuondo Hatch, Annia
+- WW-0298 — Pozo, Chano
+- WW-0299 — Prohías, Antonio
+- WW-0300 — Puig, Yasiel
+- WW-0301 — Quesada, Joe
+- WW-0302 — Quirch, Guillermo II
+- WW-0303 — Ramirez, Felo
+- WW-0304 — Rasco, Ramon E.
+- WW-0305 — Regalado, Tomas
+- WW-0306 — Reich, Otto
+- WW-0307 — Reyes, Manolo
+- WW-0308 — Rodriguez, Albita
+- WW-0309 — Rodriguez, Alejandro “Alex”
+- WW-0310 — Rodríguez, Arsenio
+- WW-0311 — Rodriguez, Eliott
+- WW-0312 — Rodriguez, Félix
+- WW-0313 — Rodriguez, Genesis
+- WW-0314 — Rodriguez, Jennifer
+- WW-0315 — Rodriguez, Jose Javier
+- WW-0316 — Rodriguez, Rafael
+- WW-0317 — Rodriguez, Ray
+- WW-0318 — Rodriguez, Sean
+- WW-0319 — Rojas, Cookie
+- WW-0320 — Rojas, Maria Teresa
+- WW-0321 — Roldan, Eneida O.
+- WW-0322 — Roman, Agustin
+- WW-0323 — Romeu, Jorge Luis
+- WW-0324 — Ros Lehtinen, Ileana
+- WW-0325 — Ros, Enrique
+- WW-0326 — Rosell, Rosendo
+- WW-0327 — Rubio, Marco
+- WW-0328 — Ruiz, Rudy
+- WW-0329 — Sabates, Felix
+- WW-0330 — Saladrigas, Carlos
+- WW-0331 — Salazar Carrillo, Jorge
+- WW-0332 — Salazar, Maria Elvira
+- WW-0333 — Salinas, Baruj
+- WW-0334 — Salman, Carlos
+- WW-0335 — Salvat, Juan Manuel
+- WW-0336 — Sánchez Boudy, José
+- WW-0337 — Sanchez, Ralph
+- WW-0338 — Sandoval, Mercedes
+- WW-0339 — Santamaría, Ramón “Mongo”
+- WW-0340 — Santiago, Tessie Marie
+- WW-0341 — Saralegui, Cristina
+- WW-0342 — Sardiña, Eduardo M.
+- WW-0343 — Secada, Jon
+- WW-0344 — Seinuk, Ysrael Abraham
+- WW-0345 — Sires, Albio
+- WW-0346 — Solaún, Mauricio
+- WW-0347 — Soler, Mercedes
+- WW-0348 — Soriano, Rafael
+- WW-0349 — Sorzano, Jose S.
+- WW-0350 — Sosa, Rebeca
+- WW-0351 — Souto, Javier
+- WW-0352 — Suarez, Francis X.
+- WW-0353 — Suarez, Xavier L.
+- WW-0354 — Tabares Hantman, Perla
+- WW-0355 — Terner, Salomón
+- WW-0356 — Tiant, Luis Clemente
+- WW-0357 — Torres, Dara
+- WW-0358 — Touzet, René
+- WW-0359 — Ulibarri, Eduardo
+- WW-0360 — Valencia, Danny
+- WW-0361 — Valls, Felipe A.
+- WW-0362 — Varela, Félix
+- WW-0363 — Vasquez, Carlos
+- WW-0364 — Verena, Marisela
+- WW-0365 — Viamonte, Manuel Jr.
+- WW-0366 — Vidal, Bill
+- WW-0367 — Vila, Robert Joseph
+- WW-0368 — Villalobos, Alex
+- WW-0369 — Villamil, Tony
+- WW-0370 — Zubizarreta, Teresa A.
+
+No publicar este control editorial. Las nuevas fichas solo contienen identificación nominal y estado de trabajo. La grafía de la lista se conserva salvo orden, puntuación y tratamiento honorífico; las variantes dudosas se revisarán en la fase de investigación.
