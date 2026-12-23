@@ -1,0 +1,62 @@
+---
+id: tributacion
+materia: Tributación
+articulos_ids:
+- rgep-1835-12-t03-050
+- rgep-1835-12-t03-051
+- rgep-1835-12-t03-052
+- rgep-1835-12-t03-053
+- rgep-1835-12-t03-054
+- rgep-1835-12-t03-055
+- rgep-1835-12-t03-056
+- rgep-1835-12-t03-057
+- rgep-1835-12-t03-058
+- rgep-1835-12-t03-059
+- rgep-1835-12-t03-060
+- rgep-1835-12-t03-061
+- rgep-1835-12-t03-062
+- rgep-1835-12-t03-064
+- rgep-1835-12-t03-065
+- rgep-1835-12-t03-067
+- rgep-1835-12-t03-069
+- rgep-1835-12-t03-072
+- rgep-1835-12-t03-073
+- rgep-1835-12-t03-074
+- rgep-1835-12-t03-075
+- rgep-1835-12-t03-076
+- rgep-1835-12-t03-080
+- rgep-1835-10-t02-099
+- rgep-1835-10-t02-100
+- rgep-1835-10-t02-101
+- rgep-1835-08-t01-090
+---
+
+# Tributación
+
+- [Cualidades que se requieren para que las contribuciones sean justas](../articulos/rgep-1835-12-t03-050-cualidades-que-se-requieren-para-que-las-contribuciones-sean-justas.md) — Revista General de la Economía Política, 1835-12, PDF 149, 150, 151 (capítulo)
+- [Cualidades de las contribuciones y sus divisiones](../articulos/rgep-1835-12-t03-051-cualidades-de-las-contribuciones-y-sus-divisiones.md) — Revista General de la Economía Política, 1835-12, PDF 151, 152 (capítulo)
+- [Contribuciones directas](../articulos/rgep-1835-12-t03-052-contribuciones-directas.md) — Revista General de la Economía Política, 1835-12, PDF 152, 153, 154, 155, 156 (capítulo)
+- [De la contribución conocida en Inglaterra con el nombre de Land tax](../articulos/rgep-1835-12-t03-053-de-la-contribucion-conocida-en-inglaterra-con-el-nombre-de-land-tax.md) — Revista General de la Economía Política, 1835-12, PDF 156, 157 (capítulo)
+- [Contribucion sobre la renta de la tierra](../articulos/rgep-1835-12-t03-054-contribucion-sobre-la-renta-de-la-tierra.md) — Revista General de la Economía Política, 1835-12, PDF 157, 158, 159 (capítulo)
+- [Contribucion sobre la renta de los predios urbanos](../articulos/rgep-1835-12-t03-055-contribucion-sobre-la-renta-de-los-predios-urbanos.md) — Revista General de la Economía Política, 1835-12, PDF 159, 160, 161 (capítulo)
+- [Contribucion sobre el capital empleado en la industria agrícola, fabril y comercial](../articulos/rgep-1835-12-t03-056-contribucion-sobre-el-capital-empleado-en-la-industria-agricola-fabril-y-comercial.md) — Revista General de la Economía Política, 1835-12, PDF 162, 163, 164, 165 (capítulo)
+- [De la contribución sobre la industria personal](../articulos/rgep-1835-12-t03-057-de-la-contribucion-sobre-la-industria-personal.md) — Revista General de la Economía Política, 1835-12, PDF 165, 166, 167 (capítulo)
+- [De las contribuciones indirectas](../articulos/rgep-1835-12-t03-058-de-las-contribuciones-indirectas.md) — Revista General de la Economía Política, 1835-12, PDF 168, 169, 170, 171, 172, 173 (capítulo)
+- [Designación de las contribuciones indirectas, contra las que tanto han declamado los economistas españoles](../articulos/rgep-1835-12-t03-059-designacion-de-las-contribuciones-indirectas-contra-las-que-tanto-han-declamado-los-economistas-espa.md) — Revista General de la Economía Política, 1835-12, PDF 173, 174, 175, 176, 177, 178, 179 (capítulo)
+- [Proyecto de contribución en reemplazo de la de rentas provinciales](../articulos/rgep-1835-12-t03-060-proyecto-de-contribucion-en-reemplazo-de-la-de-rentas-provinciales.md) — Revista General de la Economía Política, 1835-12, PDF 179, 180, 181, 182 (capítulo)
+- [Segundo proyecto de contribución en reemplazo de las indirectas](../articulos/rgep-1835-12-t03-061-segundo-proyecto-de-contribucion-en-reemplazo-de-las-indirectas.md) — Revista General de la Economía Política, 1835-12, PDF 182, 183, 184 (capítulo)
+- [Tercer proyecto de contribución](../articulos/rgep-1835-12-t03-062-tercer-proyecto-de-contribucion.md) — Revista General de la Economía Política, 1835-12, PDF 184, 185, 186, 187, 188 (capítulo)
+- [Plan de hacienda propuesto por la comisión de las cortes extraordinarias de Cádiz en 1813, sobre la supresión de las contribuciones indirectas](../articulos/rgep-1835-12-t03-064-plan-de-hacienda-propuesto-por-la-comision-de-las-cortes-extraordinarias-de-cadiz-en-1813-sobre-la-s.md) — Revista General de la Economía Política, 1835-12, PDF 191, 192, 193 (capítulo)
+- [Discusión sobre el plan que antecede](../articulos/rgep-1835-12-t03-065-discusion-sobre-el-plan-que-antecede.md) — Revista General de la Economía Política, 1835-12, PDF 193, 194, 195, 196, 197 (capítulo)
+- [Plan de hacienda aprobado en noviembre de 1820](../articulos/rgep-1835-12-t03-067-plan-de-hacienda-aprobado-en-noviembre-de-1820.md) — Revista General de la Economía Política, 1835-12, PDF 202, 203, 204 (capítulo)
+- [Instrucciones para el impuesto sobre la industria, o sea contribución de patentes segun el plan de 1821](../articulos/rgep-1835-12-t03-069-instrucciones-para-el-impuesto-sobre-la-industria-o-sea-contribucion-de-patentes-segun-el-plan-de-18.md) — Revista General de la Economía Política, 1835-12, PDF 210, 211, 212, 213 (capítulo)
+- [Nuestra opinión sobre las contribuciones que mas convienen a la España](../articulos/rgep-1835-12-t03-072-nuestra-opinion-sobre-las-contribuciones-que-mas-convienen-a-la-espana.md) — Revista General de la Economía Política, 1835-12, PDF 221, 222, 223, 224 (capítulo)
+- [De la contribución directa sobre los predios urbanos](../articulos/rgep-1835-12-t03-073-de-la-contribucion-directa-sobre-los-predios-urbanos.md) — Revista General de la Economía Política, 1835-12, PDF 224, 225 (capítulo)
+- [Contribucion directa sobre la industria personal y sobre los capitales dedicados a las empresas agrícolas, fabriles y comerciales, conocida con el nombre de contribución de patentes](../articulos/rgep-1835-12-t03-074-contribucion-directa-sobre-la-industria-personal-y-sobre-los-capitales-dedicados-a-las-empresas-agri.md) — Revista General de la Economía Política, 1835-12, PDF 225, 226, 227, 228 (capítulo)
+- [Contribuciones directas sobre los fondos eclesiásticos](../articulos/rgep-1835-12-t03-075-contribuciones-directas-sobre-los-fondos-eclesiasticos.md) — Revista General de la Economía Política, 1835-12, PDF 228, 229, 230, 231, 232 (capítulo)
+- [Siguen las contribuciones que mas convienen a la España](../articulos/rgep-1835-12-t03-076-siguen-las-contribuciones-que-mas-convienen-a-la-espana.md) — Revista General de la Economía Política, 1835-12, PDF 233, 234, 235, 236 (capítulo)
+- [Continuación de los ramos que constituyen las contribuciones indirectas](../articulos/rgep-1835-12-t03-080-continuacion-de-los-ramos-que-constituyen-las-contribuciones-indirectas.md) — Revista General de la Economía Política, 1835-12, PDF 249, 250, 251, 252, 253, 254, 255, 256, 257, 258 (capítulo)
+- [De los impuestos](../articulos/rgep-1835-10-t02-099-de-los-impuestos.md) — Revista General de la Economía Política, 1835-10, PDF 242, 243, 244 (capítulo)
+- [Principios reguladores de los derechos](../articulos/rgep-1835-10-t02-100-principios-reguladores-de-los-derechos.md) — Revista General de la Economía Política, 1835-10, PDF 244, 245, 246, 247, 248 (capítulo)
+- [Discusión sobre el sistema de impuestos](../articulos/rgep-1835-10-t02-101-discusion-sobre-el-sistema-de-impuestos.md) — Revista General de la Economía Política, 1835-10, PDF 249, 250, 251, 252 (capítulo)
+- [De las exenciones](../articulos/rgep-1835-08-t01-090-de-las-exenciones.md) — Revista General de la Economía Política, 1835-08, PDF 250, 251, 252, 253 (capítulo)
