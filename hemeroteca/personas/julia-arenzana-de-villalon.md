@@ -9,6 +9,4 @@ articulos_ids:
 
 # Julia Arenzana de Villalón
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Centro Asturiano. El nuevo edificio social.](../articulos/ti-19130417-005-centro-asturiano-el-nuevo-edificio-social.md) — 1913-04-17, PDF 8, 10 (artículo)
+- [Centro Asturiano. El nuevo edificio social.](../articulos/ti-19130417-005-centro-asturiano-el-nuevo-edificio-social.md) — Tampa Ilustrado, 1913-04-17, PDF 8, 10 (artículo)

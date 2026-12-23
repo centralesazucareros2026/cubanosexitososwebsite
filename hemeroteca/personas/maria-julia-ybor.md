@@ -9,6 +9,4 @@ articulos_ids:
 
 # María Julia Ybor
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [María Julia Ybor.](../articulos/ti-19130430-008-maria-julia-ybor.md) — 1913-04-30, PDF 8 (noticia)
+- [María Julia Ybor.](../articulos/ti-19130430-008-maria-julia-ybor.md) — Tampa Ilustrado, 1913-04-30, PDF 8 (noticia)

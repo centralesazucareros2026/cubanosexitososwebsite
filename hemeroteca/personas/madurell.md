@@ -9,6 +9,4 @@ articulos_ids:
 
 # Madurell
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [Por los teatros: Gran Teatro Español](../articulos/ti-19121207-014-por-los-teatros-gran-teatro-espanol.md) — 1912-12-07, PDF 11, 12 (crónica)
+- [Por los teatros: Gran Teatro Español](../articulos/ti-19121207-014-por-los-teatros-gran-teatro-espanol.md) — Tampa Ilustrado, 1912-12-07, PDF 11, 12 (crónica)

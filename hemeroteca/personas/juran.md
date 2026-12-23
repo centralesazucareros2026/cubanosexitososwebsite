@@ -9,6 +9,4 @@ articulos_ids:
 
 # Jurán
 
-Menciones y/o autoría localizadas; no implica biografía ni nacionalidad cubana.
-
-- [El Edén](../articulos/ti-19121207-016-el-eden.md) — 1912-12-07, PDF 12 (crónica)
+- [El Edén](../articulos/ti-19121207-016-el-eden.md) — Tampa Ilustrado, 1912-12-07, PDF 12 (crónica)
