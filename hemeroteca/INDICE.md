@@ -1,59 +1,1145 @@
-# Carteles — año 1, n.º 2, julio de 1919
+# Hemeroteca Cubanos Exitosos
 
-55 fichas.
+1121 fichas de 7 publicaciones.
 
-- [[Retrato de Theda Bara]](articulos/car-191907-n02-001-retrato-de-theda-bara.md) — PDF 1
-- [Los resultados](articulos/car-191907-n02-002-los-resultados.md) — PDF 2
-- [Jabón Novia](articulos/car-191907-n02-003-jabon-novia.md) — PDF 3
-- [La mantequilla dinamarquesa «La Vaca»](articulos/car-191907-n02-004-la-mantequilla-dinamarquesa-la-vaca.md) — PDF 4
-- [Sumario](articulos/car-191907-n02-005-sumario.md) — PDF 5
-- [Películas Fox](articulos/car-191907-n02-006-peliculas-fox.md) — PDF 6
-- [Caricatura extranjera](articulos/car-191907-n02-007-caricatura-extranjera.md) — PDF 7
-- [Sr. Andrés Terry](articulos/car-191907-n02-008-sr-andres-terry.md) — PDF 8
-- [Comentarios](articulos/car-191907-n02-009-comentarios.md) — PDF 9
-- [La esgrima en la Habana](articulos/car-191907-n02-010-la-esgrima-en-la-habana.md) — PDF 10, 34
-- [Campeonato Inter Clubs](articulos/car-191907-n02-011-campeonato-inter-clubs.md) — PDF 11
-- [Virginia Pearson](articulos/car-191907-n02-012-virginia-pearson.md) — PDF 12
-- [Tom Mix](articulos/car-191907-n02-013-tom-mix.md) — PDF 12
-- [Notas del mes](articulos/car-191907-n02-014-notas-del-mes.md) — PDF 13
-- [El orgullo del Teatro Martí](articulos/car-191907-n02-015-el-orgullo-del-teatro-marti.md) — PDF 14
-- [Pimienta](articulos/car-191907-n02-016-pimienta.md) — PDF 15
-- [Manuel Fernández Araoz](articulos/car-191907-n02-017-manuel-fernandez-araoz.md) — PDF 15
-- [La temporada de 1919](articulos/car-191907-n02-018-la-temporada-de-1919.md) — PDF 16
-- [William S. Hart](articulos/car-191907-n02-019-william-s-hart.md) — PDF 17
-- [Resumen del vuelo trasatlántico](articulos/car-191907-n02-020-resumen-del-vuelo-trasatlantico.md) — PDF 18
-- [Notas del vuelo trasatlántico](articulos/car-191907-n02-021-notas-del-vuelo-trasatlantico.md) — PDF 19, 22
-- [Campeonato mundial de peso completo](articulos/car-191907-n02-022-campeonato-mundial-de-peso-completo.md) — PDF 20
-- [Detalles del match](articulos/car-191907-n02-023-detalles-del-match.md) — PDF 20
-- [Dempsey. ¡Campeón!](articulos/car-191907-n02-024-dempsey-campeon.md) — PDF 21
-- [Estamos en crisis](articulos/car-191907-n02-025-estamos-en-crisis.md) — PDF 23
-- [El Vedado invulnerable](articulos/car-191907-n02-026-el-vedado-invulnerable.md) — PDF 24, 25
-- [Concurso de bañistas en la playa de Venecia, California](articulos/car-191907-n02-027-concurso-de-banistas-en-la-playa-de-venecia-california.md) — PDF 26
-- [Notas hípicas](articulos/car-191907-n02-028-notas-hipicas.md) — PDF 27
-- [¡Coopere con nosotros!](articulos/car-191907-n02-029-coopere-con-nosotros.md) — PDF 28
-- [Automovilismo](articulos/car-191907-n02-030-automovilismo.md) — PDF 29, 30
-- [[Liberty Six: carrocería «Sport Militar»]](articulos/car-191907-n02-031-liberty-six-carroceria-sport-militar.md) — PDF 31
-- [Progresos de los motores Fiat](articulos/car-191907-n02-032-progresos-de-los-motores-fiat.md) — PDF 32
-- [El Vedado Tennis Club, champion de las competencias de remos en la playa de Marianao](articulos/car-191907-n02-033-el-vedado-tennis-club-champion-de-las-competencias-de-remos-en-la-playa-de-marianao.md) — PDF 33
-- [Casanova y Cía.](articulos/car-191907-n02-034-casanova-y-cia.md) — PDF 34
-- [Pons y Comp., S. en C.](articulos/car-191907-n02-035-pons-y-comp-s-en-c.md) — PDF 34
-- [Otro Rodríguez para el Rochester](articulos/car-191907-n02-036-otro-rodriguez-para-el-rochester.md) — PDF 34
-- [Los Acosta deben protestar](articulos/car-191907-n02-037-los-acosta-deben-protestar.md) — PDF 34
-- [Community Plate](articulos/car-191907-n02-038-community-plate.md) — PDF 35
-- [¡No, señora!](articulos/car-191907-n02-039-no-senora.md) — PDF 36
-- [Chismes de las Grandes Ligas](articulos/car-191907-n02-040-chismes-de-las-grandes-ligas.md) — PDF 37
-- [[Fotografías de jugadores y directivos de las Grandes Ligas]](articulos/car-191907-n02-041-fotografias-de-jugadores-y-directivos-de-las-grandes-ligas.md) — PDF 37
-- [Temporada de Base Ball](articulos/car-191907-n02-042-temporada-de-base-ball.md) — PDF 38, 39
-- [Knight Tires](articulos/car-191907-n02-043-knight-tires.md) — PDF 38
-- [Jabón de hiel de vaca](articulos/car-191907-n02-044-jabon-de-hiel-de-vaca.md) — PDF 39
-- [[Trajes de baño de «La Filosofía»]](articulos/car-191907-n02-045-trajes-de-bano-de-la-filosofia.md) — PDF 40
-- [Diálogo de amor (vals)](articulos/car-191907-n02-046-dialogo-de-amor-vals.md) — PDF 41, 43, 45
-- [The Fair](articulos/car-191907-n02-047-the-fair.md) — PDF 42
-- [Magdalena Traverse](articulos/car-191907-n02-048-magdalena-traverse.md) — PDF 44
-- [Evelyn Nesbit](articulos/car-191907-n02-049-evelyn-nesbit.md) — PDF 44
-- [La primera desgracia de aviación en Cuba](articulos/car-191907-n02-050-la-primera-desgracia-de-aviacion-en-cuba.md) — PDF 46
-- [Hay un «gallo» en el Ejército para el ganador del día 4](articulos/car-191907-n02-051-hay-un-gallo-en-el-ejercito-para-el-ganador-del-dia-4.md) — PDF 46
-- [Así se escribe la historia](articulos/car-191907-n02-052-asi-se-escribe-la-historia.md) — PDF 46
-- [[Mérito Acosta mejora su promedio]](articulos/car-191907-n02-053-merito-acosta-mejora-su-promedio.md) — PDF 46
-- [¡Mucha nevera! White Frost](articulos/car-191907-n02-054-mucha-nevera-white-frost.md) — PDF 47
-- [El Consejo de los Cuatro — Reparto Miramar](articulos/car-191907-n02-055-el-consejo-de-los-cuatro-reparto-miramar.md) — PDF 48
+## Carteles (55)
+
+- [[Retrato de Theda Bara]](articulos/car-191907-n02-001-retrato-de-theda-bara.md) — Sin autor consignado · 1919-07
+- [Los resultados](articulos/car-191907-n02-002-los-resultados.md) — Sin autor consignado · 1919-07
+- [Jabón Novia](articulos/car-191907-n02-003-jabon-novia.md) — Sin autor consignado · 1919-07
+- [La mantequilla dinamarquesa «La Vaca»](articulos/car-191907-n02-004-la-mantequilla-dinamarquesa-la-vaca.md) — Sin autor consignado · 1919-07
+- [Sumario](articulos/car-191907-n02-005-sumario.md) — Sin autor consignado · 1919-07
+- [Películas Fox](articulos/car-191907-n02-006-peliculas-fox.md) — Sin autor consignado · 1919-07
+- [Caricatura extranjera](articulos/car-191907-n02-007-caricatura-extranjera.md) — Sin autor consignado · 1919-07
+- [Sr. Andrés Terry](articulos/car-191907-n02-008-sr-andres-terry.md) — Sin autor consignado · 1919-07
+- [Comentarios](articulos/car-191907-n02-009-comentarios.md) — Sin autor consignado · 1919-07
+- [La esgrima en la Habana](articulos/car-191907-n02-010-la-esgrima-en-la-habana.md) — Héctor de Saavedra · 1919-07
+- [Campeonato Inter Clubs](articulos/car-191907-n02-011-campeonato-inter-clubs.md) — Sin autor consignado · 1919-07
+- [Virginia Pearson](articulos/car-191907-n02-012-virginia-pearson.md) — Sin autor consignado · 1919-07
+- [Tom Mix](articulos/car-191907-n02-013-tom-mix.md) — Sin autor consignado · 1919-07
+- [Notas del mes](articulos/car-191907-n02-014-notas-del-mes.md) — C. Booth · 1919-07
+- [El orgullo del Teatro Martí](articulos/car-191907-n02-015-el-orgullo-del-teatro-marti.md) — Sin autor consignado · 1919-07
+- [Pimienta](articulos/car-191907-n02-016-pimienta.md) — Manuel Fernández Araoz · 1919-07
+- [Manuel Fernández Araoz](articulos/car-191907-n02-017-manuel-fernandez-araoz.md) — Sin autor consignado · 1919-07
+- [La temporada de 1919](articulos/car-191907-n02-018-la-temporada-de-1919.md) — Sin autor consignado · 1919-07
+- [William S. Hart](articulos/car-191907-n02-019-william-s-hart.md) — Sin autor consignado · 1919-07
+- [Resumen del vuelo trasatlántico](articulos/car-191907-n02-020-resumen-del-vuelo-trasatlantico.md) — Sin autor consignado · 1919-07
+- [Notas del vuelo trasatlántico](articulos/car-191907-n02-021-notas-del-vuelo-trasatlantico.md) — Sin autor consignado · 1919-07
+- [Campeonato mundial de peso completo](articulos/car-191907-n02-022-campeonato-mundial-de-peso-completo.md) — Sin autor consignado · 1919-07
+- [Detalles del match](articulos/car-191907-n02-023-detalles-del-match.md) — Sin autor consignado · 1919-07
+- [Dempsey. ¡Campeón!](articulos/car-191907-n02-024-dempsey-campeon.md) — Sin autor consignado · 1919-07
+- [Estamos en crisis](articulos/car-191907-n02-025-estamos-en-crisis.md) — Víctor Muñoz · 1919-07
+- [El Vedado invulnerable](articulos/car-191907-n02-026-el-vedado-invulnerable.md) — Sin autor consignado · 1919-07
+- [Concurso de bañistas en la playa de Venecia, California](articulos/car-191907-n02-027-concurso-de-banistas-en-la-playa-de-venecia-california.md) — Sin autor consignado · 1919-07
+- [Notas hípicas](articulos/car-191907-n02-028-notas-hipicas.md) — Sin autor consignado · 1919-07
+- [¡Coopere con nosotros!](articulos/car-191907-n02-029-coopere-con-nosotros.md) — Sin autor consignado · 1919-07
+- [Automovilismo](articulos/car-191907-n02-030-automovilismo.md) — Sin autor consignado · 1919-07
+- [[Liberty Six: carrocería «Sport Militar»]](articulos/car-191907-n02-031-liberty-six-carroceria-sport-militar.md) — Sin autor consignado · 1919-07
+- [Progresos de los motores Fiat](articulos/car-191907-n02-032-progresos-de-los-motores-fiat.md) — Sin autor consignado · 1919-07
+- [El Vedado Tennis Club, champion de las competencias de remos en la playa de Marianao](articulos/car-191907-n02-033-el-vedado-tennis-club-champion-de-las-competencias-de-remos-en-la-playa-de-marianao.md) — O. H. M. · 1919-07
+- [Casanova y Cía.](articulos/car-191907-n02-034-casanova-y-cia.md) — Sin autor consignado · 1919-07
+- [Pons y Comp., S. en C.](articulos/car-191907-n02-035-pons-y-comp-s-en-c.md) — Sin autor consignado · 1919-07
+- [Otro Rodríguez para el Rochester](articulos/car-191907-n02-036-otro-rodriguez-para-el-rochester.md) — Sin autor consignado · 1919-07
+- [Los Acosta deben protestar](articulos/car-191907-n02-037-los-acosta-deben-protestar.md) — Sin autor consignado · 1919-07
+- [Community Plate](articulos/car-191907-n02-038-community-plate.md) — Sin autor consignado · 1919-07
+- [¡No, señora!](articulos/car-191907-n02-039-no-senora.md) — Sin autor consignado · 1919-07
+- [Chismes de las Grandes Ligas](articulos/car-191907-n02-040-chismes-de-las-grandes-ligas.md) — Sin autor consignado · 1919-07
+- [[Fotografías de jugadores y directivos de las Grandes Ligas]](articulos/car-191907-n02-041-fotografias-de-jugadores-y-directivos-de-las-grandes-ligas.md) — Sin autor consignado · 1919-07
+- [Temporada de Base Ball](articulos/car-191907-n02-042-temporada-de-base-ball.md) — Sin autor consignado · 1919-07
+- [Knight Tires](articulos/car-191907-n02-043-knight-tires.md) — Sin autor consignado · 1919-07
+- [Jabón de hiel de vaca](articulos/car-191907-n02-044-jabon-de-hiel-de-vaca.md) — Sin autor consignado · 1919-07
+- [[Trajes de baño de «La Filosofía»]](articulos/car-191907-n02-045-trajes-de-bano-de-la-filosofia.md) — Sin autor consignado · 1919-07
+- [Diálogo de amor (vals)](articulos/car-191907-n02-046-dialogo-de-amor-vals.md) — Arturo Guerra · 1919-07
+- [The Fair](articulos/car-191907-n02-047-the-fair.md) — Sin autor consignado · 1919-07
+- [Magdalena Traverse](articulos/car-191907-n02-048-magdalena-traverse.md) — Sin autor consignado · 1919-07
+- [Evelyn Nesbit](articulos/car-191907-n02-049-evelyn-nesbit.md) — Sin autor consignado · 1919-07
+- [La primera desgracia de aviación en Cuba](articulos/car-191907-n02-050-la-primera-desgracia-de-aviacion-en-cuba.md) — Sin autor consignado · 1919-07
+- [Hay un «gallo» en el Ejército para el ganador del día 4](articulos/car-191907-n02-051-hay-un-gallo-en-el-ejercito-para-el-ganador-del-dia-4.md) — Sin autor consignado · 1919-07
+- [Así se escribe la historia](articulos/car-191907-n02-052-asi-se-escribe-la-historia.md) — Sin autor consignado · 1919-07
+- [[Mérito Acosta mejora su promedio]](articulos/car-191907-n02-053-merito-acosta-mejora-su-promedio.md) — Sin autor consignado · 1919-07
+- [¡Mucha nevera! White Frost](articulos/car-191907-n02-054-mucha-nevera-white-frost.md) — Sin autor consignado · 1919-07
+- [El Consejo de los Cuatro — Reparto Miramar](articulos/car-191907-n02-055-el-consejo-de-los-cuatro-reparto-miramar.md) — Sin autor consignado · 1919-07
+
+## Cuba Contemporánea (39)
+
+- [La inviolabilidad y la inmunidad parlamentarias al través de las Constituciones españolas](articulos/cc-191309-t03-n01-001-la-inviolabilidad-y-la-inmunidad-parlamentarias-al-traves-de-las-constituciones-espanolas.md) — Julio Villoldo · 1913-09
+- [Cuba después de un año de guerra](articulos/cc-191309-t03-n01-002-cuba-despues-de-un-ano-de-guerra.md) — Enrique José Varona · 1913-09
+- [Las audacias de Don Hermógenes](articulos/cc-191309-t03-n01-003-las-audacias-de-don-hermogenes.md) — Pedro Henríquez Ureña · 1913-09
+- [La Sanidad en Cuba: sus progresos](articulos/cc-191309-t03-n01-004-la-sanidad-en-cuba-sus-progresos.md) — Jorge Le-Roy · 1913-09
+- [Una carta inédita de Miguel Jerónimo Gutiérrez](articulos/cc-191309-t03-n01-005-una-carta-inedita-de-miguel-jeronimo-gutierrez.md) — Miguel Jerónimo Gutiérrez · 1913-09
+- [Los orígenes de la poesía en Cuba](articulos/cc-191309-t03-n01-006-los-origenes-de-la-poesia-en-cuba.md) — José María Chacón y Calvo · 1913-09
+- [Estudios de versificación](articulos/cc-191310-t03-n02-007-estudios-de-versificacion.md) — Max Henríquez Ureña · 1913-10
+- [Introducción a un epistolario de Saco](articulos/cc-191310-t03-n02-008-introduccion-a-un-epistolario-de-saco.md) — Domingo Figarola-Caneda · 1913-10
+- [Las democracias suramericanas](articulos/cc-191310-t03-n02-009-las-democracias-suramericanas.md) — Gabriel Porras Troconis · 1913-10
+- [Una poesía de Heredia, desconocida en Cuba](articulos/cc-191310-t03-n02-010-una-poesia-de-heredia-desconocida-en-cuba.md) — José María Heredia · 1913-10
+- [Los orígenes de la poesía en Cuba](articulos/cc-191310-t03-n02-011-los-origenes-de-la-poesia-en-cuba.md) — José María Chacón y Calvo · 1913-10
+- [Contra el Yanqui](articulos/cc-191310-t03-n02-012-contra-el-yanqui.md) — Carlos de Velasco · 1913-10
+- [Colección Cubana de Libros y Documentos Inéditos o Raros. Vol. I](articulos/cc-191310-t03-n02-013-coleccion-cubana-de-libros-y-documentos-ineditos-o-raros-vol-i.md) — Carlos de Velasco · 1913-10
+- [La Patria Alemana](articulos/cc-191310-t03-n02-014-la-patria-alemana.md) — Carlos de Velasco · 1913-10
+- [El centenario de la Avellaneda](articulos/cc-191310-t03-n02-015-el-centenario-de-la-avellaneda.md) — La Dirección · 1913-10
+- [Dos nuevas Sociedades de Conferencias](articulos/cc-191310-t03-n02-016-dos-nuevas-sociedades-de-conferencias.md) — La Dirección · 1913-10
+- [El Ateneo de la Habana](articulos/cc-191310-t03-n02-017-el-ateneo-de-la-habana.md) — La Dirección · 1913-10
+- [Ramón María Menéndez](articulos/cc-191310-t03-n02-018-ramon-maria-menendez.md) — La Dirección · 1913-10
+- [Alrededor del divorcio](articulos/cc-191311-t03-n03-019-alrededor-del-divorcio.md) — Ricardo Sarabasa · 1913-11
+- [Lauro sagrado](articulos/cc-191311-t03-n03-020-lauro-sagrado.md) — Dulce María Borrero · 1913-11
+- [Diálogos: Feminismo](articulos/cc-191311-t03-n03-021-dialogos-feminismo.md) — Alfonso Hernández Catá · 1913-11
+- [Evolución histórica de las letras chilenas](articulos/cc-191311-t03-n03-022-evolucion-historica-de-las-letras-chilenas.md) — Francisco Contreras · 1913-11
+- [Heredia](articulos/cc-191311-t03-n03-023-heredia.md) — Emilio Blanchet · 1913-11
+- [Un médico de Napoleón I, que ejerció de oculista en la Habana en 1835](articulos/cc-191311-t03-n03-024-un-medico-de-napoleon-i-que-ejercio-de-oculista-en-la-habana-en-1835.md) — Juan Santos Fernández · 1913-11
+- [Los derechos de los colindantes en el deslinde de fincas no comuneras](articulos/cc-191311-t03-n03-025-los-derechos-de-los-colindantes-en-el-deslinde-de-fincas-no-comuneras.md) — Oscar García Montes · 1913-11
+- [5.º aniversario de la muerte de Estrada Palma](articulos/cc-191311-t03-n03-026-5-o-aniversario-de-la-muerte-de-estrada-palma.md) — La Dirección · 1913-11
+- [El Comité Avellaneda](articulos/cc-191311-t03-n03-027-el-comite-avellaneda.md) — La Dirección · 1913-11
+- [Debates sobre el juicio oral en lo civil](articulos/cc-191311-t03-n03-028-debates-sobre-el-juicio-oral-en-lo-civil.md) — La Dirección · 1913-11
+- [Henríquez Carvajal y Hernández Catá](articulos/cc-191311-t03-n03-029-henriquez-carvajal-y-hernandez-cata.md) — La Dirección · 1913-11
+- [Homenajes a Julián del Casal](articulos/cc-191311-t03-n03-030-homenajes-a-julian-del-casal.md) — La Dirección · 1913-11
+- [Aviso](articulos/cc-191312-t03-n04-031-aviso.md) — La Dirección · 1913-12
+- [El pesimismo cubano](articulos/cc-191312-t03-n04-032-el-pesimismo-cubano.md) — José Sixto de Sola · 1913-12
+- [Necesidad de profundizar los estudios jurídicos](articulos/cc-191312-t03-n04-033-necesidad-de-profundizar-los-estudios-juridicos.md) — José A. González Lanuza · 1913-12
+- [Notas sobre el Museo del Prado](articulos/cc-191312-t03-n04-034-notas-sobre-el-museo-del-prado.md) — José de Armas · 1913-12
+- [Romances en América](articulos/cc-191312-t03-n04-035-romances-en-america.md) — Pedro Henríquez Ureña · 1913-12
+- [La medicina retrospectiva y el señor de Santa Helena](articulos/cc-191312-t03-n04-036-la-medicina-retrospectiva-y-el-senor-de-santa-helena.md) — Diego Carbonell · 1913-12
+- [La Avellaneda como metrificadora](articulos/cc-191312-t03-n04-037-la-avellaneda-como-metrificadora.md) — Regino E. Boti · 1913-12
+- [Breve comentario sobre nuestros actuales problemas agrarios](articulos/cc-191312-t03-n04-038-breve-comentario-sobre-nuestros-actuales-problemas-agrarios.md) — Juan Alfredo Vila · 1913-12
+- [La materia constitutiva de las marcas de fábrica](articulos/cc-191312-t03-n04-039-la-materia-constitutiva-de-las-marcas-de-fabrica.md) — Aurelio de Armas · 1913-12
+
+## Israelia (366)
+
+- [[Revista Israelia]](articulos/isr-000001-revista-israelia.md) — Abraham Marcus Matterin · 1950-09
+- [Solistas hebreos de la Orquesta Filarmónica de La Habana](articulos/isr-000002-solistas-hebreos-de-la-orquesta-filarmonica-de-la-habana.md) — Abraham Marcus Matterin · 1950-09
+- [Los Judíos de Portugal : Fragmentos de una conferencia](articulos/isr-000003-los-judios-de-portugal-fragmentos-de-una-conferencia.md) — Herminio Portell Vila · 1950-09
+- [David Pinsky](articulos/isr-000004-david-pinsky.md) — Salomón Resnick · 1950-09
+- [Notas sobre la evolución del Arte](articulos/isr-000005-notas-sobre-la-evolucion-del-arte.md) — Myriam Finkelman · 1950-09
+- [Elegía de Abarbanel](articulos/isr-000006-elegia-de-abarbanel.md) — Arturo Capdevila · 1950-09
+- [Una feria y matrimonios judíos](articulos/isr-000007-una-feria-y-matrimonios-judios.md) — Mendele Moijer Sforim · 1950-09
+- [Coleccionistas](articulos/isr-000008-coleccionistas.md) — Sin autor consignado · 1950-09
+- [Conciencia de redención](articulos/isr-000009-conciencia-de-redencion.md) — Sin autor consignado · 1950-09
+- [Niños](articulos/isr-000010-ninos.md) — Sin autor consignado · 1950-09
+- [Explore sus conocimientos](articulos/isr-000011-explore-sus-conocimientos.md) — Sin autor consignado · 1950-09
+- [El Día 9 de AB](articulos/isr-000012-el-dia-9-de-ab.md) — Leo Katz · 1950-09
+- [Antisemitas](articulos/isr-000013-antisemitas.md) — José Zacarías] Tallet · 1950-09
+- [Muro de los lamentos](articulos/isr-000014-muro-de-los-lamentos.md) — Lázaro Liaco · 1950-09
+- [Eliecer Aronowsky, cantor israelita de Antonio Maceo](articulos/isr-000015-eliecer-aronowsky-cantor-israelita-de-antonio-maceo.md) — Abraham Marcus Matterin · 1950-09
+- [La Revista con un signo menos por delante](articulos/isr-000016-la-revista-con-un-signo-menos-por-delante.md) — Samuel Biniakonsky · 1950-09
+- [Yo no soy antisemita](articulos/isr-000017-yo-no-soy-antisemita.md) — Alfonso Durán · 1950-09
+- [Actividades culturales en Israel](articulos/isr-000018-actividades-culturales-en-israel.md) — Sin autor consignado · 1950-09
+- [Los Deportes en Israel](articulos/isr-000019-los-deportes-en-israel.md) — Keith Beecher · 1950-09
+- [Cambio de nombre en Israel](articulos/isr-000020-cambio-de-nombre-en-israel.md) — Sin autor consignado · 1950-09
+- [El Método de Antón Rubinstein](articulos/isr-000021-el-metodo-de-anton-rubinstein.md) — Sin autor consignado · 1950-09
+- [Sensacional descubrimiento del manuscrito Leyes del Talmud de Maimónides](articulos/isr-000022-sensacional-descubrimiento-del-manuscrito-leyes-del-talmud-de-maimonides.md) — Jewish Teological Seminary · 1950-09
+- [De un ábaco judío](articulos/isr-000023-de-un-abaco-judio.md) — Máximo José Kahn · 1950-09
+- [Las Salidas de Iosske Jizbat](articulos/isr-000024-las-salidas-de-iosske-jizbat.md) — Peter MacDonald · 1950-09
+- [Casa común](articulos/isr-000025-casa-comun.md) — Sin autor consignado · 1950-09
+- [Sentimiento nacional](articulos/isr-000026-sentimiento-nacional.md) — Sin autor consignado · 1950-09
+- [Inauguraciones](articulos/isr-000027-inauguraciones.md) — Sin autor consignado · 1950-09
+- [[Rosh Haschana] = [Año Nuevo Hebreo 5711]](articulos/isr-000028-rosh-haschana-ano-nuevo-hebreo-5711.md) — Abraham Marcus Matterin · 1951-09
+- [Recordando a George Gershwin](articulos/isr-000029-recordando-a-george-gershwin.md) — Clara Lederer · 1950-09
+- [El Teatro Ohel de Tel Aviv en Roma](articulos/isr-000030-el-teatro-ohel-de-tel-aviv-en-roma.md) — Willy de Blanck · 1950-09
+- [Gotas del saber judaico](articulos/isr-000031-gotas-del-saber-judaico.md) — Sin autor consignado · 1950-09
+- [Notas sobre la evolución del Arte](articulos/isr-000032-notas-sobre-la-evolucion-del-arte.md) — Myriam Finkelman · 1950-09
+- [Martí, guía y ejemplo](articulos/isr-000033-marti-guia-y-ejemplo.md) — Abraham Marcus Matterin · 1950-09
+- [Israel conmemora a Bach](articulos/isr-000034-israel-conmemora-a-bach.md) — Sin autor consignado · 1950-09
+- [El Romancero y los sefardíes](articulos/isr-000035-el-romancero-y-los-sefardies.md) — Ramón Menéndez Pidal · 1950-09
+- [Al pueblo hebreo](articulos/isr-000036-al-pueblo-hebreo.md) — Gabriela Mistral · 1950-09
+- [Ruth](articulos/isr-000037-ruth.md) — Gabriela Mistral · 1950-09
+- [La Juventud hebrea de Cuba ante grave crisis](articulos/isr-000038-la-juventud-hebrea-de-cuba-ante-grave-crisis.md) — Alberto Plotnik · 1950-09
+- [Rosch Haschaná = Año nuevo hebreo](articulos/isr-000039-rosch-haschana-ano-nuevo-hebreo.md) — Sin autor consignado · 1950-09
+- [La Cahina : Reina judía de Marruecos](articulos/isr-000040-la-cahina-reina-judia-de-marruecos.md) — Manuel L. Ortega · 1950-09
+- [La Sinagoga](articulos/isr-000041-la-sinagoga.md) — Rudyard Kipling · 1950-09
+- [Escuela](articulos/isr-000042-escuela.md) — Sin autor consignado · 1950-09
+- [¿Sabía usted?](articulos/isr-000043-sabia-usted.md) — Sin autor consignado · 1950-09
+- [La Verdad austera de la ciencia destruye las más bellas fábulas de la historia](articulos/isr-000044-la-verdad-austera-de-la-ciencia-destruye-las-mas-bellas-fabulas-de-la-historia.md) — Kenneth P. Wood · 1950-09
+- [Seguidilla judía](articulos/isr-000045-seguidilla-judia.md) — Lázaro Liacho · 1950-09
+- [Israel](articulos/isr-000046-israel.md) — Lázaro Liacho · 1950-09
+- [Lamentaciones](articulos/isr-000047-lamentaciones.md) — Lázaro Liacho · 1950-09
+- [Cosas que sólo en el cine se ven](articulos/isr-000048-cosas-que-solo-en-el-cine-se-ven.md) — Sidney Skolsky · 1950-09
+- [Dos nuevas facultades para el politécnico](articulos/isr-000049-dos-nuevas-facultades-para-el-politecnico.md) — Sin autor consignado · 1950-09
+- [Instituto Spinoza en Haifa](articulos/isr-000050-instituto-spinoza-en-haifa.md) — Sin autor consignado · 1950-09
+- [Se ha fundado el Centro Bet Haam Macabi](articulos/isr-000051-se-ha-fundado-el-centro-bet-haam-macabi.md) — Sin autor consignado · 1950-09
+- [Graduados de la Universidad Hebrea ganan el premio Weizmann](articulos/isr-000052-graduados-de-la-universidad-hebrea-ganan-el-premio-weizmann.md) — Sin autor consignado · 1950-09
+- [Schalom Asch](articulos/isr-000053-schalom-asch.md) — Marcelo Pogolotti · 1950-10
+- [[La Juventud Hebrea de Cuba ante grave crisis]](articulos/isr-000054-la-juventud-hebrea-de-cuba-ante-grave-crisis.md) — Abraham Marcus Matterin · 1950-10
+- [En torno al problema del Antisemitismo en la América Latina](articulos/isr-000055-en-torno-al-problema-del-antisemitismo-en-la-america-latina.md) — Federico R Lachmann · 1950-10
+- [Adolfo Kates, caballero de la Orden Nacional "Carlos Manuel de Céspedes"](articulos/isr-000056-adolfo-kates-caballero-de-la-orden-nacional-carlos-manuel-de-cespedes.md) — Sin autor consignado · 1950-10
+- [Comienzo del Curso Escolar](articulos/isr-000057-comienzo-del-curso-escolar.md) — Sin autor consignado · 1950-10
+- [Homenaje de la Logía "Bene Berith" al Hermano José Steinberg](articulos/isr-000058-homenaje-de-la-logia-bene-berith-al-hermano-jose-steinberg.md) — Sin autor consignado · 1950-10
+- [Facilidades para los participantes en la Macabiada](articulos/isr-000059-facilidades-para-los-participantes-en-la-macabiada.md) — Sin autor consignado · 1950-10
+- [Ponche de honor por el primer número de "Israelia"](articulos/isr-000060-ponche-de-honor-por-el-primer-numero-de-israelia.md) — Sin autor consignado · 1950-10
+- [Sefaradim en la gesta redentora de Israel](articulos/isr-000061-sefaradim-en-la-gesta-redentora-de-israel.md) — Nissim Elnecave · 1950-10
+- [El Instituo de Rejovot](articulos/isr-000062-el-instituo-de-rejovot.md) — Alexis G Joseph · 1950-10
+- [El Rabino viejo](articulos/isr-000063-el-rabino-viejo.md) — J.L. Peretz · 1950-10
+- [Comienzo del curso escolar](articulos/isr-000064-comienzo-del-curso-escolar.md) — Sin autor consignado · 1950-10
+- [¿Sabía usted?](articulos/isr-000065-sabia-usted.md) — Sin autor consignado · 1950-10
+- [Pertenecer a la Bené Berith](articulos/isr-000066-pertenecer-a-la-bene-berith.md) — Sigmund Freud · 1950-10
+- [Himno de la creación para la mañana del día del gran ayuno](articulos/isr-000067-himno-de-la-creacion-para-la-manana-del-dia-del-gran-ayuno.md) — Yehudá Haleví · 1950-10
+- [Historia de la "Wizo"](articulos/isr-000068-historia-de-la-wizo.md) — Sin autor consignado · 1950-10
+- [Yom Kipur](articulos/isr-000069-yom-kipur.md) — León Kobrin · 1950-10
+- [El Politécnico abre un laboratorio](articulos/isr-000070-el-politecnico-abre-un-laboratorio.md) — Sin autor consignado · 1950-10
+- [Un boxeador poeta](articulos/isr-000071-un-boxeador-poeta.md) — Max Brod · 1950-10
+- [Retribución](articulos/isr-000072-retribucion.md) — Hurst Shada · 1950-10
+- [Horilegio anecdótico de famosos músicos judíos](articulos/isr-000073-horilegio-anecdotico-de-famosos-musicos-judios.md) — Sin autor consignado · 1950-10
+- [Exhibición de escultura de Loutchansky](articulos/isr-000074-exhibicion-de-escultura-de-loutchansky.md) — Sin autor consignado · 1950-10
+- [Falleció el profesor Guttman de la Universidad Hebrea](articulos/isr-000075-fallecio-el-profesor-guttman-de-la-universidad-hebrea.md) — Sin autor consignado · 1950-10
+- [Los Dos amigos](articulos/isr-000076-los-dos-amigos.md) — Ferenc Molnar · 1950-10
+- [Bellezas israelíes](articulos/isr-000077-bellezas-israelies.md) — Sin autor consignado · 1950-10
+- [Miniaturas](articulos/isr-000078-miniaturas.md) — Julio Steinber · 1950-10
+- [[Homenaje nacional a la Bandera Cubana]](articulos/isr-000079-homenaje-nacional-a-la-bandera-cubana.md) — Abraham Marcus Matterin · 1950-11
+- [Los Hebreos y la Bandera Cubana : En el Centenario de la Bandera Cubana](articulos/isr-000080-los-hebreos-y-la-bandera-cubana-en-el-centenario-de-la-bandera-cubana.md) — Abraham Marcus Matterin · 1950-11
+- [Sefaradim en la gesta redentora de Israel](articulos/isr-000081-sefaradim-en-la-gesta-redentora-de-israel.md) — Nissim Elnecave · 1950-11
+- [La Tercera Macabiada](articulos/isr-000082-la-tercera-macabiada.md) — Sin autor consignado · 1950-11
+- [El Joven Al Jolson](articulos/isr-000083-el-joven-al-jolson.md) — Maurice Zolotow, César Tiempo · 1950-11
+- [Las Fiestas de "Bar Mitzvah", de Moreno Habif Dvorin](articulos/isr-000084-las-fiestas-de-bar-mitzvah-de-moreno-habif-dvorin.md) — Sin autor consignado · 1950-11
+- [A la bandera cubana](articulos/isr-000085-a-la-bandera-cubana.md) — Eliecer Aronowsky · 1950-11
+- [Decálogo antirracista](articulos/isr-000086-decalogo-antirracista.md) — Comité contra el racismo y el antisemitismo de la Argentina · 1950-11
+- [¿Sabía usted?](articulos/isr-000087-sabia-usted.md) — Sin autor consignado · 1950-11
+- [Conmemoraciones culturales importantes para la celebración del mes del libro judío](articulos/isr-000088-conmemoraciones-culturales-importantes-para-la-celebracion-del-mes-del-libro-judio.md) — Sin autor consignado · 1950-11
+- [También mamá está con nosotros](articulos/isr-000089-tambien-mama-esta-con-nosotros.md) — I Gadnai · 1950-11
+- [El Museo Nacional Bezalel de Israel](articulos/isr-000090-el-museo-nacional-bezalel-de-israel.md) — Sin autor consignado · 1950-11
+- [Obra de Einstein para la Universidad Hebrea](articulos/isr-000091-obra-de-einstein-para-la-universidad-hebrea.md) — Sin autor consignado · 1950-11
+- [Un par de manos](articulos/isr-000092-un-par-de-manos.md) — Oscar Schisgall · 1950-11
+- [José Steinberg, capitán del Ejército Libertador Cubanao : Honra y prez de la Comunidad Hebrea de Cuba](articulos/isr-000093-jose-steinberg-capitan-del-ejercito-libertador-cubanao-honra-y-prez-de-la-comunidad-hebrea-de-cuba.md) — Marco Pitchon · 1950-11
+- [Jascha Heifetz elogia a la Orquesta filarmónica de Israel](articulos/isr-000094-jascha-heifetz-elogia-a-la-orquesta-filarmonica-de-israel.md) — Pablo Nuñez Paz · 1950-11
+- [Thamár y Amnón](articulos/isr-000095-thamar-y-amnon.md) — Federico García Lorca · 1950-11
+- [In Memoriam : Primer aniversario del deceso del Ing. Joel Bigelman](articulos/isr-000096-in-memoriam-primer-aniversario-del-deceso-del-ing-joel-bigelman.md) — Sin autor consignado · 1950-11
+- [Homenaje a José Steinberg en Mulgoba](articulos/isr-000097-homenaje-a-jose-steinberg-en-mulgoba.md) — Sin autor consignado · 1950-11
+- [La Temporada filarmónica](articulos/isr-000098-la-temporada-filarmonica.md) — Sin autor consignado · 1950-11
+- [Jaim Weizman](articulos/isr-000099-jaim-weizman.md) — Moreno Habif Dvorin · 1950-11
+- [Liceo](articulos/isr-000100-liceo.md) — Scholem Aleijem · 1950-11
+- [Fue descubierta una antigua sinagoga cerca de Nazaret](articulos/isr-000101-fue-descubierta-una-antigua-sinagoga-cerca-de-nazaret.md) — Sin autor consignado · 1950-11
+- [El Consejo de investigación científica de Israel](articulos/isr-000102-el-consejo-de-investigacion-cientifica-de-israel.md) — Sin autor consignado · 1950-11
+- [Cosas del Parlamento Israelí](articulos/isr-000103-cosas-del-parlamento-israeli.md) — Sin autor consignado · 1950-11
+- [La Muerte del profesor Franco de la Universidad Hebrea](articulos/isr-000104-la-muerte-del-profesor-franco-de-la-universidad-hebrea.md) — Sin autor consignado · 1950-11
+- [Viejos dichos de Europa](articulos/isr-000105-viejos-dichos-de-europa.md) — Sin autor consignado · 1950-11
+- [Televisión en Cuba por Unión Radio](articulos/isr-000106-television-en-cuba-por-union-radio.md) — Sin autor consignado · 1950-11
+- [Progresos de la televisión](articulos/isr-000107-progresos-de-la-television.md) — David Sarnoff · 1950-11
+- [Larry Steinberg](articulos/isr-000108-larry-steinberg.md) — Sin autor consignado · 1950-11
+- [[Bodas de Plata de la Universidad Hebrea de Jerusalén]](articulos/isr-000109-bodas-de-plata-de-la-universidad-hebrea-de-jerusalen.md) — Abraham Marcus Matterin · 1951-07
+- [Bodas de plata de la Universidad Hebrea de Jerusalén](articulos/isr-000110-bodas-de-plata-de-la-universidad-hebrea-de-jerusalen.md) — Abraham Marcus Matterin · 1951-07
+- [A propósito del 25 aniversario de la Universidad Hebrea de Jerusalén](articulos/isr-000111-a-proposito-del-25-aniversario-de-la-universidad-hebrea-de-jerusalen.md) — Moisés Wodmichki · 1951-07
+- [Un sacerdote católico justo del mundo](articulos/isr-000112-un-sacerdote-catolico-justo-del-mundo.md) — I L. · 1951-07
+- [Maceo, revolucionario cabal](articulos/isr-000113-maceo-revolucionario-cabal.md) — Abraham Marcus Matterin · 1951-07
+- [Una universidad del pueblo](articulos/isr-000114-una-universidad-del-pueblo.md) — Selig Brodetzky · 1951-07
+- [Tres destacados amigos de la Universidad Hebrea, en Cuba](articulos/isr-000115-tres-destacados-amigos-de-la-universidad-hebrea-en-cuba.md) — Sin autor consignado · 1951-07
+- [[Saludos a la Universidad Hebrea de Jerusalén]](articulos/isr-000116-saludos-a-la-universidad-hebrea-de-jerusalen.md) — Sin autor consignado · 1951-07
+- [[Saludos a la Universidad Hebrea de Jerusalén]](articulos/isr-000117-saludos-a-la-universidad-hebrea-de-jerusalen.md) — Sin autor consignado · 1951-07
+- [El Maestro Koussevitzky encabezará los festivales israelíes](articulos/isr-000118-el-maestro-koussevitzky-encabezara-los-festivales-israelies.md) — Sin autor consignado · 1951-07
+- [El 25 aniversario de la Universidad Hebrea : mensaje de Weizmann](articulos/isr-000119-el-25-aniversario-de-la-universidad-hebrea-mensaje-de-weizmann.md) — Sin autor consignado · 1951-07
+- [La Universidad Hebrea recibe el manuscrito de Einstein](articulos/isr-000120-la-universidad-hebrea-recibe-el-manuscrito-de-einstein.md) — Sin autor consignado · 1951-07
+- [Nuestra universidad : 25 años](articulos/isr-000121-nuestra-universidad-25-anos.md) — León Roth · 1951-07
+- [Ralph J. Bunche : Premio Nobel de la Paz](articulos/isr-000122-ralph-j-bunche-premio-nobel-de-la-paz.md) — José Silva · 1951-07
+- [En mares verdes](articulos/isr-000123-en-mares-verdes.md) — Eliezer Aronowsky, Samuel Caldevilla · 1951-07
+- [Finalizó la tercera Macabiada](articulos/isr-000124-finalizo-la-tercera-macabiada.md) — Sin autor consignado · 1951-07
+- [Juramento médico de Maimónides](articulos/isr-000125-juramento-medico-de-maimonides.md) — Sin autor consignado · 1951-07
+- [Sello israelí de Correo conmemorativo de la Tercera Macabiada](articulos/isr-000126-sello-israeli-de-correo-conmemorativo-de-la-tercera-macabiada.md) — Sin autor consignado · 1951-07
+- [Granos de Oro de la Biblia, del Talmud y otras fuentes judaicas](articulos/isr-000127-granos-de-oro-de-la-biblia-del-talmud-y-otras-fuentes-judaicas.md) — Sin autor consignado · 1951-07
+- [Jerusalén ante las naciones](articulos/isr-000128-jerusalen-ante-las-naciones.md) — Jorge L Martí · 1951-07
+- [Breve recuento de las actividades de la Universidad Hebrea](articulos/isr-000129-breve-recuento-de-las-actividades-de-la-universidad-hebrea.md) — Myriam Finkelman · 1951-07
+- [Resultados deportivos finales de la Tercera Macabiada](articulos/isr-000130-resultados-deportivos-finales-de-la-tercera-macabiada.md) — Sin autor consignado · 1951-07
+- [Distinguidos dirigentes societarios saludan a la Universidad Hebrea de Jerusalén en sus Bodas de Plata](articulos/isr-000131-distinguidos-dirigentes-societarios-saludan-a-la-universidad-hebrea-de-jerusalen-en-sus-bodas-de-plata.md) — Sin autor consignado · 1951-07
+- [La Historia se repite](articulos/isr-000132-la-historia-se-repite.md) — N.V. Carey · 1951-07
+- [De aquí, de allá y de todas partes](articulos/isr-000133-de-aqui-de-alla-y-de-todas-partes.md) — Abraham Marcus Matterin · 1951-07
+- [Problemas de nuestra juventud](articulos/isr-000134-problemas-de-nuestra-juventud.md) — Salomón Pitchon · 1951-07
+- [Conferencia del Padre Biaín : El pueblo de Jehová en la Universidad del Aire, en la C.M.Q](articulos/isr-000135-conferencia-del-padre-biain-el-pueblo-de-jehova-en-la-universidad-del-aire-en-la-c-m-q.md) — Sin autor consignado · 1951-07
+- [Conferencia Internacional de Universidades](articulos/isr-000136-conferencia-internacional-de-universidades.md) — Sin autor consignado · 1951-07
+- [[Acto de colocación de la primera piedra]](articulos/isr-000137-acto-de-colocacion-de-la-primera-piedra.md) — Abraham Marcus Matterin · 1951-08
+- [La Vía hacia un organismo central](articulos/isr-000138-la-via-hacia-un-organismo-central.md) — Herman Heisler · 1951-08
+- [Estoy con ustedes, hebreos](articulos/isr-000139-estoy-con-ustedes-hebreos.md) — Mariblanca Sabas Alomá · 1951-08
+- [La Bandera Hebrea](articulos/isr-000140-la-bandera-hebrea.md) — Moreno Habif Dvorin · 1951-08
+- [Arte y literatura israelí](articulos/isr-000141-arte-y-literatura-israeli.md) — Rosa Oliva · 1951-08
+- [León Marcus](articulos/isr-000142-leon-marcus.md) — Sin autor consignado · 1951-08
+- [El Patronato : estímulo y esperanza para la juventud](articulos/isr-000143-el-patronato-estimulo-y-esperanza-para-la-juventud.md) — Abraham Marcus Matterin · 1951-08
+- [De aquí, de allá y de todas partes](articulos/isr-000144-de-aqui-de-alla-y-de-todas-partes.md) — Abraham Marcus Matterin · 1951-08
+- [Colocación de la primera piedra](articulos/isr-000145-colocacion-de-la-primera-piedra.md) — Moreno Habif Dvorin · 1951-08
+- [Entrega al Dr. Cosme de la Torriente de la Revista Israelia y del Libro "Maceo" editados con motivo del Centenario de la Bandera Cubana](articulos/isr-000146-entrega-al-dr-cosme-de-la-torriente-de-la-revista-israelia-y-del-libro-maceo-editados-con-motivo-del-centenari.md) — Sin autor consignado · 1951-08
+- [Gráficas del Acto de Colocación de la 1ra. Piedra de la Casa del Patronato](articulos/isr-000147-graficas-del-acto-de-colocacion-de-la-1ra-piedra-de-la-casa-del-patronato.md) — Sin autor consignado · 1951-08
+- [Concierto de música hebrea y selecta presentado por Israelia](articulos/isr-000148-concierto-de-musica-hebrea-y-selecta-presentado-por-israelia.md) — Sin autor consignado · 1951-08
+- [Proyecciones y objetivos del Patronato](articulos/isr-000149-proyecciones-y-objetivos-del-patronato.md) — Isaac Gurwitz · 1951-08
+- [Gran Acto homenaje a los Médicos hebreo-cubanos en la Logia Bené Berith](articulos/isr-000150-gran-acto-homenaje-a-los-medicos-hebreo-cubanos-en-la-logia-bene-berith.md) — Sin autor consignado · 1951-08
+- [Carta de México del doctor Bernardo L. Fishleder a la Logia Bené Berith Maimónides por el homenaje a los médicos hebreo- cubanos](articulos/isr-000151-carta-de-mexico-del-doctor-bernardo-l-fishleder-a-la-logia-bene-berith-maimonides-por-el-homenaje-a-los-medico.md) — Bernardo L Fishleder · 1951-08
+- [¿Ha oído ud este cuento judío? : Anécdotas, chistes, agudezas del folklore hebraico y de famosas personalidades judías](articulos/isr-000152-ha-oido-ud-este-cuento-judio-anecdotas-chistes-agudezas-del-folklore-hebraico-y-de-famosas-personalidades-judi.md) — Sin autor consignado · 1951-08
+- [Gráficas del Patronato de la Casa de la Comunidad Hebrea de Cuba](articulos/isr-000153-graficas-del-patronato-de-la-casa-de-la-comunidad-hebrea-de-cuba.md) — Sin autor consignado · 1951-08
+- [Los Jóvenes estaremos eternamente agradecidos al Patronato](articulos/isr-000154-los-jovenes-estaremos-eternamente-agradecidos-al-patronato.md) — Morris Chudnowski · 1951-08
+- [In Memoriam Serge Koussevitzky](articulos/isr-000155-in-memoriam-serge-koussevitzky.md) — Aurelio de la Vega · 1951-08
+- [Aquí será el santo lugar](articulos/isr-000156-aqui-sera-el-santo-lugar.md) — Eliezer Aronowsky, Ida Glézer · 1951-08
+- [George Hirsh](articulos/isr-000157-george-hirsh.md) — Sin autor consignado · 1951-08
+- [[Manuscritos del Mar Muerto]](articulos/isr-000158-manuscritos-del-mar-muerto.md) — Sin autor consignado · 1951-08
+- [Libro-álbum del Patronato](articulos/isr-000159-libro-album-del-patronato.md) — Sin autor consignado · 1951-08
+- [El Gran acto del 17 de junio](articulos/isr-000160-el-gran-acto-del-17-de-junio.md) — Sin autor consignado · 1951-08
+- [Estampas Humanas de Israel : Extasis Infantil](articulos/isr-000161-estampas-humanas-de-israel-extasis-infantil.md) — Sin autor consignado · 1951-08
+- [Medalla de oro a Mariblanca Sabas Alomá en la Bené Berith](articulos/isr-000162-medalla-de-oro-a-mariblanca-sabas-aloma-en-la-bene-berith.md) — Sin autor consignado · 1951-08
+- [La Voz de la montaña](articulos/isr-000163-la-voz-de-la-montana.md) — Edmon Fleg · 1951-08
+- [Jacob, soldado del Zar Nicolás](articulos/isr-000164-jacob-soldado-del-zar-nicolas.md) — Z Kotler · 1951-08
+- [Teoría de la relatividad](articulos/isr-000165-teoria-de-la-relatividad.md) — Sin autor consignado · 1951-08
+- [El Racismo no tiene justificación](articulos/isr-000166-el-racismo-no-tiene-justificacion.md) — Sin autor consignado · 1951-08
+- [Mal recuerdo](articulos/isr-000167-mal-recuerdo.md) — Sin autor consignado · 1951-08
+- [Tareas y propósitos del U.I.T. de Cuba](articulos/isr-000168-tareas-y-propositos-del-u-i-t-de-cuba.md) — Abraham Marcus Matterin · 1951-08
+- [La Niña del Amazonas](articulos/isr-000169-la-nina-del-amazonas.md) — Jean Moreau · 1951-08
+- [Electa la directiva de la Logia Maimónides Bené Berith para el año 1951-52](articulos/isr-000170-electa-la-directiva-de-la-logia-maimonides-bene-berith-para-el-ano-1951-52.md) — Sin autor consignado · 1951-08
+- [Notas de Israel](articulos/isr-000171-notas-de-israel.md) — Sin autor consignado · 1951-08
+- [El Congreso de la Macabi elige su ejecutivo](articulos/isr-000172-el-congreso-de-la-macabi-elige-su-ejecutivo.md) — Sin autor consignado · 1951-08
+- [La Cuarta Macabiada fijada para 1953](articulos/isr-000173-la-cuarta-macabiada-fijada-para-1953.md) — Sin autor consignado · 1951-08
+- [Monumento a Hana Szenes en Israel](articulos/isr-000174-monumento-a-hana-szenes-en-israel.md) — Sin autor consignado · 1951-08
+- [La U.I.T. por el desarrollo científico, técnico y cultural de Israel](articulos/isr-000175-la-u-i-t-por-el-desarrollo-cientifico-tecnico-y-cultural-de-israel.md) — David Pérez · 1951-08
+- [Un documental sobre el resurgimiento de Israel](articulos/isr-000176-un-documental-sobre-el-resurgimiento-de-israel.md) — Sin autor consignado · 1951-08
+- [Escándalo en la costa azul : Un éxito del genial cómico judío- ameriano, Danny Kaye](articulos/isr-000177-escandalo-en-la-costa-azul-un-exito-del-genial-comico-judio-ameriano-danny-kaye.md) — J.M. Valdés Rodríguez · 1951-08
+- [Exposición Ryback](articulos/isr-000178-exposicion-ryback.md) — Sin autor consignado · 1951-08
+- [Entrevista con el eminente médico Dr. Nathan Rosenthal](articulos/isr-000179-entrevista-con-el-eminente-medico-dr-nathan-rosenthal.md) — Sin autor consignado · 1951-08
+- [Nuevo colaborador de Israelia el poeta Jacob Glantz](articulos/isr-000180-nuevo-colaborador-de-israelia-el-poeta-jacob-glantz.md) — Sin autor consignado · 1951-08
+- [Los Hebreos galardonados con la medalla de la bandera cubana](articulos/isr-000181-los-hebreos-galardonados-con-la-medalla-de-la-bandera-cubana.md) — Sin autor consignado · 1951-08
+- [[Año Nuevo Hebreo y aniversario de Revista Israelia]](articulos/isr-000182-ano-nuevo-hebreo-y-aniversario-de-revista-israelia.md) — Abraham Marcus Matterin · 1951-09/1951-10
+- [Un ejemplo para nuestra juventud](articulos/isr-000183-un-ejemplo-para-nuestra-juventud.md) — Carlos M Lechuga, Abraham Marcus Matterin · 1951-09/1951-10
+- [Roberto Esquenazi Mayo : Joven intelectual hebreo-cubano](articulos/isr-000184-roberto-esquenazi-mayo-joven-intelectual-hebreo-cubano.md) — Sin autor consignado · 1951-09/1951-10
+- [Fechas importantes en la historia del Keren Kayemet Leisrael](articulos/isr-000185-fechas-importantes-en-la-historia-del-keren-kayemet-leisrael.md) — Sin autor consignado · 1951-09/1951-10
+- [Israel, el país con más grande porcentaje de médicos en el mundo](articulos/isr-000186-israel-el-pais-con-mas-grande-porcentaje-de-medicos-en-el-mundo.md) — F.W. Farrar · 1951-09/1951-10
+- [Turismo israelí](articulos/isr-000187-turismo-israeli.md) — Sin autor consignado · 1951-09/1951-10
+- [Muere Arnold Schoenberg](articulos/isr-000188-muere-arnold-schoenberg.md) — Petronila V. Gibert Montori · 1951-09/1951-10
+- [Orquesta Filarmónica de La Habana inaugura su XXVII temporada](articulos/isr-000189-orquesta-filarmonica-de-la-habana-inaugura-su-xxvii-temporada.md) — Sin autor consignado · 1951-09/1951-10
+- [Gráficas de aquí y de allá](articulos/isr-000190-graficas-de-aqui-y-de-alla.md) — Sin autor consignado · 1951-09/1951-10
+- [Los Judíos de Cuba](articulos/isr-000191-los-judios-de-cuba.md) — Max J Koehler · 1951-09/1951-10
+- [El Día del ayuno](articulos/isr-000192-el-dia-del-ayuno.md) — I.L. Peretz · 1951-09/1951-10
+- [Entendimiento racial](articulos/isr-000193-entendimiento-racial.md) — Sin autor consignado · 1951-09/1951-10
+- [Einstenianas](articulos/isr-000194-einstenianas.md) — Sin autor consignado · 1951-09/1951-10
+- [De aquí, de allá y de todas partes](articulos/isr-000195-de-aqui-de-alla-y-de-todas-partes.md) — Abraham Marcus Matterin · 1951-09/1951-10
+- [Madrigal](articulos/isr-000196-madrigal.md) — Yehuda Haleví · 1951-09/1951-10
+- [Haym Solomon](articulos/isr-000197-haym-solomon.md) — Sin autor consignado · 1951-09/1951-10
+- [Mendel Szechet](articulos/isr-000198-mendel-szechet.md) — Sin autor consignado · 1951-09/1951-10
+- [Ida Schwartz](articulos/isr-000199-ida-schwartz.md) — Sin autor consignado · 1951-09/1951-10
+- [Viaje a Miami de S. M. La Reina Esther](articulos/isr-000200-viaje-a-miami-de-s-m-la-reina-esther.md) — Sin autor consignado · 1951-09/1951-10
+- [Tomo de posesión de la Directiva de la Bene Berith](articulos/isr-000201-tomo-de-posesion-de-la-directiva-de-la-bene-berith.md) — Sin autor consignado · 1951-09/1951-10
+- [Testimonios que nos honran : [Carta]](articulos/isr-000202-testimonios-que-nos-honran-carta.md) — Comisión Interamericana organizadora del Primer Centenario de la Bandera de Cuba y de las Expediciones Libertadoras de Narciso López · 1951-09/1951-10
+- [Participación Hebrea en los festejo del Centenario de la Bandera Cubana](articulos/isr-000203-participacion-hebrea-en-los-festejo-del-centenario-de-la-bandera-cubana.md) — Sin autor consignado · 1951-09/1951-10
+- [Gráficas](articulos/isr-000204-graficas.md) — Sin autor consignado · 1951-09/1951-10
+- [Actividades cultural del Club Kadima de Miramar](articulos/isr-000205-actividades-cultural-del-club-kadima-de-miramar.md) — Sin autor consignado · 1951-09/1951-10
+- [La Risa en Israel](articulos/isr-000206-la-risa-en-israel.md) — Paul Steiner · 1951-09/1951-10
+- [Una muñeca que muerde](articulos/isr-000207-una-muneca-que-muerde.md) — Sin autor consignado · 1951-09/1951-10
+- [Los Dos judíos : de cuentos y fábulas](articulos/isr-000208-los-dos-judios-de-cuentos-y-fabulas.md) — León Tolstoi · 1951-09/1951-10
+- [La Comida de los leones](articulos/isr-000209-la-comida-de-los-leones.md) — Sin autor consignado · 1951-09/1951-10
+- [¿Qué queda más cerca?](articulos/isr-000210-que-queda-mas-cerca.md) — Sin autor consignado · 1951-09/1951-10
+- [Deportes y deportistas en Israel](articulos/isr-000211-deportes-y-deportistas-en-israel.md) — Akiva Kalman · 1951-09/1951-10
+- [Irving Mondschein](articulos/isr-000212-irving-mondschein.md) — Pablo Núñez Paz · 1951-09/1951-10
+- [Miniaturas](articulos/isr-000213-miniaturas.md) — Julio Steinberg · 1951-09/1951-10
+- [Lógica inocente](articulos/isr-000214-logica-inocente.md) — Moisés Ibn Ezra · 1951-09/1951-10
+- [En un concierto en Tel Aviv](articulos/isr-000215-en-un-concierto-en-tel-aviv.md) — Sin autor consignado · 1951-09/1951-10
+- [Bernard Baruch dice:](articulos/isr-000216-bernard-baruch-dice.md) — Sin autor consignado · 1951-09/1951-10
+- [Glosa a una Redondilla popular](articulos/isr-000217-glosa-a-una-redondilla-popular.md) — Diego de Hidalgo Beltrán · 1951-09/1951-10
+- [Jardín Sabatino](articulos/isr-000218-jardin-sabatino.md) — Jacob Glantz · 1951-09/1951-10
+- [Bosques celestes](articulos/isr-000219-bosques-celestes.md) — Jacob Glantz · 1951-09/1951-10
+- [La Poesía amatoria hebrea](articulos/isr-000220-la-poesia-amatoria-hebrea.md) — Sin autor consignado · 1951-09/1951-10
+- [Granos de oro de la Biblia, del Talmud y otras fuentes judaicas](articulos/isr-000221-granos-de-oro-de-la-biblia-del-talmud-y-otras-fuentes-judaicas.md) — Sin autor consignado · 1951-09/1951-10
+- [Breve charla con el eminente hematólogo hebreo Dr. Nathan Rosenthal](articulos/isr-000222-breve-charla-con-el-eminente-hematologo-hebreo-dr-nathan-rosenthal.md) — Nathan Rosenthal · 1951-09/1951-10
+- [Risa y sonrisas](articulos/isr-000223-risa-y-sonrisas.md) — Sin autor consignado · 1951-09/1951-10
+- [[Visita del Embajador de Israel Excelentísimo Señor Moshé A. Tov y celebración de las Bodad de Ora de la Fundación del Centro Israelita de Cuba]](articulos/isr-000224-visita-del-embajador-de-israel-excelentisimo-senor-moshe-a-tov-y-celebracion-de-las-bodad-de-ora-de-la-fundaci.md) — Abraham Marcus Matterin · 1951-11/1951-12
+- [Testimonios que nos honran](articulos/isr-000225-testimonios-que-nos-honran.md) — Sin autor consignado · 1951-11/1951-12
+- [Albert Einstein](articulos/isr-000226-albert-einstein.md) — Arroyito · 1951-11/1951-12
+- [Moshé A. Tov](articulos/isr-000227-moshe-a-tov.md) — Efren Núñez Mata · 1951-11/1951-12
+- [Bodas de plata del Benemérito Comité Protector de tuberculosos y enfermos mentales](articulos/isr-000228-bodas-de-plata-del-benemerito-comite-protector-de-tuberculosos-y-enfermos-mentales.md) — Sin autor consignado · 1951-11/1951-12
+- [Gráficas de los Actos ofrecidos en Honor del Embajador de Israel, Excmo. Sr. Moshé A. Tov](articulos/isr-000229-graficas-de-los-actos-ofrecidos-en-honor-del-embajador-de-israel-excmo-sr-moshe-a-tov.md) — Sin autor consignado · 1951-11/1951-12
+- [Grabados y miniaturas](articulos/isr-000230-grabados-y-miniaturas.md) — Arthur Szyk · 1951-11/1951-12
+- [[Personalidades]](articulos/isr-000231-personalidades.md) — Sin autor consignado · 1951-11/1951-12
+- [Salomón Glades](articulos/isr-000232-salomon-glades.md) — Sin autor consignado · 1951-11/1951-12
+- [Arq. Nujim Nepomeche](articulos/isr-000233-arq-nujim-nepomeche.md) — Sin autor consignado · 1951-11/1951-12
+- [Compromiso de amor](articulos/isr-000234-compromiso-de-amor.md) — Sin autor consignado · 1951-11/1951-12
+- [Hermosa fiesta de "Bar-Mitzvah" en la Masión de la familia Mendelson en Miramar](articulos/isr-000235-hermosa-fiesta-de-bar-mitzvah-en-la-masion-de-la-familia-mendelson-en-miramar.md) — Sin autor consignado · 1951-11/1951-12
+- [Vísperas del Día del Perdón : Un relato de un gran poeta judío](articulos/isr-000236-visperas-del-dia-del-perdon-un-relato-de-un-gran-poeta-judio.md) — Saul Tchernijovsky · 1951-11/1951-12
+- [Testimonio que nos honra](articulos/isr-000237-testimonio-que-nos-honra.md) — Moshé A Tov · 1951-11/1951-12
+- [El Presdigitador : En el Centenario del escritor Yidish, un formidable realto suyo](articulos/isr-000238-el-presdigitador-en-el-centenario-del-escritor-yidish-un-formidable-realto-suyo.md) — I.L Peretz · 1951-11/1951-12
+- [Anécdotas, chistes, agudezas del folklore hebraico](articulos/isr-000239-anecdotas-chistes-agudezas-del-folklore-hebraico.md) — Sin autor consignado · 1951-11/1951-12
+- [Abraham Ben Abraham Ramírez : Un cubano de color en la guerra de Palestina](articulos/isr-000240-abraham-ben-abraham-ramirez-un-cubano-de-color-en-la-guerra-de-palestina.md) — Enrique Andreu · 1951-11/1951-12
+- [Don Fernando Ortiz : El maestro fuerte](articulos/isr-000241-don-fernando-ortiz-el-maestro-fuerte.md) — Fernando G Campoamor · 1951-11/1951-12
+- ["Un viaje a Israel" : Gran Fashion Show de la Young Wizo](articulos/isr-000242-un-viaje-a-israel-gran-fashion-show-de-la-young-wizo.md) — José Achuili Levy · 1951-11/1951-12
+- [El Recibo "Chez" Reyler-Resnik con motivo de los aniversarios de sus bodas](articulos/isr-000243-el-recibo-chez-reyler-resnik-con-motivo-de-los-aniversarios-de-sus-bodas.md) — Sin autor consignado · 1951-11/1951-12
+- [Alta Misión de Humanidad cumple la Cruz Roja Cubana](articulos/isr-000244-alta-mision-de-humanidad-cumple-la-cruz-roja-cubana.md) — Mario M Stone · 1951-11/1951-12
+- [2do Aniversario de la muerte del Ing. Joel Bigelman](articulos/isr-000245-2do-aniversario-de-la-muerte-del-ing-joel-bigelman.md) — Sin autor consignado · 1951-11/1951-12
+- [Los Nuevos derechos de la mujer](articulos/isr-000246-los-nuevos-derechos-de-la-mujer.md) — Félix Reyler · 1951-11/1951-12
+- [Mustayab : Para la mañana del día primero del Año nuevo](articulos/isr-000247-mustayab-para-la-manana-del-dia-primero-del-ano-nuevo.md) — Selemón Ibn Gabirol · 1951-11/1951-12
+- [Inmigrantes de Turquía en Israel](articulos/isr-000248-inmigrantes-de-turquia-en-israel.md) — S Shadar · 1951-11/1951-12
+- [El Genial Marc Chagall en Israel](articulos/isr-000249-el-genial-marc-chagall-en-israel.md) — Sin autor consignado · 1951-11/1951-12
+- [[Niños judíos]](articulos/isr-000250-ninos-judios.md) — Sin autor consignado · 1951-11/1951-12
+- [Por qué nací en Estambul](articulos/isr-000251-por-que-naci-en-estambul.md) — José Monto Sotolongo · 1951-11/1951-12
+- [Gráficas artístico-culturales](articulos/isr-000252-graficas-artistico-culturales.md) — Sin autor consignado · 1951-11/1951-12
+- [Gráficas del Gran Acto Conmemorativo del 25 Aniversario del Centro Israelita de Cuba](articulos/isr-000253-graficas-del-gran-acto-conmemorativo-del-25-aniversario-del-centro-israelita-de-cuba.md) — Sin autor consignado · 1951-11/1951-12
+- [Actividades artística del concertista Juan W. Granat](articulos/isr-000254-actividades-artistica-del-concertista-juan-w-granat.md) — Sin autor consignado · 1951-11/1951-12
+- [Una anécdota de Offenbach](articulos/isr-000255-una-anecdota-de-offenbach.md) — Sin autor consignado · 1951-11/1951-12
+- [Cincuentenario de la Independencia de Cuba](articulos/isr-000256-cincuentenario-de-la-independencia-de-cuba.md) — Abraham Marcus Matterin · 1952-01/1952-04
+- [La Reina Esther 1952 y sus dos princesas](articulos/isr-000257-la-reina-esther-1952-y-sus-dos-princesas.md) — Sin autor consignado · 1952-01/1952-04
+- [José Martí](articulos/isr-000258-jose-marti.md) — Emil Ludwig · 1952-01/1952-04
+- [Una vieja colonia judía en los alrededores del Sudán](articulos/isr-000259-una-vieja-colonia-judia-en-los-alrededores-del-sudan.md) — Sin autor consignado · 1952-01/1952-04
+- [Construcción del primer edificio en Cuba dedicado a la Comunidad Hebrea](articulos/isr-000260-construccion-del-primer-edificio-en-cuba-dedicado-a-la-comunidad-hebrea.md) — Angel Gutiérrez Cordovi · 1952-01/1952-04
+- [El Estudiante José Achuili Levy y su campaña finlaista](articulos/isr-000261-el-estudiante-jose-achuili-levy-y-su-campana-finlaista.md) — José Achuili · 1952-01/1952-04
+- [Isaac Loeb Peretz : escritor cosmopolita y universal](articulos/isr-000262-isaac-loeb-peretz-escritor-cosmopolita-y-universal.md) — Philip Rubin · 1952-01/1952-04
+- [Anécdota sobre Israel y la democracia](articulos/isr-000263-anecdota-sobre-israel-y-la-democracia.md) — Sin autor consignado · 1952-01/1952-04
+- [De aquí, de allá y de todas partes](articulos/isr-000264-de-aqui-de-alla-y-de-todas-partes.md) — Abraham Marcus Matterin · 1952-01/1952-04
+- [Adolfo H. Kates](articulos/isr-000265-adolfo-h-kates.md) — Massaguer · 1952-01/1952-04
+- [Poemas para niños](articulos/isr-000266-poemas-para-ninos.md) — Ida Glézer de Castiel · 1952-01/1952-04
+- [[Jacob Brandon]. -- En: Revista](articulos/isr-000267-jacob-brandon-en-revista.md) — Sin autor consignado · 1952-01/1952-04
+- [Campeones](articulos/isr-000268-campeones.md) — Sin autor consignado · 1952-01/1952-04
+- [Shifra Lipson](articulos/isr-000269-shifra-lipson.md) — Sin autor consignado · 1952-01/1952-04
+- [Campaña Unida Pro-Israel 1952 = Keren Hayesod - Hamagbith Hameujedet Leisrael](articulos/isr-000270-campana-unida-pro-israel-1952-keren-hayesod-hamagbith-hameujedet-leisrael.md) — Sin autor consignado · 1952-01/1952-04
+- [Homenaje de la WIZO a Yosef Tjornichky](articulos/isr-000271-homenaje-de-la-wizo-a-yosef-tjornichky.md) — Sin autor consignado · 1952-01/1952-04
+- [El Profesor Albert Einstein visita La Habana en 1930](articulos/isr-000272-el-profesor-albert-einstein-visita-la-habana-en-1930.md) — Sin autor consignado · 1952-01/1952-04
+- [Elección de la primera Reina Esther de la Colonia Hebrea de Cuba en el año 1928](articulos/isr-000273-eleccion-de-la-primera-reina-esther-de-la-colonia-hebrea-de-cuba-en-el-ano-1928.md) — Sin autor consignado · 1952-01/1952-04
+- [Moisés](articulos/isr-000274-moises.md) — Sin autor consignado · 1952-01/1952-04
+- [Un "coup de chapeau" para Adolfo Odnoposoff](articulos/isr-000275-un-coup-de-chapeau-para-adolfo-odnoposoff.md) — Sin autor consignado · 1952-01/1952-04
+- [Ha fallecido Mauricio Schechter](articulos/isr-000276-ha-fallecido-mauricio-schechter.md) — Abraham Marcus Matterin · 1952-01/1952-04
+- [Gran acto político-social del Comité Antituberculoso con motivo de su vigésimo quinto aniversario](articulos/isr-000277-gran-acto-politico-social-del-comite-antituberculoso-con-motivo-de-su-vigesimo-quinto-aniversario.md) — Sin autor consignado · 1952-01/1952-04
+- [El Al participa en una exposición sobre la Historia de la Aviación en La Habana](articulos/isr-000278-el-al-participa-en-una-exposicion-sobre-la-historia-de-la-aviacion-en-la-habana.md) — Sender M Kaplan · 1952-01/1952-04
+- [Un documento histórico sensacional : Los Steinberg, cuando llegó el momento de servir a Cuba, fueron cubanos](articulos/isr-000279-un-documento-historico-sensacional-los-steinberg-cuando-llego-el-momento-de-servir-a-cuba-fueron-cubanos.md) — F. Figueredo y Socarrás · 1952-01/1952-04
+- [Religión de la patria](articulos/isr-000280-religion-de-la-patria.md) — Miguel de Unamuno · 1952-01/1952-04
+- [La Fiesta de Januca del Keren Kayemet Leisrael](articulos/isr-000281-la-fiesta-de-januca-del-keren-kayemet-leisrael.md) — Sin autor consignado · 1952-01/1952-04
+- [Cap. Torres Menier](articulos/isr-000282-cap-torres-menier.md) — Sin autor consignado · 1952-01/1952-04
+- [Los Niños de hoy](articulos/isr-000283-los-ninos-de-hoy.md) — Sin autor consignado · 1952-01/1952-04
+- [Boris Sames](articulos/isr-000284-boris-sames.md) — Sin autor consignado · 1952-01/1952-04
+- [Shoshana Damari](articulos/isr-000285-shoshana-damari.md) — Sin autor consignado · 1952-01/1952-04
+- [Un sueño](articulos/isr-000286-un-sueno.md) — Rachel Filosof · 1952-01/1952-04
+- [Acto de posesión de la nueva directiva del Club Hatikvah](articulos/isr-000287-acto-de-posesion-de-la-nueva-directiva-del-club-hatikvah.md) — Sin autor consignado · 1952-01/1952-04
+- [Linda fiesta de cumpleaños de la niña Pupy Reyler](articulos/isr-000288-linda-fiesta-de-cumpleanos-de-la-nina-pupy-reyler.md) — Sin autor consignado · 1952-01/1952-04
+- [Fanny Greber](articulos/isr-000289-fanny-greber.md) — Sin autor consignado · 1952-01/1952-04
+- [Tres sonetos](articulos/isr-000290-tres-sonetos.md) — Julia Priluztky Farny · 1952-01/1952-04
+- [Wladimir Horowitz](articulos/isr-000291-wladimir-horowitz.md) — Massaguer · 1952-01/1952-04
+- [Ha muerto el gran amigo de Cuba : Don Federico Henríquez Carvajal](articulos/isr-000292-ha-muerto-el-gran-amigo-de-cuba-don-federico-henriquez-carvajal.md) — Abraham Marcus Matterin · 1952-01/1952-04
+- [Santa Teresa de Avila : ¿nieta de un judío?](articulos/isr-000293-santa-teresa-de-avila-nieta-de-un-judio.md) — Jack Betton · 1952-01/1952-04
+- [La Asociación de presidentes de Sociedades Hebreas de Santos Suarez](articulos/isr-000294-la-asociacion-de-presidentes-de-sociedades-hebreas-de-santos-suarez.md) — Sin autor consignado · 1952-01/1952-04
+- [Hombres de letras españoles en Jerusalén](articulos/isr-000295-hombres-de-letras-espanoles-en-jerusalen.md) — Sin autor consignado · 1952-01/1952-04
+- [Trajes de gala inspirados en la gran película David y Betsabé](articulos/isr-000296-trajes-de-gala-inspirados-en-la-gran-pelicula-david-y-betsabe.md) — Sin autor consignado · 1952-01/1952-04
+- [Israel, fuente de vida e inspiración](articulos/isr-000297-israel-fuente-de-vida-e-inspiracion.md) — Boris Shames · 1952-01/1952-04
+- [Noticiario médico hebreo-cubano](articulos/isr-000298-noticiario-medico-hebreo-cubano.md) — José Achuili Levy · 1952-01/1952-04
+- [Ya no lloran juntos a los ríos de Babilonia](articulos/isr-000299-ya-no-lloran-juntos-a-los-rios-de-babilonia.md) — Ruth Gruber · 1952-01/1952-04
+- [¿Qué haría usted?](articulos/isr-000300-que-haria-usted.md) — Sin autor consignado · 1952-01/1952-04
+- [Del tesoro de la sabiduría judía : Granos de oro de la Biblia, del Talmud y otras fuentes judaicas](articulos/isr-000301-del-tesoro-de-la-sabiduria-judia-granos-de-oro-de-la-biblia-del-talmud-y-otras-fuentes-judaicas.md) — Sin autor consignado · 1952-01/1952-04
+- [Actividades culturales en Israel : Música y teatro en Tel Aviv](articulos/isr-000302-actividades-culturales-en-israel-musica-y-teatro-en-tel-aviv.md) — Sin autor consignado · 1952-01/1952-04
+- [La Luna de la velada](articulos/isr-000303-la-luna-de-la-velada.md) — Jorge Isaac · 1952-01/1952-04
+- [David y Betsabé](articulos/isr-000304-david-y-betsabe.md) — J.M Valdes-Rodrígez · 1952-01/1952-04
+- [[Abraham Marcus Matterin]](articulos/isr-000305-abraham-marcus-matterin.md) — Isaac León Péretz · 1952-05/1952-10
+- [Los Hebreos y el cincuentenario de la República Cubana](articulos/isr-000306-los-hebreos-y-el-cincuentenario-de-la-republica-cubana.md) — Abraham Z Vainstein · 1952-05/1952-10
+- [En el Centenario del insigne escritor israelita I.L. Peretz : 1852-1952](articulos/isr-000307-en-el-centenario-del-insigne-escritor-israelita-i-l-peretz-1852-1952.md) — Sin autor consignado · 1952-05/1952-10
+- [Breves opiniones sobre I.L. Peretz y su obra](articulos/isr-000308-breves-opiniones-sobre-i-l-peretz-y-su-obra.md) — Sin autor consignado · 1952-05/1952-10
+- [Honores a Peretz en su Centenario](articulos/isr-000309-honores-a-peretz-en-su-centenario.md) — Sin autor consignado · 1952-05/1952-10
+- [Tierra de Eretz Israel](articulos/isr-000310-tierra-de-eretz-israel.md) — I.L Peretz · 1952-05/1952-10
+- [La sub-capa del alma o La Duplicidad de nuestro yo](articulos/isr-000311-la-sub-capa-del-alma-o-la-duplicidad-de-nuestro-yo.md) — Meyer Rosenbaum, Ida Glézer de Castiel · 1952-05/1952-10
+- [Los Judíos sefaradíes en el mundo. -- En: Revista](articulos/isr-000312-los-judios-sefaradies-en-el-mundo-en-revista.md) — Sin autor consignado · 1952-05/1952-10
+- [La Enciclopedia Judaica Castellana](articulos/isr-000313-la-enciclopedia-judaica-castellana.md) — Abraham Marcus Matterin · 1952-05/1952-10
+- [Horowitz, el último virtuoso](articulos/isr-000314-horowitz-el-ultimo-virtuoso.md) — Antonio Quevedo · 1952-05/1952-10
+- [A un siglo de los amores de Juan Clemente Zenea y Adah Isaacs Menken](articulos/isr-000315-a-un-siglo-de-los-amores-de-juan-clemente-zenea-y-adah-isaacs-menken.md) — Abraham Marcus Matterin · 1952-05/1952-10
+- [Peretzianas](articulos/isr-000316-peretzianas.md) — A.A Roback · 1952-05/1952-10
+- [Banquete de bienvenida a Herman Heisler](articulos/isr-000317-banquete-de-bienvenida-a-herman-heisler.md) — Sin autor consignado · 1952-05/1952-10
+- [Gráficas varias](articulos/isr-000318-graficas-varias.md) — Sin autor consignado · 1952-05/1952-10
+- [Judith](articulos/isr-000319-judith.md) — Sin autor consignado · 1952-05/1952-10
+- [El Profeta](articulos/isr-000320-el-profeta.md) — Isaac León Peretz · 1952-05/1952-10
+- [Las Dos piedras](articulos/isr-000321-las-dos-piedras.md) — Isaac León Peretz · 1952-05/1952-10
+- [Banquete de Gala en Tropicana. Un acontecimiento social de la comunidad](articulos/isr-000322-banquete-de-gala-en-tropicana-un-acontecimiento-social-de-la-comunidad.md) — Sin autor consignado · 1952-05/1952-10
+- [Gráficas de la visita del Embajador de Israel, A. Lourie. Los festejos del Cincuentenario de la República](articulos/isr-000323-graficas-de-la-visita-del-embajador-de-israel-a-lourie-los-festejos-del-cincuentenario-de-la-republica.md) — Sin autor consignado · 1952-05/1952-10
+- [Testimonios que nos honran : Adolfo H. Kates](articulos/isr-000324-testimonios-que-nos-honran-adolfo-h-kates.md) — Sin autor consignado · 1952-05/1952-10
+- [David Ben-Gurion](articulos/isr-000325-david-ben-gurion.md) — Sin autor consignado · 1952-05/1952-10
+- [Un coup de Chapeau para Rosita Yelen](articulos/isr-000326-un-coup-de-chapeau-para-rosita-yelen.md) — Sin autor consignado · 1952-05/1952-10
+- [Rebeca Baisman](articulos/isr-000327-rebeca-baisman.md) — Sin autor consignado · 1952-05/1952-10
+- [Dulce Maya](articulos/isr-000328-dulce-maya.md) — Sin autor consignado · 1952-05/1952-10
+- [La Reina Esther, sus princesas y la Comisión de Propaganda del Concurso](articulos/isr-000329-la-reina-esther-sus-princesas-y-la-comision-de-propaganda-del-concurso.md) — Sin autor consignado · 1952-05/1952-10
+- [Coronación de la Reina Esther y sus princesas](articulos/isr-000330-coronacion-de-la-reina-esther-y-sus-princesas.md) — Sin autor consignado · 1952-05/1952-10
+- [Banquete de despedida de la señora Shifra Lipon](articulos/isr-000331-banquete-de-despedida-de-la-senora-shifra-lipon.md) — Sin autor consignado · 1952-05/1952-10
+- [Conmemorado brillantemente el Cincuentenario de la República](articulos/isr-000332-conmemorado-brillantemente-el-cincuentenario-de-la-republica.md) — Sin autor consignado · 1952-05/1952-10
+- [El Sepelio de Isaac Bondar](articulos/isr-000333-el-sepelio-de-isaac-bondar.md) — José Achuily Levy · 1952-05/1952-10
+- [Revistas y periódicos hebreos de Cuba dedicados a I.L. Peretz](articulos/isr-000334-revistas-y-periodicos-hebreos-de-cuba-dedicados-a-i-l-peretz.md) — Sin autor consignado · 1952-05/1952-10
+- [Coronación de la Reina Esther y sus princesas](articulos/isr-000335-coronacion-de-la-reina-esther-y-sus-princesas.md) — Sin autor consignado · 1952-05/1952-10
+- [Blanca Rubin](articulos/isr-000336-blanca-rubin.md) — Sin autor consignado · 1952-05/1952-10
+- [Ana Meshoulam](articulos/isr-000337-ana-meshoulam.md) — Sin autor consignado · 1952-05/1952-10
+- [Moda sugerida por Miss Israel](articulos/isr-000338-moda-sugerida-por-miss-israel.md) — Sin autor consignado · 1952-05/1952-10
+- [Estampas humanas de Israel : Mujer policía en Tel-Aviv](articulos/isr-000339-estampas-humanas-de-israel-mujer-policia-en-tel-aviv.md) — Sin autor consignado · 1952-05/1952-10
+- [Bernard Baruch](articulos/isr-000340-bernard-baruch.md) — David · 1952-05/1952-10
+- [[Coctel con motivo de la toma de posesión de la nueva Directiva de la Orquesta Filarmónica de La Habana]](articulos/isr-000341-coctel-con-motivo-de-la-toma-de-posesion-de-la-nueva-directiva-de-la-orquesta-filarmonica-de-la-habana.md) — Sin autor consignado · 1952-05/1952-10
+- [Ida Percal Oberstein](articulos/isr-000342-ida-percal-oberstein.md) — Sin autor consignado · 1952-05/1952-10
+- [Una foto y dos grabados](articulos/isr-000343-una-foto-y-dos-grabados.md) — Sin autor consignado · 1952-05/1952-10
+- [Graduados](articulos/isr-000344-graduados.md) — Sin autor consignado · 1952-05/1952-10
+- [I.L. Peretz en español : una tentativa bibliográfica](articulos/isr-000345-i-l-peretz-en-espanol-una-tentativa-bibliografica.md) — Abraham Marcus Matterin · 1952-05/1952-10
+- [Einstenianas](articulos/isr-000346-einstenianas.md) — Sin autor consignado · 1952-05/1952-10
+- [Los Cabalistas de I.L. Peretz](articulos/isr-000347-los-cabalistas-de-i-l-peretz.md) — Salomón Resnick · 1952-05/1952-10
+- [Un visitante israelí en el Vaticano : Moshé Sharet](articulos/isr-000348-un-visitante-israeli-en-el-vaticano-moshe-sharet.md) — Jorge Martí · 1952-05/1952-10
+- [1er aniversario](articulos/isr-000349-1er-aniversario.md) — Sin autor consignado · 1952-05/1952-10
+- [¿Qué es el alma?](articulos/isr-000350-que-es-el-alma.md) — I.L Peretz · 1952-05/1952-10
+- [Televisión y Tel-Aviv](articulos/isr-000351-television-y-tel-aviv.md) — Sin autor consignado · 1952-05/1952-10
+- [Salmo de alegría por el Nuevo Estado de Israel](articulos/isr-000352-salmo-de-alegria-por-el-nuevo-estado-de-israel.md) — Rafael Alberti · 1952-05/1952-10
+- [Sol Musbat "El Maestro"](articulos/isr-000353-sol-musbat-el-maestro.md) — Sin autor consignado · 1952-05/1952-10
+- [Obséquiame un centavo, extranjero](articulos/isr-000354-obsequiame-un-centavo-extranjero.md) — Jacob Glantz · 1952-05/1952-10
+- [El Pintor Hogarth y el paso del Mar Rojo](articulos/isr-000355-el-pintor-hogarth-y-el-paso-del-mar-rojo.md) — Sin autor consignado · 1952-05/1952-10
+- [Salmo 22](articulos/isr-000356-salmo-22.md) — Julia Prilutzky Farny · 1952-05/1952-10
+- [Sin dolor](articulos/isr-000357-sin-dolor.md) — Mackinlay Kantor · 1952-05/1952-10
+- [Dios dice](articulos/isr-000358-dios-dice.md) — I.L Peretz · 1952-05/1952-10
+- [Una anécdota de I.L. Peretz](articulos/isr-000359-una-anecdota-de-i-l-peretz.md) — Sin autor consignado · 1952-05/1952-10
+- [Actos en honor de Peretz en Cuba](articulos/isr-000360-actos-en-honor-de-peretz-en-cuba.md) — Sin autor consignado · 1952-05/1952-10
+- [En honor de Henry Weiner](articulos/isr-000361-en-honor-de-henry-weiner.md) — J.M Valdés-Rodríguez · 1952-05/1952-10
+- [Charles Chaplin y la premier de Limelight](articulos/isr-000362-charles-chaplin-y-la-premier-de-limelight.md) — Sin autor consignado · 1952-05/1952-10
+- [Cambios en el humor judío](articulos/isr-000363-cambios-en-el-humor-judio.md) — Iosef Yambor · 1952-05/1952-10
+- [Claudel, poeta católico, e Israel](articulos/isr-000364-claudel-poeta-catolico-e-israel.md) — A Martínez Porto · 1952-05/1952-10
+- [Ania Dorfman en Pro-Arte](articulos/isr-000365-ania-dorfman-en-pro-arte.md) — Petronila, V. Gibert de Montori · 1952-05/1952-10
+- [El Nuevo Olé](articulos/isr-000366-el-nuevo-ole.md) — Sin autor consignado · 1952-05/1952-10
+
+## Patria (29)
+
+- [Bases del Partido Revolucionario Cubano](articulos/pat-18920314-n01-001-bases-del-partido-revolucionario-cubano.md) — José Martí · 1892-03-14
+- [Nuestras ideas](articulos/pat-18920314-n01-002-nuestras-ideas.md) — José Martí · 1892-03-14
+- [A nuestra prensa](articulos/pat-18920314-n01-003-a-nuestra-prensa.md) — José Martí · 1892-03-14
+- [Patria](articulos/pat-18920314-n01-004-patria.md) — José Martí · 1892-03-14
+- [El convite a Puerto Rico](articulos/pat-18920314-n01-005-el-convite-a-puerto-rico.md) — José Martí · 1892-03-14
+- [La acción unánime](articulos/pat-18920314-n01-006-la-accion-unanime.md) — José Martí · 1892-03-14
+- [Al pueblo puertorriqueño. Club «Borinquen»](articulos/pat-18920314-n01-007-al-pueblo-puertorriqueno-club-borinquen.md) — Sotero Figueroa, Antonio Vélez Alvarado, Francisco Gonzalo Marín · 1892-03-14
+- [Clubs nuevos](articulos/pat-18920314-n01-008-clubs-nuevos.md) — José Martí · 1892-03-14
+- [La sesión del club «Borinquen»](articulos/pat-18920314-n01-009-la-sesion-del-club-borinquen.md) — José Martí · 1892-03-14
+- [Tampa y Cayo Hueso](articulos/pat-18920314-n01-010-tampa-y-cayo-hueso.md) — Sin autor consignado · 1892-03-14
+- [A nuestros lectores](articulos/pat-18920314-n01-011-a-nuestros-lectores.md) — Sin autor consignado · 1892-03-14
+- [Tres notas](articulos/pat-18920314-n01-012-tres-notas.md) — José Martí · 1892-03-14
+- [Patria — aviso de publicación y administración](articulos/pat-18920314-n01-013-patria-aviso-de-publicacion-y-administracion.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Profesores de música](articulos/pat-18920314-n01-014-profesiones-artes-industrias-puertorriquenas-y-cubanas-profesores-de-musica.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Artistas](articulos/pat-18920314-n01-015-profesiones-artes-industrias-puertorriquenas-y-cubanas-artistas.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Fábricas que emplean cubanos y puertorriqueños](articulos/pat-18920314-n01-016-profesiones-artes-industrias-puertorriquenas-y-cubanas-fabricas-que-emplean-cubanos-y-puertorriqueno.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Manufacturas de tabacos](articulos/pat-18920314-n01-017-profesiones-artes-industrias-puertorriquenas-y-cubanas-manufacturas-de-tabacos.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Médicos](articulos/pat-18920314-n01-018-profesiones-artes-industrias-puertorriquenas-y-cubanas-medicos.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Médicos — Brooklyn](articulos/pat-18920314-n01-019-profesiones-artes-industrias-puertorriquenas-y-cubanas-medicos-brooklyn.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Abogados](articulos/pat-18920314-n01-020-profesiones-artes-industrias-puertorriquenas-y-cubanas-abogados.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Notarios](articulos/pat-18920314-n01-021-profesiones-artes-industrias-puertorriquenas-y-cubanas-notarios.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Comerciantes](articulos/pat-18920314-n01-022-profesiones-artes-industrias-puertorriquenas-y-cubanas-comerciantes.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Periódicos](articulos/pat-18920314-n01-023-profesiones-artes-industrias-puertorriquenas-y-cubanas-periodicos.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Dentistas](articulos/pat-18920314-n01-024-profesiones-artes-industrias-puertorriquenas-y-cubanas-dentistas.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Boticas](articulos/pat-18920314-n01-025-profesiones-artes-industrias-puertorriquenas-y-cubanas-boticas.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Colegios](articulos/pat-18920314-n01-026-profesiones-artes-industrias-puertorriquenas-y-cubanas-colegios.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Restaurants](articulos/pat-18920314-n01-027-profesiones-artes-industrias-puertorriquenas-y-cubanas-restaurants.md) — Sin autor consignado · 1892-03-14
+- [Profesiones, artes, industrias puertorriqueñas y cubanas — Ingenieros](articulos/pat-18920314-n01-028-profesiones-artes-industrias-puertorriquenas-y-cubanas-ingenieros.md) — Sin autor consignado · 1892-03-14
+- [Tampa y Cayo Hueso. Oración de José Martí en Hardman Hall](articulos/pat-18920314-n01-029-tampa-y-cayo-hueso-oracion-de-jose-marti-en-hardman-hall.md) — José Martí · 1892-03-14
+
+## Revista General de la Economía Política (296)
+
+- [Portada y dedicatoria [tomo III]](articulos/rgep-1835-12-t03-001-portada-y-dedicatoria-tomo-iii.md) — Mariano Torrente · 1835-12
+- [División de este tomo tercero](articulos/rgep-1835-12-t03-002-division-de-este-tomo-tercero.md) — Mariano Torrente · 1835-12
+- [Índole del consumo](articulos/rgep-1835-12-t03-003-indole-del-consumo.md) — Mariano Torrente · 1835-12
+- [Objetos económicos sujetos a consumo](articulos/rgep-1835-12-t03-004-objetos-economicos-sujetos-a-consumo.md) — Mariano Torrente · 1835-12
+- [Duración y extensión de los consumos](articulos/rgep-1835-12-t03-005-duracion-y-extension-de-los-consumos.md) — Mariano Torrente · 1835-12
+- [Cálculo de los consumos](articulos/rgep-1835-12-t03-006-calculo-de-los-consumos.md) — Mariano Torrente · 1835-12
+- [Advertencias particulares en el cálculo de los consumos](articulos/rgep-1835-12-t03-007-advertencias-particulares-en-el-calculo-de-los-consumos.md) — Mariano Torrente · 1835-12
+- [Relaciones del consumo de las riquezas](articulos/rgep-1835-12-t03-008-relaciones-del-consumo-de-las-riquezas.md) — Mariano Torrente · 1835-12
+- [Relaciones del consumo con el consumidor](articulos/rgep-1835-12-t03-009-relaciones-del-consumo-con-el-consumidor.md) — Mariano Torrente · 1835-12
+- [Causas principales de la censura de los consumos](articulos/rgep-1835-12-t03-010-causas-principales-de-la-censura-de-los-consumos.md) — Mariano Torrente · 1835-12
+- [Varias consideraciones sobre los consumos](articulos/rgep-1835-12-t03-011-varias-consideraciones-sobre-los-consumos.md) — Mariano Torrente · 1835-12
+- [Opiniones diversas sobre los consumos comprendidos bajo la denominación de lujo](articulos/rgep-1835-12-t03-012-opiniones-diversas-sobre-los-consumos-comprendidos-bajo-la-denominacion-de-lujo.md) — Mariano Torrente · 1835-12
+- [Puntos de comparación del consumo con la sociedad](articulos/rgep-1835-12-t03-013-puntos-de-comparacion-del-consumo-con-la-sociedad.md) — Mariano Torrente · 1835-12
+- [Objeciones contra los consumos](articulos/rgep-1835-12-t03-014-objeciones-contra-los-consumos.md) — Mariano Torrente · 1835-12
+- [Propiedades del lujo](articulos/rgep-1835-12-t03-015-propiedades-del-lujo.md) — Mariano Torrente · 1835-12
+- [Objeciones de Say contra los consumos](articulos/rgep-1835-12-t03-016-objeciones-de-say-contra-los-consumos.md) — Mariano Torrente · 1835-12
+- [Objeciones de Rousseau contra los consumos](articulos/rgep-1835-12-t03-017-objeciones-de-rousseau-contra-los-consumos.md) — Mariano Torrente · 1835-12
+- [Continuación de las objeciones [lección VI, capítulo 2]](articulos/rgep-1835-12-t03-018-continuacion-de-las-objeciones-leccion-vi-capitulo-2.md) — Mariano Torrente · 1835-12
+- [Continuación de las objeciones [lección VI, capítulo 3]](articulos/rgep-1835-12-t03-019-continuacion-de-las-objeciones-leccion-vi-capitulo-3.md) — Mariano Torrente · 1835-12
+- [Consumos que dependen del grado de riqueza](articulos/rgep-1835-12-t03-020-consumos-que-dependen-del-grado-de-riqueza.md) — Mariano Torrente · 1835-12
+- [De las mercaderías extranjeras](articulos/rgep-1835-12-t03-021-de-las-mercaderias-extranjeras.md) — Mariano Torrente · 1835-12
+- [Causas que obran a favor y en contra de las mercaderías nacionales](articulos/rgep-1835-12-t03-022-causas-que-obran-a-favor-y-en-contra-de-las-mercaderias-nacionales.md) — Mariano Torrente · 1835-12
+- [Objeciones de varios economistas](articulos/rgep-1835-12-t03-023-objeciones-de-varios-economistas.md) — Mariano Torrente · 1835-12
+- [Calidad de los consumos](articulos/rgep-1835-12-t03-024-calidad-de-los-consumos.md) — Mariano Torrente · 1835-12
+- [Camino de la fortuna, o la ciencia del buen Ricardo](articulos/rgep-1835-12-t03-025-camino-de-la-fortuna-o-la-ciencia-del-buen-ricardo.md) — Mariano Torrente · 1835-12
+- [Influencia de la acción gubernativa sobre los consumos](articulos/rgep-1835-12-t03-026-influencia-de-la-accion-gubernativa-sobre-los-consumos.md) — Mariano Torrente · 1835-12
+- [Indicaciones de los consumos prohibidos](articulos/rgep-1835-12-t03-027-indicaciones-de-los-consumos-prohibidos.md) — Mariano Torrente · 1835-12
+- [Del café](articulos/rgep-1835-12-t03-028-del-cafe.md) — Mariano Torrente · 1835-12
+- [Leyes suntuarias](articulos/rgep-1835-12-t03-029-leyes-suntuarias.md) — Mariano Torrente · 1835-12
+- [Medios prácticos para disminuir los consumos](articulos/rgep-1835-12-t03-030-medios-practicos-para-disminuir-los-consumos.md) — Mariano Torrente · 1835-12
+- [Medios para hacer que prevalezcan en los consumos los productos nacionales a los extranjeros](articulos/rgep-1835-12-t03-031-medios-para-hacer-que-prevalezcan-en-los-consumos-los-productos-nacionales-a-los-extranjeros.md) — Mariano Torrente · 1835-12
+- [Medios para aumentar los consumos](articulos/rgep-1835-12-t03-032-medios-para-aumentar-los-consumos.md) — Mariano Torrente · 1835-12
+- [Objeciones contra la acción gubernativa sobre los consumos](articulos/rgep-1835-12-t03-033-objeciones-contra-la-accion-gubernativa-sobre-los-consumos.md) — Mariano Torrente · 1835-12
+- [Inconvenientes en los consumos](articulos/rgep-1835-12-t03-034-inconvenientes-en-los-consumos.md) — Mariano Torrente · 1835-12
+- [Ventajas de los consumos](articulos/rgep-1835-12-t03-035-ventajas-de-los-consumos.md) — Mariano Torrente · 1835-12
+- [Opiniones de varios escritores contra los consumos](articulos/rgep-1835-12-t03-036-opiniones-de-varios-escritores-contra-los-consumos.md) — Mariano Torrente · 1835-12
+- [Apuntes y objeciones sobre el lujo de España](articulos/rgep-1835-12-t03-037-apuntes-y-objeciones-sobre-el-lujo-de-espana.md) — Mariano Torrente · 1835-12
+- [Leyes suntuarias y sus resultados](articulos/rgep-1835-12-t03-038-leyes-suntuarias-y-sus-resultados.md) — Mariano Torrente · 1835-12
+- [Objeciones contra el lujo](articulos/rgep-1835-12-t03-039-objeciones-contra-el-lujo.md) — Mariano Torrente · 1835-12
+- [Siguen las objeciones contra el lujo](articulos/rgep-1835-12-t03-040-siguen-las-objeciones-contra-el-lujo.md) — Mariano Torrente · 1835-12
+- [Argumentos a favor del lujo](articulos/rgep-1835-12-t03-041-argumentos-a-favor-del-lujo.md) — Mariano Torrente · 1835-12
+- [Sobre el lujo activo y pasivo](articulos/rgep-1835-12-t03-042-sobre-el-lujo-activo-y-pasivo.md) — Mariano Torrente · 1835-12
+- [Siguen los argumentos a favor del lujo](articulos/rgep-1835-12-t03-043-siguen-los-argumentos-a-favor-del-lujo.md) — Mariano Torrente · 1835-12
+- [Corrección del lujo excesivo por medio de la opinión](articulos/rgep-1835-12-t03-044-correccion-del-lujo-excesivo-por-medio-de-la-opinion.md) — Mariano Torrente · 1835-12
+- [Siguen las opiniónes a favor del lujo](articulos/rgep-1835-12-t03-045-siguen-las-opiniones-a-favor-del-lujo.md) — Mariano Torrente · 1835-12
+- [Continuación de los argumentos a favor del lujo](articulos/rgep-1835-12-t03-046-continuacion-de-los-argumentos-a-favor-del-lujo.md) — Mariano Torrente · 1835-12
+- [Concluyen los argumentos a favor del lujo](articulos/rgep-1835-12-t03-047-concluyen-los-argumentos-a-favor-del-lujo.md) — Mariano Torrente · 1835-12
+- [Corolarios de las precedentes teorías, que pueden servir de útiles lecciones para los que condenan el lujo porque no lo pueden usar](articulos/rgep-1835-12-t03-048-corolarios-de-las-precedentes-teorias-que-pueden-servir-de-utiles-lecciones-para-los-que-condenan-el.md) — Mariano Torrente · 1835-12
+- [Definición de los consumos públicos](articulos/rgep-1835-12-t03-049-definicion-de-los-consumos-publicos.md) — Mariano Torrente · 1835-12
+- [Cualidades que se requieren para que las contribuciones sean justas](articulos/rgep-1835-12-t03-050-cualidades-que-se-requieren-para-que-las-contribuciones-sean-justas.md) — Mariano Torrente · 1835-12
+- [Cualidades de las contribuciones y sus divisiones](articulos/rgep-1835-12-t03-051-cualidades-de-las-contribuciones-y-sus-divisiones.md) — Mariano Torrente · 1835-12
+- [Contribuciones directas](articulos/rgep-1835-12-t03-052-contribuciones-directas.md) — Mariano Torrente · 1835-12
+- [De la contribución conocida en Inglaterra con el nombre de Land tax](articulos/rgep-1835-12-t03-053-de-la-contribucion-conocida-en-inglaterra-con-el-nombre-de-land-tax.md) — Mariano Torrente · 1835-12
+- [Contribucion sobre la renta de la tierra](articulos/rgep-1835-12-t03-054-contribucion-sobre-la-renta-de-la-tierra.md) — Mariano Torrente · 1835-12
+- [Contribucion sobre la renta de los predios urbanos](articulos/rgep-1835-12-t03-055-contribucion-sobre-la-renta-de-los-predios-urbanos.md) — Mariano Torrente · 1835-12
+- [Contribucion sobre el capital empleado en la industria agrícola, fabril y comercial](articulos/rgep-1835-12-t03-056-contribucion-sobre-el-capital-empleado-en-la-industria-agricola-fabril-y-comercial.md) — Mariano Torrente · 1835-12
+- [De la contribución sobre la industria personal](articulos/rgep-1835-12-t03-057-de-la-contribucion-sobre-la-industria-personal.md) — Mariano Torrente · 1835-12
+- [De las contribuciones indirectas](articulos/rgep-1835-12-t03-058-de-las-contribuciones-indirectas.md) — Mariano Torrente · 1835-12
+- [Designación de las contribuciones indirectas, contra las que tanto han declamado los economistas españoles](articulos/rgep-1835-12-t03-059-designacion-de-las-contribuciones-indirectas-contra-las-que-tanto-han-declamado-los-economistas-espa.md) — Mariano Torrente · 1835-12
+- [Proyecto de contribución en reemplazo de la de rentas provinciales](articulos/rgep-1835-12-t03-060-proyecto-de-contribucion-en-reemplazo-de-la-de-rentas-provinciales.md) — Mariano Torrente · 1835-12
+- [Segundo proyecto de contribución en reemplazo de las indirectas](articulos/rgep-1835-12-t03-061-segundo-proyecto-de-contribucion-en-reemplazo-de-las-indirectas.md) — Mariano Torrente · 1835-12
+- [Tercer proyecto de contribución](articulos/rgep-1835-12-t03-062-tercer-proyecto-de-contribucion.md) — Mariano Torrente · 1835-12
+- [Varios sistemas de hacienda. Abolición de las rentas provinciales por la junta central](articulos/rgep-1835-12-t03-063-varios-sistemas-de-hacienda-abolicion-de-las-rentas-provinciales-por-la-junta-central.md) — Mariano Torrente · 1835-12
+- [Plan de hacienda propuesto por la comisión de las cortes extraordinarias de Cádiz en 1813, sobre la supresión de las contribuciones indirectas](articulos/rgep-1835-12-t03-064-plan-de-hacienda-propuesto-por-la-comision-de-las-cortes-extraordinarias-de-cadiz-en-1813-sobre-la-s.md) — Mariano Torrente · 1835-12
+- [Discusión sobre el plan que antecede](articulos/rgep-1835-12-t03-065-discusion-sobre-el-plan-que-antecede.md) — Mariano Torrente · 1835-12
+- [Sistema de hacienda conocido con el nombre de plan de D. Martín Garay](articulos/rgep-1835-12-t03-066-sistema-de-hacienda-conocido-con-el-nombre-de-plan-de-d-martin-garay.md) — Mariano Torrente · 1835-12
+- [Plan de hacienda aprobado en noviembre de 1820](articulos/rgep-1835-12-t03-067-plan-de-hacienda-aprobado-en-noviembre-de-1820.md) — Mariano Torrente · 1835-12
+- [Proyecto de otro sistema general de hacienda en 1821](articulos/rgep-1835-12-t03-068-proyecto-de-otro-sistema-general-de-hacienda-en-1821.md) — Mariano Torrente · 1835-12
+- [Instrucciones para el impuesto sobre la industria, o sea contribución de patentes segun el plan de 1821](articulos/rgep-1835-12-t03-069-instrucciones-para-el-impuesto-sobre-la-industria-o-sea-contribucion-de-patentes-segun-el-plan-de-18.md) — Mariano Torrente · 1835-12
+- [Plan general de hacienda presentado a las cortes ordinarias de 1822 por don Francisco Gallardo Fernández](articulos/rgep-1835-12-t03-070-plan-general-de-hacienda-presentado-a-las-cortes-ordinarias-de-1822-por-don-francisco-gallardo-ferna.md) — Mariano Torrente · 1835-12
+- [Presupuestos para el año de 1835 que dan una idea de la hacienda actual de España](articulos/rgep-1835-12-t03-071-presupuestos-para-el-ano-de-1835-que-dan-una-idea-de-la-hacienda-actual-de-espana.md) — Mariano Torrente · 1835-12
+- [Nuestra opinión sobre las contribuciones que mas convienen a la España](articulos/rgep-1835-12-t03-072-nuestra-opinion-sobre-las-contribuciones-que-mas-convienen-a-la-espana.md) — Mariano Torrente · 1835-12
+- [De la contribución directa sobre los predios urbanos](articulos/rgep-1835-12-t03-073-de-la-contribucion-directa-sobre-los-predios-urbanos.md) — Mariano Torrente · 1835-12
+- [Contribucion directa sobre la industria personal y sobre los capitales dedicados a las empresas agrícolas, fabriles y comerciales, conocida con el nombre de contribución de patentes](articulos/rgep-1835-12-t03-074-contribucion-directa-sobre-la-industria-personal-y-sobre-los-capitales-dedicados-a-las-empresas-agri.md) — Mariano Torrente · 1835-12
+- [Contribuciones directas sobre los fondos eclesiásticos](articulos/rgep-1835-12-t03-075-contribuciones-directas-sobre-los-fondos-eclesiasticos.md) — Mariano Torrente · 1835-12
+- [Siguen las contribuciones que mas convienen a la España](articulos/rgep-1835-12-t03-076-siguen-las-contribuciones-que-mas-convienen-a-la-espana.md) — Mariano Torrente · 1835-12
+- [Rentas de aduanas](articulos/rgep-1835-12-t03-077-rentas-de-aduanas.md) — Mariano Torrente · 1835-12
+- [Continuación de la discusión sobre aduanas](articulos/rgep-1835-12-t03-078-continuacion-de-la-discusion-sobre-aduanas.md) — Mariano Torrente · 1835-12
+- [Rentas estancadas](articulos/rgep-1835-12-t03-079-rentas-estancadas.md) — Mariano Torrente · 1835-12
+- [Continuación de los ramos que constituyen las contribuciones indirectas](articulos/rgep-1835-12-t03-080-continuacion-de-los-ramos-que-constituyen-las-contribuciones-indirectas.md) — Mariano Torrente · 1835-12
+- [Rápida ojeada sobre el estado actual de España en su parte económica](articulos/rgep-1835-12-t03-081-rapida-ojeada-sobre-el-estado-actual-de-espana-en-su-parte-economica.md) — Mariano Torrente · 1835-12
+- [Primera parte de este discurso](articulos/rgep-1835-12-t03-082-primera-parte-de-este-discurso.md) — Mariano Torrente · 1835-12
+- [Segunda parte de nuestro discurso](articulos/rgep-1835-12-t03-083-segunda-parte-de-nuestro-discurso.md) — Mariano Torrente · 1835-12
+- [Tercera parte de nuestro discurso](articulos/rgep-1835-12-t03-084-tercera-parte-de-nuestro-discurso.md) — Mariano Torrente · 1835-12
+- [Conclusión de nuestro discurso](articulos/rgep-1835-12-t03-085-conclusion-de-nuestro-discurso.md) — Mariano Torrente · 1835-12
+- [Erratas de los tomos primero, segundo y tercero](articulos/rgep-1835-12-t03-086-erratas-de-los-tomos-primero-segundo-y-tercero.md) — Mariano Torrente · 1835-12
+- [Índice del tomo tercero](articulos/rgep-1835-12-t03-087-indice-del-tomo-tercero.md) — Mariano Torrente · 1835-12
+- [Lista de los señores suscriptores](articulos/rgep-1835-12-t03-088-lista-de-los-senores-suscriptores.md) — Sin autor consignado · 1835-12
+- [Portada y dedicatoria [tomo II]](articulos/rgep-1835-10-t02-001-portada-y-dedicatoria-tomo-ii.md) — Mariano Torrente · 1835-10
+- [División de este segundo tomo](articulos/rgep-1835-10-t02-002-division-de-este-segundo-tomo.md) — Mariano Torrente · 1835-10
+- [De la relación que existe entre las personas y las subsistencias](articulos/rgep-1835-10-t02-003-de-la-relacion-que-existe-entre-las-personas-y-las-subsistencias.md) — Mariano Torrente · 1835-10
+- [De las anomalías en la población](articulos/rgep-1835-10-t02-004-de-las-anomalias-en-la-poblacion.md) — Mariano Torrente · 1835-10
+- [Argumentos sobre las ventajas o desventajas del aumento de población](articulos/rgep-1835-10-t02-005-argumentos-sobre-las-ventajas-o-desventajas-del-aumento-de-poblacion.md) — Mariano Torrente · 1835-10
+- [Exageración de las ventajas del aumento de población](articulos/rgep-1835-10-t02-006-exageracion-de-las-ventajas-del-aumento-de-poblacion.md) — Mariano Torrente · 1835-10
+- [Formación de ciudades y lugares](articulos/rgep-1835-10-t02-007-formacion-de-ciudades-y-lugares.md) — Mariano Torrente · 1835-10
+- [De las ciudades capitales](articulos/rgep-1835-10-t02-008-de-las-ciudades-capitales.md) — Mariano Torrente · 1835-10
+- [Objeciones contra las grandes ciudades](articulos/rgep-1835-10-t02-009-objeciones-contra-las-grandes-ciudades.md) — Mariano Torrente · 1835-10
+- [De los matrimonios](articulos/rgep-1835-10-t02-010-de-los-matrimonios.md) — Mariano Torrente · 1835-10
+- [Causas de disminución en los matrimonios](articulos/rgep-1835-10-t02-011-causas-de-disminucion-en-los-matrimonios.md) — Mariano Torrente · 1835-10
+- [De los nacimientos](articulos/rgep-1835-10-t02-012-de-los-nacimientos.md) — Mariano Torrente · 1835-10
+- [Fomento de los matrimonios](articulos/rgep-1835-10-t02-013-fomento-de-los-matrimonios.md) — Mariano Torrente · 1835-10
+- [Objeciones [lección 3, capítulo 5]](articulos/rgep-1835-10-t02-014-objeciones-leccion-3-capitulo-5.md) — Mariano Torrente · 1835-10
+- [Del principio general en el curso de las muertes](articulos/rgep-1835-10-t02-015-del-principio-general-en-el-curso-de-las-muertes.md) — Mariano Torrente · 1835-10
+- [De los cálculos de población](articulos/rgep-1835-10-t02-016-de-los-calculos-de-poblacion.md) — Mariano Torrente · 1835-10
+- [Puntos de comparación relativos a la población](articulos/rgep-1835-10-t02-017-puntos-de-comparacion-relativos-a-la-poblacion.md) — Mariano Torrente · 1835-10
+- [Puntos de comparación en los matrimonios](articulos/rgep-1835-10-t02-018-puntos-de-comparacion-en-los-matrimonios.md) — Mariano Torrente · 1835-10
+- [Puntos de comparación en los nacimientos y defunciones](articulos/rgep-1835-10-t02-019-puntos-de-comparacion-en-los-nacimientos-y-defunciones.md) — Mariano Torrente · 1835-10
+- [Puntos de comparación entre los habitantes de la ciudad y del campo, y entre la población y el territorio](articulos/rgep-1835-10-t02-020-puntos-de-comparacion-entre-los-habitantes-de-la-ciudad-y-del-campo-y-entre-la-poblacion-y-el-territ.md) — Mariano Torrente · 1835-10
+- [Emigración](articulos/rgep-1835-10-t02-021-emigracion.md) — Mariano Torrente · 1835-10
+- [Variación de precios](articulos/rgep-1835-10-t02-022-variacion-de-precios.md) — Mariano Torrente · 1835-10
+- [Viciosos manejos en compras y ventas](articulos/rgep-1835-10-t02-023-viciosos-manejos-en-compras-y-ventas.md) — Mariano Torrente · 1835-10
+- [Influencia de las mercaderías en los precios](articulos/rgep-1835-10-t02-024-influencia-de-las-mercaderias-en-los-precios.md) — Mariano Torrente · 1835-10
+- [Influencia de las alarmas en los precios](articulos/rgep-1835-10-t02-025-influencia-de-las-alarmas-en-los-precios.md) — Mariano Torrente · 1835-10
+- [Límites a la variación de los precios](articulos/rgep-1835-10-t02-026-limites-a-la-variacion-de-los-precios.md) — Mariano Torrente · 1835-10
+- [Influencia recíproca de los precios en sus variaciónes](articulos/rgep-1835-10-t02-027-influencia-reciproca-de-los-precios-en-sus-variaciones.md) — Mariano Torrente · 1835-10
+- [Causas que favorecen los precios](articulos/rgep-1835-10-t02-028-causas-que-favorecen-los-precios.md) — Mariano Torrente · 1835-10
+- [Opiniones diversas sobre el curso de los precios](articulos/rgep-1835-10-t02-029-opiniones-diversas-sobre-el-curso-de-los-precios.md) — Mariano Torrente · 1835-10
+- [Alteraciones relativas y nominales de los precios](articulos/rgep-1835-10-t02-030-alteraciones-relativas-y-nominales-de-los-precios.md) — Mariano Torrente · 1835-10
+- [Medida de los precios](articulos/rgep-1835-10-t02-031-medida-de-los-precios.md) — Mariano Torrente · 1835-10
+- [Variación de precios en los trabajos agrarios](articulos/rgep-1835-10-t02-032-variacion-de-precios-en-los-trabajos-agrarios.md) — Mariano Torrente · 1835-10
+- [Otros objetos tomados por medida de los precios](articulos/rgep-1835-10-t02-033-otros-objetos-tomados-por-medida-de-los-precios.md) — Mariano Torrente · 1835-10
+- [Definiciónes de los precios](articulos/rgep-1835-10-t02-034-definiciones-de-los-precios.md) — Mariano Torrente · 1835-10
+- [Metales acuñados](articulos/rgep-1835-10-t02-035-metales-acunados.md) — Mariano Torrente · 1835-10
+- [Los metales acuñados están sujetos a las leyes generales del precio](articulos/rgep-1835-10-t02-036-los-metales-acunados-estan-sujetos-a-las-leyes-generales-del-precio.md) — Mariano Torrente · 1835-10
+- [Objeciones de algunos escritores sobre el dinero](articulos/rgep-1835-10-t02-037-objeciones-de-algunos-escritores-sobre-el-dinero.md) — Mariano Torrente · 1835-10
+- [Inconvenientes en la prohibicion de la exportación metálica](articulos/rgep-1835-10-t02-038-inconvenientes-en-la-prohibicion-de-la-exportacion-metalica.md) — Mariano Torrente · 1835-10
+- [Observaciones sobre la moneda](articulos/rgep-1835-10-t02-039-observaciones-sobre-la-moneda.md) — Mariano Torrente · 1835-10
+- [De la circulación del dinero](articulos/rgep-1835-10-t02-040-de-la-circulacion-del-dinero.md) — Mariano Torrente · 1835-10
+- [Problemas sobre la moneda](articulos/rgep-1835-10-t02-041-problemas-sobre-la-moneda.md) — Mariano Torrente · 1835-10
+- [Reglamentos monetarios](articulos/rgep-1835-10-t02-042-reglamentos-monetarios.md) — Mariano Torrente · 1835-10
+- [De la circulación del papel moneda](articulos/rgep-1835-10-t02-043-de-la-circulacion-del-papel-moneda.md) — Mariano Torrente · 1835-10
+- [Billetes del Estado](articulos/rgep-1835-10-t02-044-billetes-del-estado.md) — Mariano Torrente · 1835-10
+- [Banco de Law, asignados, papel moneda de Inglaterra y Rusia](articulos/rgep-1835-10-t02-045-banco-de-law-asignados-papel-moneda-de-inglaterra-y-rusia.md) — Mariano Torrente · 1835-10
+- [Otras causas de la celeridad en la distribución](articulos/rgep-1835-10-t02-046-otras-causas-de-la-celeridad-en-la-distribucion.md) — Mariano Torrente · 1835-10
+- [Renta de fondos](articulos/rgep-1835-10-t02-047-renta-de-fondos.md) — Mariano Torrente · 1835-10
+- [Arrendamiento de tierras](articulos/rgep-1835-10-t02-048-arrendamiento-de-tierras.md) — Mariano Torrente · 1835-10
+- [Interés de los capitales](articulos/rgep-1835-10-t02-049-interes-de-los-capitales.md) — Mariano Torrente · 1835-10
+- [Argumentos a favor del interés del dinero](articulos/rgep-1835-10-t02-050-argumentos-a-favor-del-interes-del-dinero.md) — Mariano Torrente · 1835-10
+- [Objeciones [lección 12, capítulo 3]](articulos/rgep-1835-10-t02-051-objeciones-leccion-12-capitulo-3.md) — Mariano Torrente · 1835-10
+- [Variaciónes del interés del dinero](articulos/rgep-1835-10-t02-052-variaciones-del-interes-del-dinero.md) — Mariano Torrente · 1835-10
+- [Anomalías en el interés del dinero](articulos/rgep-1835-10-t02-053-anomalias-en-el-interes-del-dinero.md) — Mariano Torrente · 1835-10
+- [Montes de piedad y bancos de usura](articulos/rgep-1835-10-t02-054-montes-de-piedad-y-bancos-de-usura.md) — Mariano Torrente · 1835-10
+- [Inoportunas declamaciones contra el préstamo a interés](articulos/rgep-1835-10-t02-055-inoportunas-declamaciones-contra-el-prestamo-a-interes.md) — Mariano Torrente · 1835-10
+- [Indicación de los modos de ejecutar los trabajos](articulos/rgep-1835-10-t02-056-indicacion-de-los-modos-de-ejecutar-los-trabajos.md) — Mariano Torrente · 1835-10
+- [Apología de los hombres científicos](articulos/rgep-1835-10-t02-057-apologia-de-los-hombres-cientificos.md) — Mariano Torrente · 1835-10
+- [Dirección de los trabajos](articulos/rgep-1835-10-t02-058-direccion-de-los-trabajos.md) — Mariano Torrente · 1835-10
+- [Ventajas de los empresarios](articulos/rgep-1835-10-t02-059-ventajas-de-los-empresarios.md) — Mariano Torrente · 1835-10
+- [Deslinde de la parte que corresponde a los empresarios en la riqueza](articulos/rgep-1835-10-t02-060-deslinde-de-la-parte-que-corresponde-a-los-empresarios-en-la-riqueza.md) — Mariano Torrente · 1835-10
+- [Ejecución de los trabajos](articulos/rgep-1835-10-t02-061-ejecucion-de-los-trabajos.md) — Mariano Torrente · 1835-10
+- [Perjuicios de las rápidas variaciónes de los precios](articulos/rgep-1835-10-t02-062-perjuicios-de-las-rapidas-variaciones-de-los-precios.md) — Mariano Torrente · 1835-10
+- [Variación en los precios de los jornales](articulos/rgep-1835-10-t02-063-variacion-en-los-precios-de-los-jornales.md) — Mariano Torrente · 1835-10
+- [Paralelo entre los trabajos del hombre libre y del esclavo](articulos/rgep-1835-10-t02-064-paralelo-entre-los-trabajos-del-hombre-libre-y-del-esclavo.md) — Mariano Torrente · 1835-10
+- [Causas que influyen en el aumento del precio de los jornales](articulos/rgep-1835-10-t02-065-causas-que-influyen-en-el-aumento-del-precio-de-los-jornales.md) — Mariano Torrente · 1835-10
+- [Defensa y fomento de los trabajos](articulos/rgep-1835-10-t02-066-defensa-y-fomento-de-los-trabajos.md) — Mariano Torrente · 1835-10
+- [Modo de gozar del fruto de los trabajos de otro](articulos/rgep-1835-10-t02-067-modo-de-gozar-del-fruto-de-los-trabajos-de-otro.md) — Mariano Torrente · 1835-10
+- [Forzada participación de los ladrones](articulos/rgep-1835-10-t02-068-forzada-participacion-de-los-ladrones.md) — Mariano Torrente · 1835-10
+- [De la influencia gubernativa sobre el precio de los servicios](articulos/rgep-1835-10-t02-069-de-la-influencia-gubernativa-sobre-el-precio-de-los-servicios.md) — Mariano Torrente · 1835-10
+- [Servicios extraordinarios](articulos/rgep-1835-10-t02-070-servicios-extraordinarios.md) — Mariano Torrente · 1835-10
+- [Precauciones que deben tenerse presentes para fijar las recompensas](articulos/rgep-1835-10-t02-071-precauciones-que-deben-tenerse-presentes-para-fijar-las-recompensas.md) — Mariano Torrente · 1835-10
+- [De la influencia gubernativa sobre el alquiler de las cosas y especialmente del dinero](articulos/rgep-1835-10-t02-072-de-la-influencia-gubernativa-sobre-el-alquiler-de-las-cosas-y-especialmente-del-dinero.md) — Mariano Torrente · 1835-10
+- [De las usuras](articulos/rgep-1835-10-t02-073-de-las-usuras.md) — Mariano Torrente · 1835-10
+- [Inconvenientes de fijar el interés del dinero](articulos/rgep-1835-10-t02-074-inconvenientes-de-fijar-el-interes-del-dinero.md) — Mariano Torrente · 1835-10
+- [Reglas sobre el interés del dinero](articulos/rgep-1835-10-t02-075-reglas-sobre-el-interes-del-dinero.md) — Mariano Torrente · 1835-10
+- [Intrigas de las usuras, y medios para evitarlas](articulos/rgep-1835-10-t02-076-intrigas-de-las-usuras-y-medios-para-evitarlas.md) — Mariano Torrente · 1835-10
+- [Medios generales para disminuir la usura](articulos/rgep-1835-10-t02-077-medios-generales-para-disminuir-la-usura.md) — Mariano Torrente · 1835-10
+- [Creación de los Montes de Piedad](articulos/rgep-1835-10-t02-078-creacion-de-los-montes-de-piedad.md) — Mariano Torrente · 1835-10
+- [Medios para aumentar la seguridad del pago](articulos/rgep-1835-10-t02-079-medios-para-aumentar-la-seguridad-del-pago.md) — Mariano Torrente · 1835-10
+- [Arresto personal](articulos/rgep-1835-10-t02-080-arresto-personal.md) — Mariano Torrente · 1835-10
+- [Medios para impedir el daño de los deudores](articulos/rgep-1835-10-t02-081-medios-para-impedir-el-dano-de-los-deudores.md) — Mariano Torrente · 1835-10
+- [Influencia gubernativa sobre el precio de las cosas, y en particular sobre el de los granos](articulos/rgep-1835-10-t02-082-influencia-gubernativa-sobre-el-precio-de-las-cosas-y-en-particular-sobre-el-de-los-granos.md) — Mariano Torrente · 1835-10
+- [Libertad en el comercio de granos](articulos/rgep-1835-10-t02-083-libertad-en-el-comercio-de-granos.md) — Mariano Torrente · 1835-10
+- [Reglamentos gubernativos](articulos/rgep-1835-10-t02-084-reglamentos-gubernativos.md) — Mariano Torrente · 1835-10
+- [Exclusión de algunas personas del comercio de granos](articulos/rgep-1835-10-t02-085-exclusion-de-algunas-personas-del-comercio-de-granos.md) — Mariano Torrente · 1835-10
+- [Cuestiones sobre el comercio de granos](articulos/rgep-1835-10-t02-086-cuestiones-sobre-el-comercio-de-granos.md) — Mariano Torrente · 1835-10
+- [Objeciones contra el libre comercio de granos](articulos/rgep-1835-10-t02-087-objeciones-contra-el-libre-comercio-de-granos.md) — Mariano Torrente · 1835-10
+- [Intervención del gobierno en el comercio de granos](articulos/rgep-1835-10-t02-088-intervencion-del-gobierno-en-el-comercio-de-granos.md) — Mariano Torrente · 1835-10
+- [Reglamentos prohibitivos sobre el trigo y el pan](articulos/rgep-1835-10-t02-089-reglamentos-prohibitivos-sobre-el-trigo-y-el-pan.md) — Mariano Torrente · 1835-10
+- [Almacenes públicos](articulos/rgep-1835-10-t02-090-almacenes-publicos.md) — Mariano Torrente · 1835-10
+- [Notificación de granos](articulos/rgep-1835-10-t02-091-notificacion-de-granos.md) — Mariano Torrente · 1835-10
+- [Del comercio extranjero](articulos/rgep-1835-10-t02-092-del-comercio-extranjero.md) — Mariano Torrente · 1835-10
+- [Falta absoluta de libertad o prohibiciones](articulos/rgep-1835-10-t02-093-falta-absoluta-de-libertad-o-prohibiciones.md) — Mariano Torrente · 1835-10
+- [Falta de libertad en la exportación de otras mercaderías](articulos/rgep-1835-10-t02-094-falta-de-libertad-en-la-exportacion-de-otras-mercaderias.md) — Mariano Torrente · 1835-10
+- [Libertad de importación](articulos/rgep-1835-10-t02-095-libertad-de-importacion.md) — Mariano Torrente · 1835-10
+- [Libertad absoluta en los granos](articulos/rgep-1835-10-t02-096-libertad-absoluta-en-los-granos.md) — Mariano Torrente · 1835-10
+- [Libertad absoluta en las demas mercaderías](articulos/rgep-1835-10-t02-097-libertad-absoluta-en-las-demas-mercaderias.md) — Mariano Torrente · 1835-10
+- [Libertad media](articulos/rgep-1835-10-t02-098-libertad-media.md) — Mariano Torrente · 1835-10
+- [De los impuestos](articulos/rgep-1835-10-t02-099-de-los-impuestos.md) — Mariano Torrente · 1835-10
+- [Principios reguladores de los derechos](articulos/rgep-1835-10-t02-100-principios-reguladores-de-los-derechos.md) — Mariano Torrente · 1835-10
+- [Discusión sobre el sistema de impuestos](articulos/rgep-1835-10-t02-101-discusion-sobre-el-sistema-de-impuestos.md) — Mariano Torrente · 1835-10
+- [Libertad excitada por medio de gratificaciones](articulos/rgep-1835-10-t02-102-libertad-excitada-por-medio-de-gratificaciones.md) — Mariano Torrente · 1835-10
+- [Examen de la ley inglesa de 1689](articulos/rgep-1835-10-t02-103-examen-de-la-ley-inglesa-de-1689.md) — Mariano Torrente · 1835-10
+- [Otros arbitrios para evitar la carestía](articulos/rgep-1835-10-t02-104-otros-arbitrios-para-evitar-la-carestia.md) — Mariano Torrente · 1835-10
+- [De la gratificación en otras mercaderías](articulos/rgep-1835-10-t02-105-de-la-gratificacion-en-otras-mercaderias.md) — Mariano Torrente · 1835-10
+- [Tratados de comercio](articulos/rgep-1835-10-t02-106-tratados-de-comercio.md) — Mariano Torrente · 1835-10
+- [Puertos francos](articulos/rgep-1835-10-t02-107-puertos-francos.md) — Mariano Torrente · 1835-10
+- [Índice del tomo segundo](articulos/rgep-1835-10-t02-108-indice-del-tomo-segundo.md) — Mariano Torrente · 1835-10
+- [Portada [tomo I]](articulos/rgep-1835-08-t01-001-portada-tomo-i.md) — Mariano Torrente · 1835-08
+- [Dedicatoria a José María Herrera de Herrera, conde de Fernandina](articulos/rgep-1835-08-t01-002-dedicatoria-a-jose-maria-herrera-de-herrera-conde-de-fernandina.md) — Mariano Torrente · 1835-08
+- [Prólogo](articulos/rgep-1835-08-t01-003-prologo.md) — Mariano Torrente · 1835-08
+- [Tabla de los principales axiomas económico-políticos](articulos/rgep-1835-08-t01-004-tabla-de-los-principales-axiomas-economico-politicos.md) — Mariano Torrente · 1835-08
+- [Definición y división de la riqueza](articulos/rgep-1835-08-t01-005-definicion-y-division-de-la-riqueza.md) — Mariano Torrente · 1835-08
+- [Subdivisión de la producción](articulos/rgep-1835-08-t01-006-subdivision-de-la-produccion.md) — Mariano Torrente · 1835-08
+- [Objeto de los deseos del hombre, o sea el lucro y la comodidad](articulos/rgep-1835-08-t01-007-objeto-de-los-deseos-del-hombre-o-sea-el-lucro-y-la-comodidad.md) — Mariano Torrente · 1835-08
+- [Ejecución de los deseos, o sea el trabajo](articulos/rgep-1835-08-t01-008-ejecucion-de-los-deseos-o-sea-el-trabajo.md) — Mariano Torrente · 1835-08
+- [Medios para la ejecución de los deseos, o capitales](articulos/rgep-1835-08-t01-009-medios-para-la-ejecucion-de-los-deseos-o-capitales.md) — Mariano Torrente · 1835-08
+- [Del consumo de los capitales](articulos/rgep-1835-08-t01-010-del-consumo-de-los-capitales.md) — Mariano Torrente · 1835-08
+- [Formación de capitales](articulos/rgep-1835-08-t01-011-formacion-de-capitales.md) — Mariano Torrente · 1835-08
+- [Objetos de la Economía](articulos/rgep-1835-08-t01-012-objetos-de-la-economia.md) — Mariano Torrente · 1835-08
+- [Primer objeto de la Economía](articulos/rgep-1835-08-t01-013-primer-objeto-de-la-economia.md) — Mariano Torrente · 1835-08
+- [Segundo objeto de la Economía](articulos/rgep-1835-08-t01-014-segundo-objeto-de-la-economia.md) — Mariano Torrente · 1835-08
+- [Tercer objeto de la Economía](articulos/rgep-1835-08-t01-015-tercer-objeto-de-la-economia.md) — Mariano Torrente · 1835-08
+- [Observaciones críticas](articulos/rgep-1835-08-t01-016-observaciones-criticas.md) — Mariano Torrente · 1835-08
+- [Comparacion de las ventajas y desventajas](articulos/rgep-1835-08-t01-017-comparacion-de-las-ventajas-y-desventajas.md) — Mariano Torrente · 1835-08
+- [Del poder](articulos/rgep-1835-08-t01-018-del-poder.md) — Mariano Torrente · 1835-08
+- [De los agentes naturales](articulos/rgep-1835-08-t01-019-de-los-agentes-naturales.md) — Mariano Torrente · 1835-08
+- [Primer elemento de la Economía](articulos/rgep-1835-08-t01-020-primer-elemento-de-la-economia.md) — Mariano Torrente · 1835-08
+- [Objeciones [lección 4, capítulo 4]](articulos/rgep-1835-08-t01-021-objeciones-leccion-4-capitulo-4.md) — Mariano Torrente · 1835-08
+- [Dirección de los agentes naturales](articulos/rgep-1835-08-t01-022-direccion-de-los-agentes-naturales.md) — Mariano Torrente · 1835-08
+- [De las máquinas](articulos/rgep-1835-08-t01-023-de-las-maquinas.md) — Mariano Torrente · 1835-08
+- [Segundo elemento](articulos/rgep-1835-08-t01-024-segundo-elemento.md) — Mariano Torrente · 1835-08
+- [Objeciones [lección 5, capítulo 3]](articulos/rgep-1835-08-t01-025-objeciones-leccion-5-capitulo-3.md) — Mariano Torrente · 1835-08
+- [Asociación de trabajos](articulos/rgep-1835-08-t01-026-asociacion-de-trabajos.md) — Mariano Torrente · 1835-08
+- [Tercer elemento de la Economía](articulos/rgep-1835-08-t01-027-tercer-elemento-de-la-economia.md) — Mariano Torrente · 1835-08
+- [Necesidad esencial de la asociación de trabajos](articulos/rgep-1835-08-t01-028-necesidad-esencial-de-la-asociacion-de-trabajos.md) — Mariano Torrente · 1835-08
+- [Casos en que es desventajosa la asociación de trabajos](articulos/rgep-1835-08-t01-029-casos-en-que-es-desventajosa-la-asociacion-de-trabajos.md) — Mariano Torrente · 1835-08
+- [División de trabajos](articulos/rgep-1835-08-t01-030-division-de-trabajos.md) — Mariano Torrente · 1835-08
+- [Opiniones de varios escritores sobre la división de trabajos](articulos/rgep-1835-08-t01-031-opiniones-de-varios-escritores-sobre-la-division-de-trabajos.md) — Mariano Torrente · 1835-08
+- [Origen de la división de trabajos](articulos/rgep-1835-08-t01-032-origen-de-la-division-de-trabajos.md) — Mariano Torrente · 1835-08
+- [Cuarto elemento de la Economía](articulos/rgep-1835-08-t01-033-cuarto-elemento-de-la-economia.md) — Mariano Torrente · 1835-08
+- [Límites a la división de los trabajos](articulos/rgep-1835-08-t01-034-limites-a-la-division-de-los-trabajos.md) — Mariano Torrente · 1835-08
+- [Acopios mercantiles](articulos/rgep-1835-08-t01-035-acopios-mercantiles.md) — Mariano Torrente · 1835-08
+- [Quinto elemento de la Economía](articulos/rgep-1835-08-t01-036-quinto-elemento-de-la-economia.md) — Mariano Torrente · 1835-08
+- [Confirmación de nuestro argumento](articulos/rgep-1835-08-t01-037-confirmacion-de-nuestro-argumento.md) — Mariano Torrente · 1835-08
+- [Necesidad del dinero](articulos/rgep-1835-08-t01-038-necesidad-del-dinero.md) — Mariano Torrente · 1835-08
+- [Continuación de las ventajas del dinero](articulos/rgep-1835-08-t01-039-continuacion-de-las-ventajas-del-dinero.md) — Mariano Torrente · 1835-08
+- [Sexto elemento](articulos/rgep-1835-08-t01-040-sexto-elemento.md) — Mariano Torrente · 1835-08
+- [Opiniones de varios escritores](articulos/rgep-1835-08-t01-041-opiniones-de-varios-escritores.md) — Mariano Torrente · 1835-08
+- [Cuestiones sobre la moneda](articulos/rgep-1835-08-t01-042-cuestiones-sobre-la-moneda.md) — Mariano Torrente · 1835-08
+- [Letras de cambio y crédito](articulos/rgep-1835-08-t01-043-letras-de-cambio-y-credito.md) — Mariano Torrente · 1835-08
+- [Origen de las letras de cambio](articulos/rgep-1835-08-t01-044-origen-de-las-letras-de-cambio.md) — Mariano Torrente · 1835-08
+- [Séptimo elemento](articulos/rgep-1835-08-t01-045-septimo-elemento.md) — Mariano Torrente · 1835-08
+- [Aclaraciones sobre el crédito](articulos/rgep-1835-08-t01-046-aclaraciones-sobre-el-credito.md) — Mariano Torrente · 1835-08
+- [Argumentos sobre el crédito](articulos/rgep-1835-08-t01-047-argumentos-sobre-el-credito.md) — Mariano Torrente · 1835-08
+- [De los bancos](articulos/rgep-1835-08-t01-048-de-los-bancos.md) — Mariano Torrente · 1835-08
+- [Origen de los bancos de circulación](articulos/rgep-1835-08-t01-049-origen-de-los-bancos-de-circulacion.md) — Mariano Torrente · 1835-08
+- [Octavo elemento](articulos/rgep-1835-08-t01-050-octavo-elemento.md) — Mariano Torrente · 1835-08
+- [Objeciones sobre estos bancos](articulos/rgep-1835-08-t01-051-objeciones-sobre-estos-bancos.md) — Mariano Torrente · 1835-08
+- [Precauciones que deben tomarse sobre dichos bancos](articulos/rgep-1835-08-t01-052-precauciones-que-deben-tomarse-sobre-dichos-bancos.md) — Mariano Torrente · 1835-08
+- [Defectos de estos bancos](articulos/rgep-1835-08-t01-053-defectos-de-estos-bancos.md) — Mariano Torrente · 1835-08
+- [Conocimiento destructor de daños](articulos/rgep-1835-08-t01-054-conocimiento-destructor-de-danos.md) — Mariano Torrente · 1835-08
+- [Noveno elemento de la Economía](articulos/rgep-1835-08-t01-055-noveno-elemento-de-la-economia.md) — Mariano Torrente · 1835-08
+- [Victorias de la ilustración](articulos/rgep-1835-08-t01-056-victorias-de-la-ilustracion.md) — Mariano Torrente · 1835-08
+- [Conocimiento promotor de lucros](articulos/rgep-1835-08-t01-057-conocimiento-promotor-de-lucros.md) — Mariano Torrente · 1835-08
+- [Décimo elemento de la Economía](articulos/rgep-1835-08-t01-058-decimo-elemento-de-la-economia.md) — Mariano Torrente · 1835-08
+- [Ventajas de la instrucción](articulos/rgep-1835-08-t01-059-ventajas-de-la-instruccion.md) — Mariano Torrente · 1835-08
+- [Del interés excitado por la seguridad](articulos/rgep-1835-08-t01-060-del-interes-excitado-por-la-seguridad.md) — Mariano Torrente · 1835-08
+- [Undécimo elemento de la economía: seguridad](articulos/rgep-1835-08-t01-061-undecimo-elemento-de-la-economia-seguridad.md) — Mariano Torrente · 1835-08
+- [Derecho de propiedad](articulos/rgep-1835-08-t01-062-derecho-de-propiedad.md) — Mariano Torrente · 1835-08
+- [Del interés excitado por el Gobierno](articulos/rgep-1835-08-t01-063-del-interes-excitado-por-el-gobierno.md) — Mariano Torrente · 1835-08
+- [Duodécimo elemento de la economía: acción gubernativa](articulos/rgep-1835-08-t01-064-duodecimo-elemento-de-la-economia-accion-gubernativa.md) — Mariano Torrente · 1835-08
+- [Necesidad de castigos](articulos/rgep-1835-08-t01-065-necesidad-de-castigos.md) — Mariano Torrente · 1835-08
+- [Del interés excitado por la opinión](articulos/rgep-1835-08-t01-066-del-interes-excitado-por-la-opinion.md) — Mariano Torrente · 1835-08
+- [Decimotercer elemento de la economía: opinión](articulos/rgep-1835-08-t01-067-decimotercer-elemento-de-la-economia-opinion.md) — Mariano Torrente · 1835-08
+- [Ventajas de la opinión](articulos/rgep-1835-08-t01-068-ventajas-de-la-opinion.md) — Mariano Torrente · 1835-08
+- [Del trabajo](articulos/rgep-1835-08-t01-069-del-trabajo.md) — Mariano Torrente · 1835-08
+- [Los trabajos del militar son productivos](articulos/rgep-1835-08-t01-070-los-trabajos-del-militar-son-productivos.md) — Mariano Torrente · 1835-08
+- [Los trabajos del jurisconsulto son productivos](articulos/rgep-1835-08-t01-071-los-trabajos-del-jurisconsulto-son-productivos.md) — Mariano Torrente · 1835-08
+- [Los trabajos del médico son productivos](articulos/rgep-1835-08-t01-072-los-trabajos-del-medico-son-productivos.md) — Mariano Torrente · 1835-08
+- [Los trabajos de los profesores de moral, ciencias y artes, son productivos](articulos/rgep-1835-08-t01-073-los-trabajos-de-los-profesores-de-moral-ciencias-y-artes-son-productivos.md) — Mariano Torrente · 1835-08
+- [Los trabajos de los funcionarios y empleados públicos son productivos](articulos/rgep-1835-08-t01-074-los-trabajos-de-los-funcionarios-y-empleados-publicos-son-productivos.md) — Mariano Torrente · 1835-08
+- [Son también productivos los trabajos de los profesores de artes de agrado, y de los criados](articulos/rgep-1835-08-t01-075-son-tambien-productivos-los-trabajos-de-los-profesores-de-artes-de-agrado-y-de-los-criados.md) — Mariano Torrente · 1835-08
+- [De los agentes auxiliares de la producción](articulos/rgep-1835-08-t01-076-de-los-agentes-auxiliares-de-la-produccion.md) — Mariano Torrente · 1835-08
+- [De la acción gubernativa sobre la producción](articulos/rgep-1835-08-t01-077-de-la-accion-gubernativa-sobre-la-produccion.md) — Mariano Torrente · 1835-08
+- [Obstáculos en que tropieza el hombre por falta de conocimientos](articulos/rgep-1835-08-t01-078-obstaculos-en-que-tropieza-el-hombre-por-falta-de-conocimientos.md) — Mariano Torrente · 1835-08
+- [Obstáculos en que tropieza el hombre por falta de voluntad](articulos/rgep-1835-08-t01-079-obstaculos-en-que-tropieza-el-hombre-por-falta-de-voluntad.md) — Mariano Torrente · 1835-08
+- [Obstáculos por falta de poder, o sea de capitales](articulos/rgep-1835-08-t01-080-obstaculos-por-falta-de-poder-o-sea-de-capitales.md) — Mariano Torrente · 1835-08
+- [Accion gubernativa en el aumento y dirección de los conocimientos a favor de la producción, cuyos ejemplos pueden servir de norma para que cada gobierno haga las aplicaciones que crea mas convenientes al bien de los pueblos](articulos/rgep-1835-08-t01-081-accion-gubernativa-en-el-aumento-y-direccion-de-los-conocimientos-a-favor-de-la-produccion-cuyos-eje.md) — Mariano Torrente · 1835-08
+- [Accion gubernativa en el aumento y dirección de la voluntad a favor de la producción](articulos/rgep-1835-08-t01-082-accion-gubernativa-en-el-aumento-y-direccion-de-la-voluntad-a-favor-de-la-produccion.md) — Mariano Torrente · 1835-08
+- [Necesidad de las órdenes del gobierno](articulos/rgep-1835-08-t01-083-necesidad-de-las-ordenes-del-gobierno.md) — Mariano Torrente · 1835-08
+- [Accion gubernativa en el aumento y dirección del poder o sea de los capitales](articulos/rgep-1835-08-t01-084-accion-gubernativa-en-el-aumento-y-direccion-del-poder-o-sea-de-los-capitales.md) — Mariano Torrente · 1835-08
+- [Modo de corregir los inconvenientes que se ofrecen a la proteccion del gobierno](articulos/rgep-1835-08-t01-085-modo-de-corregir-los-inconvenientes-que-se-ofrecen-a-la-proteccion-del-gobierno.md) — Mariano Torrente · 1835-08
+- [De los privilegios](articulos/rgep-1835-08-t01-086-de-los-privilegios.md) — Mariano Torrente · 1835-08
+- [Ejemplos de diversas clases de privilegios, en los que va envuelta una idea de utilidad, aunque no se exprese en algunos de ellos](articulos/rgep-1835-08-t01-087-ejemplos-de-diversas-clases-de-privilegios-en-los-que-va-envuelta-una-idea-de-utilidad-aunque-no-se-.md) — Mariano Torrente · 1835-08
+- [Ventajas de estos privilegios](articulos/rgep-1835-08-t01-088-ventajas-de-estos-privilegios.md) — Mariano Torrente · 1835-08
+- [Inconvenientes de dichas compañías](articulos/rgep-1835-08-t01-089-inconvenientes-de-dichas-companias.md) — Mariano Torrente · 1835-08
+- [De las exenciones](articulos/rgep-1835-08-t01-090-de-las-exenciones.md) — Mariano Torrente · 1835-08
+- [De las ventajas de la libertad económica](articulos/rgep-1835-08-t01-091-de-las-ventajas-de-la-libertad-economica.md) — Mariano Torrente · 1835-08
+- [De los límites que deben ponerse a la libertad del comercio](articulos/rgep-1835-08-t01-092-de-los-limites-que-deben-ponerse-a-la-libertad-del-comercio.md) — Mariano Torrente · 1835-08
+- [Utilidad de las restricciones impuestas al comercio](articulos/rgep-1835-08-t01-093-utilidad-de-las-restricciones-impuestas-al-comercio.md) — Mariano Torrente · 1835-08
+- [Leyes, costumbres, y usos contrarios a la producción](articulos/rgep-1835-08-t01-094-leyes-costumbres-y-usos-contrarios-a-la-produccion.md) — Mariano Torrente · 1835-08
+- [De los gremios](articulos/rgep-1835-08-t01-095-de-los-gremios.md) — Mariano Torrente · 1835-08
+- [Inconvenientes de las maestrías](articulos/rgep-1835-08-t01-096-inconvenientes-de-las-maestrias.md) — Mariano Torrente · 1835-08
+- [De algunos usos y costumbres que limitan la producción en las artes](articulos/rgep-1835-08-t01-097-de-algunos-usos-y-costumbres-que-limitan-la-produccion-en-las-artes.md) — Mariano Torrente · 1835-08
+- [Leyes curiosas sobre esta materia](articulos/rgep-1835-08-t01-098-leyes-curiosas-sobre-esta-materia.md) — Mariano Torrente · 1835-08
+- [De algunos usos y costumbres que limitan la producción en el comercio](articulos/rgep-1835-08-t01-099-de-algunos-usos-y-costumbres-que-limitan-la-produccion-en-el-comercio.md) — Mariano Torrente · 1835-08
+- [Índice del tomo primero](articulos/rgep-1835-08-t01-100-indice-del-tomo-primero.md) — Mariano Torrente · 1835-08
+
+## Revista de Cayo Hueso (41)
+
+- [El Maestro](articulos/rch-18970519-n01-001-el-maestro.md) — Sin autor consignado · 1897-05-19
+- [[Datos editoriales, precios y suscripciones]](articulos/rch-18970519-n01-002-datos-editoriales-precios-y-suscripciones.md) — Sin autor consignado · 1897-05-19
+- [Lo que vamos a hacer](articulos/rch-18970519-n01-003-lo-que-vamos-a-hacer.md) — Gonzalo de Quesada · 1897-05-19
+- [[Saludo a la prensa y a los patriotas cubanos]](articulos/rch-18970519-n01-004-saludo-a-la-prensa-y-a-los-patriotas-cubanos.md) — Sin autor consignado · 1897-05-19
+- [Ruego](articulos/rch-18970519-n01-005-ruego.md) — Sin autor consignado · 1897-05-19
+- [Álbum de la «Revista de Cayo Hueso»](articulos/rch-18970519-n01-006-album-de-la-revista-de-cayo-hueso.md) — Sin autor consignado · 1897-05-19
+- [Gracias](articulos/rch-18970519-n01-007-gracias.md) — Sin autor consignado · 1897-05-19
+- [[Testimonio sobre José Martí]](articulos/rch-18970519-n01-008-testimonio-sobre-jose-marti.md) — Tomás Estrada Palma · 1897-05-19
+- [Martí, hombre práctico](articulos/rch-18970519-n01-009-marti-hombre-practico.md) — Benjamín J. Guerra · 1897-05-19
+- [[Aforismo sobre la consecuencia patriótica]](articulos/rch-18970519-n01-010-aforismo-sobre-la-consecuencia-patriotica.md) — M. P. Delgado · 1897-05-19
+- [José Martí (fragmentos)](articulos/rch-18970519-n01-011-jose-marti-fragmentos.md) — Gonzalo de Quesada · 1897-05-19
+- [In memoriam](articulos/rch-18970519-n01-012-in-memoriam.md) — José D. Poyo · 1897-05-19
+- [Martí](articulos/rch-18970519-n01-013-marti.md) — Bonifacio Byrne · 1897-05-19
+- [[Para el pueblo cubano, el amor patrio es su religión]](articulos/rch-18970519-n01-014-para-el-pueblo-cubano-el-amor-patrio-es-su-religion.md) — S. Cuervo · 1897-05-19
+- [¡El iluminado!](articulos/rch-18970519-n01-015-el-iluminado.md) — Fernando Figueredo · 1897-05-19
+- [[Club Protectoras de la Patria]](articulos/rch-18970519-n01-016-club-protectoras-de-la-patria.md) — A. · 1897-05-19
+- [Gobierno ejemplar](articulos/rch-18970519-n01-017-gobierno-ejemplar.md) — C. Revilla · 1897-05-19
+- [Noche de estío](articulos/rch-18970519-n01-018-noche-de-estio.md) — María Ramos de Cruz · 1897-05-19
+- [Rimas](articulos/rch-18970519-n01-019-rimas.md) — E. Alonso · 1897-05-19
+- [[El primer pararrayos de España]](articulos/rch-18970519-n01-020-el-primer-pararrayos-de-espana.md) — Sin autor consignado · 1897-05-19
+- [Cómo y cuándo se fundó «San Carlos»](articulos/rch-18970519-n01-021-como-y-cuando-se-fundo-san-carlos.md) — Antonio Díaz y Carrasco · 1897-05-19
+- [A la hermosura](articulos/rch-18970519-n01-022-a-la-hermosura.md) — Diego Vicente Tejera · 1897-05-19
+- [[Próximos trabajos de Cuba Libre]](articulos/rch-18970519-n01-023-proximos-trabajos-de-cuba-libre.md) — Sin autor consignado · 1897-05-19
+- [Relicarios. Graziella Díaz](articulos/rch-18970519-n01-024-relicarios-graziella-diaz.md) — E. A. · 1897-05-19
+- [Independencia o muerte](articulos/rch-18970519-n01-025-independencia-o-muerte.md) — Ramón Emeterio Betances · 1897-05-19
+- [Coincidencia](articulos/rch-18970519-n01-026-coincidencia.md) — A. Ramos Merlo · 1897-05-19
+- [Dos parrafitos a su memoria](articulos/rch-18970519-n01-027-dos-parrafitos-a-su-memoria.md) — Wenceslao Gálvez y Delmonte · 1897-05-19
+- [La accesión de Dos Ríos](articulos/rch-18970519-n01-028-la-accesion-de-dos-rios.md) — N. Porro Adán · 1897-05-19
+- [Crónica. Para Lohengrin, en New York](articulos/rch-18970519-n01-029-cronica-para-lohengrin-en-new-york.md) — René de Vinci · 1897-05-19
+- [Ritornello](articulos/rch-18970519-n01-030-ritornello.md) — Fidel Miró · 1897-05-19
+- [[Conjunción: boda de María Luisa Someillán y Eduardo Alonso]](articulos/rch-18970519-n01-031-conjuncion-boda-de-maria-luisa-someillan-y-eduardo-alonso.md) — Sin autor consignado · 1897-05-19
+- [[Mi odio a España, de Julio Rosas]](articulos/rch-18970519-n01-032-mi-odio-a-espana-de-julio-rosas.md) — Sin autor consignado · 1897-05-19
+- [[Expediente del ferrocarril de Marianao]](articulos/rch-18970519-n01-033-expediente-del-ferrocarril-de-marianao.md) — Sin autor consignado · 1897-05-19
+- [[Poncio Pilatos y Tarragona]](articulos/rch-18970519-n01-034-poncio-pilatos-y-tarragona.md) — Sin autor consignado · 1897-05-19
+- [[Carta abierta a Clara Barton]](articulos/rch-18970519-n01-035-carta-abierta-a-clara-barton.md) — Sin autor consignado · 1897-05-19
+- [[Agradecimiento a la prensa cubana del exilio]](articulos/rch-18970519-n01-036-agradecimiento-a-la-prensa-cubana-del-exilio.md) — Sin autor consignado · 1897-05-19
+- [[Fernando VII y Napoleón]](articulos/rch-18970519-n01-037-fernando-vii-y-napoleon.md) — Sin autor consignado · 1897-05-19
+- [[Bronce mambí, de Oscar de Alba]](articulos/rch-18970519-n01-038-bronce-mambi-de-oscar-de-alba.md) — Sin autor consignado · 1897-05-19
+- [[K. Lendas y la prensa española]](articulos/rch-18970519-n01-039-k-lendas-y-la-prensa-espanola.md) — Sin autor consignado · 1897-05-19
+- [[Visitas de representantes de la República]](articulos/rch-18970519-n01-040-visitas-de-representantes-de-la-republica.md) — Sin autor consignado · 1897-05-19
+- [[Comentario sobre la guerra y Calixto García]](articulos/rch-18970519-n01-041-comentario-sobre-la-guerra-y-calixto-garcia.md) — Sin autor consignado · 1897-05-19
+
+## Tampa Ilustrado (295)
+
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19121207-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1912-12-07
+- [Sabios no, administradores si.](articulos/ti-19121207-002-sabios-no-administradores-si.md) — Sin autor consignado · 1912-12-07
+- [Prolongando la existencia](articulos/ti-19121207-003-prolongando-la-existencia.md) — José Jiménez · 1912-12-07
+- [La influencia de una madre](articulos/ti-19121207-004-la-influencia-de-una-madre.md) — Sin autor consignado · 1912-12-07
+- [Anécdota de Rachel.](articulos/ti-19121207-005-anecdota-de-rachel.md) — Sin autor consignado · 1912-12-07
+- [Una familia socorrida.](articulos/ti-19121207-006-una-familia-socorrida.md) — Sin autor consignado · 1912-12-07
+- [Película natural.](articulos/ti-19121207-007-pelicula-natural.md) — A. Barceló · 1912-12-07
+- [Blanquita Becerra](articulos/ti-19121207-008-blanquita-becerra.md) — Sin autor consignado · 1912-12-07
+- [El Sr. José de Urgellés.](articulos/ti-19121207-009-el-sr-jose-de-urgelles.md) — Sin autor consignado · 1912-12-07
+- [María Contrera.](articulos/ti-19121207-010-maria-contrera.md) — Sin autor consignado · 1912-12-07
+- [Srta. María Contreras](articulos/ti-19121207-011-srta-maria-contreras.md) — Sin autor consignado · 1912-12-07
+- [Sr. José de Urgelles](articulos/ti-19121207-012-sr-jose-de-urgelles.md) — Sin autor consignado · 1912-12-07
+- [¡Pobre mujer!](articulos/ti-19121207-013-pobre-mujer.md) — Manuel Cádiz · 1912-12-07
+- [Por los teatros: Gran Teatro Español](articulos/ti-19121207-014-por-los-teatros-gran-teatro-espanol.md) — Sin autor consignado · 1912-12-07
+- [Sans Souci: El drama y la comedia](articulos/ti-19121207-015-sans-souci-el-drama-y-la-comedia.md) — Sin autor consignado · 1912-12-07
+- [El Edén](articulos/ti-19121207-016-el-eden.md) — Sin autor consignado · 1912-12-07
+- [Margot Casanueva](articulos/ti-19121207-017-margot-casanueva.md) — Sin autor consignado · 1912-12-07
+- [Virgilio Medina Casanueva](articulos/ti-19121207-018-virgilio-medina-casanueva.md) — Sin autor consignado · 1912-12-07
+- [Esto, esto, y esto. Medicina natural.](articulos/ti-19121207-019-esto-esto-y-esto-medicina-natural.md) — Ricardo Becerro Bengoa · 1912-12-07
+- [Sección recreativa: Geroglífico 12](articulos/ti-19121207-020-seccion-recreativa-geroglifico-12.md) — Sin autor consignado · 1912-12-07
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19121214-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1912-12-14
+- [Aclaración interesante.](articulos/ti-19121214-002-aclaracion-interesante.md) — Sin autor consignado · 1912-12-14
+- [Los niños tristes.](articulos/ti-19121214-003-los-ninos-tristes.md) — Sin autor consignado · 1912-12-14
+- [Consejos a la mujer casada](articulos/ti-19121214-004-consejos-a-la-mujer-casada.md) — Sin autor consignado · 1912-12-14
+- [Lo que dice la cara.](articulos/ti-19121214-005-lo-que-dice-la-cara.md) — Sin autor consignado · 1912-12-14
+- [La ola negra](articulos/ti-19121214-006-la-ola-negra.md) — Manuel Reina · 1912-12-14
+- [Esperanza González.](articulos/ti-19121214-007-esperanza-gonzalez.md) — Sin autor consignado · 1912-12-14
+- [Frases numéricas.](articulos/ti-19121214-008-frases-numericas.md) — Sin autor consignado · 1912-12-14
+- [¡Toca!](articulos/ti-19121214-009-toca.md) — Manuel Cádiz · 1912-12-14
+- [La lluvia y los animales.](articulos/ti-19121214-010-la-lluvia-y-los-animales.md) — Sin autor consignado · 1912-12-14
+- [Boda simpática.](articulos/ti-19121214-011-boda-simpatica.md) — Sin autor consignado · 1912-12-14
+- [Srta. Esperanza González](articulos/ti-19121214-012-srta-esperanza-gonzalez.md) — Sin autor consignado · 1912-12-14
+- [La elegancia en el vestido femenino. I](articulos/ti-19121214-013-la-elegancia-en-el-vestido-femenino-i.md) — Sin autor consignado · 1912-12-14
+- [Esto, esto, y esto. Medicina natural.](articulos/ti-19121214-014-esto-esto-y-esto-medicina-natural.md) — Ricardo Becerro Bengoa · 1912-12-14
+- [Niña Zoila Estrella Regina García](articulos/ti-19121214-015-nina-zoila-estrella-regina-garcia.md) — Sin autor consignado · 1912-12-14
+- [Niño Manuel María Vélez](articulos/ti-19121214-016-nino-manuel-maria-velez.md) — Sin autor consignado · 1912-12-14
+- [De la vida real](articulos/ti-19121214-017-de-la-vida-real.md) — Sin autor consignado · 1912-12-14
+- [Por los teatros: Gran Teatro Español](articulos/ti-19121214-018-por-los-teatros-gran-teatro-espanol.md) — Sin autor consignado · 1912-12-14
+- [Por los teatros: Sans Souci](articulos/ti-19121214-019-por-los-teatros-sans-souci.md) — Sin autor consignado · 1912-12-14
+- [Sección recreativa](articulos/ti-19121214-020-seccion-recreativa.md) — Sin autor consignado · 1912-12-14
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19121221-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1912-12-21
+- [Más ancha esfera.](articulos/ti-19121221-002-mas-ancha-esfera.md) — Sin autor consignado · 1912-12-21
+- [Jamás hagáis mal a los periodistas.](articulos/ti-19121221-003-jamas-hagais-mal-a-los-periodistas.md) — E. Castelar · 1912-12-21
+- [El árbol más antiguo del mundo.](articulos/ti-19121221-004-el-arbol-mas-antiguo-del-mundo.md) — Sin autor consignado · 1912-12-21
+- [La belleza de la romana.](articulos/ti-19121221-005-la-belleza-de-la-romana.md) — Sin autor consignado · 1912-12-21
+- [Próxima inauguración.](articulos/ti-19121221-006-proxima-inauguracion.md) — Sin autor consignado · 1912-12-21
+- [José de Urgellés.](articulos/ti-19121221-007-jose-de-urgelles.md) — Sin autor consignado · 1912-12-21
+- [En pos de su sombra.](articulos/ti-19121221-008-en-pos-de-su-sombra.md) — Víctor R. Alfonso · 1912-12-21
+- [Luisa Rivero.](articulos/ti-19121221-009-luisa-rivero.md) — Sin autor consignado · 1912-12-21
+- [Srta. Luisa Rivero](articulos/ti-19121221-010-srta-luisa-rivero.md) — Sin autor consignado · 1912-12-21
+- [¡Canas!](articulos/ti-19121221-011-canas.md) — Manuel Cádiz · 1912-12-21
+- [Noche buena](articulos/ti-19121221-012-noche-buena.md) — Juan de Dios Peza · 1912-12-21
+- [Como se evita la vagancia en Suiza.](articulos/ti-19121221-013-como-se-evita-la-vagancia-en-suiza.md) — Sin autor consignado · 1912-12-21
+- [¿Por qué simboliza la esperanza el color verde?](articulos/ti-19121221-014-por-que-simboliza-la-esperanza-el-color-verde.md) — Sin autor consignado · 1912-12-21
+- [Esto, esto, y esto. Medicina natural.](articulos/ti-19121221-015-esto-esto-y-esto-medicina-natural.md) — Ricardo Becerro Bengoa · 1912-12-21
+- [Enlace.](articulos/ti-19121221-016-enlace.md) — Sin autor consignado · 1912-12-21
+- [Los simpáticos bebitos Alberto y Aurelio Reyes](articulos/ti-19121221-017-los-simpaticos-bebitos-alberto-y-aurelio-reyes.md) — Sin autor consignado · 1912-12-21
+- [Por los teatros: Gran Teatro Español](articulos/ti-19121221-018-por-los-teatros-gran-teatro-espanol.md) — Sin autor consignado · 1912-12-21
+- [Por los teatros: Sans Souci](articulos/ti-19121221-019-por-los-teatros-sans-souci.md) — Sin autor consignado · 1912-12-21
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19121228-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1912-12-28
+- [Felicitación](articulos/ti-19121228-002-felicitacion.md) — Sin autor consignado · 1912-12-28
+- [El último mono.](articulos/ti-19121228-003-el-ultimo-mono.md) — Sin autor consignado · 1912-12-28
+- [Acto de protesta de la nueva Asociación.](articulos/ti-19121228-004-acto-de-protesta-de-la-nueva-asociacion.md) — Sin autor consignado · 1912-12-28
+- [La catástrofe de Bilbao.](articulos/ti-19121228-005-la-catastrofe-de-bilbao.md) — Sin autor consignado · 1912-12-28
+- [Los niños tristes.](articulos/ti-19121228-006-los-ninos-tristes.md) — Manuel Gutiérrez Nájera · 1912-12-28
+- [Herminia González.](articulos/ti-19121228-007-herminia-gonzalez.md) — Sin autor consignado · 1912-12-28
+- [Tu nombre.](articulos/ti-19121228-008-tu-nombre.md) — B. Fernández · 1912-12-28
+- [Crónica: Bautizo.](articulos/ti-19121228-009-cronica-bautizo.md) — Sin autor consignado · 1912-12-28
+- [Srta. Herminia González](articulos/ti-19121228-010-srta-herminia-gonzalez.md) — Sin autor consignado · 1912-12-28
+- [Crónica: Matrimonio.](articulos/ti-19121228-011-cronica-matrimonio.md) — Sin autor consignado · 1912-12-28
+- [Crónica: Otro.](articulos/ti-19121228-012-cronica-otro.md) — Sin autor consignado · 1912-12-28
+- [Gran Baile.—C. Español.](articulos/ti-19121228-013-gran-baile-c-espanol.md) — Sin autor consignado · 1912-12-28
+- [Círculo Cubano.](articulos/ti-19121228-014-circulo-cubano.md) — Sin autor consignado · 1912-12-28
+- [Por los teatros: Sans Souci](articulos/ti-19121228-015-por-los-teatros-sans-souci.md) — Sin autor consignado · 1912-12-28
+- [Niño Roberto de Armas](articulos/ti-19121228-016-nino-roberto-de-armas.md) — Sin autor consignado · 1912-12-28
+- [Por los teatros: Gran Teatro Español. Primeras impresiones.](articulos/ti-19121228-017-por-los-teatros-gran-teatro-espanol-primeras-impresiones.md) — Sin autor consignado · 1912-12-28
+- [Niña Ana Luisa Barbón y Reyes](articulos/ti-19121228-018-nina-ana-luisa-barbon-y-reyes.md) — Sin autor consignado · 1912-12-28
+- [[Humor y máxima]](articulos/ti-19121228-019-humor-y-maxima.md) — Sin autor consignado · 1912-12-28
+- [A mi corazón.](articulos/ti-19121228-020-a-mi-corazon.md) — Manuel Cádiz · 1912-12-28
+- [Para fortalecer el pelo.](articulos/ti-19121228-021-para-fortalecer-el-pelo.md) — Dr. E. Monn · 1912-12-28
+- [La elegancia en el vestido femenino. II. Traje de calle.](articulos/ti-19121228-022-la-elegancia-en-el-vestido-femenino-ii-traje-de-calle.md) — Sin autor consignado · 1912-12-28
+- [Sección recreativa](articulos/ti-19121228-023-seccion-recreativa.md) — Sin autor consignado · 1912-12-28
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19130105-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1913-01-05
+- [La voz de la sinceridad.](articulos/ti-19130105-002-la-voz-de-la-sinceridad.md) — Sin autor consignado · 1913-01-05
+- [El periodismo. La información antigua y la moderna.](articulos/ti-19130105-003-el-periodismo-la-informacion-antigua-y-la-moderna.md) — Sin autor consignado · 1913-01-05
+- [Centro Español. Fiesta en West Tampa.](articulos/ti-19130105-004-centro-espanol-fiesta-en-west-tampa.md) — Sin autor consignado · 1913-01-05
+- [La última hoja.](articulos/ti-19130105-005-la-ultima-hoja.md) — Fray Antonio · 1913-01-05
+- [Las piedras preciosas y las supersticiones.](articulos/ti-19130105-006-las-piedras-preciosas-y-las-supersticiones.md) — Sin autor consignado · 1913-01-05
+- [[Chistes breves]](articulos/ti-19130105-007-chistes-breves.md) — Sin autor consignado · 1913-01-05
+- [Complacidos.](articulos/ti-19130105-008-complacidos.md) — Sin autor consignado · 1913-01-05
+- [Cristina González.](articulos/ti-19130105-009-cristina-gonzalez.md) — Sin autor consignado · 1913-01-05
+- [Galindo.](articulos/ti-19130105-010-galindo.md) — Sin autor consignado · 1913-01-05
+- [La elegancia en el vestido femenino. III. Tea-gowns.](articulos/ti-19130105-011-la-elegancia-en-el-vestido-femenino-iii-tea-gowns.md) — Sin autor consignado · 1913-01-05
+- [Srta. Cristina González](articulos/ti-19130105-012-srta-cristina-gonzalez.md) — Sin autor consignado · 1913-01-05
+- [Dos mujeres. El ángel. El demonio.](articulos/ti-19130105-013-dos-mujeres-el-angel-el-demonio.md) — Manuel Cádiz · 1913-01-05
+- [La monísima bebita Digna Núñez](articulos/ti-19130105-014-la-monisima-bebita-digna-nunez.md) — Sin autor consignado · 1913-01-05
+- [La simpática bebita Adelfa Fernández](articulos/ti-19130105-015-la-simpatica-bebita-adelfa-fernandez.md) — Sin autor consignado · 1913-01-05
+- [[Diálogo sobre funerales]](articulos/ti-19130105-016-dialogo-sobre-funerales.md) — Sin autor consignado · 1913-01-05
+- [Por los teatros: Gran Teatro Español.](articulos/ti-19130105-017-por-los-teatros-gran-teatro-espanol.md) — Sin autor consignado · 1913-01-05
+- [Por los teatros: Sans Souci.](articulos/ti-19130105-018-por-los-teatros-sans-souci.md) — Sin autor consignado · 1913-01-05
+- [Amores y amoríos.](articulos/ti-19130105-019-amores-y-amorios.md) — Sin autor consignado · 1913-01-05
+- [Sección recreativa.](articulos/ti-19130105-020-seccion-recreativa.md) — Sin autor consignado · 1913-01-05
+- [La erupción del Vesubio a domicilio.](articulos/ti-19130105-021-la-erupcion-del-vesubio-a-domicilio.md) — Sin autor consignado · 1913-01-05
+- [Nuestros regalos.](articulos/ti-19130105-022-nuestros-regalos.md) — Sin autor consignado · 1913-01-05
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19130111-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1913-01-11
+- [La voz de la sinceridad. Más datos para la historia.](articulos/ti-19130111-002-la-voz-de-la-sinceridad-mas-datos-para-la-historia.md) — Sin autor consignado · 1913-01-11
+- [Distinguido visitante.](articulos/ti-19130111-003-distinguido-visitante.md) — Sin autor consignado · 1913-01-11
+- [El Dr. Fernández Ibarra.](articulos/ti-19130111-004-el-dr-fernandez-ibarra.md) — Sin autor consignado · 1913-01-11
+- [Los bailes sociales por el 1912 y 1913. Centro Español.](articulos/ti-19130111-005-los-bailes-sociales-por-el-1912-y-1913-centro-espanol.md) — Guillermo Rivera · 1913-01-11
+- [Los bailes sociales por el 1912 y 1913. Círculo Cubano.](articulos/ti-19130111-006-los-bailes-sociales-por-el-1912-y-1913-circulo-cubano.md) — Guillermo Rivera · 1913-01-11
+- [Blanca Zaldívar.](articulos/ti-19130111-007-blanca-zaldivar.md) — Sin autor consignado · 1913-01-11
+- [Mamá la viejecita.](articulos/ti-19130111-008-mama-la-viejecita.md) — Víctor R. Alfonso · 1913-01-11
+- [Srta. Blanca Zaldívar](articulos/ti-19130111-009-srta-blanca-zaldivar.md) — Sin autor consignado · 1913-01-11
+- [Niño Abdiel Silva](articulos/ti-19130111-010-nino-abdiel-silva.md) — Sin autor consignado · 1913-01-11
+- [La elegancia en el vestido femenino. IV. Traje de ceremonia.](articulos/ti-19130111-011-la-elegancia-en-el-vestido-femenino-iv-traje-de-ceremonia.md) — Sin autor consignado · 1913-01-11
+- [Por los teatros: Círculo Cubano.](articulos/ti-19130111-012-por-los-teatros-circulo-cubano.md) — Sin autor consignado · 1913-01-11
+- [Como viene. Palos sin bombos. Verdades.](articulos/ti-19130111-013-como-viene-palos-sin-bombos-verdades.md) — Lugiem Guip · 1913-01-11
+- [Sección recreativa. Geroglífico 17.](articulos/ti-19130111-014-seccion-recreativa-geroglifico-17.md) — Sin autor consignado · 1913-01-11
+- [Nuestros regalos.](articulos/ti-19130111-015-nuestros-regalos.md) — Sin autor consignado · 1913-01-11
+- [Última hora. Telegrama de West Tampa.](articulos/ti-19130111-016-ultima-hora-telegrama-de-west-tampa.md) — Antonio María · 1913-01-11
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19130118-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1913-01-18
+- [La voz de la sinceridad. Inglaterra y Estados Unidos. Crueldades. La doctrina de Monroe.](articulos/ti-19130118-002-la-voz-de-la-sinceridad-inglaterra-y-estados-unidos-crueldades-la-doctrina-de-monroe.md) — Sin autor consignado · 1913-01-18
+- [Platicando. La seducción del detalle.](articulos/ti-19130118-003-platicando-la-seduccion-del-detalle.md) — Oscar Riesgo-Pazos · 1913-01-18
+- [El edificio del Centro Español en West Tampa.](articulos/ti-19130118-004-el-edificio-del-centro-espanol-en-west-tampa.md) — Sin autor consignado · 1913-01-18
+- [La vida en el mar.](articulos/ti-19130118-005-la-vida-en-el-mar.md) — Sin autor consignado · 1913-01-18
+- [Centro Español. La apertura de su edificio en West Tampa.](articulos/ti-19130118-006-centro-espanol-la-apertura-de-su-edificio-en-west-tampa.md) — Guillermo Rivera · 1913-01-18
+- [Edificio del Centro Español — West Tampa](articulos/ti-19130118-007-edificio-del-centro-espanol-west-tampa.md) — Sin autor consignado · 1913-01-18
+- [Srta. Carmela García](articulos/ti-19130118-008-srta-carmela-garcia.md) — Sin autor consignado · 1913-01-18
+- [Carmen García.](articulos/ti-19130118-009-carmen-garcia.md) — Sin autor consignado · 1913-01-18
+- [La abejita.](articulos/ti-19130118-010-la-abejita.md) — Sin autor consignado · 1913-01-18
+- [La mujer.](articulos/ti-19130118-011-la-mujer.md) — Sor Juana Inés de la Cruz · 1913-01-18
+- [A ti.](articulos/ti-19130118-012-a-ti.md) — Manuel Cádiz · 1913-01-18
+- [La elegancia en el vestido femenino. V. Traje de noche.](articulos/ti-19130118-013-la-elegancia-en-el-vestido-femenino-v-traje-de-noche.md) — Sin autor consignado · 1913-01-18
+- [Se acabaron los antojos.](articulos/ti-19130118-014-se-acabaron-los-antojos.md) — Sin autor consignado · 1913-01-18
+- [Crónica. El Sr. Benito Fernández.](articulos/ti-19130118-015-cronica-el-sr-benito-fernandez.md) — Sin autor consignado · 1913-01-18
+- [Crónica. Elección acertada.](articulos/ti-19130118-016-cronica-eleccion-acertada.md) — Sin autor consignado · 1913-01-18
+- [Crónica. Bautizo.](articulos/ti-19130118-017-cronica-bautizo.md) — Sin autor consignado · 1913-01-18
+- [Crónica. Otro más.](articulos/ti-19130118-018-cronica-otro-mas.md) — Sin autor consignado · 1913-01-18
+- [Nuestro certamen.](articulos/ti-19130118-019-nuestro-certamen.md) — Sin autor consignado · 1913-01-18
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19130130-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1913-01-30
+- [Maura y el Rey.](articulos/ti-19130130-002-maura-y-el-rey.md) — Sin autor consignado · 1913-01-30
+- [El modo de tener hijos de talento.](articulos/ti-19130130-003-el-modo-de-tener-hijos-de-talento.md) — Sin autor consignado · 1913-01-30
+- [Nuevo Canciller del Consulado de Cuba.](articulos/ti-19130130-004-nuevo-canciller-del-consulado-de-cuba.md) — Sin autor consignado · 1913-01-30
+- [Para ella.](articulos/ti-19130130-005-para-ella.md) — Manuel Cádiz · 1913-01-30
+- [¿Por qué?](articulos/ti-19130130-006-por-que.md) — N. N. · 1913-01-30
+- [Carmen Bussetti.](articulos/ti-19130130-007-carmen-bussetti.md) — Sin autor consignado · 1913-01-30
+- [La carne de la cuestión.](articulos/ti-19130130-008-la-carne-de-la-cuestion.md) — Fray Antonio · 1913-01-30
+- [Srta. Carmelina Bussetti](articulos/ti-19130130-009-srta-carmelina-bussetti.md) — Sin autor consignado · 1913-01-30
+- [Instantánea.](articulos/ti-19130130-010-instantanea.md) — José C. Labra · 1913-01-30
+- [El beso del adiós.](articulos/ti-19130130-011-el-beso-del-adios.md) — Manuel M. Flores · 1913-01-30
+- [Misterios del alma.](articulos/ti-19130130-012-misterios-del-alma.md) — E. Sánchez de Castilla · 1913-01-30
+- [A tus ojos, Cármen.](articulos/ti-19130130-013-a-tus-ojos-carmen.md) — A. R. Rubio · 1913-01-30
+- [La elegancia en el vestido femenino. VI. Traje para fiestas al aire libre.](articulos/ti-19130130-014-la-elegancia-en-el-vestido-femenino-vi-traje-para-fiestas-al-aire-libre.md) — Sin autor consignado · 1913-01-30
+- [Alma rusa.](articulos/ti-19130130-015-alma-rusa.md) — Sin autor consignado · 1913-01-30
+- [Por los teatros: Gran Teatro Español. En Ybor City.](articulos/ti-19130130-016-por-los-teatros-gran-teatro-espanol-en-ybor-city.md) — Sin autor consignado · 1913-01-30
+- [Por los teatros: En West Tampa.](articulos/ti-19130130-017-por-los-teatros-en-west-tampa.md) — Sin autor consignado · 1913-01-30
+- [Luis Pacheco y Santiago Marco.](articulos/ti-19130130-018-luis-pacheco-y-santiago-marco.md) — Sin autor consignado · 1913-01-30
+- [Mr. Freed J. James.](articulos/ti-19130130-019-mr-freed-j-james.md) — Sin autor consignado · 1913-01-30
+- [El certamen y nuestros regalos.](articulos/ti-19130130-020-el-certamen-y-nuestros-regalos.md) — Sin autor consignado · 1913-01-30
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19130210-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1913-02-10
+- [La situación económica:](articulos/ti-19130210-002-la-situacion-economica.md) — Sin autor consignado · 1913-02-10
+- [Después del combate.](articulos/ti-19130210-003-despues-del-combate.md) — Manuel Cádiz · 1913-02-10
+- [Mariano Alarcón.](articulos/ti-19130210-004-mariano-alarcon.md) — Sin autor consignado · 1913-02-10
+- [El monito del hombre.](articulos/ti-19130210-005-el-monito-del-hombre.md) — Fray Antonio · 1913-02-10
+- [Sra. Emilia Rico](articulos/ti-19130210-006-sra-emilia-rico.md) — Sin autor consignado · 1913-02-10
+- [Cristina Martínez.](articulos/ti-19130210-007-cristina-martinez.md) — Sin autor consignado · 1913-02-10
+- [Óbito.](articulos/ti-19130210-008-obito.md) — Sin autor consignado · 1913-02-10
+- [A las distinguidas y bellas Srtas. María Antonia y Carmelina Zaldívar.](articulos/ti-19130210-009-a-las-distinguidas-y-bellas-srtas-maria-antonia-y-carmelina-zaldivar.md) — E. V. · 1913-02-10
+- [Srta. Cristina Martínez](articulos/ti-19130210-010-srta-cristina-martinez.md) — Sin autor consignado · 1913-02-10
+- [Aurelia Bensanilla.](articulos/ti-19130210-011-aurelia-bensanilla.md) — Sin autor consignado · 1913-02-10
+- [Los bailes de Carnaval.](articulos/ti-19130210-012-los-bailes-de-carnaval.md) — Sin autor consignado · 1913-02-10
+- [Espectáculo en perspectiva.](articulos/ti-19130210-013-espectaculo-en-perspectiva.md) — Sin autor consignado · 1913-02-10
+- [La elegancia en el vestido femenino. VII. Trajes para fiestas de Carnaval.](articulos/ti-19130210-014-la-elegancia-en-el-vestido-femenino-vii-trajes-para-fiestas-de-carnaval.md) — Sin autor consignado · 1913-02-10
+- [Por los teatros: Gran Teatro Español](articulos/ti-19130210-015-por-los-teatros-gran-teatro-espanol.md) — Sin autor consignado · 1913-02-10
+- [Cármen Ramírez.](articulos/ti-19130210-016-carmen-ramirez.md) — Sin autor consignado · 1913-02-10
+- [Certamen de Simpatía. Bases.](articulos/ti-19130210-017-certamen-de-simpatia-bases.md) — Sin autor consignado · 1913-02-10
+- [Geroglífico 18](articulos/ti-19130210-018-geroglifico-18.md) — Sin autor consignado · 1913-02-10
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19130222-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1913-02-22
+- [Tiempo perdido.](articulos/ti-19130222-002-tiempo-perdido.md) — Jaime Mayol · 1913-02-22
+- [Waltz.](articulos/ti-19130222-003-waltz.md) — Manuel Cádiz · 1913-02-22
+- [Gregorio.](articulos/ti-19130222-004-gregorio.md) — Manuel Cádiz · 1913-02-22
+- [Ay……!](articulos/ti-19130222-005-ay.md) — Francisco Cosmes · 1913-02-22
+- [Revoltillo cómico-lírico.—](articulos/ti-19130222-006-revoltillo-comico-lirico.md) — Fray Antonio · 1913-02-22
+- [Notas de duelo. E. P. D.](articulos/ti-19130222-007-notas-de-duelo-e-p-d.md) — Sin autor consignado · 1913-02-22
+- [[Fallecimiento de Ramón Fernández Toscano]](articulos/ti-19130222-008-fallecimiento-de-ramon-fernandez-toscano.md) — Sin autor consignado · 1913-02-22
+- [Juanita Alichicherre.](articulos/ti-19130222-009-juanita-alichicherre.md) — Sin autor consignado · 1913-02-22
+- [La elegancia en el vestido femenino. Trajes para fiestas de Carnaval; VIII. Trajes de Cuaresma.](articulos/ti-19130222-010-la-elegancia-en-el-vestido-femenino-trajes-para-fiestas-de-carnaval-viii-trajes-de-cuaresma.md) — Sin autor consignado · 1913-02-22
+- [Srta. Juanita Alichicherre](articulos/ti-19130222-011-srta-juanita-alichicherre.md) — Sin autor consignado · 1913-02-22
+- [Mosaico: La Opera.](articulos/ti-19130222-012-mosaico-la-opera.md) — Sin autor consignado · 1913-02-22
+- [Pic Nic.](articulos/ti-19130222-013-pic-nic.md) — Sin autor consignado · 1913-02-22
+- [Otro.](articulos/ti-19130222-014-otro.md) — Sin autor consignado · 1913-02-22
+- [Suma y sigue.](articulos/ti-19130222-015-suma-y-sigue.md) — Sin autor consignado · 1913-02-22
+- [El 24 de Febrero.](articulos/ti-19130222-016-el-24-de-febrero.md) — Sin autor consignado · 1913-02-22
+- [Bañares.](articulos/ti-19130222-017-banares.md) — Sin autor consignado · 1913-02-22
+- [Círculo Cubano.](articulos/ti-19130222-018-circulo-cubano.md) — Sin autor consignado · 1913-02-22
+- [Por los teatros: Gran Teatro Español](articulos/ti-19130222-019-por-los-teatros-gran-teatro-espanol.md) — Sin autor consignado · 1913-02-22
+- [Alma rusa.](articulos/ti-19130222-020-alma-rusa.md) — Sin autor consignado · 1913-02-22
+- [Certamen de Simpatía. Bases.](articulos/ti-19130222-021-certamen-de-simpatia-bases.md) — Sin autor consignado · 1913-02-22
+- [Nuestros regalos.](articulos/ti-19130222-022-nuestros-regalos.md) — Sin autor consignado · 1913-02-22
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19130312-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1913-03-12
+- [Al público.](articulos/ti-19130312-002-al-publico.md) — Sin autor consignado · 1913-03-12
+- [La visita del Dr. Dolz.](articulos/ti-19130312-003-la-visita-del-dr-dolz.md) — Sin autor consignado · 1913-03-12
+- [Acontecimiento artístico.](articulos/ti-19130312-004-acontecimiento-artistico.md) — Sin autor consignado · 1913-03-12
+- [El arte de fascinar.](articulos/ti-19130312-005-el-arte-de-fascinar.md) — Cleo de Merode · 1913-03-12
+- [Juanita Muñiz.](articulos/ti-19130312-006-juanita-muniz.md) — Sin autor consignado · 1913-03-12
+- [¡Ave!](articulos/ti-19130312-007-ave.md) — Manuel Cádiz · 1913-03-12
+- [Un juicio exacto. En los teatros de Tampa. La gran ópera en Tampa.](articulos/ti-19130312-008-un-juicio-exacto-en-los-teatros-de-tampa-la-gran-opera-en-tampa.md) — Sin autor consignado · 1913-03-12
+- [Srta. Juanita Muñiz](articulos/ti-19130312-009-srta-juanita-muniz.md) — Sin autor consignado · 1913-03-12
+- [La ópera.](articulos/ti-19130312-010-la-opera.md) — Sin autor consignado · 1913-03-12
+- [Abelardo Galindo.](articulos/ti-19130312-011-abelardo-galindo.md) — Sin autor consignado · 1913-03-12
+- [La elegancia en el vestido femenino. Traje de campo.](articulos/ti-19130312-012-la-elegancia-en-el-vestido-femenino-traje-de-campo.md) — Sin autor consignado · 1913-03-12
+- [Alma rusa. Conclusión.](articulos/ti-19130312-013-alma-rusa-conclusion.md) — Paul Arène · 1913-03-12
+- [Desolación.](articulos/ti-19130312-014-desolacion.md) — Miguel de Castro · 1913-03-12
+- [Rapsodias andaluzas.](articulos/ti-19130312-015-rapsodias-andaluzas.md) — Francisco Villaespesa · 1913-03-12
+- [Certamen de Simpatía. Los regalos.](articulos/ti-19130312-016-certamen-de-simpatia-los-regalos.md) — Sin autor consignado · 1913-03-12
+- [Geroglífico 19.](articulos/ti-19130312-017-geroglifico-19.md) — Sin autor consignado · 1913-03-12
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19130407-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1913-04-07
+- [Retoques.](articulos/ti-19130407-002-retoques.md) — Sin autor consignado · 1913-04-07
+- [Ecos de New York.](articulos/ti-19130407-003-ecos-de-new-york.md) — Sin autor consignado · 1913-04-07
+- [La función benéfica.](articulos/ti-19130407-004-la-funcion-benefica.md) — Sin autor consignado · 1913-04-07
+- [¡Adiós!](articulos/ti-19130407-005-adios.md) — Manuel Cádiz · 1913-04-07
+- [Rapsodias Andaluzas.](articulos/ti-19130407-006-rapsodias-andaluzas.md) — Francisco Villaespesa · 1913-04-07
+- [A modo de crónica](articulos/ti-19130407-007-a-modo-de-cronica.md) — Sin autor consignado · 1913-04-07
+- [Centro Español.](articulos/ti-19130407-008-centro-espanol.md) — Sin autor consignado · 1913-04-07
+- [A la Excma. Sra. Alicia de Riaño](articulos/ti-19130407-009-a-la-excma-sra-alicia-de-riano.md) — Constantino González · 1913-04-07
+- [Srta. Consuelo Blanco](articulos/ti-19130407-010-srta-consuelo-blanco.md) — Sin autor consignado · 1913-04-07
+- [Fiesta en preparación.](articulos/ti-19130407-011-fiesta-en-preparacion.md) — Sin autor consignado · 1913-04-07
+- [Baile de las Flores.](articulos/ti-19130407-012-baile-de-las-flores.md) — Sin autor consignado · 1913-04-07
+- [Picnic del 13.](articulos/ti-19130407-013-picnic-del-13.md) — Sin autor consignado · 1913-04-07
+- [Centro Asturiano.](articulos/ti-19130407-014-centro-asturiano.md) — Sin autor consignado · 1913-04-07
+- [Consuelo Blanco.](articulos/ti-19130407-015-consuelo-blanco.md) — Sin autor consignado · 1913-04-07
+- [Un niño que habla con los animales.](articulos/ti-19130407-016-un-nino-que-habla-con-los-animales.md) — Sin autor consignado · 1913-04-07
+- [La elegancia en el vestido femenino. Traje de excursión.](articulos/ti-19130407-017-la-elegancia-en-el-vestido-femenino-traje-de-excursion.md) — Sin autor consignado · 1913-04-07
+- [Niña Edelvina Mesa](articulos/ti-19130407-018-nina-edelvina-mesa.md) — Sin autor consignado · 1913-04-07
+- [Niño Calixto Pérez](articulos/ti-19130407-019-nino-calixto-perez.md) — Sin autor consignado · 1913-04-07
+- [Silvia.](articulos/ti-19130407-020-silvia.md) — A. Van Canenghem · 1913-04-07
+- [Certamen de Simpatía. Los Regalos](articulos/ti-19130407-021-certamen-de-simpatia-los-regalos.md) — Sin autor consignado · 1913-04-07
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19130417-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1913-04-17
+- [La agitación del Centro Español. (1)](articulos/ti-19130417-002-la-agitacion-del-centro-espanol-1.md) — M. Fuente · 1913-04-17
+- [El Cine y los Niños.](articulos/ti-19130417-003-el-cine-y-los-ninos.md) — Sin autor consignado · 1913-04-17
+- [Hortensia Rodríguez.](articulos/ti-19130417-004-hortensia-rodriguez.md) — Sin autor consignado · 1913-04-17
+- [Centro Asturiano. El nuevo edificio social.](articulos/ti-19130417-005-centro-asturiano-el-nuevo-edificio-social.md) — Sin autor consignado · 1913-04-17
+- [El nuevo edificio social del Centro Asturiano](articulos/ti-19130417-006-el-nuevo-edificio-social-del-centro-asturiano.md) — Sin autor consignado · 1913-04-17
+- [Srta. Hortensia Rodríguez](articulos/ti-19130417-007-srta-hortensia-rodriguez.md) — Sin autor consignado · 1913-04-17
+- [Sucedido.](articulos/ti-19130417-008-sucedido.md) — Sin autor consignado · 1913-04-17
+- [Fiesta simpática.](articulos/ti-19130417-009-fiesta-simpatica.md) — Guillermo Rivera · 1913-04-17
+- [Círculo Cubano. Baile de las Flores.](articulos/ti-19130417-010-circulo-cubano-baile-de-las-flores.md) — Sin autor consignado · 1913-04-17
+- [Pic Nic. Centro Español.](articulos/ti-19130417-011-pic-nic-centro-espanol.md) — Sin autor consignado · 1913-04-17
+- [La simpática niña Esperanza Calderón](articulos/ti-19130417-012-la-simpatica-nina-esperanza-calderon.md) — Sin autor consignado · 1913-04-17
+- [¡Falsa!](articulos/ti-19130417-013-falsa.md) — Manuel Cádiz · 1913-04-17
+- [Napoleón. Victor Hugo.](articulos/ti-19130417-014-napoleon-victor-hugo.md) — Jaime Mayol Martínez · 1913-04-17
+- [La elegancia en el vestido femenino. Traje para balnearios.](articulos/ti-19130417-015-la-elegancia-en-el-vestido-femenino-traje-para-balnearios.md) — Sin autor consignado · 1913-04-17
+- [La comedia de los celos.](articulos/ti-19130417-016-la-comedia-de-los-celos.md) — Sin autor consignado · 1913-04-17
+- [Geroglífico 20](articulos/ti-19130417-017-geroglifico-20.md) — Sin autor consignado · 1913-04-17
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19130426-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1913-04-26
+- [Amenaza inminente. Peligro para las Sociedades de Recreo. También para los Cines](articulos/ti-19130426-002-amenaza-inminente-peligro-para-las-sociedades-de-recreo-tambien-p.md) — Sin autor consignado · 1913-04-26
+- [Resurge el peligro japonés.](articulos/ti-19130426-003-resurge-el-peligro-japones.md) — Sin autor consignado · 1913-04-26
+- [Cartas de un Médico. Una joven madre.](articulos/ti-19130426-004-cartas-de-un-medico-una-joven-madre.md) — Dr. Guillermo Plath · 1913-04-26
+- [A Pachita.](articulos/ti-19130426-005-a-pachita.md) — Manuel Cádiz · 1913-04-26
+- [Patriotismo de una joven.](articulos/ti-19130426-006-patriotismo-de-una-joven.md) — Sin autor consignado · 1913-04-26
+- [Belica Méndez.](articulos/ti-19130426-007-belica-mendez.md) — Sin autor consignado · 1913-04-26
+- [La fiesta del Centro Asturiano.](articulos/ti-19130426-008-la-fiesta-del-centro-asturiano.md) — Sin autor consignado · 1913-04-26
+- [Srta. Isabel Méndez](articulos/ti-19130426-009-srta-isabel-mendez.md) — Sin autor consignado · 1913-04-26
+- [Luis Enrique, Alberto y Eloy Genaro Merino y Brito](articulos/ti-19130426-010-luis-enrique-alberto-y-eloy-genaro-merino-y-brito.md) — Sin autor consignado · 1913-04-26
+- [El picnic.](articulos/ti-19130426-011-el-picnic.md) — Sin autor consignado · 1913-04-26
+- [Revoltillo criollo.](articulos/ti-19130426-012-revoltillo-criollo.md) — Fray Antonio · 1913-04-26
+- [Los 14 errores de la vida.](articulos/ti-19130426-013-los-14-errores-de-la-vida.md) — Sin autor consignado · 1913-04-26
+- [La elegancia en el vestido femenino. Traje para la playa.](articulos/ti-19130426-014-la-elegancia-en-el-vestido-femenino-traje-para-la-playa.md) — Sin autor consignado · 1913-04-26
+- [Novedad en el cinematógrafo.](articulos/ti-19130426-015-novedad-en-el-cinematografo.md) — Sin autor consignado · 1913-04-26
+- [Lo dice el Dr. Morselli.](articulos/ti-19130426-016-lo-dice-el-dr-morselli.md) — Sin autor consignado · 1913-04-26
+- [Mosaico. Notas curiosas.](articulos/ti-19130426-017-mosaico-notas-curiosas.md) — Sin autor consignado · 1913-04-26
+- [Chascarrillos.](articulos/ti-19130426-018-chascarrillos.md) — Sin autor consignado · 1913-04-26
+- [Anécdota.](articulos/ti-19130426-019-anecdota.md) — Sin autor consignado · 1913-04-26
+- [Conocimientos útiles.](articulos/ti-19130426-020-conocimientos-utiles.md) — Sin autor consignado · 1913-04-26
+- [Geroglífico 21](articulos/ti-19130426-021-geroglifico-21.md) — Sin autor consignado · 1913-04-26
+- [Secciones de anuncios [agrupación editorial]](articulos/ti-19130430-001-secciones-de-anuncios-agrupacion-editorial.md) — Sin autor consignado · 1913-04-30
+- [The Loan Assosiation.](articulos/ti-19130430-002-the-loan-assosiation.md) — Sin autor consignado · 1913-04-30
+- [Ultimas notas.](articulos/ti-19130430-003-ultimas-notas.md) — Sin autor consignado · 1913-04-30
+- [Estudios diversos. El vicio de la murmuración.](articulos/ti-19130430-004-estudios-diversos-el-vicio-de-la-murmuracion.md) — Félix Matos Bernier · 1913-04-30
+- [Clase de belleza.](articulos/ti-19130430-005-clase-de-belleza.md) — Sin autor consignado · 1913-04-30
+- [Un colmo como pocos.](articulos/ti-19130430-006-un-colmo-como-pocos.md) — Sin autor consignado · 1913-04-30
+- [Junto al mar.](articulos/ti-19130430-007-junto-al-mar.md) — Manuel Cádiz · 1913-04-30
+- [María Julia Ybor.](articulos/ti-19130430-008-maria-julia-ybor.md) — Sin autor consignado · 1913-04-30
+- [Lolita Fuente.](articulos/ti-19130430-009-lolita-fuente.md) — Sin autor consignado · 1913-04-30
+- [Srta. Lolita Fuente](articulos/ti-19130430-010-srta-lolita-fuente.md) — Sin autor consignado · 1913-04-30
+- [Mi madre.](articulos/ti-19130430-011-mi-madre.md) — Faustino Martínez · 1913-04-30
+- [¡Arriba, Italia!](articulos/ti-19130430-012-arriba-italia.md) — Sin autor consignado · 1913-04-30
+- [De Nueva York. Revolución Eugénica. El hombre no envejece hasta los noventa.](articulos/ti-19130430-013-de-nueva-york-revolucion-eugenica-el-hombre-no-envejece-hasta-los.md) — El Corresponsal · 1913-04-30
+- [Gran Pic Nic.](articulos/ti-19130430-014-gran-pic-nic.md) — Sin autor consignado · 1913-04-30
+- [El Dr. Pezuela.](articulos/ti-19130430-015-el-dr-pezuela.md) — Sin autor consignado · 1913-04-30
+- [Mosaico. Errores Polares.](articulos/ti-19130430-016-mosaico-errores-polares.md) — Sin autor consignado · 1913-04-30
+- [Un drama en el tren.](articulos/ti-19130430-017-un-drama-en-el-tren.md) — Sin autor consignado · 1913-04-30
+- [Velada de la Unión 500.](articulos/ti-19130430-018-velada-de-la-union-500.md) — Sin autor consignado · 1913-04-30
+- [En West Tampa. Simpática boda.](articulos/ti-19130430-019-en-west-tampa-simpatica-boda.md) — Foto-Génico · 1913-04-30
+- [La novela de los celos.](articulos/ti-19130430-020-la-novela-de-los-celos.md) — Sin autor consignado · 1913-04-30

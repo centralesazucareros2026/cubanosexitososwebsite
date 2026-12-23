@@ -1,79 +1,1152 @@
-# Materias
+# Índice de materias
+
+- [13 DE OCTUBRE DE 1950](materias/13-de-octubre-de-1950.md) — 1 fichas
+- [17 DE JUNIO DE 1951](materias/17-de-junio-de-1951.md) — 3 fichas
+- [19 de mayo](materias/19-de-mayo.md) — 1 fichas
+- [1952](materias/1952.md) — 1 fichas
+- [25 ANIVERSARIO DEL CENTRO ISRAELITA DE CUBA](materias/25-aniversario-del-centro-israelita-de-cuba.md) — 1 fichas
+- [27 DE DICIEMBRE DE 1952](materias/27-de-diciembre-de-1952.md) — 1 fichas
+- [4 DE NOVIEMBRE DE 1951](materias/4-de-noviembre-de-1951.md) — 1 fichas
+- [4TO ANIVERSARIO](materias/4to-aniversario.md) — 1 fichas
+- [ABACO JUDIO](materias/abaco-judio.md) — 1 fichas
+- [ABARBANEL](materias/abarbanel.md) — 1 fichas
+- [Abastecimiento](materias/abastecimiento.md) — 10 fichas
+- [Abogacía](materias/abogacia.md) — 1 fichas
+- [Abolicionismo](materias/abolicionismo.md) — 1 fichas
+- [ABRAVANEL, ISIDORO](materias/abravanel-isidoro.md) — 1 fichas
+- [ABRHAM RAMIREZ, ABRHAM BEN](materias/abrham-ramirez-abrham-ben.md) — 1 fichas
+- [ACADEMIA PREPARATORIA COMERCIAL](materias/academia-preparatoria-comercial.md) — 1 fichas
 - [Accidentes aéreos](materias/accidentes-aereos.md) — 1 fichas
+- [ACHUILI, JOSE](materias/achuili-jose.md) — 1 fichas
+- [ACHUILI, LEVY](materias/achuili-levy.md) — 1 fichas
+- [ACTIVIDADES](materias/actividades.md) — 1 fichas
+- [ACTIVISTAS JUDIOS](materias/activistas-judios.md) — 1 fichas
+- [ACTO DE COLOCACION DE LA PRIMERA PIEDRA](materias/acto-de-colocacion-de-la-primera-piedra.md) — 2 fichas
+- [ACTO HOMENAJE](materias/acto-homenaje.md) — 1 fichas
+- [ACTO POLITICO - SOCIAL](materias/acto-politico-social.md) — 1 fichas
 - [Actores](materias/actores.md) — 2 fichas
 - [Actrices](materias/actrices.md) — 5 fichas
 - [Actualidad](materias/actualidad.md) — 1 fichas
+- [Administración colonial](materias/administracion-colonial.md) — 1 fichas
+- [Administración editorial](materias/administracion-editorial.md) — 1 fichas
+- [Administración pública](materias/administracion-publica.md) — 9 fichas
+- [Aduanas](materias/aduanas.md) — 7 fichas
+- [Aforismos](materias/aforismos.md) — 4 fichas
+- [Agricultura](materias/agricultura.md) — 38 fichas
+- [Ahorro](materias/ahorro.md) — 6 fichas
+- [AJEDRECISTAS JUDIOS](materias/ajedrecistas-judios.md) — 1 fichas
+- [AJEDREZ](materias/ajedrez.md) — 1 fichas
+- [AL JOLSON](materias/al-jolson.md) — 1 fichas
+- [ALBO, YOSEF (1380-1445)](materias/albo-yosef-1380-1445.md) — 1 fichas
+- [ALBUMEN](materias/albumen.md) — 1 fichas
+- [Álbumes](materias/albumes.md) — 1 fichas
+- [ALDEA DE IAFO](materias/aldea-de-iafo.md) — 1 fichas
+- [Alegorías](materias/alegorias.md) — 1 fichas
+- [ALEMANIA](materias/alemania.md) — 2 fichas
+- [Alimentación](materias/alimentacion.md) — 1 fichas
 - [Alimentos](materias/alimentos.md) — 1 fichas
+- [ALLENBY, EDMUND](materias/allenby-edmund.md) — 1 fichas
+- [AMAZONAS](materias/amazonas.md) — 1 fichas
+- [AMERICA LATINA](materias/america-latina.md) — 1 fichas
+- [AMERICA](materias/america.md) — 1 fichas
+- [AMNON](materias/amnon.md) — 1 fichas
+- [Amor](materias/amor.md) — 13 fichas
+- [Amortización](materias/amortizacion.md) — 1 fichas
+- [ANECDOTAS JUDIAS](materias/anecdotas-judias.md) — 2 fichas
+- [ANECDOTAS](materias/anecdotas.md) — 2 fichas
+- [Animales](materias/animales.md) — 1 fichas
+- [ANIVERSARIO 25](materias/aniversario-25.md) — 2 fichas
+- [ANIVERSARIO DE LA REVISTA ISRAELIA](materias/aniversario-de-la-revista-israelia.md) — 1 fichas
+- [ANIVERSARIO DE SU MUERTE](materias/aniversario-de-su-muerte.md) — 1 fichas
+- [AÑO NUEVO HEBREO 5711](materias/ano-nuevo-hebreo-5711.md) — 1 fichas
+- [AÑO NUEVO HEBREO](materias/ano-nuevo-hebreo.md) — 2 fichas
+- [Año Nuevo](materias/ano-nuevo.md) — 2 fichas
+- [ANTIRRACISMO](materias/antirracismo.md) — 1 fichas
+- [ANTISEMITISMO](materias/antisemitismo.md) — 5 fichas
+- [Antologías](materias/antologias.md) — 1 fichas
+- [ANTONIO MACEO](materias/antonio-maceo.md) — 2 fichas
+- [ANUNCIOS](materias/anuncios.md) — 1 fichas
+- [APOSTOL NACIONAL](materias/apostol-nacional.md) — 1 fichas
+- [ARONOWSKY, ELIECER](materias/aronowsky-eliecer.md) — 1 fichas
+- [ARONOWSKY, ELIEZER](materias/aronowsky-eliezer.md) — 1 fichas
+- [ARQUITECTOS JUDIOS](materias/arquitectos-judios.md) — 1 fichas
+- [Arquitectura](materias/arquitectura.md) — 8 fichas
+- [ARROYITO](materias/arroyito.md) — 1 fichas
+- [ARTE CRISTIANO](materias/arte-cristiano.md) — 1 fichas
+- [ARTE EGIPCIO](materias/arte-egipcio.md) — 1 fichas
+- [ARTE GRIEGO](materias/arte-griego.md) — 1 fichas
+- [ARTE MESOPOTAMIO](materias/arte-mesopotamio.md) — 1 fichas
+- [Arte](materias/arte.md) — 4 fichas
 - [Artículos domésticos](materias/articulos-domesticos.md) — 2 fichas
 - [Artículos sanitarios](materias/articulos-sanitarios.md) — 1 fichas
-- [Asociaciones](materias/asociaciones.md) — 1 fichas
+- [Artistas cubanos](materias/artistas-cubanos.md) — 1 fichas
+- [ARTISTAS JUDIOS](materias/artistas-judios.md) — 1 fichas
+- [Artistas puertorriqueños](materias/artistas-puertorriquenos.md) — 1 fichas
+- [Artistas](materias/artistas.md) — 4 fichas
+- [ASCH, SCHALOM](materias/asch-schalom.md) — 1 fichas
+- [ASOCIACION DE PRESIDENTES DE SOCIEDADES HEBREAS](materias/asociacion-de-presidentes-de-sociedades-hebreas.md) — 1 fichas
+- [ASOCIACION FEMENINA HEBREA DE CUBA](materias/asociacion-femenina-hebrea-de-cuba.md) — 1 fichas
+- [ASOCIACION WIZO DE CUBA](materias/asociacion-wizo-de-cuba.md) — 1 fichas
+- [Asociaciones culturales](materias/asociaciones-culturales.md) — 4 fichas
+- [Asociaciones patrióticas](materias/asociaciones-patrioticas.md) — 5 fichas
+- [Asociaciones](materias/asociaciones.md) — 31 fichas
+- [Ateneo de La Habana](materias/ateneo-de-la-habana.md) — 1 fichas
+- [AUSCHWITZ](materias/auschwitz.md) — 1 fichas
+- [AUSTRIA](materias/austria.md) — 1 fichas
+- [AUTOGRAFOS](materias/autografos.md) — 1 fichas
 - [Automóviles](materias/automoviles.md) — 5 fichas
 - [Automovilismo](materias/automovilismo.md) — 1 fichas
+- [AVERBUCH, FANNY](materias/averbuch-fanny.md) — 1 fichas
 - [Aviación](materias/aviacion.md) — 5 fichas
+- [AVILA, SANTA TERESA DE](materias/avila-santa-teresa-de.md) — 1 fichas
+- [Ayuda humanitaria](materias/ayuda-humanitaria.md) — 1 fichas
+- [AYUNO](materias/ayuno.md) — 1 fichas
+- [AZICORI, BERTA](materias/azicori-berta.md) — 1 fichas
+- [Azúcar](materias/azucar.md) — 2 fichas
+- [BABILONIA](materias/babilonia.md) — 1 fichas
+- [BACH - CENTENARIO DE LA MUERTE](materias/bach-centenario-de-la-muerte.md) — 1 fichas
+- [BACH](materias/bach.md) — 1 fichas
+- [BACHILLER EN CIENCIAS](materias/bachiller-en-ciencias.md) — 1 fichas
+- [BAILARINAS JUDIAS](materias/bailarinas-judias.md) — 1 fichas
+- [Baile](materias/baile.md) — 7 fichas
+- [BAISMAN, REBECA](materias/baisman-rebeca.md) — 3 fichas
+- [Banca](materias/banca.md) — 11 fichas
+- [BANDERA CUBANA](materias/bandera-cubana.md) — 5 fichas
+- [BANDERA HEBREA](materias/bandera-hebrea.md) — 1 fichas
+- [BANQUETE DE BIENVENIDA](materias/banquete-de-bienvenida.md) — 1 fichas
+- [BANQUETE](materias/banquete.md) — 1 fichas
+- [BAR MITZVAH](materias/bar-mitzvah.md) — 2 fichas
+- [BARCO PORTUGALIA](materias/barco-portugalia.md) — 1 fichas
+- [BARUCH, BERNARD](materias/baruch-bernard.md) — 1 fichas
+- [BECA ELIZABET BEGNER](materias/beca-elizabet-begner.md) — 1 fichas
+- [BEDARSHI, YEDAIA (1270-1340)](materias/bedarshi-yedaia-1270-1340.md) — 1 fichas
 - [Béisbol](materias/beisbol.md) — 11 fichas
+- [Belleza](materias/belleza.md) — 1 fichas
+- [BEN-GURION, DAVID](materias/ben-gurion-david.md) — 1 fichas
+- [BEN-GURION](materias/ben-gurion.md) — 1 fichas
+- [BEN YITZJAK, SHLOMO, (1040-1105)](materias/ben-yitzjak-shlomo-1040-1105.md) — 1 fichas
+- [BENE BERITH](materias/bene-berith.md) — 2 fichas
+- [Beneficencia](materias/beneficencia.md) — 7 fichas
+- [BERITH MILA](materias/berith-mila.md) — 1 fichas
+- [BET HAAM MACABI](materias/bet-haam-macabi.md) — 1 fichas
+- [BET HAJALUTZOT](materias/bet-hajalutzot.md) — 1 fichas
+- [BIBLIA POLIGLOTA](materias/biblia-poliglota.md) — 1 fichas
+- [BIBLIA](materias/biblia.md) — 5 fichas
+- [Bibliografía cubana](materias/bibliografia-cubana.md) — 1 fichas
+- [Bibliografía histórica](materias/bibliografia-historica.md) — 2 fichas
+- [Bibliografía](materias/bibliografia.md) — 8 fichas
+- [Biblioteca Nacional de Cuba](materias/biblioteca-nacional-de-cuba.md) — 1 fichas
+- [Bibliotecas](materias/bibliotecas.md) — 2 fichas
+- [Bienes económicos](materias/bienes-economicos.md) — 2 fichas
 - [Bienes raíces](materias/bienes-raices.md) — 1 fichas
+- [BIGELMAN, JOEL](materias/bigelman-joel.md) — 3 fichas
+- [BIGELMAN, SIMON](materias/bigelman-simon.md) — 1 fichas
+- [Biografías](materias/biografias.md) — 2 fichas
+- [BODAS DE ORO (1901-1951)](materias/bodas-de-oro-1901-1951.md) — 1 fichas
+- [BODAS DE ORO](materias/bodas-de-oro.md) — 1 fichas
+- [BODAS DE PLATA](materias/bodas-de-plata.md) — 2 fichas
+- [BODAS JUDIAS](materias/bodas-judias.md) — 1 fichas
+- [BONDAR, ISAAC](materias/bondar-isaac.md) — 1 fichas
+- [BOTTICELLI](materias/botticelli.md) — 1 fichas
 - [Boxeo](materias/boxeo.md) — 5 fichas
+- [BRANDON, DAVID H](materias/brandon-david-h.md) — 1 fichas
+- [BRANDON, JACOB](materias/brandon-jacob.md) — 3 fichas
+- [BRIT MILA](materias/brit-mila.md) — 1 fichas
+- [BRUSELAS](materias/bruselas.md) — 1 fichas
+- [BUENOS AIRES](materias/buenos-aires.md) — 1 fichas
+- [BUNCHE, RALPH J](materias/bunche-ralph-j.md) — 1 fichas
+- [CABALISTAS](materias/cabalistas.md) — 1 fichas
+- [Café](materias/cafe.md) — 1 fichas
+- [CAMARA DE COMERCIO HEBREA DE CUBA](materias/camara-de-comercio-hebrea-de-cuba.md) — 1 fichas
+- [CAMBIO DE NOMBRE](materias/cambio-de-nombre.md) — 1 fichas
+- [CAMPAÑA FINLAISTA](materias/campana-finlaista.md) — 1 fichas
+- [CAMPAÑA UNIDA PRO-ISRAEL 1952](materias/campana-unida-pro-israel-1952.md) — 1 fichas
 - [Campeonatos mundiales](materias/campeonatos-mundiales.md) — 2 fichas
+- [Caña de azúcar](materias/cana-de-azucar.md) — 1 fichas
+- [CANCIONES POPULARES JUDIAS](materias/canciones-populares-judias.md) — 1 fichas
+- [CANTANTES CUBANOS](materias/cantantes-cubanos.md) — 1 fichas
+- [Capital extranjero](materias/capital-extranjero.md) — 1 fichas
+- [Capital](materias/capital.md) — 12 fichas
+- [Capitales](materias/capitales.md) — 1 fichas
+- [CARICATURAS CUBANOS](materias/caricaturas-cubanos.md) — 1 fichas
+- [CARICATURISTAS CUBANOS](materias/caricaturistas-cubanos.md) — 3 fichas
+- [Carlos Manuel de Céspedes](materias/carlos-manuel-de-cespedes.md) — 1 fichas
+- [Carnaval](materias/carnaval.md) — 4 fichas
 - [Carreras de caballos](materias/carreras-de-caballos.md) — 1 fichas
 - [Carteles](materias/carteles.md) — 1 fichas
-- [Cine](materias/cine.md) — 2 fichas
+- [CATOLICOS](materias/catolicos.md) — 2 fichas
+- [Cayo Hueso](materias/cayo-hueso.md) — 3 fichas
+- [CELLISTAS JUDIOS](materias/cellistas-judios.md) — 1 fichas
+- [Censos](materias/censos.md) — 2 fichas
+- [Censura](materias/censura.md) — 1 fichas
+- [CENTENARIO DE I.L.PERETZ](materias/centenario-de-i-l-peretz.md) — 1 fichas
+- [CENTENARIO DE LA BANDERA CUBANA](materias/centenario-de-la-bandera-cubana.md) — 4 fichas
+- [CENTENARIO](materias/centenario.md) — 1 fichas
+- [Centenarios](materias/centenarios.md) — 2 fichas
+- [CENTRO CULTURAL Y DEPORTIVO](materias/centro-cultural-y-deportivo.md) — 1 fichas
+- [Centro Español](materias/centro-espanol.md) — 12 fichas
+- [CENTRO ISRAELITA DE CUBA](materias/centro-israelita-de-cuba.md) — 6 fichas
+- [Cereales](materias/cereales.md) — 17 fichas
+- [CEREMONIA DE COLOCACION DE LA PRIMERA PIEDRA](materias/ceremonia-de-colocacion-de-la-primera-piedra.md) — 1 fichas
+- [Certámenes](materias/certamenes.md) — 8 fichas
+- [CHAGALL, MARC](materias/chagall-marc.md) — 1 fichas
+- [CHAPLIN, CHARLES](materias/chaplin-charles.md) — 1 fichas
+- [CHEVET-AHIM](materias/chevet-ahim.md) — 1 fichas
+- [CHISTES JUDIOS](materias/chistes-judios.md) — 2 fichas
+- [Ciencia](materias/ciencia.md) — 14 fichas
+- [CINCUENTENARIO DE LA INDEPENDENCIA DE CUBA](materias/cincuentenario-de-la-independencia-de-cuba.md) — 1 fichas
+- [CINCUENTENARIO DE LA REPUBLICA](materias/cincuentenario-de-la-republica.md) — 3 fichas
+- [CINCUENTENARIO](materias/cincuentenario.md) — 1 fichas
+- [CINE - CRITICA E INTERPRETACION](materias/cine-critica-e-interpretacion.md) — 1 fichas
 - [Cine mudo](materias/cine-mudo.md) — 7 fichas
+- [Cine](materias/cine.md) — 7 fichas
+- [Cinematografía](materias/cinematografia.md) — 1 fichas
+- [Circulación monetaria](materias/circulacion-monetaria.md) — 6 fichas
+- [Círculo Cubano](materias/circulo-cubano.md) — 9 fichas
+- [CIRCUNSICION](materias/circunsicion.md) — 1 fichas
+- [Ciudadanía](materias/ciudadania.md) — 1 fichas
+- [Ciudades](materias/ciudades.md) — 4 fichas
+- [CLAUDEL](materias/claudel.md) — 1 fichas
+- [CLAY LOWDERMIL, WALTER](materias/clay-lowdermil-walter.md) — 1 fichas
+- [CLEMENTE ZENEA, JUAN](materias/clemente-zenea-juan.md) — 1 fichas
+- [CLUB HATIKVAH](materias/club-hatikvah.md) — 1 fichas
+- [CLUB KADIMA DE MIRAMAR](materias/club-kadima-de-miramar.md) — 1 fichas
 - [Clubes deportivos](materias/clubes-deportivos.md) — 4 fichas
-- [Comercio](materias/comercio.md) — 10 fichas
+- [CLUBES JUVENILES](materias/clubes-juveniles.md) — 1 fichas
+- [Clubes patrióticos](materias/clubes-patrioticos.md) — 2 fichas
+- [Coleccionismo](materias/coleccionismo.md) — 1 fichas
+- [COLEGIO AUTONOMIO DEL CENTRO ISRAELITA DE CUBA](materias/colegio-autonomio-del-centro-israelita-de-cuba.md) — 1 fichas
+- [COLEGIO AUTONOMO DEL CENTRO ISRAELITA DE CUBA](materias/colegio-autonomo-del-centro-israelita-de-cuba.md) — 1 fichas
+- [Colegio de Abogados de La Habana](materias/colegio-de-abogados-de-la-habana.md) — 1 fichas
+- [COLEGIO HEBREO MODERNO](materias/colegio-hebreo-moderno.md) — 2 fichas
+- [COLEGIO THEODOR HERZL - NUEVO LOCAL](materias/colegio-theodor-herzl-nuevo-local.md) — 1 fichas
+- [COLEGIO THEODOR HERZL](materias/colegio-theodor-herzl.md) — 1 fichas
+- [Colegios](materias/colegios.md) — 1 fichas
+- [COLONIA JUDIA](materias/colonia-judia.md) — 1 fichas
+- [Comedia](materias/comedia.md) — 1 fichas
+- [Comerciantes](materias/comerciantes.md) — 1 fichas
+- [Comercio internacional](materias/comercio-internacional.md) — 1 fichas
+- [Comercio](materias/comercio.md) — 99 fichas
+- [COMICOS JUDIOS](materias/comicos-judios.md) — 1 fichas
+- [COMITE ANTITUBERCULOSO, 5TO ANIVERSARIO](materias/comite-antituberculoso-5to-aniversario.md) — 1 fichas
+- [COMITE CUBANO DEL U.I.T.](materias/comite-cubano-del-u-i-t.md) — 1 fichas
+- [COMITE DE INTERCAMBIO CULTURAL](materias/comite-de-intercambio-cultural.md) — 1 fichas
+- [COMITE JUVENIL DEL K.K.L.](materias/comite-juvenil-del-k-k-l.md) — 1 fichas
+- [COMITE PROTECTOR DE TUBERCULOSOS Y ENFERMOS MENTALES](materias/comite-protector-de-tuberculosos-y-enfermos-mentales.md) — 1 fichas
 - [Compositores](materias/compositores.md) — 1 fichas
+- [COMUNIDAD HEBREA DE CUBA](materias/comunidad-hebrea-de-cuba.md) — 7 fichas
+- [COMUNIDAD HEBREA DE MEXICO](materias/comunidad-hebrea-de-mexico.md) — 1 fichas
+- [COMUNIDAD HEBREA](materias/comunidad-hebrea.md) — 2 fichas
+- [CONCERTISTAS JUDIOS](materias/concertistas-judios.md) — 1 fichas
+- [CONCIERTOS](materias/conciertos.md) — 1 fichas
+- [CONCURSO DE BELLEZA, 1RO](materias/concurso-de-belleza-1ro.md) — 1 fichas
+- [CONCURSO DE LA REINA ESTHER](materias/concurso-de-la-reina-esther.md) — 1 fichas
 - [Concursos de belleza](materias/concursos-de-belleza.md) — 1 fichas
-- [Costumbres](materias/costumbres.md) — 2 fichas
+- [Concursos](materias/concursos.md) — 2 fichas
+- [CONFERENCIA INTERNACIONAL DE UNIVERSIDADES](materias/conferencia-internacional-de-universidades.md) — 1 fichas
+- [Conferencias](materias/conferencias.md) — 3 fichas
+- [Congreso de Cuba](materias/congreso-de-cuba.md) — 1 fichas
+- [CONGRESO DE LA MACABI](materias/congreso-de-la-macabi.md) — 1 fichas
+- [CONGRESO INTERNACIONAL DE MEDICINA INTERNA](materias/congreso-internacional-de-medicina-interna.md) — 1 fichas
+- [Congresos médicos](materias/congresos-medicos.md) — 1 fichas
+- [Conmemoraciones patrióticas](materias/conmemoraciones-patrioticas.md) — 2 fichas
+- [CONOCIMIENTOS](materias/conocimientos.md) — 1 fichas
+- [CONSEJO DE INVESTIGACION CIENTIFICA](materias/consejo-de-investigacion-cientifica.md) — 1 fichas
+- [CONSEJO INTERNACIONAL DE INVESTIGACIONES CIENTIFICAS](materias/consejo-internacional-de-investigaciones-cientificas.md) — 1 fichas
+- [CONSEJO NACIONAL DEL LIBRO JUDIO](materias/consejo-nacional-del-libro-judio.md) — 1 fichas
+- [CONSEJO PRO-ISRAEL](materias/consejo-pro-israel.md) — 1 fichas
+- [Constituciones españolas](materias/constituciones-espanolas.md) — 1 fichas
+- [CONSUL DE ISRAEL](materias/consul-de-israel.md) — 1 fichas
+- [Consulado cubano](materias/consulado-cubano.md) — 3 fichas
+- [Consulado español](materias/consulado-espanol.md) — 1 fichas
+- [Consumo](materias/consumo.md) — 38 fichas
+- [Cooperación](materias/cooperacion.md) — 4 fichas
+- [CORONACION DE LA REINA ESTHER](materias/coronacion-de-la-reina-esther.md) — 1 fichas
+- [Correspondencia histórica](materias/correspondencia-historica.md) — 3 fichas
+- [Correspondencia](materias/correspondencia.md) — 1 fichas
+- [Costumbres](materias/costumbres.md) — 34 fichas
+- [Creación literaria](materias/creacion-literaria.md) — 1 fichas
+- [Crédito](materias/credito.md) — 32 fichas
+- [CRISIS JUVENTUD JUDIA](materias/crisis-juventud-judia.md) — 1 fichas
+- [Crítica literaria](materias/critica-literaria.md) — 6 fichas
+- [Crítica política](materias/critica-politica.md) — 3 fichas
+- [Crítica textual](materias/critica-textual.md) — 1 fichas
 - [Crónica deportiva](materias/cronica-deportiva.md) — 1 fichas
-- [Deportes](materias/deportes.md) — 7 fichas
+- [Crónica social](materias/cronica-social.md) — 1 fichas
+- [Cruz Roja Americana](materias/cruz-roja-americana.md) — 1 fichas
+- [CRUZ ROJA CUBANA](materias/cruz-roja-cubana.md) — 1 fichas
+- [Cuba Contemporánea](materias/cuba-contemporanea.md) — 1 fichas
+- [Cuba Libre](materias/cuba-libre.md) — 1 fichas
+- [Cuba (Tampa)](materias/cuba-tampa.md) — 1 fichas
+- [Cuba y América](materias/cuba-y-america.md) — 1 fichas
+- [CUBA](materias/cuba.md) — 5 fichas
+- [CUENTO](materias/cuento.md) — 14 fichas
+- [CUENTOS JUDIOS](materias/cuentos-judios.md) — 8 fichas
+- [CUENTOS](materias/cuentos.md) — 3 fichas
+- [Cultura alemana](materias/cultura-alemana.md) — 1 fichas
+- [Cultura cubana](materias/cultura-cubana.md) — 1 fichas
+- [Cultura](materias/cultura.md) — 1 fichas
+- [CUMPLEAÑOS 73](materias/cumpleanos-73.md) — 1 fichas
+- [CUMPLEAÑOS](materias/cumpleanos.md) — 1 fichas
+- [Curiosidades](materias/curiosidades.md) — 9 fichas
+- [CURSO ESCOLAR](materias/curso-escolar.md) — 1 fichas
+- [DAHIA](materias/dahia.md) — 1 fichas
+- [DAMARI, SHOSHANA](materias/damari-shoshana.md) — 1 fichas
+- [DATOS BIOGRAFICOS](materias/datos-biograficos.md) — 1 fichas
+- [DAVID](materias/david.md) — 1 fichas
+- [Debate social](materias/debate-social.md) — 2 fichas
+- [DECESO](materias/deceso.md) — 1 fichas
+- [DEISZA, MIRSA](materias/deisza-mirsa.md) — 1 fichas
+- [DELEGADO](materias/delegado.md) — 1 fichas
+- [Delincuencia](materias/delincuencia.md) — 1 fichas
+- [DEMOCRACIA ISRAELI](materias/democracia-israeli.md) — 1 fichas
+- [Democracia](materias/democracia.md) — 1 fichas
+- [Demografía](materias/demografia.md) — 12 fichas
+- [Dentistas](materias/dentistas.md) — 1 fichas
+- [DEPORTES](materias/deportes.md) — 10 fichas
 - [Deportistas cubanos](materias/deportistas-cubanos.md) — 5 fichas
+- [DEPORTISTAS JUDIOS](materias/deportistas-judios.md) — 1 fichas
+- [Derecho agrario](materias/derecho-agrario.md) — 1 fichas
+- [Derecho civil](materias/derecho-civil.md) — 4 fichas
+- [Derecho constitucional](materias/derecho-constitucional.md) — 1 fichas
+- [Derecho mercantil](materias/derecho-mercantil.md) — 1 fichas
+- [Derecho penal](materias/derecho-penal.md) — 1 fichas
+- [Derecho](materias/derecho.md) — 4 fichas
+- [DERECHOS DE LA MUJER](materias/derechos-de-la-mujer.md) — 1 fichas
+- [Derechos de las mujeres](materias/derechos-de-las-mujeres.md) — 1 fichas
+- [DESCUBRIMIENTOS](materias/descubrimientos.md) — 1 fichas
+- [Deslinde de fincas](materias/deslinde-de-fincas.md) — 1 fichas
+- [DESTRUCCION DEL PRIMER TEMPLO](materias/destruccion-del-primer-templo.md) — 1 fichas
+- [DESTRUCCION DEL SEGUNDO TEMPLO](materias/destruccion-del-segundo-templo.md) — 1 fichas
+- [Deuda pública](materias/deuda-publica.md) — 3 fichas
+- [Deuda](materias/deuda.md) — 2 fichas
+- [Diagnóstico retrospectivo](materias/diagnostico-retrospectivo.md) — 1 fichas
+- [Diálogos literarios](materias/dialogos-literarios.md) — 1 fichas
+- [DIASPORA](materias/diaspora.md) — 1 fichas
+- [DICHOS](materias/dichos.md) — 1 fichas
+- [DINA](materias/dina.md) — 1 fichas
+- [DIOS](materias/dios.md) — 3 fichas
+- [Diplomacia cubana](materias/diplomacia-cubana.md) — 2 fichas
+- [Diplomacia](materias/diplomacia.md) — 2 fichas
+- [DIPLOMATICOS](materias/diplomaticos.md) — 1 fichas
+- [DIRECTIVA CLUB HATIKVA](materias/directiva-club-hatikva.md) — 1 fichas
+- [DIRECTIVA](materias/directiva.md) — 1 fichas
+- [Directorios profesionales](materias/directorios-profesionales.md) — 15 fichas
+- [DISCRIMINACION](materias/discriminacion.md) — 1 fichas
 - [Distribución cinematográfica](materias/distribucion-cinematografica.md) — 2 fichas
+- [Distribución de la riqueza](materias/distribucion-de-la-riqueza.md) — 9 fichas
+- [Divorcio](materias/divorcio.md) — 1 fichas
+- [Documentos históricos](materias/documentos-historicos.md) — 1 fichas
+- [DONATIVOS](materias/donativos.md) — 1 fichas
+- [DONTATIVOS](materias/dontativos.md) — 1 fichas
+- [DORFMAN, ANIA](materias/dorfman-ania.md) — 1 fichas
+- [DUBELMAN, A.J.](materias/dubelman-a-j.md) — 1 fichas
+- [Economía cubana](materias/economia-cubana.md) — 2 fichas
+- [Economía](materias/economia.md) — 300 fichas
+- [Economías de escala](materias/economias-de-escala.md) — 1 fichas
+- [Edición de documentos](materias/edicion-de-documentos.md) — 1 fichas
+- [Edición de libros](materias/edicion-de-libros.md) — 1 fichas
+- [Edición de revistas](materias/edicion-de-revistas.md) — 1 fichas
+- [Edición histórica](materias/edicion-historica.md) — 7 fichas
+- [EDIFICIO](materias/edificio.md) — 1 fichas
+- [Educación jurídica](materias/educacion-juridica.md) — 1 fichas
+- [Educación musical](materias/educacion-musical.md) — 1 fichas
+- [Educación popular](materias/educacion-popular.md) — 1 fichas
+- [Educación](materias/educacion.md) — 26 fichas
+- [Educadores](materias/educadores.md) — 1 fichas
+- [Efemérides](materias/efemerides.md) — 1 fichas
+- [EINSTEIN, ALBERT](materias/einstein-albert.md) — 4 fichas
+- [EINSTEIN, ALBERTO](materias/einstein-alberto.md) — 3 fichas
+- [EISENBERG, ABEL](materias/eisenberg-abel.md) — 1 fichas
+- [EJERCITO LIBERTADOR CUBANO](materias/ejercito-libertador-cubano.md) — 1 fichas
 - [Ejército](materias/ejercito.md) — 1 fichas
+- [El Eco de Martí](materias/el-eco-de-marti.md) — 1 fichas
+- [El Porvenir](materias/el-porvenir.md) — 1 fichas
+- [Elecciones](materias/elecciones.md) — 1 fichas
+- [EMBAJADOR DE ISRAEL](materias/embajador-de-israel.md) — 1 fichas
+- [EMBAJADORES JUDIOS](materias/embajadores-judios.md) — 1 fichas
+- [EMBAJADORES](materias/embajadores.md) — 1 fichas
+- [Emigración](materias/emigracion.md) — 15 fichas
+- [Empleo](materias/empleo.md) — 1 fichas
+- [Empresarios](materias/empresarios.md) — 4 fichas
+- [Empresas](materias/empresas.md) — 3 fichas
+- [ENCICLOPEDIA JUDAICA CASTELLANA](materias/enciclopedia-judaica-castellana.md) — 1 fichas
+- [Enmienda Platt](materias/enmienda-platt.md) — 2 fichas
+- [Enseñanza universitaria](materias/ensenanza-universitaria.md) — 1 fichas
+- [Entretenimiento](materias/entretenimiento.md) — 4 fichas
+- [ERETZ ISRAEL](materias/eretz-israel.md) — 1 fichas
+- [Esclavitud](materias/esclavitud.md) — 2 fichas
+- [Escritores cubanos](materias/escritores-cubanos.md) — 2 fichas
+- [ESCRITORES JUDIOS](materias/escritores-judios.md) — 6 fichas
+- [ESCUELA NORMAL DE LA HABANA](materias/escuela-normal-de-la-habana.md) — 1 fichas
+- [ESCULTORES JUDIOS](materias/escultores-judios.md) — 1 fichas
 - [Esgrima](materias/esgrima.md) — 1 fichas
-- [Espectáculos](materias/espectaculos.md) — 1 fichas
+- [España](materias/espana.md) — 2 fichas
+- [Espectáculos](materias/espectaculos.md) — 3 fichas
+- [Especulación](materias/especulacion.md) — 1 fichas
+- [ESQUENAZI MAYO, ROBERTO](materias/esquenazi-mayo-roberto.md) — 2 fichas
+- [Estaciones](materias/estaciones.md) — 1 fichas
 - [Estadios](materias/estadios.md) — 1 fichas
+- [Estadística](materias/estadistica.md) — 5 fichas
+- [Estadísticas demográficas](materias/estadisticas-demograficas.md) — 1 fichas
 - [Estadísticas deportivas](materias/estadisticas-deportivas.md) — 2 fichas
+- [ESTADO DE ISRAEL](materias/estado-de-israel.md) — 8 fichas
+- [Estados Unidos](materias/estados-unidos.md) — 5 fichas
+- [ESTILO BARROCO](materias/estilo-barroco.md) — 1 fichas
+- [ESTILO EGIPCIO](materias/estilo-egipcio.md) — 1 fichas
+- [ESTILO GOTICO](materias/estilo-gotico.md) — 1 fichas
+- [ESTILO GRIEGO](materias/estilo-griego.md) — 1 fichas
+- [ESTILO HELENICO](materias/estilo-helenico.md) — 1 fichas
+- [ESTILO MESOPOTAMIO](materias/estilo-mesopotamio.md) — 1 fichas
+- [ESTILO NEOCLASICO](materias/estilo-neoclasico.md) — 1 fichas
+- [ESTILO ROCOCO](materias/estilo-rococo.md) — 1 fichas
+- [ESTILO ROMANICO](materias/estilo-romanico.md) — 1 fichas
+- [Ética periodística](materias/etica-periodistica.md) — 1 fichas
+- [Ética](materias/etica.md) — 9 fichas
+- [EUROPA](materias/europa.md) — 1 fichas
+- [Exilio cubano](materias/exilio-cubano.md) — 39 fichas
+- [Exilio puertorriqueño](materias/exilio-puertorriqueno.md) — 15 fichas
+- [Experimentos](materias/experimentos.md) — 1 fichas
+- [Exploración](materias/exploracion.md) — 1 fichas
+- [Exportaciones](materias/exportaciones.md) — 10 fichas
+- [EXPOSICION DE ARTE FRANCO-JUDIO](materias/exposicion-de-arte-franco-judio.md) — 1 fichas
+- [EXPOSICION](materias/exposicion.md) — 1 fichas
+- [EXTASIS INFANTIL](materias/extasis-infantil.md) — 1 fichas
+- [FABULAS JUDIAS](materias/fabulas-judias.md) — 1 fichas
+- [FABULAS](materias/fabulas.md) — 1 fichas
+- [FALLECIMIENTO](materias/fallecimiento.md) — 1 fichas
+- [FAMILIA MENDELSON](materias/familia-mendelson.md) — 1 fichas
+- [Familia](materias/familia.md) — 13 fichas
+- [Familias cubanas](materias/familias-cubanas.md) — 1 fichas
+- [Farmacia](materias/farmacia.md) — 1 fichas
+- [Farmacias](materias/farmacias.md) — 1 fichas
+- [FARRES, OSVALDO](materias/farres-osvaldo.md) — 1 fichas
+- [FEDERACION DE MUJERES SIONISTAS DEL REINO UNIDO](materias/federacion-de-mujeres-sionistas-del-reino-unido.md) — 1 fichas
+- [Feminismo](materias/feminismo.md) — 1 fichas
+- [Ferrocarriles](materias/ferrocarriles.md) — 2 fichas
+- [FESTIVALES MUSICALES](materias/festivales-musicales.md) — 1 fichas
+- [FESTIVIDADES](materias/festividades.md) — 1 fichas
+- [FICCION](materias/ficcion.md) — 2 fichas
+- [Fiebre amarilla](materias/fiebre-amarilla.md) — 1 fichas
+- [FIESTAS JUVENILES](materias/fiestas-juveniles.md) — 1 fichas
+- [FIGUEREDO SOCARRAS, FERNANDO, CORONEL](materias/figueredo-socarras-fernando-coronel.md) — 1 fichas
+- [Filosofía de la historia](materias/filosofia-de-la-historia.md) — 1 fichas
+- [Filosofía del derecho](materias/filosofia-del-derecho.md) — 1 fichas
+- [Filosofía](materias/filosofia.md) — 5 fichas
+- [Finanzas de la revolución](materias/finanzas-de-la-revolucion.md) — 1 fichas
+- [Finanzas personales](materias/finanzas-personales.md) — 1 fichas
+- [FINLAY, CARLOS J](materias/finlay-carlos-j.md) — 1 fichas
+- [FISHLEDER, BERNARDO L](materias/fishleder-bernardo-l.md) — 1 fichas
+- [FISIOLOGIA DE LAS PLANTAS](materias/fisiologia-de-las-plantas.md) — 1 fichas
+- [Folclore](materias/folclore.md) — 1 fichas
+- [FOLKLORE ISRAELI](materias/folklore-israeli.md) — 1 fichas
+- [FOLKLORE JUDIO](materias/folklore-judio.md) — 2 fichas
+- [FOLKLORE YEMENITA](materias/folklore-yemenita.md) — 1 fichas
+- [FONDO NACIONAL ISRAELITA](materias/fondo-nacional-israelita.md) — 1 fichas
+- [Fotograbados](materias/fotograbados.md) — 1 fichas
+- [Fotografía histórica](materias/fotografia-historica.md) — 1 fichas
+- [Fotografía](materias/fotografia.md) — 33 fichas
+- [FOTOGRAFOS JUDIOS](materias/fotografos-judios.md) — 1 fichas
 - [Fotoperiodismo](materias/fotoperiodismo.md) — 3 fichas
+- [FRANCO, JOSE LUCIANO](materias/franco-jose-luciano.md) — 1 fichas
+- [FRANCO, SHLOMO E.](materias/franco-shlomo-e.md) — 1 fichas
+- [FREUD, SIGMUND](materias/freud-sigmund.md) — 1 fichas
+- [FUCHSBERB Y PINCUS, MARCIA JANE](materias/fuchsberb-y-pincus-marcia-jane.md) — 1 fichas
+- [FUNDACION HILLEL](materias/fundacion-hillel.md) — 1 fichas
+- [GAMBACH, ROBERTO JACOBO](materias/gambach-roberto-jacobo.md) — 1 fichas
+- [Garantías](materias/garantias.md) — 1 fichas
+- [Gasto público](materias/gasto-publico.md) — 1 fichas
+- [Gastronomía](materias/gastronomia.md) — 1 fichas
+- [GENERAL FULGENCIO BATISTA](materias/general-fulgencio-batista.md) — 1 fichas
+- [Género](materias/genero.md) — 1 fichas
+- [Geografía](materias/geografia.md) — 2 fichas
+- [GERSHWIN, GEORGE - ONOMASTICO](materias/gershwin-george-onomastico.md) — 1 fichas
+- [Gertrudis Gómez de Avellaneda](materias/gertrudis-gomez-de-avellaneda.md) — 3 fichas
+- [GLADES, SALOMON](materias/glades-salomon.md) — 1 fichas
+- [GLANTZ, JACOB](materias/glantz-jacob.md) — 2 fichas
+- [GLOSA](materias/glosa.md) — 1 fichas
+- [Gobierno de España](materias/gobierno-de-espana.md) — 1 fichas
+- [GOJER REZNICK, ANA](materias/gojer-reznick-ana.md) — 1 fichas
+- [GOLDRAIJ TROIKA, BERTICA](materias/goldraij-troika-bertica.md) — 1 fichas
+- [GRABADORES JUDIOS](materias/grabadores-judios.md) — 1 fichas
+- [GRABADOS JUDIOS](materias/grabados-judios.md) — 1 fichas
 - [Grandes Ligas](materias/grandes-ligas.md) — 4 fichas
+- [GREBER, ALEX](materias/greber-alex.md) — 1 fichas
+- [GREBER KIRZNER, FANNY](materias/greber-kirzner-fanny.md) — 1 fichas
+- [Gremios](materias/gremios.md) — 3 fichas
+- [Grito de Lares](materias/grito-de-lares.md) — 1 fichas
+- [Grito de Yara](materias/grito-de-yara.md) — 1 fichas
+- [Guáimaro](materias/guaimaro.md) — 1 fichas
+- [Guapos y bandidos](materias/guapos-y-bandidos.md) — 1 fichas
+- [Guerra de Independencia de Cuba](materias/guerra-de-independencia-de-cuba.md) — 1 fichas
+- [Guerra de Independencia](materias/guerra-de-independencia.md) — 2 fichas
+- [Guerra de los Diez Años](materias/guerra-de-los-diez-anos.md) — 2 fichas
+- [GUERRA DE PALESTINA](materias/guerra-de-palestina.md) — 1 fichas
+- [GUERRA MUNDIAL, 1RA](materias/guerra-mundial-1ra.md) — 1 fichas
+- [GUERRA MUNDIAL, 2DA](materias/guerra-mundial-2da.md) — 2 fichas
+- [GUERRA MUNDIAL](materias/guerra-mundial.md) — 1 fichas
+- [GUTTMAN, JULIUS (IEHUDA)](materias/guttman-julius-iehuda.md) — 1 fichas
+- [HABIF DVORIN, MIRIAM](materias/habif-dvorin-miriam.md) — 1 fichas
+- [HABIF DVORIN, MORENO](materias/habif-dvorin-moreno.md) — 1 fichas
+- [HABIF, ISAAC](materias/habif-isaac.md) — 1 fichas
+- [Hacienda pública](materias/hacienda-publica.md) — 28 fichas
+- [HAIFA](materias/haifa.md) — 5 fichas
+- [HEBREO MAS ANTIGUO](materias/hebreo-mas-antiguo.md) — 1 fichas
+- [HEBREOS](materias/hebreos.md) — 2 fichas
+- [HEINE, ENRIQUE](materias/heine-enrique.md) — 1 fichas
+- [HEISLER, HERMAN](materias/heisler-herman.md) — 2 fichas
+- [HENRIQUEZ CARVAJAL, FEDERICO](materias/henriquez-carvajal-federico.md) — 1 fichas
+- [HERENCIA ESPIRITUAL](materias/herencia-espiritual.md) — 1 fichas
+- [HEROES NORTEAMERICANOS](materias/heroes-norteamericanos.md) — 1 fichas
+- [HERSHMAN, BERNARDO](materias/hershman-bernardo.md) — 1 fichas
+- [HERSHMAN, GUILLERMO](materias/hershman-guillermo.md) — 1 fichas
+- [HERSSHMAN MARCUS, BERNARDITO](materias/hersshman-marcus-bernardito.md) — 1 fichas
+- [HIGIENE Y EDUCACION SEXUAL](materias/higiene-y-educacion-sexual.md) — 1 fichas
+- [Higiene](materias/higiene.md) — 1 fichas
+- [HIMNO DE LA CREACION](materias/himno-de-la-creacion.md) — 1 fichas
 - [Hípica](materias/hipica.md) — 1 fichas
-- [Historia de Cuba](materias/historia-de-cuba.md) — 1 fichas
+- [HIRSH, GEORGE](materias/hirsh-george.md) — 1 fichas
+- [Historia cultural](materias/historia-cultural.md) — 1 fichas
+- [Historia de Cayo Hueso](materias/historia-de-cayo-hueso.md) — 1 fichas
+- [Historia de Cuba](materias/historia-de-cuba.md) — 24 fichas
+- [Historia de España](materias/historia-de-espana.md) — 21 fichas
+- [HISTORIA DE LA AVIACION EN CUBA](materias/historia-de-la-aviacion-en-cuba.md) — 1 fichas
 - [Historia de la aviación](materias/historia-de-la-aviacion.md) — 2 fichas
+- [Historia de La Habana](materias/historia-de-la-habana.md) — 1 fichas
+- [Historia de la medicina](materias/historia-de-la-medicina.md) — 3 fichas
+- [Historia de Nueva York](materias/historia-de-nueva-york.md) — 15 fichas
+- [Historia del arte](materias/historia-del-arte.md) — 1 fichas
+- [Historia del Caribe](materias/historia-del-caribe.md) — 1 fichas
 - [Historia del deporte](materias/historia-del-deporte.md) — 1 fichas
-- [Humor](materias/humor.md) — 1 fichas
+- [Historia literaria](materias/historia-literaria.md) — 4 fichas
+- [Historia política](materias/historia-politica.md) — 1 fichas
+- [Historia](materias/historia.md) — 13 fichas
+- [Hogar](materias/hogar.md) — 1 fichas
+- [HOLLYWOOD](materias/hollywood.md) — 1 fichas
+- [HOLOCAUSTO](materias/holocausto.md) — 1 fichas
+- [HOLZMAN, SHIMSHON](materias/holzman-shimshon.md) — 1 fichas
+- [HOMENAJE](materias/homenaje.md) — 4 fichas
+- [Homenajes literarios](materias/homenajes-literarios.md) — 3 fichas
+- [HOMENAJES](materias/homenajes.md) — 14 fichas
+- [HORA HEBREA](materias/hora-hebrea.md) — 1 fichas
+- [HOROWITZ, WLADIMIR](materias/horowitz-wladimir.md) — 1 fichas
+- [HOROWITZ](materias/horowitz.md) — 1 fichas
+- [HOSPITAL DE HADASA](materias/hospital-de-hadasa.md) — 1 fichas
+- [HOTEL NACIONAL](materias/hotel-nacional.md) — 1 fichas
 - [Humor gráfico](materias/humor-grafico.md) — 2 fichas
+- [HUMOR JUDIO](materias/humor-judio.md) — 5 fichas
+- [Humor](materias/humor.md) — 14 fichas
+- [Identidad nacional](materias/identidad-nacional.md) — 1 fichas
+- [Ignacio Agramonte](materias/ignacio-agramonte.md) — 1 fichas
+- [Ilustración](materias/ilustracion.md) — 3 fichas
+- [Imperialismo](materias/imperialismo.md) — 3 fichas
+- [Imperio otomano](materias/imperio-otomano.md) — 1 fichas
+- [Importaciones](materias/importaciones.md) — 7 fichas
+- [IMPRESIONISMO](materias/impresionismo.md) — 1 fichas
+- [Incentivos](materias/incentivos.md) — 6 fichas
+- [INDEPENDENCIA DE CUBA](materias/independencia-de-cuba.md) — 25 fichas
+- [Independencia de Puerto Rico](materias/independencia-de-puerto-rico.md) — 4 fichas
+- [Independentismo cubano](materias/independentismo-cubano.md) — 2 fichas
 - [Industria automotriz](materias/industria-automotriz.md) — 3 fichas
+- [Industria azucarera](materias/industria-azucarera.md) — 2 fichas
+- [Industria tabacalera](materias/industria-tabacalera.md) — 23 fichas
+- [Industria](materias/industria.md) — 19 fichas
+- [Infancia](materias/infancia.md) — 17 fichas
+- [Inflación](materias/inflacion.md) — 1 fichas
+- [Infraestructura](materias/infraestructura.md) — 1 fichas
+- [Ingeniería](materias/ingenieria.md) — 1 fichas
+- [Ingenieros](materias/ingenieros.md) — 1 fichas
+- [INMIGRACION JUDIA](materias/inmigracion-judia.md) — 1 fichas
+- [INMIGRANTES JUDIOS](materias/inmigrantes-judios.md) — 1 fichas
+- [Inmunidad parlamentaria](materias/inmunidad-parlamentaria.md) — 1 fichas
+- [Instituciones políticas](materias/instituciones-politicas.md) — 2 fichas
+- [Instituciones](materias/instituciones.md) — 2 fichas
+- [INSTITUTO DE INVESTIGACIONES AGRICOLAS DE REJOVOT](materias/instituto-de-investigaciones-agricolas-de-rejovot.md) — 1 fichas
+- [INSTITUTO DE LA HABANA](materias/instituto-de-la-habana.md) — 1 fichas
+- [Instituto San Carlos](materias/instituto-san-carlos.md) — 2 fichas
+- [INSTITUTO SPINOZA](materias/instituto-spinoza.md) — 1 fichas
+- [INSTITUTO WEIZMANN](materias/instituto-weizmann.md) — 1 fichas
+- [Intelectuales dominicanos](materias/intelectuales-dominicanos.md) — 1 fichas
+- [Interés del dinero](materias/interes-del-dinero.md) — 10 fichas
+- [Inversiones](materias/inversiones.md) — 1 fichas
+- [INVESTIGACIONES DEL SUELO](materias/investigaciones-del-suelo.md) — 1 fichas
+- [IOM KIPUR](materias/iom-kipur.md) — 2 fichas
+- [ISRAEL](materias/israel.md) — 38 fichas
 - [Jabones](materias/jabones.md) — 2 fichas
+- [JACOB](materias/jacob.md) — 1 fichas
+- [JANUCA](materias/januca.md) — 1 fichas
+- [JERUSALEN](materias/jerusalen.md) — 15 fichas
+- [JESSEL, GEORGE](materias/jessel-george.md) — 1 fichas
+- [JEZABEL](materias/jezabel.md) — 1 fichas
+- [Jimaguayú](materias/jimaguayu.md) — 1 fichas
+- [José Antonio Saco](materias/jose-antonio-saco.md) — 1 fichas
+- [José María Heredia](materias/jose-maria-heredia.md) — 1 fichas
+- [José Martí](materias/jose-marti.md) — 16 fichas
+- [JUDAISMO YEMENITA](materias/judaismo-yemenita.md) — 1 fichas
+- [JUDIOS BOXEADORES](materias/judios-boxeadores.md) — 1 fichas
+- [JUDIOS CUBANOS](materias/judios-cubanos.md) — 1 fichas
+- [JUDIOS ESPAÑOLES](materias/judios-espanoles.md) — 1 fichas
+- [JUDIOS INMIGRANTES](materias/judios-inmigrantes.md) — 1 fichas
+- [JUDIOS POETAS](materias/judios-poetas.md) — 1 fichas
+- [JUDIOS PORTUGUESES](materias/judios-portugueses.md) — 1 fichas
+- [JUDIOS SEFARADIES](materias/judios-sefaradies.md) — 1 fichas
+- [JUDIOS SEFARDIES](materias/judios-sefardies.md) — 1 fichas
+- [JUDIOS SEFARDISTAS](materias/judios-sefardistas.md) — 1 fichas
+- [JUDIOS](materias/judios.md) — 15 fichas
+- [JUDITH](materias/judith.md) — 1 fichas
+- [Juegos infantiles](materias/juegos-infantiles.md) — 1 fichas
+- [Juicio oral](materias/juicio-oral.md) — 1 fichas
+- [Julián del Casal](materias/julian-del-casal.md) — 1 fichas
+- [JURAMENTO MEDICO](materias/juramento-medico.md) — 1 fichas
+- [Juristas](materias/juristas.md) — 2 fichas
+- [Justicia social](materias/justicia-social.md) — 1 fichas
+- [JUVENTUD HEBREA](materias/juventud-hebrea.md) — 3 fichas
+- [JUVENTUD JUDIA](materias/juventud-judia.md) — 1 fichas
+- [KAPLAN, S.M.](materias/kaplan-s-m.md) — 1 fichas
+- [KAPLAN, SENDER M.](materias/kaplan-sender-m.md) — 1 fichas
+- [KATCHALSKY, AHARON](materias/katchalsky-aharon.md) — 1 fichas
+- [KATCHALSKY, EFRAIM](materias/katchalsky-efraim.md) — 1 fichas
+- [KATES, ADOLFO H.](materias/kates-adolfo-h.md) — 2 fichas
+- [KATES, ADOLFO](materias/kates-adolfo.md) — 2 fichas
+- [KATES, JOSE](materias/kates-jose.md) — 1 fichas
+- [KAYE, DANNY](materias/kaye-danny.md) — 1 fichas
+- [KEREN HAYESOD DE LATINOAMERICA](materias/keren-hayesod-de-latinoamerica.md) — 1 fichas
+- [KEREN KAYEMENT LEISRAEL](materias/keren-kayement-leisrael.md) — 1 fichas
+- [KEREN KAYEMET LEISRAEL DE CUBA](materias/keren-kayemet-leisrael-de-cuba.md) — 1 fichas
+- [KEREN KAYEMET LEISRAEL](materias/keren-kayemet-leisrael.md) — 2 fichas
+- [KIBUTZ SDOT-IAM](materias/kibutz-sdot-iam.md) — 1 fichas
+- [KINDERGARTEN](materias/kindergarten.md) — 1 fichas
+- [KIRZNER, JULIA](materias/kirzner-julia.md) — 1 fichas
+- [KKL](materias/kkl.md) — 1 fichas
+- [KOUSSEVITCKY, SERGE](materias/koussevitcky-serge.md) — 1 fichas
+- [KOUSSEVITZKY, SERGE](materias/koussevitzky-serge.md) — 1 fichas
+- [KOZELSCHUK, SAMSON](materias/kozelschuk-samson.md) — 1 fichas
+- [KUBILIUN, IDA](materias/kubiliun-ida.md) — 1 fichas
+- [LA CAHINA](materias/la-cahina.md) — 1 fichas
+- [La Nueva República](materias/la-nueva-republica.md) — 1 fichas
+- [LABORATORIO HIDROTECNICO](materias/laboratorio-hidrotecnico.md) — 1 fichas
+- [LADINO](materias/ladino.md) — 1 fichas
+- [LANCIS, FELIX](materias/lancis-felix.md) — 1 fichas
+- [Legislación cubana](materias/legislacion-cubana.md) — 2 fichas
+- [Legislación matrimonial](materias/legislacion-matrimonial.md) — 1 fichas
+- [Legislación](materias/legislacion.md) — 34 fichas
+- [Lenguaje](materias/lenguaje.md) — 2 fichas
+- [Letras de cambio](materias/letras-de-cambio.md) — 4 fichas
+- [LEYES DEL TALMUD](materias/leyes-del-talmud.md) — 1 fichas
+- [Libertad religiosa](materias/libertad-religiosa.md) — 1 fichas
+- [Libertad](materias/libertad.md) — 1 fichas
+- [Libre comercio](materias/libre-comercio.md) — 6 fichas
+- [LIBRO DE LAMECH](materias/libro-de-lamech.md) — 1 fichas
+- [LIBRO DE SAMUEL](materias/libro-de-samuel.md) — 1 fichas
+- [Libros raros](materias/libros-raros.md) — 1 fichas
+- [LIBROS](materias/libros.md) — 2 fichas
+- [LIDERES JUVENILES JUDIOS](materias/lideres-juveniles-judios.md) — 1 fichas
+- [Liga Agraria](materias/liga-agraria.md) — 1 fichas
 - [Ligas menores](materias/ligas-menores.md) — 1 fichas
+- [LINEA AEREA EL AL](materias/linea-aerea-el-al.md) — 1 fichas
+- [LIPON, SHIFRA](materias/lipon-shifra.md) — 1 fichas
+- [LIPSON, SHIFRA](materias/lipson-shifra.md) — 1 fichas
+- [Literatura chilena](materias/literatura-chilena.md) — 1 fichas
+- [Literatura cubana](materias/literatura-cubana.md) — 7 fichas
+- [Literatura española](materias/literatura-espanola.md) — 1 fichas
+- [Literatura hispanoamericana](materias/literatura-hispanoamericana.md) — 1 fichas
+- [LITERATURA JUDIA - CUENTO](materias/literatura-judia-cuento.md) — 2 fichas
+- [LITERATURA JUDIA - CUENTOS](materias/literatura-judia-cuentos.md) — 4 fichas
+- [LITERATURA JUDIA - POESIA](materias/literatura-judia-poesia.md) — 4 fichas
+- [LITERATURA JUDIA - SEGUIDILLA](materias/literatura-judia-seguidilla.md) — 3 fichas
+- [LITERATURA JUDIA](materias/literatura-judia.md) — 5 fichas
+- [LITERATURA YIDDISH - RELATOS](materias/literatura-yiddish-relatos.md) — 1 fichas
+- [Literatura](materias/literatura.md) — 40 fichas
+- [LOEB PERETZ, ISAAC](materias/loeb-peretz-isaac.md) — 1 fichas
+- [LOGIA BENE BERITH MAIMONIDES](materias/logia-bene-berith-maimonides.md) — 3 fichas
+- [LOGIA BENE BERITH](materias/logia-bene-berith.md) — 5 fichas
+- [LOGIA MAIMONIDES BENE BERITH](materias/logia-maimonides-bene-berith.md) — 1 fichas
+- [LOGIA MAIMONIDES](materias/logia-maimonides.md) — 1 fichas
+- [LOUTCHANSKY, IAACOV](materias/loutchansky-iaacov.md) — 1 fichas
+- [LOWELL, BENJAMIN, RABINO](materias/lowell-benjamin-rabino.md) — 1 fichas
+- [Lujo](materias/lujo.md) — 24 fichas
+- [LURIE, ARTHUR, EMBAJADOR](materias/lurie-arthur-embajador.md) — 1 fichas
+- [LUSKI, ESTHER](materias/luski-esther.md) — 1 fichas
+- [LUSKI, ISRAEL](materias/luski-israel.md) — 1 fichas
+- [LUSKI, LEONARDO](materias/luski-leonardo.md) — 1 fichas
+- [LUSKI, ZOILA](materias/luski-zoila.md) — 1 fichas
+- [MACABI](materias/macabi.md) — 1 fichas
+- [MACABIADA, 3RA](materias/macabiada-3ra.md) — 4 fichas
+- [MACABIADA, 4TA](materias/macabiada-4ta.md) — 1 fichas
+- [MACABIADA, TERCERA](materias/macabiada-tercera.md) — 1 fichas
+- [MACEO, ANTONIO](materias/maceo-antonio.md) — 1 fichas
+- [MAGNASCO, ALESSANDRO, 1681-1747](materias/magnasco-alessandro-1681-1747.md) — 1 fichas
+- [MAIMONIDES (1135-1204)](materias/maimonides-1135-1204.md) — 1 fichas
+- [MAIMONIDES](materias/maimonides.md) — 2 fichas
+- [MANUSCRITO](materias/manuscrito.md) — 2 fichas
+- [MANUSCRITOS](materias/manuscritos.md) — 1 fichas
+- [Máquinas](materias/maquinas.md) — 3 fichas
+- [MAR ROJO](materias/mar-rojo.md) — 1 fichas
+- [Marcas comerciales](materias/marcas-comerciales.md) — 1 fichas
+- [Marcas de fábrica](materias/marcas-de-fabrica.md) — 1 fichas
+- [MARCUS, ANA](materias/marcus-ana.md) — 1 fichas
+- [MARCUS, LEON](materias/marcus-leon.md) — 2 fichas
+- [MARCUS MATTERIN, ABRAHAM](materias/marcus-matterin-abraham.md) — 2 fichas
+- [MARRUECOS](materias/marruecos.md) — 1 fichas
+- [MARTI, JOSE](materias/marti-jose.md) — 1 fichas
+- [MARTI Y PEREZ, JOSE](materias/marti-y-perez-jose.md) — 1 fichas
+- [MARTIN HIRSEL, FERNANDO](materias/martin-hirsel-fernando.md) — 1 fichas
+- [MARTIN, TONY](materias/martin-tony.md) — 1 fichas
+- [Matrimonio](materias/matrimonio.md) — 11 fichas
+- [MATRIMONIOS JUDIOS](materias/matrimonios-judios.md) — 1 fichas
+- [Matrimonios](materias/matrimonios.md) — 1 fichas
+- [MATTERIN, ABRAHAM MARCUS](materias/matterin-abraham-marcus.md) — 1 fichas
+- [MATTERIN, MARCUS ABRAHAM](materias/matterin-marcus-abraham.md) — 1 fichas
+- [MATTERRIN, MARCUS ABRAHAM](materias/matterrin-marcus-abraham.md) — 1 fichas
+- [MAYA, DULCE](materias/maya-dulce.md) — 3 fichas
+- [MAYORKAS, MORRIS](materias/mayorkas-morris.md) — 1 fichas
+- [MEDALLA BANDERA CUBANA](materias/medalla-bandera-cubana.md) — 1 fichas
+- [Medicina](materias/medicina.md) — 12 fichas
+- [MEDICOS CUBANOS](materias/medicos-cubanos.md) — 3 fichas
+- [MEDICOS HEBREO-AMERICANO](materias/medicos-hebreo-americano.md) — 1 fichas
+- [MEDICOS HEBREO-CUBANOS](materias/medicos-hebreo-cubanos.md) — 2 fichas
+- [MEDICOS JUDIOS](materias/medicos-judios.md) — 5 fichas
+- [Médicos puertorriqueños](materias/medicos-puertorriquenos.md) — 2 fichas
+- [Médicos](materias/medicos.md) — 1 fichas
+- [Melancolía](materias/melancolia.md) — 1 fichas
+- [MENKEN, ADAH ISAACS](materias/menken-adah-isaacs.md) — 1 fichas
+- [MENORAH CU-BCHC](materias/menorah-cu-bchc.md) — 1 fichas
+- [MENORAH SISTERHOOD](materias/menorah-sisterhood.md) — 1 fichas
+- [MES DEL LIBRO JUDIO](materias/mes-del-libro-judio.md) — 1 fichas
+- [Metales preciosos](materias/metales-preciosos.md) — 4 fichas
+- [Métrica](materias/metrica.md) — 2 fichas
+- [MEXICO](materias/mexico.md) — 4 fichas
+- [MEYVORICH, SOFIA](materias/meyvorich-sofia.md) — 1 fichas
+- [Migración](materias/migracion.md) — 1 fichas
+- [MINIATURAS JUDIAS](materias/miniaturas-judias.md) — 1 fichas
+- [MINISTROS DE EDUCACION](materias/ministros-de-educacion.md) — 1 fichas
 - [Miramar](materias/miramar.md) — 1 fichas
-- [Moda](materias/moda.md) — 3 fichas
+- [MISS GRADUADA 1952](materias/miss-graduada-1952.md) — 1 fichas
+- [MISS ISRAEL](materias/miss-israel.md) — 2 fichas
+- [MITOS](materias/mitos.md) — 1 fichas
+- [Moda](materias/moda.md) — 17 fichas
+- [Modernismo](materias/modernismo.md) — 1 fichas
+- [MOHEL](materias/mohel.md) — 1 fichas
+- [MOISES](materias/moises.md) — 2 fichas
+- [Monarquía española](materias/monarquia-espanola.md) — 1 fichas
+- [MONDSCHEIN, IRVING](materias/mondschein-irving.md) — 1 fichas
+- [Moneda](materias/moneda.md) — 22 fichas
+- [Monopolios](materias/monopolios.md) — 4 fichas
+- [Montes de piedad](materias/montes-de-piedad.md) — 2 fichas
+- [Monumentos](materias/monumentos.md) — 1 fichas
+- [Mortalidad infantil](materias/mortalidad-infantil.md) — 1 fichas
+- [Mortalidad](materias/mortalidad.md) — 3 fichas
 - [Motores](materias/motores.md) — 1 fichas
-- [Música](materias/musica.md) — 2 fichas
+- [MOVIEMIENTO ARTISTICO Y LITERARIO](materias/moviemiento-artistico-y-literario.md) — 1 fichas
+- [Movimiento autonomista puertorriqueño](materias/movimiento-autonomista-puertorriqueno.md) — 1 fichas
+- [MUERTE](materias/muerte.md) — 5 fichas
+- [MUJER](materias/mujer.md) — 1 fichas
+- [Mujeres cubanas](materias/mujeres-cubanas.md) — 3 fichas
+- [MUJERES JUDIAS](materias/mujeres-judias.md) — 1 fichas
+- [MUJERES JUDIOS](materias/mujeres-judios.md) — 1 fichas
+- [MUJERES POLICIAS](materias/mujeres-policias.md) — 1 fichas
+- [Mujeres](materias/mujeres.md) — 32 fichas
+- [MUÑECAS](materias/munecas.md) — 1 fichas
+- [MURO DE LOS LAMENTOS](materias/muro-de-los-lamentos.md) — 1 fichas
+- [MUSEO BEZALEL](materias/museo-bezalel.md) — 1 fichas
+- [MUSEO DE TEL AVIV](materias/museo-de-tel-aviv.md) — 1 fichas
+- [Museo del Prado](materias/museo-del-prado.md) — 1 fichas
+- [MUSEO NACIONAL BEZALEL](materias/museo-nacional-bezalel.md) — 1 fichas
+- [Museos](materias/museos.md) — 1 fichas
+- [MUSICA HEBREA](materias/musica-hebrea.md) — 1 fichas
+- [Música](materias/musica.md) — 32 fichas
+- [MUSICOS AUSTRIACOS](materias/musicos-austriacos.md) — 1 fichas
+- [MUSICOS JUDIOS](materias/musicos-judios.md) — 3 fichas
+- [Mutualismo](materias/mutualismo.md) — 2 fichas
+- [NACIMIENTO DE NOE](materias/nacimiento-de-noe.md) — 1 fichas
+- [Nacionalismo](materias/nacionalismo.md) — 1 fichas
+- [NACIONES UNIDAS](materias/naciones-unidas.md) — 2 fichas
+- [NAJDORF, MIGUEL](materias/najdorf-miguel.md) — 1 fichas
+- [NAJMANIDES (1195-1270)](materias/najmanides-1195-1270.md) — 1 fichas
+- [Napoleón Bonaparte](materias/napoleon-bonaparte.md) — 3 fichas
+- [Narrativa](materias/narrativa.md) — 7 fichas
+- [Natalidad](materias/natalidad.md) — 3 fichas
+- [Naturaleza](materias/naturaleza.md) — 3 fichas
+- [Navidad](materias/navidad.md) — 2 fichas
+- [NAZARET](materias/nazaret.md) — 1 fichas
 - [Neumáticos](materias/neumaticos.md) — 1 fichas
+- [NIÑOS COLECCIONISTAS](materias/ninos-coleccionistas.md) — 1 fichas
+- [NIÑOS JUDIOS](materias/ninos-judios.md) — 1 fichas
+- [NIÑOS](materias/ninos.md) — 7 fichas
+- [Notariado](materias/notariado.md) — 1 fichas
+- [NOTICIA](materias/noticia.md) — 1 fichas
+- [NOTICIAS](materias/noticias.md) — 5 fichas
+- [Nueva York](materias/nueva-york.md) — 2 fichas
+- [Obituarios](materias/obituarios.md) — 4 fichas
+- [ODNOPOSOFF, ADOLFO](materias/odnoposoff-adolfo.md) — 1 fichas
+- [ODNOPOSOFF, NELIDA](materias/odnoposoff-nelida.md) — 1 fichas
+- [Odontología](materias/odontologia.md) — 1 fichas
+- [Oferta y demanda](materias/oferta-y-demanda.md) — 3 fichas
+- [Oftalmología](materias/oftalmologia.md) — 1 fichas
+- [Ópera](materias/opera.md) — 8 fichas
+- [Opereta](materias/opereta.md) — 1 fichas
+- [Opinión pública](materias/opinion-publica.md) — 4 fichas
+- [Oratoria](materias/oratoria.md) — 2 fichas
+- [ORDEN NACIONAL CARLOS MANUEL DE CESPEDES](materias/orden-nacional-carlos-manuel-de-cespedes.md) — 1 fichas
+- [Organización política](materias/organizacion-politica.md) — 1 fichas
+- [ORQUESTA FILARMONICA DE ISRAEL](materias/orquesta-filarmonica-de-israel.md) — 1 fichas
+- [ORQUESTA FILARMONICA DE LA HABANA](materias/orquesta-filarmonica-de-la-habana.md) — 4 fichas
+- [ORQUESTA FILARMONICA](materias/orquesta-filarmonica.md) — 1 fichas
+- [ORTIZ, FERNANDO](materias/ortiz-fernando.md) — 1 fichas
+- [PADRE LOUIS SELIS](materias/padre-louis-selis.md) — 1 fichas
+- [PALESTINA](materias/palestina.md) — 2 fichas
+- [Pan](materias/pan.md) — 1 fichas
+- [Papel moneda](materias/papel-moneda.md) — 6 fichas
+- [Papel Periódico de La Habana](materias/papel-periodico-de-la-habana.md) — 2 fichas
+- [Pararrayos](materias/pararrayos.md) — 1 fichas
+- [PARIS](materias/paris.md) — 1 fichas
+- [Parlamentarismo](materias/parlamentarismo.md) — 1 fichas
+- [PARLAMENTO DE ISRAEL](materias/parlamento-de-israel.md) — 1 fichas
+- [PARLAMENTO ISRAELI](materias/parlamento-israeli.md) — 1 fichas
+- [Partido Revolucionario Cubano](materias/partido-revolucionario-cubano.md) — 11 fichas
 - [Partituras](materias/partituras.md) — 1 fichas
+- [Pasatiempos](materias/pasatiempos.md) — 9 fichas
+- [Patria (periódico)](materias/patria-periodico.md) — 4 fichas
+- [Patrimonio artístico](materias/patrimonio-artistico.md) — 1 fichas
+- [Patrimonio cultural](materias/patrimonio-cultural.md) — 1 fichas
+- [PATRIOTAS JUDIOS](materias/patriotas-judios.md) — 1 fichas
+- [Patriotismo](materias/patriotismo.md) — 8 fichas
+- [PATRONATO D ELA CASA DE LA COMUNIDAD HEBREA DE CUBA](materias/patronato-d-ela-casa-de-la-comunidad-hebrea-de-cuba.md) — 1 fichas
+- [PATRONATO DE LA CASA DE LA COMUNIDAD HEBREA DE CUBA](materias/patronato-de-la-casa-de-la-comunidad-hebrea-de-cuba.md) — 9 fichas
+- [PELICULA DAVID Y BETSABE](materias/pelicula-david-y-betsabe.md) — 1 fichas
+- [PELICULAS](materias/peliculas.md) — 5 fichas
+- [PEN CLUB DE CUBA](materias/pen-club-de-cuba.md) — 1 fichas
+- [PENA DE MUERTE](materias/pena-de-muerte.md) — 1 fichas
+- [Pensamiento cubano](materias/pensamiento-cubano.md) — 1 fichas
+- [Pensamiento económico](materias/pensamiento-economico.md) — 15 fichas
+- [Pensamiento político](materias/pensamiento-politico.md) — 3 fichas
+- [PENSAMIENTOS](materias/pensamientos.md) — 3 fichas
+- [PERCAL OBERSTEIN, IDA](materias/percal-oberstein-ida.md) — 1 fichas
+- [PERETZ, I.L, (1852-1952)](materias/peretz-i-l-1852-1952.md) — 1 fichas
+- [PERETZ, I.L.](materias/peretz-i-l.md) — 10 fichas
+- [PEREZ, DAVID](materias/perez-david.md) — 1 fichas
+- [PERIODICOS HEBREOS](materias/periodicos-hebreos.md) — 1 fichas
+- [Periódicos](materias/periodicos.md) — 1 fichas
+- [Periodismo chileno](materias/periodismo-chileno.md) — 1 fichas
+- [Periodismo cubano](materias/periodismo-cubano.md) — 3 fichas
 - [Periodismo deportivo](materias/periodismo-deportivo.md) — 1 fichas
+- [Periodismo](materias/periodismo.md) — 10 fichas
+- [PERIODISTAS JUDIOS](materias/periodistas-judios.md) — 1 fichas
+- [PERSECUCION](materias/persecucion.md) — 1 fichas
+- [Personalidades cubanas](materias/personalidades-cubanas.md) — 5 fichas
+- [PERSONALIDADES HEBREAS](materias/personalidades-hebreas.md) — 2 fichas
+- [Personalidades internacionales](materias/personalidades-internacionales.md) — 1 fichas
+- [Personalidades](materias/personalidades.md) — 5 fichas
+- [Pesca](materias/pesca.md) — 1 fichas
+- [PIANISTAS JUDIOS](materias/pianistas-judios.md) — 2 fichas
+- [PIANISTAS](materias/pianistas.md) — 2 fichas
+- [PING-PONG](materias/ping-pong.md) — 1 fichas
+- [PINIS, OSCAR U](materias/pinis-oscar-u.md) — 1 fichas
+- [PINSKY, DAVID - BIOGRAFIAS](materias/pinsky-david-biografias.md) — 1 fichas
+- [PINSKY, DAVID - CENTENARIO DE SU NATALICIO](materias/pinsky-david-centenario-de-su-natalicio.md) — 1 fichas
+- [PINTORES JUDIOS](materias/pintores-judios.md) — 5 fichas
+- [Pintura española](materias/pintura-espanola.md) — 1 fichas
+- [PINTURAS](materias/pinturas.md) — 1 fichas
+- [PITCHON, MARCO](materias/pitchon-marco.md) — 2 fichas
 - [Platería](materias/plateria.md) — 1 fichas
 - [Playas](materias/playas.md) — 1 fichas
-- [Portadas](materias/portadas.md) — 1 fichas
-- [Prensa cubana](materias/prensa-cubana.md) — 1 fichas
+- [PLOTNIK, ALBERTO](materias/plotnik-alberto.md) — 1 fichas
+- [Población](materias/poblacion.md) — 8 fichas
+- [Pobreza](materias/pobreza.md) — 4 fichas
+- [Poesía amorosa](materias/poesia-amorosa.md) — 1 fichas
+- [Poesía cubana](materias/poesia-cubana.md) — 11 fichas
+- [Poesía en español](materias/poesia-en-espanol.md) — 1 fichas
+- [Poesía española](materias/poesia-espanola.md) — 1 fichas
+- [POESIA JUDIA](materias/poesia-judia.md) — 9 fichas
+- [Poesía patriótica](materias/poesia-patriotica.md) — 1 fichas
+- [Poesía política](materias/poesia-politica.md) — 1 fichas
+- [Poesía popular](materias/poesia-popular.md) — 1 fichas
+- [Poesía](materias/poesia.md) — 37 fichas
+- [POESIAS](materias/poesias.md) — 3 fichas
+- [POETAS ALEMANES](materias/poetas-alemanes.md) — 1 fichas
+- [POETAS JUDIOS](materias/poetas-judios.md) — 9 fichas
+- [POETAS](materias/poetas.md) — 1 fichas
+- [Poetisas cubanas](materias/poetisas-cubanas.md) — 3 fichas
+- [POLITECNICO DE HAIFA](materias/politecnico-de-haifa.md) — 2 fichas
+- [Política colonial](materias/politica-colonial.md) — 1 fichas
+- [Política cubana](materias/politica-cubana.md) — 4 fichas
+- [Política económica](materias/politica-economica.md) — 30 fichas
+- [Política española](materias/politica-espanola.md) — 2 fichas
+- [Política internacional](materias/politica-internacional.md) — 7 fichas
+- [Política local](materias/politica-local.md) — 1 fichas
+- [Política social](materias/politica-social.md) — 1 fichas
+- [Política](materias/politica.md) — 2 fichas
+- [Portadas](materias/portadas.md) — 2 fichas
+- [PORTUGAL](materias/portugal.md) — 1 fichas
+- [Precios](materias/precios.md) — 23 fichas
+- [PREGUNTAS Y RESPUESTAS](materias/preguntas-y-respuestas.md) — 1 fichas
+- [PREGUNTAS](materias/preguntas.md) — 1 fichas
+- [PREMIO NOBEL DE LA PAZ](materias/premio-nobel-de-la-paz.md) — 1 fichas
+- [PREMIO SALOMON BUBLICK](materias/premio-salomon-bublick.md) — 1 fichas
+- [PREMIO WEIZMANN](materias/premio-weizmann.md) — 1 fichas
+- [PREMIOS NACIONALES DE LITERATURA](materias/premios-nacionales-de-literatura.md) — 1 fichas
+- [PREMIOS NOBEL](materias/premios-nobel.md) — 1 fichas
+- [Prensa colonial](materias/prensa-colonial.md) — 2 fichas
+- [Prensa cubana](materias/prensa-cubana.md) — 10 fichas
+- [Prensa del exilio](materias/prensa-del-exilio.md) — 1 fichas
 - [Prensa deportiva](materias/prensa-deportiva.md) — 2 fichas
+- [Prensa española](materias/prensa-espanola.md) — 1 fichas
 - [Prensa extranjera](materias/prensa-extranjera.md) — 1 fichas
-- [Publicaciones periódicas](materias/publicaciones-periodicas.md) — 1 fichas
-- [Publicidad histórica](materias/publicidad-historica.md) — 15 fichas
+- [Prensa independentista](materias/prensa-independentista.md) — 6 fichas
+- [Prensa puertorriqueña](materias/prensa-puertorriquena.md) — 1 fichas
+- [PRESIDENTE DE LA REPUBLICA](materias/presidente-de-la-republica.md) — 1 fichas
+- [Presidentes de Cuba](materias/presidentes-de-cuba.md) — 1 fichas
+- [PRESSMAN, MARIA ELENA](materias/pressman-maria-elena.md) — 1 fichas
+- [Presupuesto público](materias/presupuesto-publico.md) — 2 fichas
+- [PRILUTCHI, ALEXANDER](materias/prilutchi-alexander.md) — 1 fichas
+- [PRINCESA](materias/princesa.md) — 3 fichas
+- [PRINCESAS](materias/princesas.md) — 1 fichas
+- [Privilegios comerciales](materias/privilegios-comerciales.md) — 2 fichas
+- [PRO-ARTE](materias/pro-arte.md) — 1 fichas
+- [Procedimiento civil](materias/procedimiento-civil.md) — 1 fichas
+- [Producción](materias/produccion.md) — 66 fichas
+- [Productividad](materias/productividad.md) — 18 fichas
+- [PRODUCTOS AGRICOLAS](materias/productos-agricolas.md) — 1 fichas
+- [Profesiones](materias/profesiones.md) — 27 fichas
+- [PROFESORES JUDIOS](materias/profesores-judios.md) — 1 fichas
+- [Profesores](materias/profesores.md) — 1 fichas
+- [Programas políticos](materias/programas-politicos.md) — 1 fichas
+- [Propiedad agraria](materias/propiedad-agraria.md) — 1 fichas
+- [Propiedad industrial](materias/propiedad-industrial.md) — 1 fichas
+- [Propiedad inmobiliaria](materias/propiedad-inmobiliaria.md) — 1 fichas
+- [Propiedad](materias/propiedad.md) — 5 fichas
+- [Proteccionismo](materias/proteccionismo.md) — 4 fichas
+- [PROVERBIOS JUDIOS](materias/proverbios-judios.md) — 1 fichas
+- [PROVERBIOS YIDDISCH](materias/proverbios-yiddisch.md) — 1 fichas
+- [Psicología](materias/psicologia.md) — 2 fichas
+- [Publicaciones periódicas](materias/publicaciones-periodicas.md) — 4 fichas
+- [Publicaciones](materias/publicaciones.md) — 1 fichas
+- [Publicidad histórica](materias/publicidad-historica.md) — 30 fichas
+- [Puerto Rico](materias/puerto-rico.md) — 1 fichas
+- [Puertos](materias/puertos.md) — 1 fichas
+- [PURIM](materias/purim.md) — 1 fichas
+- [QUINCEAÑERAS](materias/quinceaneras.md) — 1 fichas
+- [RABINO](materias/rabino.md) — 1 fichas
+- [RABINOS](materias/rabinos.md) — 1 fichas
+- [RACISMO](materias/racismo.md) — 2 fichas
+- [RAMIREZ, PRIMITIVO](materias/ramirez-primitivo.md) — 1 fichas
+- [RAQUEL, ADELA](materias/raquel-adela.md) — 1 fichas
+- [RAZAS](materias/razas.md) — 1 fichas
+- [Recaudación de fondos](materias/recaudacion-de-fondos.md) — 1 fichas
+- [RECIBO CHEZ](materias/recibo-chez.md) — 1 fichas
+- [RECONSTRUCCION NACIONAL](materias/reconstruccion-nacional.md) — 2 fichas
+- [Recursos naturales](materias/recursos-naturales.md) — 4 fichas
+- [Reforma fiscal](materias/reforma-fiscal.md) — 7 fichas
+- [Reformas legales](materias/reformas-legales.md) — 1 fichas
 - [Refrigeración](materias/refrigeracion.md) — 1 fichas
 - [Regatas](materias/regatas.md) — 2 fichas
+- [Regulación bancaria](materias/regulacion-bancaria.md) — 1 fichas
+- [REINA DE LAS FLORES](materias/reina-de-las-flores.md) — 1 fichas
+- [REINA ESTHER 1952](materias/reina-esther-1952.md) — 2 fichas
+- [REINA ESTHER](materias/reina-esther.md) — 5 fichas
+- [REINAS JUDIAS](materias/reinas-judias.md) — 1 fichas
+- [REINO UNIDO](materias/reino-unido.md) — 1 fichas
+- [REJOVOT](materias/rejovot.md) — 1 fichas
+- [Relaciones Cuba-España](materias/relaciones-cuba-espana.md) — 2 fichas
+- [Relaciones Cuba-Estados Unidos](materias/relaciones-cuba-estados-unidos.md) — 3 fichas
+- [Relaciones entre publicaciones](materias/relaciones-entre-publicaciones.md) — 1 fichas
+- [RELACIONES HUMANAS](materias/relaciones-humanas.md) — 1 fichas
+- [RELATOS](materias/relatos.md) — 1 fichas
+- [Religión](materias/religion.md) — 7 fichas
 - [Remo](materias/remo.md) — 3 fichas
-- [Resultados deportivos](materias/resultados-deportivos.md) — 1 fichas
-- [Retratos](materias/retratos.md) — 11 fichas
-- [Seudónimos](materias/seudonimos.md) — 1 fichas
-- [Sociedad](materias/sociedad.md) — 1 fichas
+- [Remuneración](materias/remuneracion.md) — 2 fichas
+- [RENACIMIENTO](materias/renacimiento.md) — 1 fichas
+- [Renta](materias/renta.md) — 6 fichas
+- [REPORTEROS JUDIOS](materias/reporteros-judios.md) — 1 fichas
+- [República de Cuba en Armas](materias/republica-de-cuba-en-armas.md) — 1 fichas
+- [República de Cuba](materias/republica-de-cuba.md) — 4 fichas
+- [República en Armas](materias/republica-en-armas.md) — 1 fichas
+- [Republicanismo](materias/republicanismo.md) — 3 fichas
+- [Repúblicas latinoamericanas](materias/republicas-latinoamericanas.md) — 1 fichas
+- [Reseñas bibliográficas](materias/resenas-bibliograficas.md) — 5 fichas
+- [RESHEVSKY, SAMUEL](materias/reshevsky-samuel.md) — 1 fichas
+- [RESNIK, DORA D.](materias/resnik-dora-d.md) — 1 fichas
+- [Restaurantes](materias/restaurantes.md) — 1 fichas
+- [RESULTADOS DEPORTIVOS](materias/resultados-deportivos.md) — 2 fichas
+- [Retiro de Madrid](materias/retiro-de-madrid.md) — 1 fichas
+- [Retratos](materias/retratos.md) — 18 fichas
+- [REVISTA BOHEMIA](materias/revista-bohemia.md) — 1 fichas
+- [Revista de Cayo Hueso](materias/revista-de-cayo-hueso.md) — 1 fichas
+- [REVISTA GENTE](materias/revista-gente.md) — 1 fichas
+- [REVISTA ISRAELIA](materias/revista-israelia.md) — 9 fichas
+- [REVISTA MAÑANA](materias/revista-manana.md) — 1 fichas
+- [REVISTA TRIBUNA ISRAELITA](materias/revista-tribuna-israelita.md) — 1 fichas
+- [REVISTAS HEBREAS](materias/revistas-hebreas.md) — 1 fichas
+- [REY DE SIDON](materias/rey-de-sidon.md) — 1 fichas
+- [REYLER, FELIX](materias/reyler-felix.md) — 1 fichas
+- [REYLER, PUPY](materias/reyler-pupy.md) — 1 fichas
+- [Riqueza](materias/riqueza.md) — 9 fichas
+- [Ritmo poético](materias/ritmo-poetico.md) — 1 fichas
+- [ROA GARCIA, RAUL](materias/roa-garcia-raul.md) — 1 fichas
+- [RODRIGUEZ ZALDIVAR, RODOLFO](materias/rodriguez-zaldivar-rodolfo.md) — 1 fichas
+- [ROMA](materias/roma.md) — 1 fichas
+- [ROMANCE](materias/romance.md) — 1 fichas
+- [Romancero](materias/romancero.md) — 2 fichas
+- [Romanticismo](materias/romanticismo.md) — 1 fichas
+- [ROSENBERG, MANOLO](materias/rosenberg-manolo.md) — 1 fichas
+- [ROSENBERG, RUBEN](materias/rosenberg-ruben.md) — 1 fichas
+- [ROSENTHAL, NATAN](materias/rosenthal-natan.md) — 1 fichas
+- [ROSENZWEIG, NAUM](materias/rosenzweig-naum.md) — 1 fichas
+- [ROSH HASCHANA 5711](materias/rosh-haschana-5711.md) — 1 fichas
+- [ROSH HASCHANA](materias/rosh-haschana.md) — 1 fichas
+- [ROSH HASHANA 5712](materias/rosh-hashana-5712.md) — 1 fichas
+- [RUBINSTEIN, ANTON](materias/rubinstein-anton.md) — 1 fichas
+- [RUIZ, LABRADOR](materias/ruiz-labrador.md) — 1 fichas
+- [Rusia](materias/rusia.md) — 4 fichas
+- [RYBACK, ISAJAR](materias/ryback-isajar.md) — 1 fichas
+- [SABAS ALOMA, MARIBLANCA](materias/sabas-aloma-mariblanca.md) — 1 fichas
+- [SABIA USTED](materias/sabia-usted.md) — 1 fichas
+- [SACERDOTE CATOLICO](materias/sacerdote-catolico.md) — 1 fichas
+- [Salarios](materias/salarios.md) — 5 fichas
+- [SALMO 22](materias/salmo-22.md) — 1 fichas
+- [SALOMONS, LOUIS](materias/salomons-louis.md) — 1 fichas
+- [Salud pública](materias/salud-publica.md) — 2 fichas
+- [Salud](materias/salud.md) — 4 fichas
+- [SALUDOS](materias/saludos.md) — 1 fichas
+- [SAMES, BORIS](materias/sames-boris.md) — 1 fichas
+- [Sanidad cubana](materias/sanidad-cubana.md) — 1 fichas
+- [Sanidad militar](materias/sanidad-militar.md) — 1 fichas
+- [SANTOS SUAREZ](materias/santos-suarez.md) — 1 fichas
+- [SCHECHTER, MAURICIO](materias/schechter-mauricio.md) — 2 fichas
+- [SCHOENBERG, ARNOLD](materias/schoenberg-arnold.md) — 1 fichas
+- [SCHUCHINSKI, USHER](materias/schuchinski-usher.md) — 1 fichas
+- [SCHWARTZ, IDA](materias/schwartz-ida.md) — 1 fichas
+- [SECUNDARIA SAINT GEORGE'S ACADEMY](materias/secundaria-saint-george-s-academy.md) — 1 fichas
+- [SEFARADIM](materias/sefaradim.md) — 1 fichas
+- [Seguridad jurídica](materias/seguridad-juridica.md) — 3 fichas
+- [SELLO CONMEMORATIVO](materias/sello-conmemorativo.md) — 1 fichas
+- [SELLO DE CORREO](materias/sello-de-correo.md) — 1 fichas
+- [SEPELIO](materias/sepelio.md) — 1 fichas
+- [Seudónimos](materias/seudonimos.md) — 2 fichas
+- [SHADA, HURST](materias/shada-hurst.md) — 1 fichas
+- [SHAMES, DAVID](materias/shames-david.md) — 1 fichas
+- [SHARET, MOSHE](materias/sharet-moshe.md) — 1 fichas
+- [SHOA](materias/shoa.md) — 1 fichas
+- [Simbolismo](materias/simbolismo.md) — 2 fichas
+- [SINAGOGA](materias/sinagoga.md) — 3 fichas
+- [SION](materias/sion.md) — 2 fichas
+- [SIONISMO](materias/sionismo.md) — 2 fichas
+- [SNOLL, MIGUEL](materias/snoll-miguel.md) — 1 fichas
+- [Sociedad cubana](materias/sociedad-cubana.md) — 1 fichas
+- [Sociedad](materias/sociedad.md) — 2 fichas
+- [Solidaridad antillana](materias/solidaridad-antillana.md) — 3 fichas
+- [Solidaridad](materias/solidaridad.md) — 1 fichas
+- [SOLOMON, HAYM](materias/solomon-haym.md) — 1 fichas
+- [SON DEL SHOFAR](materias/son-del-shofar.md) — 1 fichas
+- [SONETOS](materias/sonetos.md) — 2 fichas
+- [SPINOZA, BARUCH](materias/spinoza-baruch.md) — 1 fichas
+- [SPINOZA, BARUJ](materias/spinoza-baruj.md) — 1 fichas
+- [STEINBERG, JOSE, CAPITAN](materias/steinberg-jose-capitan.md) — 1 fichas
+- [STEINBERG, JOSE](materias/steinberg-jose.md) — 4 fichas
+- [STEINBERG, LARRY](materias/steinberg-larry.md) — 1 fichas
+- [STERN, ISAAC](materias/stern-isaac.md) — 1 fichas
+- [Subsidios](materias/subsidios.md) — 3 fichas
+- [Subsistencia](materias/subsistencia.md) — 1 fichas
+- [Sucesos](materias/sucesos.md) — 3 fichas
+- [SUFRIMIENTO](materias/sufrimiento.md) — 1 fichas
+- [SUKENIK, E.L](materias/sukenik-e-l.md) — 2 fichas
+- [SUPLEMENTO C](materias/suplemento-c.md) — 1 fichas
+- [Suscripciones](materias/suscripciones.md) — 5 fichas
+- [Suscriptores](materias/suscriptores.md) — 1 fichas
+- [SZECHET, MENDEL](materias/szechet-mendel.md) — 1 fichas
+- [SZENES, HANA](materias/szenes-hana.md) — 1 fichas
+- [SZENES, HANAH](materias/szenes-hanah.md) — 1 fichas
+- [SZYK, ARTHUR](materias/szyk-arthur.md) — 1 fichas
+- [Tabaco](materias/tabaco.md) — 4 fichas
+- [Tabaqueros](materias/tabaqueros.md) — 2 fichas
+- [TALMUD](materias/talmud.md) — 4 fichas
+- [Tampa](materias/tampa.md) — 2 fichas
 - [Tauromaquia](materias/tauromaquia.md) — 1 fichas
-- [Teatro](materias/teatro.md) — 2 fichas
-- [Tecnología](materias/tecnologia.md) — 2 fichas
+- [TEATRO LIRICO](materias/teatro-lirico.md) — 1 fichas
+- [TEATRO OHEL](materias/teatro-ohel.md) — 1 fichas
+- [Teatro](materias/teatro.md) — 39 fichas
+- [Tecnología](materias/tecnologia.md) — 8 fichas
+- [TEL AVI](materias/tel-avi.md) — 2 fichas
+- [TEL AVIV](materias/tel-aviv.md) — 8 fichas
+- [TELEVISION TRANSOCEANICA](materias/television-transoceanica.md) — 1 fichas
+- [TELEVISION](materias/television.md) — 3 fichas
+- [Tenis](materias/tenis.md) — 1 fichas
+- [TEORIA DE LA RELATIVIDAD](materias/teoria-de-la-relatividad.md) — 1 fichas
+- [TEORIA GENERAL DE LA GRAVITACION](materias/teoria-general-de-la-gravitacion.md) — 1 fichas
+- [TEORIA GENERALIZADA DE LA GRAVITACION](materias/teoria-generalizada-de-la-gravitacion.md) — 1 fichas
+- [TESTIMONIO](materias/testimonio.md) — 1 fichas
+- [THAMAR](materias/thamar.md) — 1 fichas
+- [TJORNICHKY, YOSEF](materias/tjornichky-yosef.md) — 1 fichas
+- [TOMA DE POSESION](materias/toma-de-posesion.md) — 1 fichas
+- [Tomás Estrada Palma](materias/tomas-estrada-palma.md) — 1 fichas
+- [TORA](materias/tora.md) — 1 fichas
+- [TOREN, JAIM](materias/toren-jaim.md) — 1 fichas
+- [TORNEO INTERNACIONAL DE AJEDREZ](materias/torneo-internacional-de-ajedrez.md) — 1 fichas
+- [TORRES, MENIER, CAPITAN](materias/torres-menier-capitan.md) — 1 fichas
+- [TORRIENTE, COSME DE LA](materias/torriente-cosme-de-la.md) — 1 fichas
+- [TOV, MOSHE A., EMBAJADOR](materias/tov-moshe-a-embajador.md) — 1 fichas
+- [TOV, MOSHE A.](materias/tov-moshe-a.md) — 2 fichas
+- [Trabajo](materias/trabajo.md) — 71 fichas
+- [Tradición oral](materias/tradicion-oral.md) — 1 fichas
 - [Trajes de baño](materias/trajes-de-bano.md) — 1 fichas
+- [TRAJES DE GALA](materias/trajes-de-gala.md) — 1 fichas
+- [Transporte ferroviario](materias/transporte-ferroviario.md) — 1 fichas
+- [Transporte marítimo](materias/transporte-maritimo.md) — 1 fichas
+- [Tratados comerciales](materias/tratados-comerciales.md) — 1 fichas
 - [Travesías aéreas](materias/travesias-aereas.md) — 1 fichas
+- [TRIBU DE ZEBULUN](materias/tribu-de-zebulun.md) — 1 fichas
+- [TRIBUNA ISRAELITA](materias/tribuna-israelita.md) — 1 fichas
+- [TRIBUS DE ISRAEL](materias/tribus-de-israel.md) — 1 fichas
+- [TRIBUS HEBREAS](materias/tribus-hebreas.md) — 1 fichas
+- [Tributación](materias/tributacion.md) — 27 fichas
+- [TROPICANA](materias/tropicana.md) — 1 fichas
+- [TURISMO ISRAELI](materias/turismo-israeli.md) — 1 fichas
 - [Turismo](materias/turismo.md) — 2 fichas
-- [Urbanización](materias/urbanizacion.md) — 1 fichas
+- [U.I.T.](materias/u-i-t.md) — 1 fichas
+- [Unidad revolucionaria](materias/unidad-revolucionaria.md) — 4 fichas
+- [UNION HEBREA CHEVET- AHIM](materias/union-hebrea-chevet-ahim.md) — 2 fichas
+- [UNION RADIO TELEVISION](materias/union-radio-television.md) — 1 fichas
+- [UNION SIONISTA DE CUBA](materias/union-sionista-de-cuba.md) — 3 fichas
+- [UNION SIONISTA](materias/union-sionista.md) — 1 fichas
+- [UNITED ARTISTS](materias/united-artists.md) — 1 fichas
+- [UNITED HEBREW CONGREGATION](materias/united-hebrew-congregation.md) — 1 fichas
+- [Universidad de La Habana](materias/universidad-de-la-habana.md) — 1 fichas
+- [UNIVERSIDAD HEBREA DE JERUSALEN](materias/universidad-hebrea-de-jerusalen.md) — 4 fichas
+- [UNIVERSIDAD HEBREA](materias/universidad-hebrea.md) — 12 fichas
+- [UNIVESIDAD HEBREA - ANIVERSARIO 25](materias/univesidad-hebrea-aniversario-25.md) — 1 fichas
+- [Urbanización](materias/urbanizacion.md) — 4 fichas
+- [Usura](materias/usura.md) — 6 fichas
+- [UTIANSKI, DAVID](materias/utianski-david.md) — 1 fichas
+- [UTIANSKY, DAVID](materias/utiansky-david.md) — 1 fichas
+- [UTILIZACION Y CONSERVACION DEL SUELO](materias/utilizacion-y-conservacion-del-suelo.md) — 1 fichas
+- [VAINSTEIN, ABRAHAM Z.](materias/vainstein-abraham-z.md) — 1 fichas
 - [Valses](materias/valses.md) — 1 fichas
+- [VAN DEN BERG, SALOMON](materias/van-den-berg-salomon.md) — 1 fichas
+- [VATICAO](materias/vaticao.md) — 1 fichas
+- [VEGA, LOPE DE](materias/vega-lope-de.md) — 1 fichas
+- [Veladas patrióticas](materias/veladas-patrioticas.md) — 2 fichas
+- [Versificación](materias/versificacion.md) — 2 fichas
+- [Veteranos](materias/veteranos.md) — 1 fichas
+- [VIAJES A ISRAEL](materias/viajes-a-israel.md) — 1 fichas
+- [VIAJES](materias/viajes.md) — 1 fichas
 - [Vida cotidiana](materias/vida-cotidiana.md) — 1 fichas
-- [Vida cultural](materias/vida-cultural.md) — 1 fichas
-- [Vida social](materias/vida-social.md) — 1 fichas
-- [Vivienda](materias/vivienda.md) — 1 fichas
+- [Vida cultural](materias/vida-cultural.md) — 15 fichas
+- [Vida intelectual](materias/vida-intelectual.md) — 2 fichas
+- [Vida social](materias/vida-social.md) — 84 fichas
+- [VIOLINISTAS JUDIOS](materias/violinistas-judios.md) — 1 fichas
+- [Virtudes cívicas](materias/virtudes-civicas.md) — 3 fichas
+- [Visitas culturales](materias/visitas-culturales.md) — 1 fichas
+- [Vivienda](materias/vivienda.md) — 3 fichas
+- [WEBER, MAX](materias/weber-max.md) — 1 fichas
+- [WEINER, HENRY](materias/weiner-henry.md) — 1 fichas
+- [WEISSMANN, FRIEDER](materias/weissmann-frieder.md) — 1 fichas
+- [WEIZMAN, JAIM](materias/weizman-jaim.md) — 1 fichas
+- [WIZO](materias/wizo.md) — 3 fichas
+- [WOLFGAN GRANAT, JUAN](materias/wolfgan-granat-juan.md) — 1 fichas
+- [YARON, MIRA](materias/yaron-mira.md) — 1 fichas
+- [YELEN, ROSA](materias/yelen-rosa.md) — 1 fichas
+- [YELEN, ROSITA](materias/yelen-rosita.md) — 2 fichas
+- [YO](materias/yo.md) — 1 fichas
+- [YOM KIPUR](materias/yom-kipur.md) — 1 fichas
+- [YOUNGWIZO DE CUBA](materias/youngwizo-de-cuba.md) — 1 fichas
+- [ZAR NICOLAS](materias/zar-nicolas.md) — 1 fichas

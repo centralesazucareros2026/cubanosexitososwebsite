@@ -1,11 +1,20 @@
-# Carteles — Cubanos Exitosos
+# Actualización integral de la hemeroteca
 
-Ejemplar año 1, n.º 2, julio de 1919, La Habana. Catalogado a partir de las 48 páginas del PDF aportado. Los títulos, autores, materias, personalidades, lugares, resúmenes en redacción propia, páginas PDF (base 1) y URL de origen son consultables. Los títulos entre corchetes son asignados. Se agrupan reportajes gráficos y secciones de viñetas bajo su encabezamiento común.
+Este es el paquete completo para sustituir los archivos del buscador en la raíz de la hemeroteca. Contiene las 1.121 fichas de las siete publicaciones, no solamente las últimas incorporaciones.
 
-- `catalog-data.json`: 55 fichas de este número para incorporar al catálogo existente.
-- `integracion/catalogo_total_1012.json`: catálogo combinado con las 957 fichas anteriores (Tampa, Economía Política, Israelia). Usar como alternativa al archivo incremental, no importar ambos.
-- `articulos/`, `numeros/`, `personas/`, `materias/`: fichas Markdown con enlaces.
-- `index.html`: buscador local para revisar solo este ejemplar.
-- `INDICE.md`, `PERSONAS.md`, `MATERIAS.md`, `CONTROL.md`: índices y control.
+1. Haz una copia de seguridad del sitio actual.
+2. Descomprime el ZIP en tu ordenador.
+3. Sube el contenido a la misma ruta donde está el index.html actual, manteniendo los nombres y carpetas. Permite reemplazar los archivos homónimos de este paquete. No borres otros archivos ni configuraciones del sitio.
+4. Abre la página y recarga sin caché (Ctrl+F5). Deben verse 1.121 fichas y siete publicaciones.
 
-No se publican los PDF ni se ha modificado el repositorio GitHub o Joomla. No alojar el buscador estático ni el JSON en una ruta pública si se pretende restringir la consulta a suscriptores. Importar los registros a la instalación Joomla protegida cuando esté preparada. Los folios no legibles se omiten; las páginas PDF permiten localizar siempre cada pieza. El enlace dLOC identifica el número según el registro bibliográfico, no se ha comprobado la equivalencia exacta de las imágenes de ambos archivos.
+No subas el index.html ni catalog-data.json de ZIP individuales: contienen únicamente las fichas de esa publicación. En adelante, usa un índice general regenerado con todas las fichas. Los directorios personas/ y materias/ también se consolidaron para preservar las referencias cruzadas.
+
+Este paquete no instala Joomla, no modifica GitHub ni implementa el acceso de abonados. Si el sitio será de pago, protege la página, los JSON y las carpetas con autenticación del servidor; este buscador estático no constituye una protección.
+
+- Carteles: 55
+- Cuba Contemporánea: 39
+- Israelia: 366
+- Patria: 29
+- Revista General de la Economía Política: 296
+- Revista de Cayo Hueso: 41
+- Tampa Ilustrado: 295

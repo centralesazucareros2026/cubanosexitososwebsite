@@ -1,0 +1,36 @@
+# Índice de entidades
+
+- [Argüelles López & Co.](entidades/arguelles-lopez-co.md) — 1 fichas
+- [Asencio y Cosío](entidades/asencio-y-cosio.md) — 1 fichas
+- [Barranco & Co.](entidades/barranco-co.md) — 1 fichas
+- [Club Borinquen](entidades/club-borinquen.md) — 4 fichas
+- [Club Ignacio Agramonte](entidades/club-ignacio-agramonte.md) — 1 fichas
+- [Club Independientes](entidades/club-independientes.md) — 1 fichas
+- [Club José Martí](entidades/club-jose-marti.md) — 1 fichas
+- [Club Los Macheteros](entidades/club-los-macheteros.md) — 1 fichas
+- [Club Pinos Nuevos](entidades/club-pinos-nuevos.md) — 1 fichas
+- [Cordero y Miranda](entidades/cordero-y-miranda.md) — 1 fichas
+- [Cosío & Co.](entidades/cosio-co.md) — 1 fichas
+- [Díaz A. & Co.](entidades/diaz-a-co.md) — 1 fichas
+- [El Porvenir](entidades/el-porvenir.md) — 1 fichas
+- [Fonseca & Co.](entidades/fonseca-co.md) — 1 fichas
+- [García & Guerra](entidades/garcia-guerra.md) — 1 fichas
+- [García Pando & Co.](entidades/garcia-pando-co.md) — 1 fichas
+- [García & Vega](entidades/garcia-vega.md) — 1 fichas
+- [Ghio & Rovira](entidades/ghio-rovira.md) — 1 fichas
+- [Guedalia & Co.](entidades/guedalia-co.md) — 1 fichas
+- [Isidro Argüelles](entidades/isidro-arguelles.md) — 1 fichas
+- [Jacoby S. & Co.](entidades/jacoby-s-co.md) — 1 fichas
+- [La Gaceta del Pueblo](entidades/la-gaceta-del-pueblo.md) — 1 fichas
+- [López Havana Cigar Co.](entidades/lopez-havana-cigar-co.md) — 1 fichas
+- [Lozano Pendas & Co.](entidades/lozano-pendas-co.md) — 1 fichas
+- [M. Pérez](entidades/m-perez.md) — 1 fichas
+- [Martínez Jor & Co.](entidades/martinez-jor-co.md) — 1 fichas
+- [Monne & Bro.](entidades/monne-bro.md) — 1 fichas
+- [Ottenberg & Bros.](entidades/ottenberg-bros.md) — 1 fichas
+- [Partido Revolucionario Cubano](entidades/partido-revolucionario-cubano.md) — 6 fichas
+- [Patria (periódico)](entidades/patria-periodico.md) — 3 fichas
+- [Perea Bros.](entidades/perea-bros.md) — 1 fichas
+- [R. López](entidades/r-lopez.md) — 1 fichas
+- [Sánchez & Co.](entidades/sanchez-co.md) — 1 fichas
+- [Trujillo & Sons](entidades/trujillo-sons.md) — 1 fichas
