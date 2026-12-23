@@ -1,12 +1,7 @@
----
-id: francisco-ruiz
-nombre: Francisco Ruiz
-tipo: nombre indizado
-estado: identidad, nacionalidad y fechas por verificar
-articulos_ids:
-- rgep-1835-12-t03-088
----
-
 # Francisco Ruiz
 
-- [Lista de los señores suscriptores](../articulos/rgep-1835-12-t03-088-lista-de-los-senores-suscriptores.md) — Revista General de la Economía Política, 1835-12, PDF 303, 304, 305 (lista de suscriptores)
+1 referencias.
+
+## Documentos relacionados
+
+- [Contestacion al oficio del Escmo. Sr. Gobernador y Capitan general, pidiendo á D. José de la Luz que le acompañase las observaciones meteorológicas practicadas durante la epidemia, con las reflexiones que juzgase convenientes sobre el estado de la atmósfera para ilustrar la cuestion del cólera-morbo](../articulos/rbc-18330701-002-contestacion-al-oficio-del-escmo-sr-gobernador-y-capitan-general-pidiendo-a-d-jose-de-la-luz-que-le-acompanase.md) — n.º 8
