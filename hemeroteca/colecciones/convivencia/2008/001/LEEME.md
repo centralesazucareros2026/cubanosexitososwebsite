@@ -1,0 +1,1 @@
+27 unidades documentales. Se incluye la ficha biográfica de Banasco no individualizada en el sumario. Páginas delimitadas por el sumario y comienzos de unidades; editorial corregido a 5–6. URL directa no verificada. No se incluye el PDF ni textos completos. Compatibilidad exacta con plantilla Tampa pendiente de cotejo.
